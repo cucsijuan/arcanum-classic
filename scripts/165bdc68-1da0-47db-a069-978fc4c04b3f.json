@@ -1,0 +1,31 @@
+{
+  "name": "Caustic Bronco",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "lookAtTop": 1,
+          "take": 1,
+          "required": true,
+          "revealAll": true
+        },
+        {
+          "if": "saddled",
+          "then": [
+            {
+              "loseLife": "foundManaValue",
+              "who": "opponents"
+            }
+          ],
+          "else": [
+            {
+              "loseLife": "foundManaValue"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, reveal the top card of your library and put it into your hand. You lose life equal to that card's mana value if this creature isn't saddled. Otherwise, each opponent loses that much life."
+    }
+  ]
+}

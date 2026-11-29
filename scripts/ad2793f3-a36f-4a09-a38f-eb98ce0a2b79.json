@@ -1,0 +1,57 @@
+{
+  "name": "The Witch's Vanity",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "maxManaValue": 2
+          },
+          "text": "target creature an opponent controls with mana value 2 or less"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "I — Destroy target creature an opponent controls with mana value 2 or less."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "II — Create a Food token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Wicked Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "III — Create a Wicked Role token attached to target creature you control."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Court of Vantress",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When this enchantment enters, you become the monarch."
+    },
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "artifact"
+                ]
+              }
+            ],
+            "other": true
+          },
+          "text": "up to one other target enchantment or artifact"
+        }
+      ],
+      "effects": [
+        {
+          "if": "monarch",
+          "then": [
+            {
+              "may": "Create a token that's a copy of it?",
+              "effects": [
+                {
+                  "copy": "target"
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "may": "Have this enchantment become a copy of it (keeping this ability)?",
+              "effects": [
+                {
+                  "becomeCopy": "self",
+                  "target": "target",
+                  "lasting": true,
+                  "keepThisAbility": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, choose up to one other target enchantment or artifact. If you're the monarch, you may create a token that's a copy of it. If you're not the monarch, you may have this enchantment become a copy of it, except it has this ability."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Sharae of Numbing Depths",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "stun",
+          "what": "target"
+        }
+      ],
+      "text": "When Sharae enters, tap target creature an opponent controls and put a stun counter on it."
+    },
+    {
+      "trigger": "youTapOpponentsCreature",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you tap one or more untapped creatures your opponents control, draw a card. This ability triggers only once each turn."
+    }
+  ]
+}

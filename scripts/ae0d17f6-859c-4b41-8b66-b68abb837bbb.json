@@ -1,0 +1,41 @@
+{
+  "name": "Quick Draw",
+  "spell": {
+    "targets": [
+      "creature:you",
+      "opponent"
+    ],
+    "effects": [
+      {
+        "pump": [
+          1,
+          1
+        ],
+        "what": "target",
+        "keywords": [
+          "First strike"
+        ]
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "controlledBy": "target2"
+        },
+        "loseKeywords": [
+          "First strike",
+          "Double strike"
+        ]
+      }
+    ],
+    "text": "Target creature you control gets +1/+1 and gains first strike until end of turn. Creatures target opponent controls lose first strike and double strike until end of turn."
+  }
+}

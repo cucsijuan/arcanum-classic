@@ -1,0 +1,21 @@
+{
+  "name": "Repercussion",
+  "abilities": [
+    {
+      "trigger": "creatureDealtDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a creature is dealt damage, this enchantment deals that much damage to that creature's controller."
+    }
+  ]
+}

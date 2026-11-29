@@ -1,0 +1,63 @@
+{
+  "name": "Ellivere of the Wild Court",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Virtuous Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "Whenever Ellivere enters or attacks, create a Virtuous Role token attached to another target creature you control."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Virtuous Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "Whenever Ellivere enters or attacks, create a Virtuous Role token attached to another target creature you control."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "enchanted": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an enchanted creature you control deals combat damage to a player, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Charging Hooligan",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            {
+              "attacking": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            0
+          ],
+          "what": "self"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "attacking": {
+                "subtype": "Rat"
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "self",
+              "keywords": [
+                "Trample"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, it gets +1/+0 until end of turn for each attacking creature. If a Rat is attacking, this creature gains trample until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Outcaster Greenblade",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              {
+                "subtype": "Desert"
+              }
+            ]
+          },
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "When this creature enters, search your library for a basic land card or a Desert card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "subtype": "Desert",
+              "controller": "you"
+            }
+          },
+          {
+            "count": {
+              "subtype": "Desert",
+              "controller": "you"
+            }
+          }
+        ]
+      },
+      "text": "This creature gets +1/+1 for each Desert you control."
+    }
+  ]
+}

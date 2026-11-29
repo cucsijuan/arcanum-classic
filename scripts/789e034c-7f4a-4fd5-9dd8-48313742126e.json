@@ -1,0 +1,36 @@
+{
+  "name": "Become Brutes",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "creature",
+        "text": "one or two target creatures"
+      },
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "one or two target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "eachTarget",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "tokens": 1,
+        "token": "Monster Role",
+        "attachTo": "eachTarget",
+        "attachToEach": true
+      }
+    ],
+    "text": "One or two target creatures each gain haste until end of turn. For each of those creatures, create a Monster Role token attached to it."
+  }
+}

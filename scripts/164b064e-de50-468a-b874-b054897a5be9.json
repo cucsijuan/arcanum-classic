@@ -1,0 +1,33 @@
+{
+  "name": "Faerie Bladecrafter",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batched": true,
+      "filter": {
+        "subtype": "Faerie",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more Faeries you control deal combat damage to a player, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "loseLife": "triggeredPower",
+          "who": "opponents"
+        },
+        {
+          "gainLife": "triggeredPower"
+        }
+      ],
+      "text": "When this creature dies, each opponent loses X life and you gain X life, where X is its power."
+    }
+  ]
+}

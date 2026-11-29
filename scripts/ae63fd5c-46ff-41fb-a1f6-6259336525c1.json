@@ -1,0 +1,99 @@
+{
+  "name": "The Huntsman's Redemption",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Beast",
+            "types": "Creature — Beast",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 3/3 green Beast creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature to search for a creature or basic land card?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "search": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "land"
+                    ],
+                    "supertype": "basic"
+                  }
+                ]
+              },
+              "count": 1,
+              "to": "hand",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "II — You may sacrifice a creature. If you do, search your library for a creature or basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "III — Up to two target creatures each get +2/+2 and gain trample until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Tenacious Tomeseeker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "additionalCostPaid",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, if it was bargained, return target instant or sorcery card from your graveyard to your hand."
+    }
+  ]
+}

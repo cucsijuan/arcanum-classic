@@ -1,0 +1,68 @@
+{
+  "name": "Caught in the Crossfire",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}",
+        "text": "Caught in the Crossfire deals 2 damage to each outlaw creature.",
+        "effects": [
+          {
+            "damage": 2,
+            "to": {
+              "each": {
+                "anyOf": [
+                  {
+                    "subtype": "Assassin"
+                  },
+                  {
+                    "subtype": "Mercenary"
+                  },
+                  {
+                    "subtype": "Pirate"
+                  },
+                  {
+                    "subtype": "Rogue"
+                  },
+                  {
+                    "subtype": "Warlock"
+                  }
+                ],
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Caught in the Crossfire deals 2 damage to each non-outlaw creature.",
+        "effects": [
+          {
+            "damage": 2,
+            "to": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "notSubtypes": [
+                  "Assassin",
+                  "Mercenary",
+                  "Pirate",
+                  "Rogue",
+                  "Warlock"
+                ],
+                "controller": "any"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

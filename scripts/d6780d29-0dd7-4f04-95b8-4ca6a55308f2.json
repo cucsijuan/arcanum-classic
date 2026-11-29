@@ -1,0 +1,43 @@
+{
+  "name": "Throw from the Saddle",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Mount"
+          }
+        },
+        "then": [
+          {
+            "counters": 1,
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "bite": "target",
+        "to": "target2"
+      }
+    ],
+    "text": "Target creature you control gets +1/+1 until end of turn. Put a +1/+1 counter on it instead if it's a Mount. Then it deals damage equal to its power to target creature you don't control."
+  }
+}

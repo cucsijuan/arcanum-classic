@@ -1,0 +1,51 @@
+{
+  "name": "Tough Cookie",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this creature enters, create a Food token."
+    },
+    {
+      "cost": "{2}{G}",
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 4,
+          "toughness": 4,
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "{2}{G}: Until end of turn, target noncreature artifact you control becomes a 4/4 artifact creature."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice this creature: You gain 3 life."
+    }
+  ]
+}

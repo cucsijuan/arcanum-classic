@@ -1,0 +1,31 @@
+{
+  "name": "Kellan's Lightblades",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "inCombat": true
+        },
+        "text": "target attacking or blocking creature"
+      }
+    ],
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Kellan's Lightblades deals 3 damage to target attacking or blocking creature. If this spell was bargained, destroy that creature instead."
+  }
+}

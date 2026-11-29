@@ -1,0 +1,28 @@
+{
+  "name": "Quickling",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Return another creature you control to its owner's hand? (Otherwise sacrifice this creature.)",
+          "cost": {
+            "returnToHand": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "effects": [],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless you return another creature you control to its owner's hand."
+    }
+  ]
+}

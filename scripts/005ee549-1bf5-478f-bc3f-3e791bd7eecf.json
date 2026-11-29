@@ -1,0 +1,38 @@
+{
+  "name": "Kindred Discovery",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "chosenType": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature you control of the chosen type enters, draw a card."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "chosenType": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature you control of the chosen type attacks, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Rotisserie Elemental",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "skewer",
+          "what": "self"
+        },
+        {
+          "may": "Sacrifice this creature to exile cards from the top of your library?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": {
+                "atLeast": "sacrificedThisWay",
+                "value": 1
+              },
+              "then": [
+                {
+                  "exileTopPlayable": {
+                    "counters": "skewer"
+                  },
+                  "chooseOne": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, put a skewer counter on this creature. Then you may sacrifice it. If you do, exile the top X cards of your library, where X is the number of skewer counters on this creature. You may play those cards this turn."
+    }
+  ]
+}

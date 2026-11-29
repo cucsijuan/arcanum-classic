@@ -1,0 +1,32 @@
+{
+  "name": "Spellbook Vendor",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "tokens": 1,
+                    "token": "Sorcerer Role",
+                    "attachTo": "target"
+                  }
+                ],
+                "text": "When you do, create a Sorcerer Role token attached to target creature you control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {1}. When you do, create a Sorcerer Role token attached to target creature you control."
+    }
+  ]
+}

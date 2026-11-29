@@ -1,0 +1,65 @@
+{
+  "name": "Trash the Town",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}",
+        "text": "Put two +1/+1 counters on target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "counters": 2,
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Target creature gains trample until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Until end of turn, target creature gains \"Whenever this creature deals combat damage to a player, draw two cards.\"",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "become": "target",
+            "abilities": [
+              {
+                "trigger": "combatDamageToPlayer",
+                "effects": [
+                  {
+                    "draw": 2
+                  }
+                ],
+                "text": "Whenever this creature deals combat damage to a player, draw two cards."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

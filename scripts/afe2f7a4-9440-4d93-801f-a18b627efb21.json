@@ -1,0 +1,88 @@
+{
+  "name": "Great Train Heist",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}{R}",
+        "text": "Untap all creatures you control. If it's your combat phase, there is an additional combat phase after this phase.",
+        "effects": [
+          {
+            "untap": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          },
+          {
+            "if": {
+              "all": [
+                "yourTurn",
+                "duringCombat"
+              ]
+            },
+            "then": [
+              {
+                "additionalCombat": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cost": "{2}",
+        "text": "Creatures you control get +1/+0 and gain first strike until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "First strike"
+            ]
+          }
+        ]
+      },
+      {
+        "cost": "{R}",
+        "text": "Choose target opponent. Whenever a creature you control deals combat damage to that player this turn, create a tapped Treasure token.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "wheneverCreatureDealsCombatDamageThisTurn": [
+              {
+                "tokens": 1,
+                "token": "Treasure",
+                "tapped": true
+              }
+            ],
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            },
+            "to": "target",
+            "text": "Whenever a creature you control deals combat damage to that player this turn, create a tapped Treasure token."
+          }
+        ]
+      }
+    ]
+  }
+}

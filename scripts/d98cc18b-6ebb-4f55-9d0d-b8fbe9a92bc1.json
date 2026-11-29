@@ -1,0 +1,44 @@
+{
+  "name": "Thunder Lasso",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever equipped creature attacks, tap target creature defending player controls."
+    }
+  ]
+}

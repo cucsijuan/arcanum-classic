@@ -1,0 +1,40 @@
+{
+  "name": "Kambal, Profiteering Mayor",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "batched": true,
+      "oncePerTurn": true,
+      "filter": {
+        "token": true,
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "copy": "batch",
+          "each": true,
+          "tapped": true
+        }
+      ],
+      "text": "Whenever one or more tokens your opponents control enter, for each of them, create a tapped token that's a copy of it. This ability triggers only once each turn."
+    },
+    {
+      "trigger": "permanentEnters",
+      "batched": true,
+      "filter": {
+        "token": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever one or more tokens you control enter, each opponent loses 1 life and you gain 1 life."
+    }
+  ]
+}

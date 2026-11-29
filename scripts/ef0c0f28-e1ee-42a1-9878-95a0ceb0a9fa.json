@@ -1,0 +1,49 @@
+{
+  "name": "Rustler Rampage",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}",
+        "text": "Untap all creatures target player controls.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "untap": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            }
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Target creature gains double strike until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Double strike"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

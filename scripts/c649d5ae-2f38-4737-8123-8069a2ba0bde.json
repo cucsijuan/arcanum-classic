@@ -1,0 +1,23 @@
+{
+  "name": "Vengeful Townsfolk",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more other creatures you control die, put a +1/+1 counter on this creature."
+    }
+  ]
+}

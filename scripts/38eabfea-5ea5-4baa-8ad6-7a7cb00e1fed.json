@@ -1,0 +1,42 @@
+{
+  "name": "Spider Food",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "optional": true,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ],
+              "keyword": "Flying"
+            }
+          ]
+        },
+        "text": "up to one target artifact, enchantment, or creature with flying"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "tokens": 1,
+        "token": "Food"
+      }
+    ],
+    "text": "Destroy up to one target artifact, enchantment, or creature with flying. Create a Food token."
+  }
+}

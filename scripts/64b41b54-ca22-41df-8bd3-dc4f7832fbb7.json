@@ -1,0 +1,36 @@
+{
+  "name": "Curse of the Werefox",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "tokens": 1,
+        "token": "Monster Role",
+        "attachTo": "target"
+      },
+      {
+        "whenYouDo": {
+          "about": "target",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "opponent",
+              "optional": true,
+              "text": "up to one target creature you don't control"
+            }
+          ],
+          "effects": [
+            {
+              "fight": "triggered",
+              "with": "target"
+            }
+          ],
+          "text": "That creature fights up to one target creature you don't control."
+        }
+      }
+    ],
+    "text": "Create a Monster Role token attached to target creature you control. When you do, that creature fights up to one target creature you don't control."
+  }
+}

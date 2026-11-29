@@ -1,0 +1,24 @@
+{
+  "name": "Rooftop Assassin",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "damagedThisTurn": true
+          },
+          "text": "target creature an opponent controls that was dealt damage this turn"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, destroy target creature an opponent controls that was dealt damage this turn."
+    }
+  ]
+}

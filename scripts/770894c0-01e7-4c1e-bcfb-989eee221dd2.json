@@ -1,0 +1,22 @@
+{
+  "name": "Blightwing Bandit",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "nth": 1,
+      "when": {
+        "not": "yourTurn"
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "of": "activePlayer",
+          "faceDown": true,
+          "forever": true,
+          "anyMana": true
+        }
+      ],
+      "text": "Whenever you cast your first spell during each opponent's turn, look at the top card of that player's library, then exile it face down. You may play that card for as long as it remains exiled, and mana of any type can be spent to cast it."
+    }
+  ]
+}

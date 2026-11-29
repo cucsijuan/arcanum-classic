@@ -1,0 +1,52 @@
+{
+  "name": "Syr Ginger, the Meal Ender",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Trample",
+          "Hexproof",
+          "Haste"
+        ],
+        "while": {
+          "opponentControls": {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        }
+      },
+      "text": "Syr Ginger has trample, hexproof, and haste as long as an opponent controls a planeswalker."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever another artifact you control is put into a graveyard from the battlefield, put a +1/+1 counter on Syr Ginger and scry 1."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "gainLife": "sacrificedPower"
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice Syr Ginger: You gain life equal to its power."
+    }
+  ]
+}

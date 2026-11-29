@@ -1,0 +1,59 @@
+{
+  "name": "Geralf, the Fleshwright",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "when": {
+        "all": [
+          "yourTurn",
+          {
+            "atLeast": {
+              "spellsCast": {}
+            },
+            "value": 2
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie Rogue",
+            "types": "Creature — Zombie Rogue",
+            "colors": [
+              "U",
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "Whenever you cast a spell during your turn other than your first spell that turn, create a 2/2 blue and black Zombie Rogue creature token."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Zombie",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": {
+            "sum": [
+              {
+                "enteredThisTurn": {
+                  "subtype": "Zombie"
+                },
+                "evenIfGone": true
+              },
+              -1
+            ]
+          },
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Zombie you control enters, put a +1/+1 counter on it for each other Zombie that entered the battlefield under your control this turn."
+    }
+  ]
+}

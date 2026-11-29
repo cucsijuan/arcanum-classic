@@ -1,0 +1,51 @@
+{
+  "name": "Court of Ardenvale",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When this enchantment enters, you become the monarch."
+    },
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target permanent card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": "monarch",
+          "then": [
+            {
+              "reanimate": "target"
+            }
+          ],
+          "else": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, return target permanent card with mana value 3 or less from your graveyard to your hand. If you're the monarch, return that permanent card to the battlefield instead."
+    }
+  ]
+}

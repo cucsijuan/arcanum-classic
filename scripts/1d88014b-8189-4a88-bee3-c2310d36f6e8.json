@@ -1,0 +1,46 @@
+{
+  "name": "Miriam, Herd Whisperer",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Mount"
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "keywords": [
+          "Hexproof"
+        ],
+        "while": "yourTurn"
+      },
+      "text": "During your turn, Mounts and Vehicles you control have hexproof."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Mount"
+          },
+          {
+            "subtype": "Vehicle"
+          }
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Mount or Vehicle you control attacks, put a +1/+1 counter on it."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Consuming Ashes",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "maxManaValue": 3
+          }
+        },
+        "then": [
+          {
+            "exile": "target"
+          },
+          {
+            "surveil": 2
+          }
+        ],
+        "else": [
+          {
+            "exile": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target creature. If it had mana value 3 or less, surveil 2."
+  }
+}

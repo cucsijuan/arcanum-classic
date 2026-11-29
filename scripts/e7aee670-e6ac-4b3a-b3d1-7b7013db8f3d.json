@@ -1,0 +1,34 @@
+{
+  "name": "Sneak Attack",
+  "abilities": [
+    {
+      "cost": "{R}",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ]
+          },
+          "one": true
+        },
+        {
+          "become": "enteredThisWay",
+          "keywords": [
+            "Haste"
+          ],
+          "permanent": true
+        },
+        {
+          "atNextEndStepAbout": "enteredThisWay",
+          "effects": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "{R}: You may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice the creature at the beginning of the next end step."
+    }
+  ]
+}

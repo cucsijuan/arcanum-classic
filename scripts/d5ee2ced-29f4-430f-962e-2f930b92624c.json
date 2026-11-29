@@ -1,0 +1,34 @@
+{
+  "name": "Werefox Bodyguard",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "filter": {
+            "other": true,
+            "notSubtype": "Fox"
+          },
+          "text": "up to one other target non-Fox creature"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this creature enters, exile up to one other target non-Fox creature until this creature leaves the battlefield."
+    },
+    {
+      "cost": "{1}{W}, sacrifice",
+      "effects": [
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "{1}{W}, Sacrifice this creature: You gain 2 life."
+    }
+  ]
+}

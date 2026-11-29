@@ -1,0 +1,44 @@
+{
+  "name": "Phantom Interference",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{3}",
+        "text": "Create a 2/2 white Spirit creature token with flying.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "colors": [
+                "W"
+              ],
+              "power": 2,
+              "toughness": 2,
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Counter target spell unless its controller pays {2}.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target",
+            "unlessPays": "{2}"
+          }
+        ]
+      }
+    ]
+  }
+}

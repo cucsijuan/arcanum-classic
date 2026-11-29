@@ -1,0 +1,83 @@
+{
+  "name": "Brenard, Ginger Sculptor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Food"
+            },
+            {
+              "subtype": "Golem"
+            }
+          ]
+        },
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Each creature you control that's a Food or a Golem gets +2/+2 and has trample."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false,
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Exile it to create a 1/1 Food Golem copy?",
+          "effects": [
+            {
+              "exile": "triggered"
+            },
+            {
+              "if": {
+                "atLeast": {
+                  "exiled": {}
+                },
+                "value": 1
+              },
+              "then": [
+                {
+                  "copy": "triggered",
+                  "setPower": 1,
+                  "setToughness": 1,
+                  "addTypes": [
+                    "artifact"
+                  ],
+                  "addSubtypes": [
+                    "Food",
+                    "Golem"
+                  ],
+                  "abilities": [
+                    {
+                      "cost": "{2}, {T}, sacrifice",
+                      "effects": [
+                        {
+                          "gainLife": 3
+                        }
+                      ],
+                      "text": "{2}, {T}, Sacrifice this token: You gain 3 life."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken creature you control dies, you may exile it. If you do, create a token that's a copy of that creature, except it's a 1/1 Food Golem artifact creature in addition to its other types and it has \"{2}, {T}, Sacrifice this token: You gain 3 life.\""
+    }
+  ]
+}

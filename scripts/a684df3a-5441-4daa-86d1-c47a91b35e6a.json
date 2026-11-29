@@ -1,0 +1,35 @@
+{
+  "name": "Reckless Spite",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "notColors": [
+            "B"
+          ]
+        },
+        "text": "target nonblack creature"
+      },
+      {
+        "kind": "creature",
+        "filter": {
+          "notColors": [
+            "B"
+          ]
+        },
+        "text": "target nonblack creature"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      },
+      {
+        "loseLife": 5
+      }
+    ],
+    "text": "Destroy two target nonblack creatures. You lose 5 life."
+  }
+}

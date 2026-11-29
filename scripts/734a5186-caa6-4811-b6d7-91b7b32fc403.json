@@ -1,0 +1,41 @@
+{
+  "name": "Discerning Financier",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "opponentHasMore": "lands"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if an opponent controls more lands than you, create a Treasure token."
+    },
+    {
+      "cost": "{2}{W}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Treasure"
+          },
+          "text": "target Treasure you control"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "to": "opponents"
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}{W}: Choose another player. That player gains control of target Treasure you control. You draw a card."
+    }
+  ]
+}

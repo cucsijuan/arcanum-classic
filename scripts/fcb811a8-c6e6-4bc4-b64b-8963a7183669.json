@@ -1,0 +1,55 @@
+{
+  "name": "Bonny Pall, Clearcutter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Beau",
+            "types": "Legendary Creature — Ox",
+            "colors": [
+              "U"
+            ],
+            "power": 0,
+            "toughness": 0,
+            "powerFrom": {
+              "count": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "toughnessFrom": {
+              "count": {
+                "types": [
+                  "land"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "text": "When Bonny Pall enters, create Beau, a legendary blue Ox creature token with \"Beau's power and toughness are each equal to the number of lands you control.\""
+    },
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true,
+          "orGraveyard": true
+        }
+      ],
+      "text": "Whenever you attack, draw a card, then you may put a land card from your hand or graveyard onto the battlefield."
+    }
+  ]
+}

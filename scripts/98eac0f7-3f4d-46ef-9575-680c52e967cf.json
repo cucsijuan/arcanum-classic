@@ -1,0 +1,47 @@
+{
+  "name": "Getaway Glamer",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}",
+        "text": "Exile target nontoken creature. Return it to the battlefield under its owner's control at the beginning of the next end step.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "token": false
+            },
+            "text": "target nontoken creature"
+          }
+        ],
+        "effects": [
+          {
+            "flicker": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{2}",
+        "text": "Destroy target creature if no other creature has greater power.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "if": {
+              "targetGreatestPower": "target"
+            },
+            "then": [
+              {
+                "destroy": "target"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

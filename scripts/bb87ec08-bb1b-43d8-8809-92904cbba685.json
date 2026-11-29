@@ -1,0 +1,25 @@
+{
+  "name": "Leyline of Lightning",
+  "startsOnBattlefield": true,
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1} to deal 1 damage?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "damage": 1,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell, you may pay {1}. If you do, this enchantment deals 1 damage to target player or planeswalker."
+    }
+  ]
+}

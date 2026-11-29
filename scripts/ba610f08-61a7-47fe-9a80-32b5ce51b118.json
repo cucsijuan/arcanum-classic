@@ -1,0 +1,42 @@
+{
+  "name": "Woodland Acolyte // Mend the Wilds",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this creature enters, draw a card."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "target permanent card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "top": true
+        }
+      ],
+      "text": "Put target permanent card from your graveyard on top of your library."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Restless Fortress",
+  "entersTapped": true,
+  "abilities": [
+    {
+      "cost": "{2}{W}{B}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 1,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Nightmare"
+          ],
+          "setColors": [
+            "W",
+            "B"
+          ]
+        }
+      ],
+      "text": "{2}{W}{B}: This land becomes a 1/4 white and black Nightmare creature until end of turn. It's still a land."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "defendingPlayer"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever this land attacks, defending player loses 2 life and you gain 2 life."
+    }
+  ]
+}

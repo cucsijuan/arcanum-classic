@@ -1,0 +1,60 @@
+{
+  "name": "Agatha's Soul Cauldron",
+  "anyColorForYourCreatureAbilities": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounterKind": "+1/+1"
+        },
+        "exiledCardAbilities": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "text": "Creatures you control with +1/+1 counters on them have all activated abilities of all creature cards exiled with Agatha's Soul Cauldron."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "counters": 1,
+                "what": "target"
+              }
+            ],
+            "text": "Put a +1/+1 counter on target creature you control."
+          }
+        }
+      ],
+      "text": "{T}: Exile target card from a graveyard. When a creature card is exiled this way, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Virtue of Persistence // Locthwain Scorn",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "At the beginning of your upkeep, put target creature card from a graveyard onto the battlefield under your control."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            -3,
+            -3
+          ],
+          "what": "target"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Target creature gets -3/-3 until end of turn. You gain 2 life."
+    }
+  }
+}

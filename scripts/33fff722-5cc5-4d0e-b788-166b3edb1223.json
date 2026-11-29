@@ -1,0 +1,44 @@
+{
+  "name": "Hopeful Vigil",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Knight",
+            "types": "Creature — Knight",
+            "power": 2,
+            "toughness": 2,
+            "keywords": [
+              "Vigilance"
+            ],
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 2/2 white Knight creature token with vigilance."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When this enchantment is put into a graveyard from the battlefield, scry 2."
+    },
+    {
+      "cost": "{2}{W}",
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "{2}{W}: Sacrifice this enchantment."
+    }
+  ]
+}

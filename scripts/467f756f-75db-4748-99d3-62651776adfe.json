@@ -1,0 +1,78 @@
+{
+  "name": "Lord Skitter's Butcher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Create a 1/1 black Rat creature token with \"This token can't block.\"",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Rat",
+                "types": "Creature — Rat",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "B"
+                ],
+                "keywords": [
+                  "Can't block"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "You may sacrifice another creature. If you do, scry 2, then draw a card.",
+          "effects": [
+            {
+              "mayPay": "Sacrifice another creature to scry 2, then draw a card?",
+              "cost": {
+                "sacrifice": {
+                  "types": [
+                    "creature"
+                  ],
+                  "other": true
+                }
+              },
+              "effects": [
+                {
+                  "scry": 2
+                },
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Creatures you control gain menace until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              },
+              "keywords": [
+                "Menace"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —\n• Create a 1/1 black Rat creature token with \"This token can't block.\"\n• You may sacrifice another creature. If you do, scry 2, then draw a card.\n• Creatures you control gain menace until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Living Lectern",
+  "abilities": [
+    {
+      "cost": "{1}, sacrifice",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "tokens": 1,
+          "token": "Sorcerer Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "{1}, Sacrifice this creature: Draw a card. Create a Sorcerer Role token attached to up to one other target creature you control. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Final Showdown",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}",
+        "text": "All creatures lose all abilities until end of turn.",
+        "effects": [
+          {
+            "become": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              }
+            },
+            "loseAbilities": true
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Choose a creature you control. It gains indestructible until end of turn.",
+        "effects": [
+          {
+            "choose": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "chosen",
+            "keywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      },
+      {
+        "cost": "{3}{W}{W}",
+        "text": "Destroy all creatures.",
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

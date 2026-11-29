@@ -1,0 +1,46 @@
+{
+  "name": "Neva, Stalked by Nightmares",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature",
+              "enchantment"
+            ]
+          },
+          "text": "target creature or enchantment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When Neva enters, return target creature or enchantment card from your graveyard to your hand."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "enchantment"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever an enchantment you control is put into a graveyard from the battlefield, put a +1/+1 counter on Neva, then scry 1."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Servant of the Stinger",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": "committedCrime",
+      "effects": [
+        {
+          "may": "Sacrifice this creature to search your library for a card?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "search": {},
+                  "to": "hand"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, if you've committed a crime this turn, you may sacrifice this creature. If you do, search your library for a card, put it into your hand, then shuffle."
+    }
+  ]
+}

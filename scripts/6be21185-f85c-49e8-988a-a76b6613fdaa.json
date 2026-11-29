@@ -1,0 +1,48 @@
+{
+  "name": "Giant Inheritance",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          5,
+          5
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "any",
+                "optional": true,
+                "filter": {
+                  "attacking": true
+                },
+                "text": "up to one target attacking creature"
+              }
+            ],
+            "effects": [
+              {
+                "tokens": 1,
+                "token": "Monster Role",
+                "attachTo": "target"
+              }
+            ],
+            "text": "Whenever this creature attacks, create a Monster Role token attached to up to one target attacking creature."
+          }
+        ]
+      },
+      "text": "Enchanted creature gets +5/+5 and has \"Whenever this creature attacks, create a Monster Role token attached to up to one target attacking creature.\""
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "When this Aura is put into a graveyard from the battlefield, return it to its owner's hand."
+    }
+  ]
+}

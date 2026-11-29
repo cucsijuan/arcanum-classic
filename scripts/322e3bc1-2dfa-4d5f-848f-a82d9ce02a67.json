@@ -1,0 +1,72 @@
+{
+  "name": "Gadwick's First Duel",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Cursed Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "I — Create a Cursed Role token attached to up to one target creature."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "II — Scry 2."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "whenYouNextCastThisTurn": {
+            "spells": {
+              "anyOf": [
+                {
+                  "types": [
+                    "instant"
+                  ]
+                },
+                {
+                  "types": [
+                    "sorcery"
+                  ]
+                }
+              ],
+              "maxManaValue": 3
+            },
+            "effects": [
+              {
+                "copySpell": "triggered"
+              }
+            ],
+            "text": "When you next cast an instant or sorcery spell with mana value 3 or less this turn, copy that spell. You may choose new targets for the copy."
+          }
+        }
+      ],
+      "text": "III — When you next cast an instant or sorcery spell with mana value 3 or less this turn, copy that spell. You may choose new targets for the copy."
+    }
+  ]
+}

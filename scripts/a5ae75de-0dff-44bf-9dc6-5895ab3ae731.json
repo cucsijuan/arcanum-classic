@@ -1,0 +1,38 @@
+{
+  "name": "Twisted Fealty",
+  "spell": {
+    "targets": [
+      "creature",
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one target creature"
+      }
+    ],
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "tokens": 1,
+        "token": "Wicked Role",
+        "attachTo": "target2"
+      }
+    ],
+    "text": "Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.\nCreate a Wicked Role token attached to up to one target creature."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Riku of Many Paths",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "modal": true
+      },
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Exile the top card of your library. Until the end of your next turn, you may play it.",
+              "effects": [
+                {
+                  "exileTopPlayable": 1,
+                  "untilNextTurn": true
+                }
+              ]
+            },
+            {
+              "text": "Put a +1/+1 counter on Riku. It gains trample until end of turn.",
+              "effects": [
+                {
+                  "counters": 1,
+                  "what": "self"
+                },
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "self",
+                  "keywords": [
+                    "Trample"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Create a 1/1 blue Bird creature token with flying.",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Bird",
+                    "types": "Creature — Bird",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": [
+                      "U"
+                    ],
+                    "keywords": [
+                      "Flying"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "upTo": "triggeredModeChoices"
+        }
+      ],
+      "text": "Whenever you cast a modal spell, choose up to X, where X is the number of times you chose a mode for that spell —\n• Exile the top card of your library. Until the end of your next turn, you may play it.\n• Put a +1/+1 counter on Riku. It gains trample until end of turn.\n• Create a 1/1 blue Bird creature token with flying."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Ogre Chitterlord",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Rat",
+            "types": "Creature — Rat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Can't block"
+            ]
+          }
+        },
+        {
+          "if": {
+            "atLeast": {
+              "count": {
+                "subtype": "Rat",
+                "controller": "you"
+              }
+            },
+            "value": 5
+          },
+          "then": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "subtype": "Rat",
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, create two 1/1 black Rat creature tokens with \"This token can't block.\" Then if you control five or more Rats, each Rat you control gets +2/+0 until end of turn."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Rat",
+            "types": "Creature — Rat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Can't block"
+            ]
+          }
+        },
+        {
+          "if": {
+            "atLeast": {
+              "count": {
+                "subtype": "Rat",
+                "controller": "you"
+              }
+            },
+            "value": 5
+          },
+          "then": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "subtype": "Rat",
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, create two 1/1 black Rat creature tokens with \"This token can't block.\" Then if you control five or more Rats, each Rat you control gets +2/+0 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Magebane Lizard",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "damage": "triggeredPlayerNoncreatureSpells",
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player casts a noncreature spell, this creature deals damage to that player equal to the number of noncreature spells they've cast this turn."
+    }
+  ]
+}

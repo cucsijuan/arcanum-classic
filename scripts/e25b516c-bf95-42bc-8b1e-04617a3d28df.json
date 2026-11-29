@@ -1,0 +1,41 @@
+{
+  "name": "Baron Bertram Graywater",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "batched": true,
+      "oncePerTurn": true,
+      "filter": {
+        "token": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire Rogue",
+            "types": "Creature — Vampire Rogue",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever one or more tokens you control enter, create a 1/1 black Vampire Rogue creature token with lifelink. This ability triggers only once each turn."
+    },
+    {
+      "cost": "{1}{B}, sacrifice:creature|artifact",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}{B}, Sacrifice another creature or artifact: Draw a card."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Assimilation Aegis",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this Equipment enters, exile up to one target creature until this Equipment leaves the battlefield."
+    },
+    {
+      "trigger": "becomesAttached",
+      "onSelf": true,
+      "filter": {},
+      "attachedTo": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "copyExiledWhileAttached": true
+        }
+      ],
+      "text": "Whenever this Equipment becomes attached to a creature, for as long as this Equipment remains attached to it, that creature becomes a copy of a creature card exiled with this Equipment."
+    }
+  ]
+}

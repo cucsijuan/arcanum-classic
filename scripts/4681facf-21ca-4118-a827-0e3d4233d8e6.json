@@ -1,0 +1,31 @@
+{
+  "name": "Canyon Crab",
+  "abilities": [
+    {
+      "cost": "{1}{U}",
+      "effects": [
+        {
+          "pump": [
+            2,
+            -2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{1}{U}: This creature gets +2/-2 until end of turn."
+    },
+    {
+      "trigger": "endStep",
+      "if": "noSpellFromHandThisTurn",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "At the beginning of your end step, if you haven't cast a spell from your hand this turn, draw a card, then discard a card."
+    }
+  ]
+}

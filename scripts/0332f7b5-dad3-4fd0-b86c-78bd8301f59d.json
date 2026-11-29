@@ -1,0 +1,49 @@
+{
+  "name": "Gnawing Crescendo",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "wheneverCreatureDiesThisTurn": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Rat",
+              "types": "Creature — Rat",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "B"
+              ],
+              "keywords": [
+                "Can't block"
+              ]
+            }
+          }
+        ],
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "token": false,
+          "controller": "you"
+        },
+        "text": "Whenever a nontoken creature you control dies this turn, create a 1/1 black Rat creature token with \"This token can't block.\""
+      }
+    ],
+    "text": "Creatures you control get +2/+0 until end of turn. Whenever a nontoken creature you control dies this turn, create a 1/1 black Rat creature token with \"This token can't block.\""
+  }
+}

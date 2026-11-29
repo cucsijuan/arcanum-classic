@@ -1,0 +1,37 @@
+{
+  "name": "Insatiable Avarice",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}",
+        "text": "Search your library for a card, then shuffle and put that card on top.",
+        "effects": [
+          {
+            "search": {},
+            "to": "top"
+          }
+        ]
+      },
+      {
+        "cost": "{B}{B}",
+        "text": "Target player draws three cards and loses 3 life.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "draw": 3,
+            "who": "target"
+          },
+          {
+            "loseLife": 3,
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

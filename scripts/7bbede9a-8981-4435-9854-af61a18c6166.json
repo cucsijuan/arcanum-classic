@@ -1,0 +1,50 @@
+{
+  "name": "Silver Deputy",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a basic land card or a Desert card?",
+          "effects": [
+            {
+              "search": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "land"
+                    ],
+                    "supertype": "basic"
+                  },
+                  {
+                    "subtype": "Desert"
+                  }
+                ]
+              },
+              "to": "top",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a basic land card or a Desert card, reveal it, then shuffle and put it on top."
+    },
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery."
+    }
+  ]
+}

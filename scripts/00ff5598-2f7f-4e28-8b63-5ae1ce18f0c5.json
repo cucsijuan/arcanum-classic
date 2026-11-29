@@ -1,0 +1,41 @@
+{
+  "name": "Unscrupulous Contractor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "player"
+                ],
+                "effects": [
+                  {
+                    "draw": 2,
+                    "who": "target"
+                  },
+                  {
+                    "loseLife": 2,
+                    "who": "target"
+                  }
+                ],
+                "text": "When you do, target player draws two cards and loses 2 life."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice a creature. When you do, target player draws two cards and loses 2 life."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Stockpiling Celebrant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true,
+            "not": [
+              "land"
+            ]
+          },
+          "text": "another target nonland permanent you control"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that permanent to its owner's hand and scry 2?",
+          "effects": [
+            {
+              "bounce": "target"
+            },
+            {
+              "scry": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may return another target nonland permanent you control to its owner's hand. If you do, scry 2."
+    }
+  ]
+}

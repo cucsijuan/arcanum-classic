@@ -1,0 +1,92 @@
+{
+  "name": "One Last Job",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}",
+        "text": "Return target creature card from your graveyard to the battlefield.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Return target Mount or Vehicle card from your graveyard to the battlefield.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "anyOf": [
+                {
+                  "subtype": "Mount"
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ]
+            },
+            "text": "target Mount or Vehicle card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Return target Aura or Equipment card from your graveyard to the battlefield attached to a creature you control.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "anyOf": [
+                {
+                  "subtype": "Aura"
+                },
+                {
+                  "subtype": "Equipment"
+                }
+              ]
+            },
+            "text": "target Aura or Equipment card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "choose": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          {
+            "reanimate": "target",
+            "attachTo": "chosen"
+          }
+        ]
+      }
+    ]
+  }
+}

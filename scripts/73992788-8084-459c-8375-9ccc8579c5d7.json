@@ -1,0 +1,30 @@
+{
+  "name": "Succumb to the Cold",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "one or two target creatures an opponent controls"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "one or two target creatures an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "counters": 1,
+        "kind": "stun",
+        "what": "eachTarget"
+      }
+    ],
+    "text": "Tap one or two target creatures an opponent controls. Put a stun counter on each of them."
+  }
+}

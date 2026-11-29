@@ -1,0 +1,30 @@
+{
+  "name": "Unruly Catapult",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "{T}: This creature deals 1 damage to each opponent."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, untap this creature."
+    }
+  ]
+}

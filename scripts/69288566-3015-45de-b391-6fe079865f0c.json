@@ -1,0 +1,42 @@
+{
+  "name": "Extraordinary Journey",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "upTo": "X",
+          "text": "up to X target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "ownerMayPlay": true
+        }
+      ],
+      "text": "When this enchantment enters, exile up to X target creatures. For each of those cards, its owner may play it for as long as it remains exiled."
+    },
+    {
+      "trigger": "creatureEnters",
+      "batched": true,
+      "oncePerTurn": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "token": false,
+        "enteredOrCastFromExile": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more nontoken creatures enter, if one or more of them entered from exile or was cast from exile, you draw a card. This ability triggers only once each turn."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Vraska, the Silencer",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent",
+        "token": false
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to return that card to the battlefield under your control as a Treasure?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "tapped": true,
+              "setTypes": [
+                "artifact"
+              ],
+              "setSubtypes": [
+                "Treasure"
+              ],
+              "abilities": [
+                {
+                  "cost": "{T}, sacrifice",
+                  "effects": [
+                    {
+                      "addManaAnyColor": 1
+                    }
+                  ],
+                  "text": "{T}, Sacrifice this artifact: Add one mana of any color."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken creature an opponent controls dies, you may pay {1}. If you do, return that card to the battlefield tapped under your control. It's a Treasure artifact with \"{T}, Sacrifice this artifact: Add one mana of any color,\" and it loses all other card types."
+    }
+  ]
+}

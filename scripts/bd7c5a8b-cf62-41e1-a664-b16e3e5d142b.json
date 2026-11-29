@@ -1,0 +1,54 @@
+{
+  "name": "Laughing Jasper Flint",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "notOwnedByYou": true
+        },
+        "addSubtypes": [
+          "Mercenary"
+        ]
+      },
+      "text": "Creatures you control but don't own are Mercenaries in addition to their other types."
+    },
+    {
+      "trigger": "upkeep",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileTopPlayable": {
+            "count": {
+              "anyOf": [
+                {
+                  "subtype": "Assassin"
+                },
+                {
+                  "subtype": "Mercenary"
+                },
+                {
+                  "subtype": "Pirate"
+                },
+                {
+                  "subtype": "Rogue"
+                },
+                {
+                  "subtype": "Warlock"
+                }
+              ],
+              "controller": "you"
+            }
+          },
+          "of": "target",
+          "chooseOne": false,
+          "castOnly": true,
+          "anyMana": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, exile the top X cards of target opponent's library, where X is the number of outlaws you control. Until end of turn, you may cast spells from among those cards, and mana of any type can be spent to cast those spells."
+    }
+  ]
+}

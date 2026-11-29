@@ -1,0 +1,44 @@
+{
+  "name": "Steer Clear",
+  "asCastCondition": {
+    "control": {
+      "subtype": "Mount"
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "anyOf": [
+            {
+              "attacking": true
+            },
+            {
+              "blocking": true
+            }
+          ]
+        },
+        "text": "target attacking or blocking creature"
+      }
+    ],
+    "effects": [
+      {
+        "if": "asCastConditionHeld",
+        "then": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": 2,
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Steer Clear deals 2 damage to target attacking or blocking creature. Steer Clear deals 4 damage to that creature instead if you controlled a Mount as you cast this spell."
+  }
+}

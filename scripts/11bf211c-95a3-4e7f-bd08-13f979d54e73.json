@@ -1,0 +1,25 @@
+{
+  "name": "Reconnaissance Mission",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a player, you may draw a card."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Jailbreak Scheme",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{3}",
+        "text": "Put a +1/+1 counter on target creature. It can't be blocked this turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "counters": 1,
+            "what": "target"
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Can't be blocked"
+            ]
+          }
+        ]
+      },
+      {
+        "cost": "{2}",
+        "text": "Target artifact or creature's owner puts it on their choice of the top or bottom of their library.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            },
+            "text": "target artifact or creature"
+          }
+        ],
+        "effects": [
+          {
+            "toLibrary": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

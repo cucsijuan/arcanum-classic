@@ -1,0 +1,32 @@
+{
+  "name": "Ornery Tumblewagg",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put a +1/+1 counter on target creature."
+    },
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "effects": [
+        {
+          "doubleCounters": "target",
+          "kind": "+1/+1"
+        }
+      ],
+      "text": "Whenever this creature attacks while saddled, double the number of +1/+1 counters on target creature.",
+      "targets": [
+        "creature"
+      ]
+    }
+  ]
+}

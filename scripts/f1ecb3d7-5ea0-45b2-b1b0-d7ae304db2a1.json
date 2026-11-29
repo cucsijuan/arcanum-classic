@@ -1,0 +1,28 @@
+{
+  "name": "Archmage of Echoes",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Faerie"
+          },
+          {
+            "subtype": "Wizard"
+          }
+        ],
+        "not": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "Whenever you cast a Faerie or Wizard permanent spell, copy it. (The copy becomes a token.)"
+    }
+  ]
+}

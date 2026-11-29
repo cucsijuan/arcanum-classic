@@ -1,0 +1,27 @@
+{
+  "name": "Bandit's Haul",
+  "tapForMana": "any",
+  "abilities": [
+    {
+      "trigger": "youCommitCrime",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "loot",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you commit a crime, put a loot counter on this artifact. This ability triggers only once each turn.",
+      "oncePerTurn": true
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:2:loot",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}, {T}, Remove two loot counters from this artifact: Draw a card."
+    }
+  ]
+}

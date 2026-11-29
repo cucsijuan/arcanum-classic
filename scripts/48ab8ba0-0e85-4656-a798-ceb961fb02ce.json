@@ -1,0 +1,38 @@
+{
+  "name": "Galvanic Giant // Storm Reading",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "minManaValue": 5
+      },
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "stun",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you cast a spell with mana value 5 or greater, tap target creature an opponent controls and put a stun counter on it."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "draw": 4
+        },
+        {
+          "discard": 2
+        }
+      ],
+      "text": "Draw four cards, then discard two cards."
+    }
+  }
+}

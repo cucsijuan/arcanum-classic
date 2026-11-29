@@ -1,0 +1,52 @@
+{
+  "name": "Talion's Messenger",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "subtype": "Faerie"
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "discarded": {}
+              },
+              "value": 1
+            },
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "you",
+                "filter": {
+                  "subtype": "Faerie"
+                },
+                "text": "target Faerie you control"
+              }
+            ],
+            "effects": [
+              {
+                "counters": 1,
+                "what": "target"
+              }
+            ],
+            "text": "When you discard a card this way, put a +1/+1 counter on target Faerie you control."
+          }
+        }
+      ],
+      "text": "Whenever you attack with one or more Faeries, draw a card, then discard a card. When you discard a card this way, put a +1/+1 counter on target Faerie you control."
+    }
+  ]
+}

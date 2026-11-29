@@ -1,0 +1,53 @@
+{
+  "name": "Careful Cultivation",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          1,
+          3
+        ],
+        "keywords": [
+          "Reach"
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addMana": "{G}{G}"
+              }
+            ],
+            "text": "{T}: Add {G}{G}."
+          }
+        ]
+      },
+      "text": "As long as enchanted permanent is a creature, it gets +1/+3 and has reach and \"{T}: Add {G}{G}.\""
+    },
+    {
+      "cost": "{1}{G}, discardThis",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Monk",
+            "types": "Creature — Human Monk",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ],
+            "tapForMana": "{G}"
+          }
+        }
+      ],
+      "text": "Channel — {1}{G}, Discard this card: Create a 1/1 green Human Monk creature token with \"{T}: Add {G}.\""
+    }
+  ]
+}

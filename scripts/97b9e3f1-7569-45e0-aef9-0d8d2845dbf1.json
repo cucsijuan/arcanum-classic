@@ -1,0 +1,29 @@
+{
+  "name": "Territorial Witchstalker",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "minPower": 4
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Can attack as though it didn't have defender"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control a creature with power 4 or greater, this creature gets +1/+0 until end of turn and can attack this turn as though it didn't have defender."
+    }
+  ]
+}

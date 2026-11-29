@@ -1,0 +1,48 @@
+{
+  "name": "Break the Spell",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "enchantment"
+          ]
+        },
+        "text": "target enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "sum": [
+              {
+                "destroyed": {
+                  "controller": "you"
+                }
+              },
+              {
+                "destroyed": {
+                  "controller": "any",
+                  "token": true
+                }
+              }
+            ]
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target enchantment. If a permanent you controlled or a token was destroyed this way, draw a card."
+  }
+}

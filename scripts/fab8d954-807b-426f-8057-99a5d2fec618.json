@@ -1,0 +1,37 @@
+{
+  "name": "Fell Horseman // Deathly Ride",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "toLibrary": "self",
+          "bottom": true
+        }
+      ],
+      "text": "When this creature dies, put it on the bottom of its owner's library."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Return target creature card from your graveyard to your hand."
+    }
+  }
+}

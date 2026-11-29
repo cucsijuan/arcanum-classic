@@ -1,0 +1,51 @@
+{
+  "name": "The Apprentice's Folly",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "token": false,
+            "notNamedLikeYourTokens": true
+          },
+          "text": "target nontoken creature you control that doesn't have the same name as a token you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "notLegendary": true,
+          "addSubtypes": [
+            "Reflection"
+          ],
+          "haste": true
+        }
+      ],
+      "text": "I, II — Choose target nontoken creature you control that doesn't have the same name as a token you control. Create a token that's a copy of it, except it isn't legendary, is a Reflection in addition to its other types, and has haste."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "sacrificeIt": {
+            "each": {
+              "subtype": "Reflection",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "III — Sacrifice all Reflections you control."
+    }
+  ]
+}

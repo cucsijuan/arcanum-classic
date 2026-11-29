@@ -1,0 +1,40 @@
+{
+  "name": "Jolene, Plundering Pugilist",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "minPower": 4
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever you attack with one or more creatures with power 4 or greater, create a Treasure token."
+    },
+    {
+      "cost": "{1}{R}, sacrificeAny:Treasure",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "{1}{R}, Sacrifice a Treasure: Jolene deals 1 damage to any target."
+    }
+  ]
+}

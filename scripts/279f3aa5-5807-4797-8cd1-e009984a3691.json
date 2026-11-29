@@ -1,0 +1,55 @@
+{
+  "name": "Take the Fall",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "anyOf": [
+              {
+                "subtype": "Assassin"
+              },
+              {
+                "subtype": "Mercenary"
+              },
+              {
+                "subtype": "Pirate"
+              },
+              {
+                "subtype": "Rogue"
+              },
+              {
+                "subtype": "Warlock"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              -4,
+              0
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -1,
+              0
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Target creature gets -1/-0 until end of turn. It gets -4/-0 until end of turn instead if you control an outlaw.\nDraw a card."
+  }
+}

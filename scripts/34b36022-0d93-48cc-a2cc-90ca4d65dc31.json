@@ -1,0 +1,36 @@
+{
+  "name": "Ghired, Mirror of the Wilds",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": false
+        },
+        "grants": [
+          {
+            "cost": "{T}",
+            "targets": [
+              {
+                "kind": "permanent",
+                "controller": "you",
+                "filter": {
+                  "token": true,
+                  "putIntoZoneThisTurn": true
+                },
+                "text": "target token you control that entered this turn"
+              }
+            ],
+            "effects": [
+              {
+                "copy": "target"
+              }
+            ],
+            "text": "{T}: Create a token that's a copy of target token you control that entered this turn."
+          }
+        ]
+      },
+      "text": "Nontoken creatures you control have \"{T}: Create a token that's a copy of target token you control that entered this turn.\""
+    }
+  ]
+}

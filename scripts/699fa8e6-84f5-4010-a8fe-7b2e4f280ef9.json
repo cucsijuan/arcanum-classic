@@ -1,0 +1,32 @@
+{
+  "name": "Merry Bards",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "tokens": 1,
+                    "token": "Young Hero Role",
+                    "attachTo": "target"
+                  }
+                ],
+                "text": "When you do, create a Young Hero Role token attached to target creature you control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {1}. When you do, create a Young Hero Role token attached to target creature you control."
+    }
+  ]
+}

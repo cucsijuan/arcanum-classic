@@ -1,0 +1,52 @@
+{
+  "name": "Pollen-Shield Hare // Hare Raising",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creature tokens you control get +1/+1."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          ],
+          "what": "target",
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "Target creature you control gains vigilance and gets +X/+X until end of turn, where X is the number of creatures you control."
+    }
+  }
+}

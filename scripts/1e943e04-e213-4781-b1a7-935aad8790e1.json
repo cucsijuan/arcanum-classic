@@ -1,0 +1,27 @@
+{
+  "name": "Intruder Alarm",
+  "creaturesDontUntap": true,
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "Whenever a creature enters, untap all creatures."
+    }
+  ]
+}

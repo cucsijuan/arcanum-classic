@@ -1,0 +1,48 @@
+{
+  "name": "Rakdos, the Muscle",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileTopPlayable": "triggeredManaValue",
+          "of": "target",
+          "chooseOne": false,
+          "untilYourNextEndStep": true,
+          "anyMana": true
+        }
+      ],
+      "text": "Whenever you sacrifice another creature, exile cards equal to its mana value from the top of target player's library. Until your next end step, you may play those cards, and mana of any type can be spent to cast those spells."
+    },
+    {
+      "cost": "sacrifice:creature",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "tap": "self"
+        }
+      ],
+      "text": "Sacrifice another creature: Rakdos gains indestructible until end of turn. Tap it. Activate only once each turn."
+    }
+  ]
+}

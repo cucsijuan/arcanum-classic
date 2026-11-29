@@ -1,0 +1,35 @@
+{
+  "name": "Questing Druid // Seek the Beast",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "W",
+          "U",
+          "B",
+          "R"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a spell that's white, blue, black, or red, put a +1/+1 counter on this creature."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "exileTopPlayable": 2,
+          "chooseOne": false,
+          "untilYourNextEndStep": true
+        }
+      ],
+      "text": "Exile the top two cards of your library. Until your next end step, you may play those cards."
+    }
+  }
+}

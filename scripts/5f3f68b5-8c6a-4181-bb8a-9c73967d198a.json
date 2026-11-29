@@ -1,0 +1,42 @@
+{
+  "name": "Glen Elendra Archmage",
+  "abilities": [
+    {
+      "cost": "{U}, sacrifice",
+      "targets": [
+        {
+          "kind": "spell",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature spell"
+        }
+      ],
+      "effects": [
+        {
+          "counter": "target"
+        }
+      ],
+      "text": "{U}, Sacrifice this creature: Counter target noncreature spell."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimate": "self",
+          "ownerControl": true,
+          "counters": 1,
+          "counterKind": "-1/-1"
+        }
+      ],
+      "text": "Persist (When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)",
+      "if": {
+        "not": {
+          "sourceHadCounters": "-1/-1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Belligerent of the Ball",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "enteredThisTurn": {
+          "not": [
+            "land"
+          ]
+        },
+        "count": 2
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "Celebration — At the beginning of combat on your turn, if two or more nonland permanents entered the battlefield under your control this turn, target creature you control gets +1/+0 and gains menace until end of turn."
+    }
+  ]
+}

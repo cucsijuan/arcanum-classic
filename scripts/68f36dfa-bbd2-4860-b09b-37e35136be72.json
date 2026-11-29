@@ -1,0 +1,36 @@
+{
+  "name": "Bramble Familiar // Fetch Quest",
+  "abilities": [
+    {
+      "cost": "{1}{G}, {T}, discard",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "{1}{G}, {T}, Discard a card: Return this creature to its owner's hand."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "mill": 7
+        },
+        {
+          "takeMilled": {
+            "types": [
+              "creature",
+              "enchantment",
+              "land"
+            ]
+          },
+          "count": 1,
+          "to": "battlefield",
+          "required": true
+        }
+      ],
+      "text": "Mill seven cards. Then put a creature, enchantment, or land card from among the milled cards onto the battlefield."
+    }
+  }
+}

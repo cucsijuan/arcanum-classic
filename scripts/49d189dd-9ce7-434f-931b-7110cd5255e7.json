@@ -1,0 +1,47 @@
+{
+  "name": "Brave the Wilds",
+  "spell": {
+    "targets": [
+      {
+        "kind": "land",
+        "controller": "you",
+        "onlyIfAdditionalCostPaid": true,
+        "text": "target land you control"
+      }
+    ],
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "become": "target",
+            "power": 3,
+            "toughness": 3,
+            "addTypes": [
+              "creature"
+            ],
+            "addSubtypes": [
+              "Elemental"
+            ],
+            "keywords": [
+              "Haste"
+            ],
+            "permanent": true
+          }
+        ]
+      },
+      {
+        "search": {
+          "types": [
+            "land"
+          ],
+          "supertype": "basic"
+        },
+        "count": 1,
+        "to": "hand",
+        "reveal": true
+      }
+    ],
+    "text": "If this spell was bargained, target land you control becomes a 3/3 Elemental creature with haste that's still a land.\nSearch your library for a basic land card, reveal it, put it into your hand, then shuffle."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Wildwood Mentor",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "token": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a token you control enters, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "other": true,
+            "attacking": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "self"
+            },
+            {
+              "power": "self"
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, another target attacking creature gets +X/+X until end of turn, where X is this creature's power."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Gruff Triplets",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "sourceIs": {
+          "token": false
+        }
+      },
+      "effects": [
+        {
+          "copy": "self",
+          "count": 2
+        }
+      ],
+      "text": "When this creature enters, if it isn't a token, create two tokens that are copies of it."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "counters": {
+            "power": "self"
+          },
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "name": "Gruff Triplets",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When this creature dies, put a number of +1/+1 counters equal to its power on each creature you control named Gruff Triplets."
+    }
+  ]
+}

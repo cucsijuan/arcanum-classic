@@ -1,0 +1,32 @@
+{
+  "name": "Candy Grapple",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "pump": [
+              -5,
+              -5
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -3,
+              -3
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -3/-3 until end of turn. If this spell was bargained, that creature gets -5/-5 until end of turn instead."
+  }
+}

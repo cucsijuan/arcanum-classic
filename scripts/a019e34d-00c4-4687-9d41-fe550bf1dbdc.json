@@ -1,0 +1,26 @@
+{
+  "name": "Talion, the Kindly Lord",
+  "chooseOnEnter": "number",
+  "numberRange": [
+    1,
+    10
+  ],
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "manaValuePowerOrToughnessIsChosenNumber": true
+      },
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredPlayer"
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an opponent casts a spell with mana value, power, or toughness equal to the chosen number, that player loses 2 life and you draw a card."
+    }
+  ]
+}

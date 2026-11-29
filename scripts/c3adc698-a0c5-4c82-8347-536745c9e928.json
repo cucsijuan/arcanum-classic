@@ -1,0 +1,44 @@
+{
+  "name": "Boneyard Desecrator",
+  "abilities": [
+    {
+      "cost": "{1}{B}, sacrifice:creature",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "if": {
+            "sacrificed": {
+              "anyOf": [
+                {
+                  "subtype": "Assassin"
+                },
+                {
+                  "subtype": "Mercenary"
+                },
+                {
+                  "subtype": "Pirate"
+                },
+                {
+                  "subtype": "Rogue"
+                },
+                {
+                  "subtype": "Warlock"
+                }
+              ]
+            }
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "{1}{B}, Sacrifice another creature: Put a +1/+1 counter on this creature. If an outlaw was sacrificed this way, create a Treasure token."
+    }
+  ]
+}

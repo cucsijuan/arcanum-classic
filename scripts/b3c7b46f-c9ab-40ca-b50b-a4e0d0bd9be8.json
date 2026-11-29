@@ -1,0 +1,40 @@
+{
+  "name": "Restless Bivouac",
+  "entersTapped": true,
+  "abilities": [
+    {
+      "cost": "{1}{R}{W}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 2,
+          "toughness": 2,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Ox"
+          ],
+          "setColors": [
+            "R",
+            "W"
+          ]
+        }
+      ],
+      "text": "{1}{R}{W}: This land becomes a 2/2 red and white Ox creature until end of turn. It's still a land."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this land attacks, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

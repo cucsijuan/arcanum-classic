@@ -1,0 +1,75 @@
+{
+  "name": "Smuggler's Surprise",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}",
+        "text": "Mill four cards. You may put up to two creature and/or land cards from among the milled cards into your hand.",
+        "effects": [
+          {
+            "mill": 4
+          },
+          {
+            "takeMilled": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "land"
+                  ]
+                }
+              ]
+            },
+            "count": 2
+          }
+        ]
+      },
+      {
+        "cost": "{4}{G}",
+        "text": "You may put up to two creature cards from your hand onto the battlefield.",
+        "effects": [
+          {
+            "putFromHand": {
+              "types": [
+                "creature"
+              ]
+            },
+            "upTo": 2
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Creatures you control with power 4 or greater gain hexproof and indestructible until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "minPower": 4
+              }
+            },
+            "keywords": [
+              "Hexproof",
+              "Indestructible"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

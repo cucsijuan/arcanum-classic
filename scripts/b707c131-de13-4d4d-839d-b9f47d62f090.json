@@ -1,0 +1,37 @@
+{
+  "name": "Faunsbane Troll",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Monster Role",
+          "attachTo": "self"
+        }
+      ],
+      "text": "When this creature enters, create a Monster Role token attached to it."
+    },
+    {
+      "cost": "{1}, sacrificeAny:Aura",
+      "sacrificeFilter": {
+        "subtype": "Aura",
+        "attachedToSource": true
+      },
+      "sorcery": true,
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        },
+        {
+          "exileIfDies": "target"
+        }
+      ],
+      "text": "{1}, Sacrifice an Aura attached to this creature: This creature fights target creature you don't control. If that creature would die this turn, exile it instead. Activate only as a sorcery."
+    }
+  ]
+}

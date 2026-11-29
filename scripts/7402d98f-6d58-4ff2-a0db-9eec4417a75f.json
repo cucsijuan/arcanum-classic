@@ -1,0 +1,36 @@
+{
+  "name": "Bovine Intervention",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "tokens": 1,
+        "for": "targetController",
+        "token": {
+          "name": "Ox",
+          "types": "Creature — Ox",
+          "power": 2,
+          "toughness": 2,
+          "colors": [
+            "W"
+          ]
+        }
+      }
+    ],
+    "text": "Destroy target artifact or creature. Its controller creates a 2/2 white Ox creature token."
+  }
+}

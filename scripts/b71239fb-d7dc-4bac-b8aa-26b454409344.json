@@ -1,0 +1,49 @@
+{
+  "name": "Mobile Homestead",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Haste"
+        ],
+        "while": {
+          "control": {
+            "subtype": "Mount"
+          }
+        }
+      },
+      "text": "This Vehicle has haste as long as you control a Mount."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "lookAtTop": 1,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "take": 1,
+          "to": "battlefield",
+          "tapped": true,
+          "rest": "top"
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, look at the top card of your library. If it's a land card, you may put it onto the battlefield tapped."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

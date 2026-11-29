@@ -1,0 +1,54 @@
+{
+  "name": "Rush of Dread",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}",
+        "text": "Target opponent sacrifices half the creatures they control of their choice, rounded up.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "sacrifice": "affectedHalfCreaturesRoundedUp",
+            "who": "target",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "cost": "{2}",
+        "text": "Target opponent discards half the cards in their hand, rounded up.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discard": "affectedHalfHandRoundedUp",
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{2}",
+        "text": "Target opponent loses half their life, rounded up.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "loseLife": "affectedHalfLife",
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

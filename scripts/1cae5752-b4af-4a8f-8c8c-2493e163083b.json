@@ -1,0 +1,52 @@
+{
+  "name": "Alela, Cunning Conqueror",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "nth": 1,
+      "when": {
+        "not": "yourTurn"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Faerie Rogue",
+            "types": "Creature — Faerie Rogue",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast your first spell during each opponent's turn, create a 1/1 black Faerie Rogue creature token with flying."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batched": true,
+      "filter": {
+        "subtype": "Faerie",
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "goad": "target"
+        }
+      ],
+      "text": "Whenever one or more Faeries you control deal combat damage to a player, goad target creature that player controls."
+    }
+  ]
+}

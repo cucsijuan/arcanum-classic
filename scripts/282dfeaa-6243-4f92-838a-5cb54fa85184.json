@@ -1,0 +1,64 @@
+{
+  "name": "Three Steps Ahead",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}{U}",
+        "text": "Counter target spell.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{3}",
+        "text": "Create a token that's a copy of target artifact or creature you control.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "you",
+            "filter": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            },
+            "text": "target artifact or creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "copy": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{2}",
+        "text": "Draw two cards, then discard a card.",
+        "effects": [
+          {
+            "draw": 2
+          },
+          {
+            "discard": 1
+          }
+        ]
+      }
+    ]
+  }
+}

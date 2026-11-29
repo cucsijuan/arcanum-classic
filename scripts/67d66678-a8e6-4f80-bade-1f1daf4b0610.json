@@ -1,0 +1,65 @@
+{
+  "name": "Ashiok, Wicked Manipulator",
+  "payLifeExilesLibraryInstead": true,
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "lookAtTop": 2,
+          "take": 1,
+          "to": "exile",
+          "required": true,
+          "rest": "hand"
+        }
+      ],
+      "text": "+1: Look at the top two cards of your library. Exile one of them and put the other into your hand."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Nightmare",
+            "types": "Creature — Nightmare",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "abilities": [
+              {
+                "trigger": "beginCombat",
+                "if": {
+                  "cardsExiledThisTurn": 1
+                },
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "self"
+                  }
+                ],
+                "text": "At the beginning of combat on your turn, if a card was put into exile this turn, put a +1/+1 counter on this token."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "−2: Create two 1/1 black Nightmare creature tokens with \"At the beginning of combat on your turn, if a card was put into exile this turn, put a +1/+1 counter on this token.\""
+    },
+    {
+      "cost": "-7",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileTopOfLibrary": "manaValueOwnedInExile",
+          "who": "target"
+        }
+      ],
+      "text": "−7: Target player exiles the top X cards of their library, where X is the total mana value of cards you own in exile."
+    }
+  ]
+}

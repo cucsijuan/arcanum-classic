@@ -1,0 +1,50 @@
+{
+  "name": "Calamity, Galloping Inferno",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "effects": [
+        {
+          "choose": {
+            "saddledSourceThisTurn": true,
+            "types": [
+              "creature"
+            ],
+            "notSupertype": "legendary"
+          }
+        },
+        {
+          "copy": "chosen",
+          "tapped": true,
+          "attacking": true,
+          "atNextEndStep": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        },
+        {
+          "choose": {
+            "saddledSourceThisTurn": true,
+            "types": [
+              "creature"
+            ],
+            "notSupertype": "legendary"
+          }
+        },
+        {
+          "copy": "chosen",
+          "tapped": true,
+          "attacking": true,
+          "atNextEndStep": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Calamity attacks while saddled, choose a nonlegendary creature that saddled it this turn and create a tapped and attacking token that's a copy of it. Sacrifice that token at the beginning of the next end step. Repeat this process once."
+    }
+  ]
+}

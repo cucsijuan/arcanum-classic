@@ -1,0 +1,38 @@
+{
+  "name": "Back for Seconds",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "bounce": "eachTarget",
+        "oneToBattlefield": {
+          "maxManaValue": 4
+        },
+        "oneToBattlefieldIf": "additionalCostPaid"
+      }
+    ],
+    "text": "Return up to two target creature cards from your graveyard to your hand. If this spell was bargained, you may put one of those cards with mana value 4 or less onto the battlefield instead of putting it into your hand."
+  }
+}

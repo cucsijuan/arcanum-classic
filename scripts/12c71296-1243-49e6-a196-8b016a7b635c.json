@@ -1,0 +1,39 @@
+{
+  "name": "Scalding Viper // Steam Clean",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "maxManaValue": 3
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent casts a spell with mana value 3 or less, this creature deals 1 damage to that player."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Return target nonland permanent to its owner's hand."
+    }
+  }
+}

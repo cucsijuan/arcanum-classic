@@ -1,0 +1,49 @@
+{
+  "name": "Gisa, the Hellraiser",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Skeleton"
+            },
+            {
+              "subtype": "Zombie"
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Skeletons and Zombies you control get +1/+1 and have menace."
+    },
+    {
+      "trigger": "youCommitCrime",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Zombie Rogue",
+            "types": "Creature — Zombie Rogue",
+            "colors": [
+              "U",
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2
+          },
+          "tapped": true
+        }
+      ],
+      "text": "Whenever you commit a crime, create two tapped 2/2 blue and black Zombie Rogue creature tokens. This ability triggers only once each turn.",
+      "oncePerTurn": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Bespoke Battlegarb",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "enteredThisTurn": {
+          "not": [
+            "land"
+          ]
+        },
+        "count": 2
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Celebration — At the beginning of combat on your turn, if two or more nonland permanents entered the battlefield under your control this turn, attach this Equipment to up to one target creature you control."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Blossoming Tortoise",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "returnFromGraveyard": {
+            "types": [
+              "land"
+            ],
+            "controller": "you"
+          },
+          "count": 1,
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, mill three cards, then return a land card from your graveyard to the battlefield tapped."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "returnFromGraveyard": {
+            "types": [
+              "land"
+            ],
+            "controller": "you"
+          },
+          "count": 1,
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, mill three cards, then return a land card from your graveyard to the battlefield tapped."
+    },
+    {
+      "abilityCost": {
+        "sources": {
+          "types": [
+            "land"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Activated abilities of lands you control cost {1} less to activate."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Land creatures you control get +1/+1."
+    }
+  ]
+}

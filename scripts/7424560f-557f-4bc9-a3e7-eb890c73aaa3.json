@@ -1,0 +1,69 @@
+{
+  "name": "Mantle of the Ancients",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "anyNumber": true,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "text": "any number of target Aura and/or Equipment cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "eachTarget",
+          "attachTo": "attached"
+        }
+      ],
+      "text": "When this Aura enters, return any number of target Aura and/or Equipment cards from your graveyard to the battlefield attached to enchanted creature."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          {
+            "count": {
+              "anyOf": [
+                {
+                  "subtype": "Aura"
+                },
+                {
+                  "subtype": "Equipment"
+                }
+              ],
+              "controller": "any",
+              "attachedToSourcesHost": true
+            }
+          },
+          {
+            "count": {
+              "anyOf": [
+                {
+                  "subtype": "Aura"
+                },
+                {
+                  "subtype": "Equipment"
+                }
+              ],
+              "controller": "any",
+              "attachedToSourcesHost": true
+            }
+          }
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 for each Aura and Equipment attached to it."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Stab Wound",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          -2,
+          -2
+        ]
+      },
+      "text": "Enchanted creature gets -2/-2."
+    },
+    {
+      "trigger": "enchantedControllersUpkeep",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of the upkeep of enchanted creature's controller, that player loses 2 life."
+    }
+  ]
+}

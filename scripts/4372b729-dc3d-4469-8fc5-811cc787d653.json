@@ -1,0 +1,84 @@
+{
+  "name": "Oko, the Ringleader",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "keywords": [
+            "Hexproof"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, Oko becomes a copy of up to one target creature you control until end of turn, except he has hexproof."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "if": "committedCrime",
+          "then": [
+            {
+              "discard": 1
+            }
+          ],
+          "else": [
+            {
+              "discard": 2
+            }
+          ]
+        }
+      ],
+      "text": "+1: Draw two cards. If you've committed a crime this turn, discard a card. Otherwise, discard two cards."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elk",
+            "types": "Creature — Elk",
+            "colors": [
+              "G"
+            ],
+            "power": 3,
+            "toughness": 3
+          }
+        }
+      ],
+      "text": "−1: Create a 3/3 green Elk creature token."
+    },
+    {
+      "cost": "-5",
+      "effects": [
+        {
+          "copy": {
+            "each": {
+              "not": [
+                "land"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          },
+          "each": true
+        }
+      ],
+      "text": "−5: For each other nonland permanent you control, create a token that's a copy of that permanent."
+    }
+  ]
+}

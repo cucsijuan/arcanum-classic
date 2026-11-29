@@ -1,0 +1,33 @@
+{
+  "name": "Splashy Spellcaster",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Sorcerer Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, create a Sorcerer Role token attached to up to one other target creature you control."
+    }
+  ]
+}

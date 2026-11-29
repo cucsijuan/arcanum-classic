@@ -1,0 +1,44 @@
+{
+  "name": "Tithe Taker",
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "controller": "opponent"
+        },
+        "amount": 1,
+        "while": "yourTurn"
+      },
+      "text": "During your turn, spells your opponents cast cost {1} more to cast and abilities your opponents activate cost {1} more to activate unless they're mana abilities."
+    },
+    {
+      "abilityCostIncrease": {
+        "amount": 1,
+        "opponentsOnly": true,
+        "while": "yourTurn"
+      }
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W",
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Afterlife 1 (When this creature dies, create a 1/1 white and black Spirit creature token with flying.)"
+    }
+  ]
+}

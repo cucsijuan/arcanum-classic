@@ -1,0 +1,22 @@
+{
+  "name": "The Key to the Vault",
+  "abilities": [
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "lookAtTop": "triggerAmount",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "take": 1,
+          "to": "exile",
+          "castFree": true
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, look at that many cards from the top of your library. You may exile a nonland card from among them. Put the rest on the bottom of your library in a random order. You may cast the exiled card without paying its mana cost."
+    }
+  ]
+}

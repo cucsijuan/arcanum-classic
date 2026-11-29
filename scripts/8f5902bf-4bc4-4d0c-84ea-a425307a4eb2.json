@@ -1,0 +1,33 @@
+{
+  "name": "Bucolic Ranch",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaCombination": 1,
+          "onlyFor": {
+            "subtype": "Mount"
+          }
+        }
+      ],
+      "text": "{T}: Add one mana of any color. Spend this mana only to cast a Mount spell."
+    },
+    {
+      "cost": "{3}, {T}",
+      "effects": [
+        {
+          "lookAtTop": 1,
+          "filter": {
+            "subtype": "Mount"
+          },
+          "take": 1,
+          "to": "hand",
+          "reveal": true,
+          "rest": "mayBottom"
+        }
+      ],
+      "text": "{3}, {T}: Look at the top card of your library. If it's a Mount card, you may reveal it and put it into your hand. If you don't put it into your hand, you may put it on the bottom of your library."
+    }
+  ]
+}

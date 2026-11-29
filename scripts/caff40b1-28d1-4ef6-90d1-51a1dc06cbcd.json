@@ -1,0 +1,54 @@
+{
+  "name": "Specter of Mortality",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {
+            "types": [
+              "creature"
+            ]
+          },
+          "anyNumber": true
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {}
+              },
+              "value": 1
+            },
+            "carryExiled": true,
+            "effects": [
+              {
+                "pump": [
+                  {
+                    "exiled": {},
+                    "times": -1
+                  },
+                  {
+                    "exiled": {},
+                    "times": -1
+                  }
+                ],
+                "what": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any",
+                    "other": true
+                  }
+                }
+              }
+            ],
+            "text": "Each other creature gets -X/-X until end of turn, where X is the number of cards exiled this way."
+          }
+        }
+      ],
+      "text": "When this creature enters, you may exile one or more creature cards from your graveyard. When you do, each other creature gets -X/-X until end of turn, where X is the number of cards exiled this way."
+    }
+  ]
+}

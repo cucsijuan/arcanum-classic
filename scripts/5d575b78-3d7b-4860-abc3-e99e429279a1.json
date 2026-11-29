@@ -1,0 +1,37 @@
+{
+  "name": "Mine Raider",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "anyOf": [
+            {
+              "subtype": "Assassin"
+            },
+            {
+              "subtype": "Mercenary"
+            },
+            {
+              "subtype": "Pirate"
+            },
+            {
+              "subtype": "Rogue"
+            },
+            {
+              "subtype": "Warlock"
+            }
+          ],
+          "other": true
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "When this creature enters, if you control another outlaw, create a Treasure token."
+    }
+  ]
+}

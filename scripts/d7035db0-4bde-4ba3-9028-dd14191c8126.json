@@ -1,0 +1,40 @@
+{
+  "name": "Elvish Archivist",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you"
+      },
+      "batched": true,
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more artifacts you control enter, put two +1/+1 counters on this creature. This ability triggers only once each turn."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "enchantment"
+        ],
+        "controller": "you"
+      },
+      "batched": true,
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more enchantments you control enter, draw a card. This ability triggers only once each turn."
+    }
+  ]
+}

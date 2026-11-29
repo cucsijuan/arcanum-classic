@@ -1,0 +1,32 @@
+{
+  "name": "Witch's Mark",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to one target creature you control"
+      }
+    ],
+    "effects": [
+      {
+        "mayPay": "Discard a card to draw two cards?",
+        "cost": {
+          "discard": 1
+        },
+        "effects": [
+          {
+            "draw": 2
+          }
+        ]
+      },
+      {
+        "tokens": 1,
+        "token": "Wicked Role",
+        "attachTo": "target"
+      }
+    ],
+    "text": "You may discard a card. If you do, draw two cards.\nCreate a Wicked Role token attached to up to one target creature you control."
+  }
+}

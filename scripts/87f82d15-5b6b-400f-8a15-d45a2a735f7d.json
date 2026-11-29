@@ -1,0 +1,39 @@
+{
+  "name": "Experimental Confectioner",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this creature enters, create a Food token."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Food"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Rat",
+            "types": "Creature — Rat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Can't block"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you sacrifice a Food, create a 1/1 black Rat creature token with \"This token can't block.\""
+    }
+  ]
+}

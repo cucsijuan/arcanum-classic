@@ -1,0 +1,38 @@
+{
+  "name": "Archmage's Newt",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": "saddled",
+          "then": [
+            {
+              "grantFlashback": "target",
+              "cost": "{0}"
+            }
+          ],
+          "else": [
+            {
+              "grantFlashback": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. That card gains flashback {0} until end of turn instead if this creature is saddled."
+    }
+  ]
+}

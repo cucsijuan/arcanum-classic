@@ -1,0 +1,41 @@
+{
+  "name": "Necropotence",
+  "skipYourDrawStep": true,
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "if": "triggeredInGraveyard",
+          "then": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you discard a card, exile that card from your graveyard."
+    },
+    {
+      "cost": "life:1",
+      "effects": [
+        {
+          "exileTop": 1,
+          "faceDown": true
+        },
+        {
+          "atNextEndStepOf": "you",
+          "about": "exiled",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ],
+          "text": "Put that card into your hand at the beginning of your next end step."
+        }
+      ],
+      "text": "Pay 1 life: Exile the top card of your library face down. Put that card into your hand at the beginning of your next end step."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Gylwain, Casting Director",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Create a Royal Role token attached to that creature.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Royal Role",
+              "attachTo": "triggered"
+            }
+          ]
+        },
+        {
+          "text": "Create a Sorcerer Role token attached to that creature.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Sorcerer Role",
+              "attachTo": "triggered"
+            }
+          ]
+        },
+        {
+          "text": "Create a Monster Role token attached to that creature.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Monster Role",
+              "attachTo": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Gylwain or another nontoken creature you control enters, choose one —"
+    }
+  ]
+}

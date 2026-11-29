@@ -1,0 +1,98 @@
+{
+  "name": "Timber Paladin",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "all": [
+            {
+              "atLeast": {
+                "count": {
+                  "subtype": "Aura",
+                  "attachedToSource": true,
+                  "controller": "any"
+                }
+              },
+              "value": 1
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "count": {
+                    "subtype": "Aura",
+                    "attachedToSource": true,
+                    "controller": "any"
+                  }
+                },
+                "value": 2
+              }
+            }
+          ]
+        },
+        "setPower": 3,
+        "setToughness": 3
+      },
+      "text": "As long as this creature is enchanted by exactly one Aura, it has base power and toughness 3/3."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "all": [
+            {
+              "atLeast": {
+                "count": {
+                  "subtype": "Aura",
+                  "attachedToSource": true,
+                  "controller": "any"
+                }
+              },
+              "value": 2
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "count": {
+                    "subtype": "Aura",
+                    "attachedToSource": true,
+                    "controller": "any"
+                  }
+                },
+                "value": 3
+              }
+            }
+          ]
+        },
+        "setPower": 5,
+        "setToughness": 5,
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "As long as this creature is enchanted by exactly two Auras, it has base power and toughness 5/5 and vigilance."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "atLeast": {
+            "count": {
+              "subtype": "Aura",
+              "attachedToSource": true,
+              "controller": "any"
+            }
+          },
+          "value": 3
+        },
+        "setPower": 10,
+        "setToughness": 10,
+        "keywords": [
+          "Vigilance",
+          "Trample"
+        ]
+      },
+      "text": "As long as this creature is enchanted by three or more Auras, it has base power and toughness 10/10, vigilance, and trample."
+    }
+  ]
+}

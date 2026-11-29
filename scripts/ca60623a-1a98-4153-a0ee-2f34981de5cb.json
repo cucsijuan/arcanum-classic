@@ -1,0 +1,44 @@
+{
+  "name": "Lazav, Familiar Stranger",
+  "abilities": [
+    {
+      "trigger": "youCommitCrime",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "exileFromGraveyardChosen": {},
+          "upToOneFromAnyGraveyard": true
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "may": "Have Lazav become a copy of the exiled card until end of turn?",
+              "effects": [
+                {
+                  "becomeCopy": "self",
+                  "target": "exiled",
+                  "ofExiledCard": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you commit a crime, put a +1/+1 counter on Lazav. Then you may exile a card from a graveyard. If a creature card was exiled this way, you may have Lazav become a copy of that card until end of turn. This ability triggers only once each turn.",
+      "oncePerTurn": true
+    }
+  ]
+}

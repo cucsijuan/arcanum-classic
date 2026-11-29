@@ -1,0 +1,29 @@
+{
+  "name": "Satoru, the Infiltrator",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "if": {
+        "not": {
+          "batchHas": {
+            "castWithMana": true
+          }
+        }
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever Satoru and/or one or more other nontoken creatures you control enter, if none of them were cast or no mana was spent to cast them, draw a card."
+    }
+  ]
+}

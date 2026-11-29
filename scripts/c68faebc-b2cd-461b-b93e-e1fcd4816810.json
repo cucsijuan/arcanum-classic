@@ -1,0 +1,46 @@
+{
+  "name": "Midnight Clock",
+  "abilities": [
+    {
+      "cost": "{2}{U}",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "hour",
+          "what": "self"
+        }
+      ],
+      "text": "{2}{U}: Put an hour counter on this artifact."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "hour",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, put an hour counter on this artifact."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "hour",
+      "reachesCount": 12,
+      "effects": [
+        {
+          "shuffleHandIntoLibrary": "you",
+          "withGraveyard": true
+        },
+        {
+          "draw": 7
+        },
+        {
+          "exile": "self"
+        }
+      ],
+      "text": "When the twelfth hour counter is put on this artifact, shuffle your hand and graveyard into your library, then draw seven cards. Exile this artifact."
+    }
+  ]
+}

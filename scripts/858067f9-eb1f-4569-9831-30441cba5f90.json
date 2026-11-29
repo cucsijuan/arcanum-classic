@@ -1,0 +1,44 @@
+{
+  "name": "Annie Flash, the Veteran",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target permanent card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "tapped": true
+        }
+      ],
+      "text": "When Annie Flash enters, if you cast it, return target permanent card with mana value 3 or less from your graveyard to the battlefield tapped."
+    },
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "exileTopPlayable": 2,
+          "chooseOne": false
+        }
+      ],
+      "text": "Whenever Annie Flash becomes tapped, exile the top two cards of your library. You may play those cards this turn."
+    }
+  ]
+}

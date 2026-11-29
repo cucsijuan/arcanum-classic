@@ -1,0 +1,40 @@
+{
+  "name": "Fortune, Loyal Steed",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When Fortune enters, scry 2."
+    },
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "effects": [
+        {
+          "atEndOfCombat": true,
+          "effects": [
+            {
+              "choose": {
+                "saddledSourceThisTurn": true,
+                "types": [
+                  "creature"
+                ]
+              },
+              "optional": true
+            },
+            {
+              "blink": "self",
+              "and": "chosen"
+            }
+          ],
+          "text": "At end of combat, exile Fortune and up to one creature that saddled it this turn, then return those cards to the battlefield under their owner's control."
+        }
+      ],
+      "text": "Whenever Fortune attacks while saddled, at end of combat, exile it and up to one creature that saddled it this turn, then return those cards to the battlefield under their owner's control."
+    }
+  ]
+}

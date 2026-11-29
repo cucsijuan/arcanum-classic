@@ -1,0 +1,54 @@
+{
+  "name": "Night of the Sweets' Revenge",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this enchantment enters, create a Food token."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "subtype": "Food",
+        "grantsMana": "{G}"
+      },
+      "text": "Foods you control have \"{T}: Add {G}.\""
+    },
+    {
+      "cost": "{5}{G}{G}, sacrifice",
+      "sorcery": true,
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "subtype": "Food",
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "subtype": "Food",
+                "controller": "you"
+              }
+            }
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{5}{G}{G}, Sacrifice this enchantment: Creatures you control get +X/+X until end of turn, where X is the number of Foods you control. Activate only as a sorcery."
+    }
+  ]
+}

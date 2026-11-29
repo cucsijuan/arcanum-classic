@@ -1,0 +1,35 @@
+{
+  "name": "Intimidation Campaign",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this enchantment enters, each opponent loses 1 life, you gain 1 life, and you draw a card."
+    },
+    {
+      "trigger": "youCommitCrime",
+      "effects": [
+        {
+          "may": "Return this enchantment to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you commit a crime, you may return this enchantment to its owner's hand."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Outlaws' Fury",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "if": {
+          "control": {
+            "anyOf": [
+              {
+                "subtype": "Assassin"
+              },
+              {
+                "subtype": "Mercenary"
+              },
+              {
+                "subtype": "Pirate"
+              },
+              {
+                "subtype": "Rogue"
+              },
+              {
+                "subtype": "Warlock"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "exileTopPlayable": 1,
+            "untilNextTurn": true
+          }
+        ]
+      }
+    ],
+    "text": "Creatures you control get +2/+0 until end of turn. If you control an outlaw, exile the top card of your library. Until the end of your next turn, you may play that card."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Eriette's Tempting Apple",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "When Eriette's Tempting Apple enters, gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice Eriette's Tempting Apple: You gain 3 life."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "target"
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice Eriette's Tempting Apple: Target opponent loses 3 life."
+    }
+  ]
+}

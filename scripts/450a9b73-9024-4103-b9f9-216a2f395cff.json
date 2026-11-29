@@ -1,0 +1,35 @@
+{
+  "name": "Faerie Fencing",
+  "asCastCondition": {
+    "control": {
+      "subtype": "Faerie"
+    }
+  },
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          "-X",
+          "-X"
+        ],
+        "what": "target"
+      },
+      {
+        "if": "asCastConditionHeld",
+        "then": [
+          {
+            "pump": [
+              -3,
+              -3
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -X/-X until end of turn. That creature gets an additional -3/-3 until end of turn if you controlled a Faerie as you cast this spell."
+  }
+}

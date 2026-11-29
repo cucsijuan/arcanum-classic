@@ -1,0 +1,65 @@
+{
+  "name": "Welcome to Sweettooth",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 1/1 white Human creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "II — Create a Food token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": {
+            "sum": [
+              1,
+              {
+                "count": {
+                  "subtype": "Food",
+                  "controller": "you"
+                }
+              }
+            ]
+          },
+          "what": "target"
+        }
+      ],
+      "text": "III — Put X +1/+1 counters on target creature you control, where X is one plus the number of Foods you control."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Stonesplitter Bolt",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            }
+          ]
+        },
+        "text": "target creature or planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "damage": {
+              "sum": [
+                "X",
+                "X"
+              ]
+            },
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": "X",
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Stonesplitter Bolt deals X damage to target creature or planeswalker. If this spell was bargained, it deals twice X damage to that permanent instead."
+  }
+}

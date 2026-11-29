@@ -1,0 +1,35 @@
+{
+  "name": "Arid Archway",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "land"
+            ],
+            "controller": "you"
+          }
+        },
+        {
+          "bounce": "chosen"
+        },
+        {
+          "if": {
+            "chosenIs": {
+              "subtype": "Desert",
+              "other": true
+            }
+          },
+          "then": [
+            {
+              "surveil": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this land enters, return a land you control to its owner's hand. If another Desert was returned this way, surveil 1."
+    }
+  ]
+}

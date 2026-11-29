@@ -56,6 +56,9 @@ height. Without them the defaults are 0.07 and 0.06. A kind without its own pack
 A sheet that holds surge foil printings is marked `"surge": true`. Treatments with different official odds go in separate sheets,
 one per treatment, and the slot weights are those odds (the per-slot percentages as published).
 
+When a set's official collation article gives the draft or set booster odds only as images, read the odds from the charts. Where a
+published slot odd is missing, derive it from the public collation dataset, and say in the booster's `description` how it was derived.
+
 A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. Other special foils (such as facet or double rainbow) are shown as traditional foils.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that

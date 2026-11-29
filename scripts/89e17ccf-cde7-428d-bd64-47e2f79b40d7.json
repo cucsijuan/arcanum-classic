@@ -1,0 +1,47 @@
+{
+  "name": "Siona, Captain of the Pyleas",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 7,
+          "take": 1,
+          "reveal": true,
+          "filter": {
+            "subtype": "Aura"
+          }
+        }
+      ],
+      "text": "When Siona enters, look at the top seven cards of your library. You may reveal an Aura card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "trigger": "becomesAttached",
+      "filter": {
+        "subtype": "Aura",
+        "controller": "you"
+      },
+      "attachedTo": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Soldier",
+            "types": "Creature — Human Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever an Aura you control becomes attached to a creature you control, create a 1/1 white Human Soldier creature token."
+    }
+  ]
+}

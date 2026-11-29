@@ -1,0 +1,71 @@
+{
+  "name": "Hellspur Posse Boss",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Assassin"
+            },
+            {
+              "subtype": "Mercenary"
+            },
+            {
+              "subtype": "Pirate"
+            },
+            {
+              "subtype": "Rogue"
+            },
+            {
+              "subtype": "Warlock"
+            }
+          ],
+          "other": true
+        },
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other outlaws you control have haste."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Mercenary",
+            "types": "Creature — Mercenary",
+            "colors": [
+              "R"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "abilities": [
+              {
+                "cost": "{T}",
+                "sorcery": true,
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      1,
+                      0
+                    ],
+                    "what": "target"
+                  }
+                ],
+                "text": "{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 red Mercenary creature tokens with \"{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.\""
+    }
+  ]
+}

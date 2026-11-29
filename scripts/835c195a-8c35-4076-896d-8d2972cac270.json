@@ -1,0 +1,40 @@
+{
+  "name": "The End",
+  "costReduction": {
+    "amount": 2,
+    "if": {
+      "not": {
+        "life": 6
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            }
+          ]
+        },
+        "text": "target creature or planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "exileTargetThenNamesakes": true
+      }
+    ],
+    "text": "Exile target creature or planeswalker. Search its controller's graveyard, hand, and library for any number of cards with the same name as that permanent and exile them. That player shuffles, then draws a card for each card exiled from their hand this way."
+  }
+}

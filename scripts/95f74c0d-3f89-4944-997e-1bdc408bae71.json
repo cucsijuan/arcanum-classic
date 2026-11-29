@@ -1,0 +1,42 @@
+{
+  "name": "Spectral Steel",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Enchanted creature gets +2/+2."
+    },
+    {
+      "cost": "{1}{W}, exileFromGraveyard",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ],
+            "other": true
+          },
+          "text": "another target Aura or Equipment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{1}{W}, Exile this card from your graveyard: Return another target Aura or Equipment card from your graveyard to your hand."
+    }
+  ]
+}

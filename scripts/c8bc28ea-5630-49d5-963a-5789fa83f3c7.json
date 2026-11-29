@@ -1,0 +1,62 @@
+{
+  "name": "Devouring Sugarmaw // Have for Dinner",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact, enchantment, or token? (If you don't, tap this creature.)",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "enchantment"
+                  ]
+                },
+                {
+                  "token": true
+                }
+              ]
+            }
+          },
+          "effects": [],
+          "else": [
+            {
+              "tap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may sacrifice an artifact, enchantment, or token. If you don't, tap this creature."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        },
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "Create a 1/1 white Human creature token and a Food token."
+    }
+  }
+}

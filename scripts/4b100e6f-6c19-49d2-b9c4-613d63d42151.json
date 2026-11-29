@@ -1,0 +1,32 @@
+{
+  "name": "Rambling Possum",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "effects": [
+        {
+          "pump": [
+            1,
+            2
+          ],
+          "what": "self"
+        },
+        {
+          "choose": {
+            "saddledSourceThisTurn": true,
+            "types": [
+              "creature"
+            ]
+          },
+          "optional": true,
+          "count": 99
+        },
+        {
+          "bounce": "chosen"
+        }
+      ],
+      "text": "Whenever this creature attacks while saddled, it gets +1/+2 until end of turn. Then you may return any number of creatures that saddled it this turn to their owner's hand."
+    }
+  ]
+}

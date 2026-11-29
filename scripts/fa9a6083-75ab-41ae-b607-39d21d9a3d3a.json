@@ -1,0 +1,35 @@
+{
+  "name": "Kaervek, the Punisher",
+  "abilities": [
+    {
+      "trigger": "youCommitCrime",
+      "effects": [
+        {
+          "castCopy": "target"
+        },
+        {
+          "if": "castThisWay",
+          "then": [
+            {
+              "loseLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you commit a crime, exile up to one target black card from your graveyard and copy it. You may cast the copy. If you do, you lose 2 life.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "colors": [
+              "B"
+            ]
+          },
+          "text": "up to one target black card from your graveyard"
+        }
+      ]
+    }
+  ]
+}

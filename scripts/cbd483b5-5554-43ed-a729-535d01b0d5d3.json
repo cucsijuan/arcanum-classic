@@ -1,0 +1,51 @@
+{
+  "name": "Jace Reawakened",
+  "castOnlyIf": {
+    "not": {
+      "yourTurnNumberAtMost": 3
+    }
+  },
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "+1: Draw a card, then discard a card."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "exileFromOwnHand": 1,
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "maxManaValue": 3
+          },
+          "upTo": true
+        },
+        {
+          "plot": "exiled"
+        }
+      ],
+      "text": "+1: You may exile a nonland card with mana value 3 or less from your hand. If you do, it becomes plotted."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "copyNextInstantOrSorcery": true,
+          "eachThisTurn": true
+        }
+      ],
+      "text": "−6: Until end of turn, whenever you cast a spell, copy it. You may choose new targets for the copy."
+    }
+  ]
+}

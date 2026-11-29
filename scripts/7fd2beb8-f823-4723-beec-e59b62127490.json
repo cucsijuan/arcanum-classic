@@ -1,0 +1,40 @@
+{
+  "name": "Magda, the Hoardmaster",
+  "abilities": [
+    {
+      "trigger": "youCommitCrime",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever you commit a crime, create a tapped Treasure token. This ability triggers only once each turn.",
+      "oncePerTurn": true
+    },
+    {
+      "cost": "sacrifice:Treasure*3",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Scorpion Dragon",
+            "types": "Creature — Scorpion Dragon",
+            "colors": [
+              "R"
+            ],
+            "power": 4,
+            "toughness": 4,
+            "keywords": [
+              "Flying",
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "Sacrifice three Treasures: Create a 4/4 red Scorpion Dragon creature token with flying and haste. Activate only as a sorcery."
+    }
+  ]
+}

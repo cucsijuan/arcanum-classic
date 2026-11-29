@@ -1,0 +1,61 @@
+{
+  "name": "The Irencrag",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "supertype": "legendary",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Have The Irencrag become a legendary Equipment artifact named Everflame, Heroes' Legacy?",
+          "effects": [
+            {
+              "become": "self",
+              "permanent": true,
+              "setName": "Everflame, Heroes' Legacy",
+              "addSupertypes": [
+                "legendary"
+              ],
+              "addSubtypes": [
+                "Equipment"
+              ],
+              "loseAbilities": true,
+              "abilities": [
+                {
+                  "cost": "{3}",
+                  "sorcery": true,
+                  "equip": true,
+                  "targets": [
+                    "creature:you"
+                  ],
+                  "effects": [
+                    {
+                      "attach": "target"
+                    }
+                  ],
+                  "text": "Equip {3}"
+                },
+                {
+                  "static": {
+                    "affects": "equipped",
+                    "pump": [
+                      3,
+                      3
+                    ]
+                  },
+                  "text": "Equipped creature gets +3/+3."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a legendary creature you control enters, you may have The Irencrag become a legendary Equipment artifact named Everflame, Heroes' Legacy. If you do, it gains equip {3} and \"Equipped creature gets +3/+3\" and loses all other abilities."
+    }
+  ]
+}

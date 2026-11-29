@@ -1,0 +1,48 @@
+{
+  "name": "Provisions Merchant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this creature enters, create a Food token."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a Food?",
+          "cost": {
+            "sacrifice": {
+              "subtype": "Food"
+            }
+          },
+          "effects": [
+            {
+              "pump": [
+                1,
+                1
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "attacking": true
+                }
+              },
+              "keywords": [
+                "Trample"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may sacrifice a Food. If you do, attacking creatures get +1/+1 and gain trample until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Yenna, Redtooth Regent",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "enchantment"
+            ],
+            "notNamedLikeYourOtherPermanents": true
+          },
+          "text": "target enchantment you control that doesn't have the same name as another permanent you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "notLegendary": true
+        },
+        {
+          "if": {
+            "createdHas": {
+              "subtype": "Aura"
+            }
+          },
+          "then": [
+            {
+              "untap": "self"
+            },
+            {
+              "scry": 2
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Choose target enchantment you control that doesn't have the same name as another permanent you control. Create a token that's a copy of it, except it isn't legendary. If the token is an Aura, untap Yenna, then scry 2. Activate only as a sorcery."
+    }
+  ]
+}

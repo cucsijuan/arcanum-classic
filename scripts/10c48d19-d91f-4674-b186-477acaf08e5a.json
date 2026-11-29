@@ -1,0 +1,51 @@
+{
+  "name": "Kellan, the Fae-Blooded // Birthright Boon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          {
+            "count": {
+              "anyOf": [
+                {
+                  "subtype": "Aura"
+                },
+                {
+                  "subtype": "Equipment"
+                }
+              ],
+              "controller": "any",
+              "attachedToSource": true
+            }
+          },
+          0
+        ]
+      },
+      "text": "Other creatures you control get +1/+0 for each Aura and Equipment attached to Kellan."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "count": 1,
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "Search your library for an Aura or Equipment card, reveal it, put it into your hand, then shuffle."
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Shifting Grift",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}",
+        "text": "Exchange control of two target creatures.",
+        "targets": [
+          "creature",
+          "creature"
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "exchangeControl": "target",
+            "with": "target2"
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Exchange control of two target artifacts.",
+        "targets": [
+          "artifact",
+          "artifact"
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "exchangeControl": "target",
+            "with": "target2"
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Exchange control of two target enchantments.",
+        "targets": [
+          "enchantment",
+          "enchantment"
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "exchangeControl": "target",
+            "with": "target2"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Not Dead After All",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "trigger": "dies",
+            "effects": [
+              {
+                "reanimate": "self",
+                "tapped": true,
+                "ownerControl": true
+              },
+              {
+                "tokens": 1,
+                "token": "Wicked Role",
+                "attachTo": "enteredThisWay"
+              }
+            ],
+            "text": "When this creature dies, return it to the battlefield tapped under its owner's control, then create a Wicked Role token attached to it."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature you control gains \"When this creature dies, return it to the battlefield tapped under its owner's control, then create a Wicked Role token attached to it.\""
+  }
+}

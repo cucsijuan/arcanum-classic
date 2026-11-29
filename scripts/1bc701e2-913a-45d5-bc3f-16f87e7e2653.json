@@ -1,0 +1,23 @@
+{
+  "name": "Ash, Party Crasher",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "enteredThisTurn": {
+          "not": [
+            "land"
+          ]
+        },
+        "count": 2
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Celebration — Whenever Ash attacks, if two or more nonland permanents entered the battlefield under your control this turn, put a +1/+1 counter on Ash."
+    }
+  ]
+}

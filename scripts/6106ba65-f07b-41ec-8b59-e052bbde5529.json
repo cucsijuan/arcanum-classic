@@ -1,0 +1,38 @@
+{
+  "name": "Court of Locthwain",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When this enchantment enters, you become the monarch."
+    },
+    {
+      "trigger": "upkeep",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "of": "target",
+          "forever": true,
+          "anyMana": true
+        },
+        {
+          "if": "monarch",
+          "then": [
+            {
+              "playOneExiledFree": true,
+              "castOnly": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, exile the top card of target opponent's library. You may play that card for as long as it remains exiled, and mana of any type can be spent to cast it. If you're the monarch, until end of turn, you may cast a spell from among cards exiled with this enchantment without paying its mana cost."
+    }
+  ]
+}

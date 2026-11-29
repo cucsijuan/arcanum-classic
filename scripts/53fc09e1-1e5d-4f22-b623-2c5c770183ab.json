@@ -1,0 +1,39 @@
+{
+  "name": "Syr Armont, the Redeemer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Monster Role",
+          "attachTo": "target"
+        }
+      ],
+      "text": "When Syr Armont enters, create a Monster Role token attached to another target creature you control."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ],
+        "filter": {
+          "enchanted": true
+        }
+      },
+      "text": "Enchanted creatures you control get +1/+1."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Court of Embereth",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When this enchantment enters, you become the monarch."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Knight",
+            "types": "Creature — Knight",
+            "power": 3,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        },
+        {
+          "if": "monarch",
+          "then": [
+            {
+              "damage": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              },
+              "to": "opponents"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, create a 3/1 red Knight creature token. Then if you're the monarch, this enchantment deals X damage to each opponent, where X is the number of creatures you control."
+    }
+  ]
+}

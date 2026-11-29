@@ -1,0 +1,45 @@
+{
+  "name": "Charming Scoundrel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Discard a card, then draw a card.",
+          "effects": [
+            {
+              "discard": 1
+            },
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "text": "Create a Treasure token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        },
+        {
+          "text": "Create a Wicked Role token attached to target creature you control.",
+          "targets": [
+            "creature:you"
+          ],
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Wicked Role",
+              "attachTo": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —\n• Discard a card, then draw a card.\n• Create a Treasure token.\n• Create a Wicked Role token attached to target creature you control."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Metamorphic Blast",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{1}",
+        "text": "Until end of turn, target creature becomes a white Rabbit with base power and toughness 0/1.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "become": "target",
+            "power": 0,
+            "toughness": 1,
+            "setColors": [
+              "W"
+            ],
+            "setSubtypes": [
+              "Rabbit"
+            ]
+          }
+        ]
+      },
+      {
+        "cost": "{3}",
+        "text": "Target player draws two cards.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "draw": 2,
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Bitter Chill",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tap": "attached"
+        }
+      ],
+      "text": "When this Aura enters, tap enchanted creature."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Doesn't untap"
+        ]
+      },
+      "text": "Enchanted creature doesn't untap during its controller's untap step."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {1} to scry 1, then draw a card?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "scry": 1
+            },
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this Aura is put into a graveyard from the battlefield, you may pay {1}. If you do, scry 1, then draw a card."
+    }
+  ]
+}

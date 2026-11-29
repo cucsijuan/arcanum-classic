@@ -1,0 +1,28 @@
+{
+  "name": "Slick Sequence",
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "damage": 2,
+        "to": "target"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "spellsCast": {}
+          },
+          "value": 2
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Slick Sequence deals 2 damage to any target. If you've cast another spell this turn, draw a card."
+  }
+}

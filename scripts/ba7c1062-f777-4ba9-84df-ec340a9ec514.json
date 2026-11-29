@@ -1,0 +1,43 @@
+{
+  "name": "Patient Naturalist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "takeMilled": {
+                "types": [
+                  "land"
+                ]
+              },
+              "count": 1,
+              "required": true
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, mill three cards. Put a land card from among the milled cards into your hand. If you can't, create a Treasure token."
+    }
+  ]
+}

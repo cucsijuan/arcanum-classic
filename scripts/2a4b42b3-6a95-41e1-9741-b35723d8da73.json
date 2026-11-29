@@ -1,0 +1,26 @@
+{
+  "name": "Giant Beaver",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks while saddled, put a +1/+1 counter on target creature that saddled it this turn.",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "saddledSourceThisTurn": true
+          },
+          "text": "target creature that saddled it this turn"
+        }
+      ]
+    }
+  ]
+}

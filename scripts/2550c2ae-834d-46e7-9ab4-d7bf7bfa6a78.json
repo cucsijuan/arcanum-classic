@@ -1,0 +1,42 @@
+{
+  "name": "This Town Ain't Big Enough",
+  "costReduction": {
+    "amount": 3,
+    "ifTargets": {
+      "controller": "you"
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "optional": true,
+        "text": "up to one target nonland permanent"
+      },
+      {
+        "kind": "permanent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "optional": true,
+        "text": "up to one other target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "bounce": "target2"
+      }
+    ],
+    "text": "This spell costs {3} less to cast if it targets a permanent you control.\nReturn up to two target nonland permanents to their owners' hands."
+  }
+}

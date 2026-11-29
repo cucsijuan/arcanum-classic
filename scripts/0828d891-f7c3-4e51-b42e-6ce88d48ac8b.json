@@ -1,0 +1,43 @@
+{
+  "name": "Icewrought Sentry",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {1}{U} to tap target creature an opponent controls?",
+          "mana": "{1}{U}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:opponent"
+                ],
+                "effects": [
+                  {
+                    "tap": "target"
+                  }
+                ],
+                "text": "Tap target creature an opponent controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {1}{U}. When you do, tap target creature an opponent controls."
+    },
+    {
+      "trigger": "youTapOpponentsCreature",
+      "effects": [
+        {
+          "pump": [
+            2,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you tap an untapped creature an opponent controls, this creature gets +2/+1 until end of turn."
+    }
+  ]
+}

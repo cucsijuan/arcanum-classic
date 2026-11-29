@@ -1,0 +1,27 @@
+{
+  "name": "Inventive Wingsmith",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          "noSpellFromHandThisTurn",
+          {
+            "not": {
+              "counters": 1,
+              "kind": "flying"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "flying",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you haven't cast a spell from your hand this turn and this creature doesn't have a flying counter on it, put a flying counter on it."
+    }
+  ]
+}

@@ -23,7 +23,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
-URL = "https://17lands-public.s3.amazonaws.com/analysis_data/{kind}_data/{kind}_data_public.{set}.{format}.csv.gz"
+URL = "https://data.17landscapes.com/analysis_data/{kind}_data/{kind}_data_public.{set}.{format}.csv.gz"
 CREDIT = "Card ratings: 17Lands public data (CC BY 4.0), 17lands.com/public_datasets"
 MIN_GAMES = 500
 

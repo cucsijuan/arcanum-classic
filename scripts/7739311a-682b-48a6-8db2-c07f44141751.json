@@ -1,0 +1,36 @@
+{
+  "name": "The Gitrog, Ravenous Ride",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature that saddled The Gitrog this turn?",
+          "cost": {
+            "sacrifice": {
+              "saddledSourceThisTurn": true,
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "draw": "sacrificedPower"
+            },
+            {
+              "putFromHand": {
+                "types": [
+                  "land"
+                ]
+              },
+              "tapped": true,
+              "upTo": "sacrificedPower"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever The Gitrog deals combat damage to a player, you may sacrifice a creature that saddled it this turn. If you do, draw X cards, then put up to X land cards from your hand onto the battlefield tapped, where X is the sacrificed creature's power."
+    }
+  ]
+}

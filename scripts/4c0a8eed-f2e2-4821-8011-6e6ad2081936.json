@@ -1,0 +1,35 @@
+{
+  "name": "Solitary Sanctuary",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "stun",
+          "what": "target"
+        }
+      ],
+      "text": "When this enchantment enters, tap target creature an opponent controls and put a stun counter on it."
+    },
+    {
+      "trigger": "youTapOpponentsCreature",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you tap an untapped creature an opponent controls, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

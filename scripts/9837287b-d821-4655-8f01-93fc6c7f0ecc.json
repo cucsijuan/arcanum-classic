@@ -1,0 +1,38 @@
+{
+  "name": "Nature's Will",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tap": {
+            "each": {
+              "types": [
+                "land"
+              ],
+              "controlledByTriggeredPlayer": true
+            }
+          }
+        },
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "land"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, tap all lands that player controls and untap all lands you control."
+    }
+  ]
+}

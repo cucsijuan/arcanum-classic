@@ -1,0 +1,51 @@
+{
+  "name": "Restless Vinestalk",
+  "entersTapped": true,
+  "abilities": [
+    {
+      "cost": "{3}{G}{U}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 5,
+          "toughness": 5,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Plant"
+          ],
+          "setColors": [
+            "G",
+            "U"
+          ],
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{3}{G}{U}: Until end of turn, this land becomes a 5/5 green and blue Plant creature with trample. It's still a land."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 3,
+          "toughness": 3
+        }
+      ],
+      "text": "Whenever this land attacks, up to one other target creature has base power and toughness 3/3 until end of turn."
+    }
+  ]
+}

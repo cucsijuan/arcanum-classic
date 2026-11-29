@@ -1,0 +1,59 @@
+{
+  "name": "Picnic Ruiner // Stolen Goodies",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "minPower": 4
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Double strike"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks while you control a creature with power 4 or greater, this creature gains double strike until end of turn."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "any number of target creatures you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "any number of target creatures you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "any number of target creatures you control"
+        }
+      ],
+      "effects": [
+        {
+          "distributeCounters": 3
+        }
+      ],
+      "text": "Distribute three +1/+1 counters among any number of target creatures you control."
+    }
+  }
+}

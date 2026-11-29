@@ -1,0 +1,39 @@
+{
+  "name": "Vial Smasher, Gleeful Grenadier",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Assassin"
+          },
+          {
+            "subtype": "Mercenary"
+          },
+          {
+            "subtype": "Pirate"
+          },
+          {
+            "subtype": "Rogue"
+          },
+          {
+            "subtype": "Warlock"
+          }
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever another outlaw you control enters, Vial Smasher deals 1 damage to target opponent."
+    }
+  ]
+}

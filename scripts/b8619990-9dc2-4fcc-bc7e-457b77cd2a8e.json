@@ -1,0 +1,49 @@
+{
+  "name": "Rankle, Master of Pranks",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "chooseCount": 3,
+      "zeroModesAllowed": true,
+      "modes": [
+        {
+          "text": "Each player discards a card.",
+          "effects": [
+            {
+              "discard": 1,
+              "who": "everyone"
+            }
+          ]
+        },
+        {
+          "text": "Each player loses 1 life and draws a card.",
+          "effects": [
+            {
+              "loseLife": 1,
+              "who": "everyone"
+            },
+            {
+              "draw": 1,
+              "who": "everyone"
+            }
+          ]
+        },
+        {
+          "text": "Each player sacrifices a creature of their choice.",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "who": "everyone"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Rankle deals combat damage to a player, choose any number —"
+    }
+  ]
+}

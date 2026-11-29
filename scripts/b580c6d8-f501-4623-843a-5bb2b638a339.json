@@ -1,0 +1,32 @@
+{
+  "name": "Graceful Takedown",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      "creature:opponent",
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to one other target creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "filter": {
+          "enchanted": true
+        },
+        "anyNumber": true,
+        "optional": true,
+        "text": "any number of target enchanted creatures you control"
+      }
+    ],
+    "effects": [
+      {
+        "eachDealsDamageEqualToPower": "eachTarget2",
+        "to": "target"
+      }
+    ],
+    "text": "Any number of target enchanted creatures you control and up to one other target creature you control each deal damage equal to their power to target creature you don't control."
+  }
+}

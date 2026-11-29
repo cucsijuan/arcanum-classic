@@ -1,0 +1,28 @@
+{
+  "name": "Aven Interrupter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "spell"
+      ],
+      "effects": [
+        {
+          "exileSpell": "target",
+          "plotted": true
+        }
+      ],
+      "text": "When this creature enters, exile target spell. It becomes plotted."
+    },
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "castFromGraveyardOrExile": true,
+          "controller": "opponent"
+        },
+        "amount": 2
+      },
+      "text": "Spells your opponents cast from graveyards or from exile cost {2} more to cast."
+    }
+  ]
+}

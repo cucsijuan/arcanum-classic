@@ -1,0 +1,33 @@
+{
+  "name": "Double Down",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Assassin"
+          },
+          {
+            "subtype": "Mercenary"
+          },
+          {
+            "subtype": "Pirate"
+          },
+          {
+            "subtype": "Rogue"
+          },
+          {
+            "subtype": "Warlock"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "Whenever you cast an outlaw spell, copy that spell."
+    }
+  ]
+}

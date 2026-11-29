@@ -1,0 +1,36 @@
+{
+  "name": "Hylda's Crown of Winter",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "costReductionIf": "yourTurn",
+      "costReductionAmount": 1,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "{1}, {T}: Tap target creature. This ability costs {1} less to activate during your turn."
+    },
+    {
+      "cost": "{3}, sacrifice",
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent",
+              "tapped": true
+            }
+          }
+        }
+      ],
+      "text": "{3}, Sacrifice Hylda's Crown of Winter: Draw a card for each tapped creature your opponents control."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Lord Skitter, Sewer King",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Rat",
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "Whenever another Rat you control enters, exile up to one target card from an opponent's graveyard."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Rat",
+            "types": "Creature — Rat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Can't block"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of combat on your turn, create a 1/1 black Rat creature token with \"This token can't block.\""
+    }
+  ]
+}

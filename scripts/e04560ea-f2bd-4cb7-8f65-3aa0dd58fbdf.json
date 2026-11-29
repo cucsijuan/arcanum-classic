@@ -1,0 +1,47 @@
+{
+  "name": "Likeness Looter",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "{T}: Draw a card, then discard a card."
+    },
+    {
+      "cost": "{X}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target creature card in your graveyard with mana value X"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "ofGraveyardCard": true,
+          "lasting": true,
+          "keywords": [
+            "Flying"
+          ],
+          "keepThisAbility": true
+        }
+      ],
+      "text": "{X}: This creature becomes a copy of target creature card in your graveyard with mana value X, except it has flying and this ability. Activate only as a sorcery."
+    }
+  ]
+}

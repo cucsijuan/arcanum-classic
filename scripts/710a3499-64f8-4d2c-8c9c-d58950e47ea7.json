@@ -1,0 +1,29 @@
+{
+  "name": "Eriette, the Beguiler",
+  "keywords": [
+    "lifelink"
+  ],
+  "abilities": [
+    {
+      "trigger": "becomesAttached",
+      "filter": {
+        "subtype": "Aura",
+        "controller": "you"
+      },
+      "attachedTo": {
+        "not": [
+          "land"
+        ],
+        "controller": "opponent"
+      },
+      "attachedToManaValueAtMostAttachment": true,
+      "effects": [
+        {
+          "gainControl": "triggered",
+          "whileAttachmentAttached": true
+        }
+      ],
+      "text": "Whenever an Aura you control becomes attached to a nonland permanent an opponent controls with mana value less than or equal to that Aura's mana value, gain control of that permanent for as long as that Aura is attached to it."
+    }
+  ]
+}

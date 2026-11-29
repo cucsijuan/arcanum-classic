@@ -1,0 +1,33 @@
+{
+  "name": "Tinybones, the Pickpocket",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controlledByTriggeredPlayer": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "target nonland permanent card from that player's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyard": {},
+          "card": "target",
+          "anyMana": true,
+          "noExile": true
+        }
+      ],
+      "text": "Whenever Tinybones deals combat damage to a player, you may cast target nonland permanent card from that player's graveyard, and mana of any type can be spent to cast that spell."
+    }
+  ]
+}

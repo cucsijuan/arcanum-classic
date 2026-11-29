@@ -1,0 +1,38 @@
+{
+  "name": "Gold Rush",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one target creature"
+      }
+    ],
+    "effects": [
+      {
+        "tokens": 1,
+        "token": "Treasure"
+      },
+      {
+        "pump": [
+          {
+            "count": {
+              "subtype": "Treasure",
+              "controller": "you"
+            },
+            "times": 2
+          },
+          {
+            "count": {
+              "subtype": "Treasure",
+              "controller": "you"
+            },
+            "times": 2
+          }
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Create a Treasure token. Until end of turn, up to one target creature gets +2/+2 for each Treasure you control."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Snaremaster Sprite",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {2}?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:opponent"
+                ],
+                "effects": [
+                  {
+                    "tap": "target"
+                  },
+                  {
+                    "counters": 1,
+                    "kind": "stun",
+                    "what": "target"
+                  }
+                ],
+                "text": "When you do, tap target creature an opponent controls and put a stun counter on it."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {2}. When you do, tap target creature an opponent controls and put a stun counter on it."
+    }
+  ]
+}

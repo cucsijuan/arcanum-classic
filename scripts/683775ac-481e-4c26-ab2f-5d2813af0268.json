@@ -1,0 +1,61 @@
+{
+  "name": "Sentinel of Lost Lore",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 3,
+      "upTo": true,
+      "modes": [
+        {
+          "text": "Return target card you own in exile that has an Adventure to your hand.",
+          "targets": [
+            {
+              "kind": "exiledCard",
+              "controller": "you",
+              "filter": {
+                "hasAdventure": true
+              },
+              "text": "target card you own in exile that has an Adventure"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Put target card you don't own in exile that has an Adventure on the bottom of its owner's library.",
+          "targets": [
+            {
+              "kind": "exiledCard",
+              "controller": "opponent",
+              "filter": {
+                "hasAdventure": true
+              },
+              "text": "target card you don't own in exile that has an Adventure"
+            }
+          ],
+          "effects": [
+            {
+              "toLibrary": "target",
+              "bottom": true
+            }
+          ]
+        },
+        {
+          "text": "Exile target player's graveyard.",
+          "targets": [
+            "player"
+          ],
+          "effects": [
+            {
+              "exileGraveyard": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one or more —"
+    }
+  ]
+}

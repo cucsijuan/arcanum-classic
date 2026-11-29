@@ -1,0 +1,59 @@
+{
+  "name": "Unfortunate Accident",
+  "spell": {
+    "text": "Spree",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "cost": "{2}{B}",
+        "text": "Destroy target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "cost": "{1}",
+        "text": "Create a 1/1 red Mercenary creature token with \"{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.\"",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Mercenary",
+              "types": "Creature — Mercenary",
+              "colors": [
+                "R"
+              ],
+              "power": 1,
+              "toughness": 1,
+              "abilities": [
+                {
+                  "cost": "{T}",
+                  "sorcery": true,
+                  "targets": [
+                    "creature:you"
+                  ],
+                  "effects": [
+                    {
+                      "pump": [
+                        1,
+                        0
+                      ],
+                      "what": "target"
+                    }
+                  ],
+                  "text": "{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

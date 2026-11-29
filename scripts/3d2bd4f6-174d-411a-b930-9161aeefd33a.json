@@ -1,0 +1,52 @@
+{
+  "name": "Tinybones Joins Up",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "player",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target players"
+        }
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "eachTarget"
+        }
+      ],
+      "text": "When Tinybones Joins Up enters, any number of target players each discard a card."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "supertype": "legendary",
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "player",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target players"
+        }
+      ],
+      "effects": [
+        {
+          "mill": 1,
+          "who": "eachTarget"
+        },
+        {
+          "loseLife": 1,
+          "who": "eachTarget"
+        }
+      ],
+      "text": "Whenever a legendary creature you control enters, any number of target players each mill a card and lose 1 life."
+    }
+  ]
+}

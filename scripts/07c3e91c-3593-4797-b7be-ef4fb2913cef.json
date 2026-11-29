@@ -1,0 +1,29 @@
+{
+  "name": "Dream Spoilers",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "when": {
+        "not": "yourTurn"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you cast a spell during an opponent's turn, up to one target creature an opponent controls gets -1/-1 until end of turn."
+    }
+  ]
+}

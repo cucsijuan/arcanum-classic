@@ -1,0 +1,46 @@
+{
+  "name": "Shepherd of the Clouds",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target permanent card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "subtype": "Mount"
+            }
+          },
+          "then": [
+            {
+              "reanimate": "target"
+            }
+          ],
+          "else": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, return target permanent card with mana value 3 or less from your graveyard to your hand. Return that card to the battlefield instead if you control a Mount."
+    }
+  ]
+}

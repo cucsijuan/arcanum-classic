@@ -1,0 +1,33 @@
+{
+  "name": "Ego Drain",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "discardChosen": "target",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "control": {
+              "subtype": "Faerie"
+            }
+          }
+        },
+        "then": [
+          {
+            "exileFromOwnHand": 1
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals their hand. You choose a nonland card from it. That player discards that card. If you don't control a Faerie, exile a card from your hand."
+  }
+}

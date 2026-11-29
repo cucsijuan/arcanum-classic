@@ -1,0 +1,35 @@
+{
+  "name": "Shackle Slinger",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "nth": 2,
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "tapped": true
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "kind": "stun",
+              "what": "target"
+            }
+          ],
+          "else": [
+            {
+              "tap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast your second spell each turn, choose target creature an opponent controls. If it's tapped, put a stun counter on it. Otherwise, tap it."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Halo Forager",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPayX": "Pay {X} to cast an instant or sorcery card with mana value X from a graveyard?",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "any",
+                    "filter": {
+                      "types": [
+                        "instant",
+                        "sorcery"
+                      ],
+                      "manaValueIsTriggerAmount": true
+                    },
+                    "text": "target instant or sorcery card with mana value X from a graveyard"
+                  }
+                ],
+                "amount": "X",
+                "effects": [
+                  {
+                    "castFromGraveyard": {},
+                    "card": "target",
+                    "free": true
+                  }
+                ],
+                "text": "You may cast target instant or sorcery card with mana value X from a graveyard without paying its mana cost. If that spell would be put into a graveyard, exile it instead."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {X}. When you do, you may cast target instant or sorcery card with mana value X from a graveyard without paying its mana cost. If that spell would be put into a graveyard, exile it instead."
+    }
+  ]
+}

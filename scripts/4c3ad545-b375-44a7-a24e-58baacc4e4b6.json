@@ -1,0 +1,49 @@
+{
+  "name": "Annie Joins Up",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ]
+              }
+            ]
+          },
+          "text": "target creature or planeswalker an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 5,
+          "to": "target"
+        }
+      ],
+      "text": "When Annie Joins Up enters, it deals 5 damage to target creature or planeswalker an opponent controls."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "supertype": "legendary"
+        },
+        "extraTriggers": true
+      },
+      "text": "If a triggered ability of a legendary creature you control triggers, that ability triggers an additional time."
+    }
+  ]
+}

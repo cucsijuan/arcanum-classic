@@ -1,0 +1,47 @@
+{
+  "name": "Hullbreaker Horror",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "chooseCount": 1,
+      "zeroModesAllowed": true,
+      "modes": [
+        {
+          "text": "Return target spell you don't control to its owner's hand.",
+          "targets": [
+            {
+              "kind": "spell",
+              "controller": "opponent",
+              "text": "target spell you don't control"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Return target nonland permanent to its owner's hand.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "not": [
+                  "land"
+                ]
+              }
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell, choose up to one —"
+    }
+  ]
+}
