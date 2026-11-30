@@ -1,0 +1,35 @@
+{
+  "name": "Magmatic Galleon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "damage": 5,
+          "to": "target"
+        }
+      ],
+      "text": "When this Vehicle enters, it deals 5 damage to target creature an opponent controls."
+    },
+    {
+      "trigger": "excessNoncombatDamage",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever one or more creatures your opponents control are dealt excess noncombat damage, create a Treasure token."
+    }
+  ]
+}

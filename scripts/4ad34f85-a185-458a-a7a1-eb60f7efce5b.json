@@ -1,0 +1,33 @@
+{
+  "name": "Brackish Blunder",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "tapped": true
+          }
+        },
+        "then": [
+          {
+            "bounce": "target"
+          },
+          {
+            "tokens": 1,
+            "token": "Map"
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand. If it was tapped, create a Map token."
+  }
+}

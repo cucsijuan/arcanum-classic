@@ -1,0 +1,65 @@
+{
+  "name": "Braided Net // Braided Quipu",
+  "entersWithCounters": 3,
+  "entersWithCounterKind": "net",
+  "abilities": [
+    {
+      "cost": "{T}, removeCounters:1:net",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "another target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "cantActivateWhileTapped": "target"
+        }
+      ],
+      "text": "{T}, Remove a net counter from this artifact: Tap another target nonland permanent. Its activated abilities can't be activated for as long as it remains tapped."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{1}{U}",
+      "text": "Craft with artifact {1}{U}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{3}{U}, {T}",
+        "effects": [
+          {
+            "draw": {
+              "count": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            }
+          },
+          {
+            "toLibrary": "self",
+            "position": 3
+          }
+        ],
+        "text": "{3}{U}, {T}: Draw a card for each artifact you control, then put this artifact into its owner's library third from the top."
+      }
+    ]
+  }
+}

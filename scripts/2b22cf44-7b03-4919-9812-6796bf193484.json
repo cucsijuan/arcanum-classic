@@ -1,0 +1,45 @@
+{
+  "name": "Abuelo's Awakening",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ],
+              "notSubtype": "Aura"
+            }
+          ]
+        },
+        "text": "target artifact or non-Aura enchantment card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target",
+        "counters": "X",
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Spirit"
+        ],
+        "setPower": 1,
+        "setToughness": 1,
+        "keywords": [
+          "Flying"
+        ]
+      }
+    ],
+    "text": "Return target artifact or non-Aura enchantment card from your graveyard to the battlefield with X additional +1/+1 counters on it. It's a 1/1 Spirit creature with flying in addition to its other types."
+  }
+}

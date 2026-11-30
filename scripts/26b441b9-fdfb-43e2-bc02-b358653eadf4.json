@@ -1,0 +1,42 @@
+{
+  "name": "Over the Edge",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Destroy target artifact or enchantment.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            },
+            "text": "target artifact or enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target creature you control explores, then it explores again.",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "explore": "target"
+          },
+          {
+            "explore": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

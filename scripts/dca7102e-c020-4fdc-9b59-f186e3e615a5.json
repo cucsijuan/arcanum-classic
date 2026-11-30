@@ -1,0 +1,35 @@
+{
+  "name": "Dusk Rose Reliquary",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "artifact",
+        "creature"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this artifact enters, exile target artifact or creature an opponent controls until this artifact leaves the battlefield."
+    }
+  ]
+}

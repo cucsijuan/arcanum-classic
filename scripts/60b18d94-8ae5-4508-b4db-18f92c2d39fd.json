@@ -1,0 +1,59 @@
+{
+  "name": "Queen's Bay Paladin",
+  "abilities": [
+    {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Vampire"
+          },
+          "text": "up to one target Vampire card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counters": 1,
+          "counterKind": "finality"
+        },
+        {
+          "loseLife": {
+            "manaValue": "target"
+          }
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, return up to one target Vampire card from your graveyard to the battlefield with a finality counter on it. You lose life equal to its mana value.",
+      "trigger": "enters"
+    },
+    {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Vampire"
+          },
+          "text": "up to one target Vampire card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counters": 1,
+          "counterKind": "finality"
+        },
+        {
+          "loseLife": {
+            "manaValue": "target"
+          }
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, return up to one target Vampire card from your graveyard to the battlefield with a finality counter on it. You lose life equal to its mana value.",
+      "trigger": "attacks"
+    }
+  ]
+}

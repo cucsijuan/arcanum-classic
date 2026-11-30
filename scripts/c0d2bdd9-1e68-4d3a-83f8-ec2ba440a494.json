@@ -1,0 +1,49 @@
+{
+  "name": "The Enigma Jewel // Locus of Enlightenment",
+  "entersTapped": true,
+  "extraMana": [
+    {
+      "types": "{C}",
+      "amount": 2,
+      "onlyFor": "none",
+      "anyAbility": true
+    }
+  ],
+  "abilities": [
+    {
+      "craft": {
+        "filter": {
+          "not": [
+            "land"
+          ],
+          "hasActivatedAbility": true
+        },
+        "count": 4,
+        "orMore": true
+      },
+      "cost": "{8}{U}",
+      "text": "Craft with four or more nonlands with activated abilities {8}{U}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "exiledCardAbilities": {},
+          "grantsOncePerTurn": true
+        },
+        "text": "Locus of Enlightenment has each activated ability of the exiled cards used to craft it. You may activate each of those abilities only once each turn."
+      },
+      {
+        "trigger": "youActivateNonManaAbility",
+        "effects": [
+          {
+            "copyTriggeredAbility": true
+          }
+        ],
+        "text": "Whenever you activate an ability that isn't a mana ability, copy it. You may choose new targets for the copy."
+      }
+    ]
+  }
+}

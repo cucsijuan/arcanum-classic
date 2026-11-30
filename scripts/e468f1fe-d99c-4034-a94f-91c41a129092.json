@@ -1,0 +1,84 @@
+{
+  "name": "Squirming Emergence",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ],
+          "not": [
+            "land"
+          ],
+          "maxManaValueGraveyardCount": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "land"
+                ]
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ]
+              },
+              {
+                "types": [
+                  "battle"
+                ]
+              }
+            ]
+          }
+        },
+        "text": "target nonland permanent card in your graveyard with mana value less than or equal to the number of permanent cards in your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      }
+    ],
+    "text": "Fathomless descent — Return to the battlefield target nonland permanent card in your graveyard with mana value less than or equal to the number of permanent cards in your graveyard."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Henry Wu, InGen Geneticist",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "keywords": [
+          "Exploit"
+        ]
+      },
+      "text": "Henry Wu and other Human creatures you control have exploit."
+    },
+    {
+      "trigger": "creatureExploits",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "notSubtype": "Human",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "atLeast": "triggeredPower",
+            "value": 3
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control exploits a non-Human creature, draw a card. If the exploited creature had power 3 or greater, create a Treasure token."
+    }
+  ]
+}

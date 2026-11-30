@@ -1,0 +1,42 @@
+{
+  "name": "Don Andres, the Renegade",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "notOwnedByYou": true
+        },
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Menace",
+          "Deathtouch"
+        ],
+        "addSubtypes": [
+          "Pirate"
+        ]
+      },
+      "text": "Each creature you control but don't own gets +2/+2, has menace and deathtouch, and is a Pirate in addition to its other types."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ],
+        "notOwnedByYou": true
+      },
+      "effects": [
+        {
+          "tokens": 2,
+          "token": "Treasure",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell you don't own, create two tapped Treasure tokens."
+    }
+  ]
+}

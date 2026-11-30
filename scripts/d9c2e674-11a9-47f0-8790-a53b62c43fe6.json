@@ -1,0 +1,35 @@
+{
+  "name": "Bedrock Tortoise",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "while": "yourTurn",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Hexproof"
+        ]
+      },
+      "text": "During your turn, creatures you control have hexproof."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "toughnessAbovePower": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Assigns damage by toughness"
+        ]
+      },
+      "text": "Each creature you control with toughness greater than its power assigns combat damage equal to its toughness rather than its power."
+    }
+  ]
+}

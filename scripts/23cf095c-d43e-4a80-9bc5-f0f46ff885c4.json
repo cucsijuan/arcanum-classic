@@ -1,0 +1,36 @@
+{
+  "name": "Don't Move",
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any",
+            "tapped": true
+          }
+        }
+      },
+      {
+        "untilYourNextTurnWhenever": {
+          "trigger": "permanentBecomesTapped",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "effects": [
+            {
+              "destroy": "triggered"
+            }
+          ],
+          "text": "Whenever a creature becomes tapped, destroy it."
+        }
+      }
+    ],
+    "text": "Destroy all tapped creatures. Until your next turn, whenever a creature becomes tapped, destroy it."
+  }
+}

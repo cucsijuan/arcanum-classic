@@ -1,0 +1,47 @@
+{
+  "name": "Restless Prairie",
+  "abilities": [
+    {
+      "cost": "{2}{G}{W}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 3,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Llama"
+          ],
+          "setColors": [
+            "G",
+            "W"
+          ]
+        }
+      ],
+      "text": "{2}{G}{W}: This land becomes a 3/3 green and white Llama creature until end of turn. It's still a land."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "Whenever this land attacks, other creatures you control get +1/+1 until end of turn."
+    }
+  ]
+}

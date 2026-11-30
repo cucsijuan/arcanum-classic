@@ -1,0 +1,24 @@
+{
+  "name": "Roaming Throne",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "addChosenType": true
+      },
+      "text": "This creature is the chosen type in addition to its other types."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "chosenType": true
+        },
+        "extraTriggers": true
+      },
+      "text": "If a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time."
+    }
+  ]
+}

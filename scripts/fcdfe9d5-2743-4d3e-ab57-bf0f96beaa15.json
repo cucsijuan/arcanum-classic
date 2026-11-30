@@ -1,0 +1,75 @@
+{
+  "name": "Aclazotz, Deepest Betrayal // Temple of the Dead",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "opponents"
+        },
+        {
+          "draw": {
+            "opponentsWhoDiscardedFewer": 1
+          }
+        }
+      ],
+      "text": "Whenever Aclazotz attacks, each opponent discards a card. For each opponent who can't, you draw a card."
+    },
+    {
+      "trigger": "opponentDiscards",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Bat",
+            "types": "Creature — Bat",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever an opponent discards a land card, create a 1/1 black Bat creature token with flying."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true,
+          "ownerControl": true,
+          "transformed": true
+        }
+      ],
+      "text": "When Aclazotz dies, return it to the battlefield tapped and transformed under its owner's control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{B}, {T}",
+        "sorcery": true,
+        "activateIf": {
+          "aPlayerHandAtMost": 1
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "{2}{B}, {T}: Transform this land. Activate only if a player has one or fewer cards in hand and only as a sorcery."
+      }
+    ]
+  }
+}

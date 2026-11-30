@@ -1,0 +1,36 @@
+{
+  "name": "Icon of Ancestry",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "chosenType": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control of the chosen type get +1/+1."
+    },
+    {
+      "cost": "{3}, {T}",
+      "effects": [
+        {
+          "lookAtTop": 3,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "chosenType": true
+          },
+          "take": 1,
+          "reveal": true
+        }
+      ],
+      "text": "{3}, {T}: Look at the top three cards of your library. You may reveal a creature card of the chosen type from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

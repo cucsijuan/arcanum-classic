@@ -1,0 +1,43 @@
+{
+  "name": "Kutzil's Flanker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [],
+      "text": "When this creature enters, choose one —",
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on this creature for each creature that left the battlefield under your control this turn.",
+          "effects": [
+            {
+              "counters": "creaturesLeftYourControlThisTurn",
+              "what": "self"
+            }
+          ]
+        },
+        {
+          "text": "You gain 2 life and scry 2.",
+          "effects": [
+            {
+              "gainLife": 2
+            },
+            {
+              "scry": 2
+            }
+          ]
+        },
+        {
+          "text": "Exile target player's graveyard.",
+          "targets": [
+            "player"
+          ],
+          "effects": [
+            {
+              "exileGraveyard": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

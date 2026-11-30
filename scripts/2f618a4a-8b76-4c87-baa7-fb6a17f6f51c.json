@@ -1,0 +1,30 @@
+{
+  "name": "Sunfrill Imitator",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "may": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Dinosaur",
+            "other": true
+          },
+          "text": "another target Dinosaur you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "exceptName": "Sunfrill Imitator",
+          "keepThisAbility": true,
+          "lasting": true
+        }
+      ],
+      "text": "Whenever this creature attacks, you may have it become a copy of another target Dinosaur you control, except its name is Sunfrill Imitator and it has this ability."
+    }
+  ]
+}

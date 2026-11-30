@@ -1,0 +1,39 @@
+{
+  "name": "Kindred Boon",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "cost": "{1}{W}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "chosenType": true
+          },
+          "text": "target creature you control of the chosen type"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "divinity",
+          "what": "target"
+        }
+      ],
+      "text": "{1}{W}: Put a divinity counter on target creature you control of the chosen type."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounterKind": "divinity"
+        },
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      "text": "Each creature you control with a divinity counter on it has indestructible."
+    }
+  ]
+}

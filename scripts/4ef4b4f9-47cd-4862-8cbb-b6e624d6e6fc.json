@@ -1,0 +1,70 @@
+{
+  "name": "Promise of Aclazotz // Foul Rebirth",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "may": "Sacrifice a non-Demon creature to populate?",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "notSubtype": "Demon"
+              }
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "populate": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may sacrifice a non-Demon creature. If you do, populate."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "notSubtype": "Demon"
+          }
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Vampire Demon",
+                "types": "Creature — Vampire Demon",
+                "power": 4,
+                "toughness": 3,
+                "colors": [
+                  "W",
+                  "B"
+                ],
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Sacrifice a non-Demon creature. If you do, create a 4/3 white and black Vampire Demon creature token with flying."
+    }
+  }
+}

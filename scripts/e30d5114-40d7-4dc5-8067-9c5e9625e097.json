@@ -1,0 +1,35 @@
+{
+  "name": "Contest of Claws",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "any",
+        "other": true,
+        "text": "another target creature"
+      }
+    ],
+    "effects": [
+      {
+        "damage": {
+          "power": "target"
+        },
+        "from": "target",
+        "to": "target2"
+      },
+      {
+        "if": {
+          "atLeast": "excessDamage",
+          "value": 1
+        },
+        "then": [
+          {
+            "discover": "excessDamage"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature you control deals damage equal to its power to another target creature. If excess damage was dealt this way, discover X, where X is that excess damage."
+  }
+}

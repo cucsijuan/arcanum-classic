@@ -1,0 +1,29 @@
+{
+  "name": "Wayta, Trainer Prodigy",
+  "rules": [
+    "ExtraTriggersFromYourCreaturesDamaged"
+  ],
+  "abilities": [
+    {
+      "cost": "{2}{G}, {T}",
+      "costReductionIfTargetsTwoOfYours": true,
+      "costReductionAmount": 2,
+      "targetRule": "allDifferent",
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "controller": "any",
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "target",
+          "with": "target2"
+        }
+      ],
+      "text": "{2}{G}, {T}: Target creature you control fights another target creature. This ability costs {2} less to activate if it targets two creatures you control."
+    }
+  ]
+}

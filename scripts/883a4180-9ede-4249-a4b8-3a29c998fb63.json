@@ -1,0 +1,48 @@
+{
+  "name": "Tithing Blade // Consuming Sepulcher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "opponents"
+        }
+      ],
+      "text": "When this artifact enters, each opponent sacrifices a creature of their choice."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "cost": "{4}{B}",
+      "text": "Craft with creature {4}{B}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "opponents"
+          },
+          {
+            "gainLife": 1
+          }
+        ],
+        "text": "At the beginning of your upkeep, each opponent loses 1 life and you gain 1 life."
+      }
+    ]
+  }
+}

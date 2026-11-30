@@ -1,0 +1,157 @@
+{
+  "name": "Thousand Moons Smithy // Barracks of the Thousand",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Gnome Soldier",
+            "types": "Artifact Creature — Gnome Soldier",
+            "colors": [
+              "W"
+            ],
+            "power": 0,
+            "toughness": 0,
+            "powerFrom": {
+              "count": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "artifact"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                ]
+              }
+            },
+            "toughnessFrom": {
+              "count": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "artifact"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                ]
+              }
+            },
+            "text": "This token's power and toughness are each equal to the number of artifacts and/or creatures you control."
+          }
+        }
+      ],
+      "text": "When Thousand Moons Smithy enters, create a white Gnome Soldier artifact creature token with \"This token's power and toughness are each equal to the number of artifacts and/or creatures you control.\""
+    },
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "mayPay": "Tap five untapped artifacts and/or creatures to transform Thousand Moons Smithy?",
+          "cost": {
+            "tap": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            },
+            "tapCount": 5
+          },
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, you may tap five untapped artifacts and/or creatures you control. If you do, transform Thousand Moons Smithy."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ],
+          "castWithManaFromThis": true
+        },
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Gnome Soldier",
+              "types": "Artifact Creature — Gnome Soldier",
+              "colors": [
+                "W"
+              ],
+              "power": 0,
+              "toughness": 0,
+              "powerFrom": {
+                "count": {
+                  "anyOf": [
+                    {
+                      "types": [
+                        "artifact"
+                      ]
+                    },
+                    {
+                      "types": [
+                        "creature"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "toughnessFrom": {
+                "count": {
+                  "anyOf": [
+                    {
+                      "types": [
+                        "artifact"
+                      ]
+                    },
+                    {
+                      "types": [
+                        "creature"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "text": "This token's power and toughness are each equal to the number of artifacts and/or creatures you control."
+            }
+          }
+        ],
+        "text": "Whenever you cast an artifact or creature spell using mana produced by Barracks of the Thousand, create a white Gnome Soldier artifact creature token with \"This token's power and toughness are each equal to the number of artifacts and/or creatures you control.\""
+      }
+    ]
+  }
+}

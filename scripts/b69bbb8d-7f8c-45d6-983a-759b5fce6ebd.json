@@ -1,0 +1,56 @@
+{
+  "name": "The Mycotyrant",
+  "powerFrom": {
+    "count": {
+      "types": [
+        "creature"
+      ],
+      "anyOf": [
+        {
+          "subtype": "Fungus"
+        },
+        {
+          "subtype": "Saproling"
+        }
+      ]
+    }
+  },
+  "toughnessFrom": {
+    "count": {
+      "types": [
+        "creature"
+      ],
+      "anyOf": [
+        {
+          "subtype": "Fungus"
+        },
+        {
+          "subtype": "Saproling"
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": "timesDescendedThisTurn",
+          "token": {
+            "name": "Fungus",
+            "types": "Creature — Fungus",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Can't block"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, create X 1/1 black Fungus creature tokens with \"This token can't block,\" where X is the number of times you descended this turn."
+    }
+  ]
+}

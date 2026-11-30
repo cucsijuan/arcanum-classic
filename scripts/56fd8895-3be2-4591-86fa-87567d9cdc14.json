@@ -1,0 +1,44 @@
+{
+  "name": "Commit // Memory",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "spellOrPermanent",
+            "controller": "any",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target spell or nonland permanent"
+          }
+        ],
+        "effects": [
+          {
+            "toLibrary": "target",
+            "position": 2
+          }
+        ],
+        "text": "Put target spell or nonland permanent into its owner's library second from the top."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "shuffleIntoLibraries": "everyone",
+            "hand": true,
+            "graveyard": true
+          },
+          {
+            "draw": 7,
+            "who": "everyone"
+          }
+        ],
+        "text": "Each player shuffles their hand and graveyard into their library, then draws seven cards."
+      }
+    }
+  ]
+}

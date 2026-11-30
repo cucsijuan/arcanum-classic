@@ -1,0 +1,38 @@
+{
+  "name": "Daring Saboteur",
+  "abilities": [
+    {
+      "cost": "{2}{U}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{2}{U}: This creature can't be blocked this turn."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may draw a card. If you do, discard a card."
+    }
+  ]
+}

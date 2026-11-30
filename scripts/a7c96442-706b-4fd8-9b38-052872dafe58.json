@@ -1,0 +1,68 @@
+{
+  "name": "Throne of the Grim Captain // The Grim Captain",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "mill": 2
+        }
+      ],
+      "text": "{T}: Mill two cards."
+    },
+    {
+      "craft": {
+        "eachOf": [
+          {
+            "subtype": "Dinosaur"
+          },
+          {
+            "subtype": "Merfolk"
+          },
+          {
+            "subtype": "Pirate"
+          },
+          {
+            "subtype": "Vampire"
+          }
+        ]
+      },
+      "cost": "{4}",
+      "text": "Craft with a Dinosaur, a Merfolk, a Pirate, and a Vampire {4}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "who": "opponents"
+          },
+          {
+            "choose": {
+              "types": [
+                "creature"
+              ],
+              "zone": "exile"
+            },
+            "among": "exiledWithThis",
+            "optional": true
+          },
+          {
+            "reanimate": "chosen",
+            "tapped": true,
+            "attacking": true
+          }
+        ],
+        "text": "Whenever The Grim Captain attacks, each opponent sacrifices a nonland permanent of their choice. Then you may put an exiled creature card used to craft The Grim Captain onto the battlefield under your control tapped and attacking."
+      }
+    ]
+  }
+}

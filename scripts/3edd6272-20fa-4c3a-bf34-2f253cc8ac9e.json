@@ -1,0 +1,62 @@
+{
+  "name": "Glass-Cast Heart",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Vampire",
+            "controller": "you"
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "Whenever one or more Vampires you control attack, create a Blood token."
+    },
+    {
+      "cost": "{B}, {T}, life:1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W",
+              "B"
+            ],
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "{B}, {T}, Pay 1 life: Create a 1/1 white and black Vampire creature token with lifelink."
+    },
+    {
+      "cost": "{B}{B}, {T}, sacrifice, sacrifice:Blood*13",
+      "effects": [
+        {
+          "loseLife": 13,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 13
+        }
+      ],
+      "text": "{B}{B}, {T}, Sacrifice this artifact and thirteen Blood tokens: Each opponent loses 13 life and you gain 13 life."
+    }
+  ]
+}

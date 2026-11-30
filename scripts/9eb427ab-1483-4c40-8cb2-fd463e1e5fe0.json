@@ -1,0 +1,57 @@
+{
+  "name": "March of the Canonized",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "X",
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create X 1/1 white Vampire creature tokens with lifelink."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "atLeast": {
+          "devotion": [
+            "W",
+            "B"
+          ]
+        },
+        "value": 7
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire Demon",
+            "types": "Creature — Vampire Demon",
+            "power": 4,
+            "toughness": 3,
+            "colors": [
+              "W",
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, if your devotion to white and black is seven or greater, create a 4/3 white and black Vampire Demon creature token with flying."
+    }
+  ]
+}

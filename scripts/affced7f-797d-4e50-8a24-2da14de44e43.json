@@ -1,0 +1,33 @@
+{
+  "name": "Atzocan Seer",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    },
+    {
+      "cost": "sacrifice",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Dinosaur"
+          },
+          "text": "target Dinosaur card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Sacrifice this creature: Return target Dinosaur card from your graveyard to your hand."
+    }
+  ]
+}

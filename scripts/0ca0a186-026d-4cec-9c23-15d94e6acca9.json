@@ -1,0 +1,64 @@
+{
+  "name": "Coralhelm Commander",
+  "abilities": [
+    {
+      "cost": "{1}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 2,
+          "kind": "level",
+          "atMost": 3
+        },
+        "setPower": 3,
+        "setToughness": 3,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "LEVEL 2-3: 3/3, Flying"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 4,
+          "kind": "level"
+        },
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "LEVEL 4+: 4/4, Flying"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Merfolk",
+        "while": {
+          "counters": 4,
+          "kind": "level"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "LEVEL 4+: Other Merfolk creatures you control get +1/+1."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Emperor Mihail II",
+  "replaces": [
+    "LookAtLibraryTop"
+  ],
+  "castFromLibraryTop": {
+    "subtype": "Merfolk"
+  },
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "subtype": "Merfolk"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to create a 1/1 blue Merfolk creature token?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Merfolk",
+                "types": "Creature — Merfolk",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "U"
+                ],
+                "keywords": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a Merfolk spell, you may pay {1}. If you do, create a 1/1 blue Merfolk creature token."
+    }
+  ]
+}

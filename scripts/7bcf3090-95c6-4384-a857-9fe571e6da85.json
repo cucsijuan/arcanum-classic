@@ -1,0 +1,42 @@
+{
+  "name": "Fathom Fleet Captain",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "subtype": "Pirate",
+          "token": false,
+          "other": true
+        }
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2} to create a 2/2 Pirate?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Pirate",
+                "types": "Creature — Pirate",
+                "colors": [
+                  "B"
+                ],
+                "power": 2,
+                "toughness": 2,
+                "keywords": [
+                  "Menace"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, if you control another nontoken Pirate, you may pay {2}. If you do, create a 2/2 black Pirate creature token with menace."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Spelunking",
+  "replaces": [
+    "YourLandsEnterUntapped"
+  ],
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        },
+        {
+          "if": {
+            "enteredThisWay": {
+              "subtype": "Cave"
+            }
+          },
+          "then": [
+            {
+              "gainLife": 4
+            }
+          ]
+        }
+      ],
+      "text": "When this enchantment enters, draw a card, then you may put a land card from your hand onto the battlefield. If you put a Cave onto the battlefield this way, you gain 4 life."
+    }
+  ]
+}

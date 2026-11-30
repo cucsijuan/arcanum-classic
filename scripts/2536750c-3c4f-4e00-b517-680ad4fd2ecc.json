@@ -1,0 +1,62 @@
+{
+  "name": "Skeleton Crew",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Skeleton"
+            },
+            {
+              "subtype": "Pirate"
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Each other creature you control that's a Skeleton or Pirate gets +1/+1."
+    },
+    {
+      "trigger": "leavesGraveyard",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Skeleton Pirate",
+            "types": "Creature — Skeleton Pirate",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "Whenever one or more creature cards leave your graveyard, create a 2/2 black Skeleton Pirate creature token."
+    },
+    {
+      "cost": "{5}{B}, fromGraveyard",
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true
+        }
+      ],
+      "text": "{5}{B}: Return this card from your graveyard to the battlefield tapped."
+    }
+  ]
+}

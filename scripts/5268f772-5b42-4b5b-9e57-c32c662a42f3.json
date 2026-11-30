@@ -1,0 +1,37 @@
+{
+  "name": "Warden of the Inner Sky",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "any"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying",
+          "Vigilance"
+        ]
+      },
+      "text": "As long as this creature has three or more counters on it, it has flying and vigilance."
+    },
+    {
+      "cost": "tapPermanents:3:artifact|creature",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Tap three untapped artifacts and/or creatures you control: Put a +1/+1 counter on this creature. Scry 1. Activate only as a sorcery."
+    }
+  ]
+}

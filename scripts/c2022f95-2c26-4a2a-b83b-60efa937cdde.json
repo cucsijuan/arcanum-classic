@@ -1,0 +1,46 @@
+{
+  "name": "Bat Colony",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "caveManaSpent",
+          "token": {
+            "name": "Bat",
+            "types": "Creature — Bat",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 1/1 black Bat creature token with flying for each mana from a Cave spent to cast it."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "subtype": "Cave",
+        "controller": "you"
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever a Cave you control enters, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

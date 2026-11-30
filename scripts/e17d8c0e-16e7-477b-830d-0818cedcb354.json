@@ -1,0 +1,61 @@
+{
+  "name": "Ore-Rich Stalactite // Cosmium Catalyst",
+  "extraMana": [
+    {
+      "types": "{R}",
+      "onlyFor": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "craft": {
+        "filter": {
+          "colors": [
+            "R"
+          ],
+          "anyOf": [
+            {
+              "types": [
+                "instant"
+              ]
+            },
+            {
+              "types": [
+                "sorcery"
+              ]
+            }
+          ]
+        },
+        "count": 4,
+        "orMore": true
+      },
+      "cost": "{3}{R}{R}",
+      "text": "Craft with four or more red instant and/or sorcery cards {3}{R}{R}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{1}{R}, {T}",
+        "effects": [
+          {
+            "choose": {
+              "zone": "exile"
+            },
+            "among": "exiledWithThis",
+            "atRandom": true
+          },
+          {
+            "castFreeNow": "chosen"
+          }
+        ],
+        "text": "{1}{R}, {T}: Choose an exiled card used to craft this artifact at random. You may cast that card without paying its mana cost."
+      }
+    ]
+  }
+}

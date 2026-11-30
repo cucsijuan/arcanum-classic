@@ -1,0 +1,77 @@
+{
+  "name": "Dire Flail // Dire Blunderbuss",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{3}{R}{R}",
+      "text": "Craft with artifact {3}{R}{R}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "equipped",
+          "pump": [
+            3,
+            0
+          ],
+          "grants": [
+            {
+              "trigger": "attacks",
+              "effects": [
+                {
+                  "mayPay": "Sacrifice an artifact other than Dire Blunderbuss?",
+                  "cost": {
+                    "sacrifice": {
+                      "types": [
+                        "artifact"
+                      ],
+                      "notGranter": true
+                    }
+                  },
+                  "effects": [
+                    {
+                      "whenYouDo": {
+                        "targets": [
+                          "creature"
+                        ],
+                        "effects": [
+                          {
+                            "damage": {
+                              "power": "self"
+                            },
+                            "to": "target"
+                          }
+                        ],
+                        "text": "When you do, this creature deals damage equal to its power to target creature."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "text": "Whenever this creature attacks, you may sacrifice an artifact other than Dire Blunderbuss. When you do, this creature deals damage equal to its power to target creature."
+            }
+          ]
+        },
+        "text": "Equipped creature gets +3/+0 and has \"Whenever this creature attacks, you may sacrifice an artifact other than Dire Blunderbuss. When you do, this creature deals damage equal to its power to target creature.\""
+      }
+    ]
+  }
+}

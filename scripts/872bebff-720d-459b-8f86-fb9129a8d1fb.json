@@ -1,0 +1,41 @@
+{
+  "name": "Svyelun of Sea and Sky",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Indestructible"
+        ],
+        "while": {
+          "control": {
+            "subtype": "Merfolk",
+            "other": true
+          },
+          "count": 2
+        }
+      },
+      "text": "Svyelun has indestructible as long as you control at least two other Merfolk."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever Svyelun attacks, draw a card."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "subtype": "Merfolk"
+        },
+        "grantsWard": "{1}"
+      },
+      "text": "Other Merfolk you control have ward {1}."
+    }
+  ]
+}

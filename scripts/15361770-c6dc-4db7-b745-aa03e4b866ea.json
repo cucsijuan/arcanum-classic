@@ -1,0 +1,54 @@
+{
+  "name": "Breeches, Eager Pillager",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Pirate",
+        "controller": "you"
+      },
+      "modesOncePerTurn": true,
+      "text": "Whenever a Pirate you control attacks, choose one that hasn't been chosen this turn —",
+      "modes": [
+        {
+          "text": "Create a Treasure token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        },
+        {
+          "text": "Target creature can't block this turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Can't block"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Exile the top card of your library. You may play it this turn.",
+          "effects": [
+            {
+              "exileTopPlayable": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

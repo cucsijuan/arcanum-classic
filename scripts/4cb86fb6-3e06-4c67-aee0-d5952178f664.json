@@ -1,0 +1,42 @@
+{
+  "name": "Nicanzil, Current Conductor",
+  "abilities": [
+    {
+      "trigger": "creatureExploresLand",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true,
+          "tapped": true
+        }
+      ],
+      "text": "Whenever a creature you control explores a land card, you may put a land card from your hand onto the battlefield tapped."
+    },
+    {
+      "trigger": "creatureExploresNonland",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature you control explores a nonland card, put a +1/+1 counter on Nicanzil."
+    }
+  ]
+}

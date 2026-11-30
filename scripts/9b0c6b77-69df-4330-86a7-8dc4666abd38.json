@@ -1,0 +1,46 @@
+{
+  "name": "Paleontologist's Pick-Axe // Dinosaur Headdress",
+  "abilities": [
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "Whenever equipped creature attacks, draw a card, then discard a card."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "orMore": true
+      },
+      "cost": "{5}",
+      "text": "Craft with one or more creatures {5}"
+    }
+  ],
+  "back": {
+    "copyChosenExiledWhenAttached": true,
+    "abilities": [
+      {
+        "trigger": "enters",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "attach": "target"
+          }
+        ],
+        "text": "When this Equipment enters, attach it to target creature you control."
+      }
+    ]
+  }
+}

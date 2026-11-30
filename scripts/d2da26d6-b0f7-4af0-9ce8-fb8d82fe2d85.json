@@ -1,0 +1,47 @@
+{
+  "name": "Sunfire Torch",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "mayPay": "Sacrifice Sunfire Torch?",
+                "cost": {
+                  "sacrifice": {
+                    "isGranter": true
+                  }
+                },
+                "effects": [
+                  {
+                    "whenYouDo": {
+                      "targets": [
+                        "any"
+                      ],
+                      "effects": [
+                        {
+                          "damage": 2,
+                          "to": "target"
+                        }
+                      ],
+                      "text": "When you do, this creature deals 2 damage to any target."
+                    }
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature attacks, you may sacrifice Sunfire Torch. When you do, this creature deals 2 damage to any target."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+0 and has \"Whenever this creature attacks, you may sacrifice Sunfire Torch. When you do, this creature deals 2 damage to any target.\""
+    }
+  ]
+}

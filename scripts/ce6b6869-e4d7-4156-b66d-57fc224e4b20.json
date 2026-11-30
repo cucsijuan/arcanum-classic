@@ -1,0 +1,67 @@
+{
+  "name": "Palani's Hatcher",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Dinosaur",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other Dinosaurs you control have haste."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Dinosaur Egg",
+            "types": "Creature — Dinosaur Egg",
+            "colors": [
+              "G"
+            ],
+            "power": 0,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 0/1 green Dinosaur Egg creature tokens."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "control": {
+          "subtype": "Egg"
+        }
+      },
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "subtype": "Egg"
+          }
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dinosaur",
+            "types": "Creature — Dinosaur",
+            "colors": [
+              "G"
+            ],
+            "power": 3,
+            "toughness": 3
+          }
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control one or more Eggs, sacrifice an Egg, then create a 3/3 green Dinosaur creature token."
+    }
+  ]
+}

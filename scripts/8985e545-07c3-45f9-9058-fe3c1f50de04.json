@@ -1,0 +1,44 @@
+{
+  "name": "Blade of the Bloodchief",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "if": {
+            "atLeast": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Vampire",
+                "controller": "any",
+                "attachedToSource": true
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "attached"
+            }
+          ],
+          "else": [
+            {
+              "counters": 1,
+              "what": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature dies, put a +1/+1 counter on equipped creature. If equipped creature is a Vampire, put two +1/+1 counters on it instead."
+    }
+  ]
+}

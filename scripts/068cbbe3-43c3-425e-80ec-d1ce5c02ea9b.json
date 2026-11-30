@@ -1,0 +1,36 @@
+{
+  "name": "Radiant Destiny",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "chosenType": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control of the chosen type get +1/+1. As long as you have the city's blessing, they also have vigilance."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "chosenType": true
+        },
+        "while": "citysBlessing",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "As long as you have the city's blessing, they also have vigilance."
+    }
+  ]
+}

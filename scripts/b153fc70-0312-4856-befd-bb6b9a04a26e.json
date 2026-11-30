@@ -1,0 +1,68 @@
+{
+  "name": "Join the Dead",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "graveyard": 4,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "land"
+                ]
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ]
+              },
+              {
+                "types": [
+                  "battle"
+                ]
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              -10,
+              -10
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -5,
+              -5
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -5/-5 until end of turn.\nDescend 4 — That creature gets -10/-10 until end of turn instead if there are four or more permanent cards in your graveyard."
+  }
+}

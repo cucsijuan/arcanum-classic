@@ -1,0 +1,31 @@
+{
+  "name": "Pit of Offerings",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "upTo": 3,
+          "text": "up to three target cards from graveyards"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "linked": true
+        }
+      ],
+      "text": "When this land enters, exile up to three target cards from graveyards."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaColorsAmong": "exiledWithThis"
+        }
+      ],
+      "text": "{T}: Add one mana of any of the exiled cards' colors."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Malamet Battle Glyph",
+  "spell": {
+    "targets": [
+      "creature:you",
+      "creature:opponent"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "enteredThisTurn": true
+          }
+        },
+        "then": [
+          {
+            "counters": 1,
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Choose target creature you control and target creature you don't control. If the creature you control entered this turn, put a +1/+1 counter on it. Then those creatures fight each other."
+  }
+}

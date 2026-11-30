@@ -1,0 +1,65 @@
+{
+  "name": "Zacama, Primal Calamity",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "land"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When Zacama enters, if you cast it, untap all lands you control."
+    },
+    {
+      "cost": "{2}{R}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "{2}{R}: Zacama deals 3 damage to target creature."
+    },
+    {
+      "cost": "{2}{G}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{2}{G}: Destroy target artifact or enchantment."
+    },
+    {
+      "cost": "{2}{W}",
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "{2}{W}: You gain 3 life."
+    }
+  ]
+}

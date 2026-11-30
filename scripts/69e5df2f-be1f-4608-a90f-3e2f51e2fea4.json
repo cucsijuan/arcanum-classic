@@ -1,0 +1,50 @@
+{
+  "name": "Thassa, God of the Sea",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": "U"
+            },
+            "value": 5
+          }
+        }
+      },
+      "text": "As long as your devotion to blue is less than five, Thassa isn't a creature."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "At the beginning of your upkeep, scry 1."
+    },
+    {
+      "cost": "{1}{U}",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{1}{U}: Target creature you control can't be blocked this turn."
+    }
+  ]
+}

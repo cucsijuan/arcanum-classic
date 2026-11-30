@@ -1,0 +1,38 @@
+{
+  "name": "Elenda's Hierophant",
+  "abilities": [
+    {
+      "trigger": "gainLife",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you gain life, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": {
+            "power": "self"
+          },
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature dies, create X 1/1 white Vampire creature tokens with lifelink, where X is its power."
+    }
+  ]
+}

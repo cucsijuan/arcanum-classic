@@ -1,0 +1,59 @@
+{
+  "name": "Spring-Loaded Sawblades // Bladewheel Chariot",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 5,
+          "to": "target"
+        }
+      ],
+      "text": "When this artifact enters, it deals 5 damage to target tapped creature an opponent controls."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{3}{W}",
+      "text": "Craft with artifact {3}{W}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "tapPermanents:2",
+        "tapFilter": {
+          "types": [
+            "artifact"
+          ],
+          "other": true
+        },
+        "effects": [
+          {
+            "become": "self",
+            "addTypes": [
+              "artifact",
+              "creature"
+            ]
+          }
+        ],
+        "text": "Tap two other untapped artifacts you control: This Vehicle becomes an artifact creature until end of turn."
+      }
+    ]
+  }
+}

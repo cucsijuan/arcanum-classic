@@ -1,0 +1,68 @@
+{
+  "name": "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant"
+        ],
+        "castFromHand": true
+      },
+      "effects": [
+        {
+          "gainsRebound": "triggered"
+        }
+      ],
+      "text": "Whenever you cast an instant spell from your hand, it gains rebound."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true,
+          "ownerControl": true,
+          "transformed": true,
+          "counters": 3,
+          "counterKind": "time"
+        }
+      ],
+      "text": "When Ojer Pakpatiq dies, return it to the battlefield tapped and transformed under its owner's control with three time counters on it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addMana": "{U}"
+          },
+          {
+            "removeCounters": 1,
+            "kind": "time",
+            "what": "self"
+          }
+        ],
+        "text": "{T}: Add {U}. Remove a time counter from this land."
+      },
+      {
+        "cost": "{2}{U}, {T}",
+        "sorcery": true,
+        "activateIf": {
+          "not": {
+            "counters": 1,
+            "kind": "time"
+          }
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "{2}{U}, {T}: Transform this land. Activate only if it has no time counters on it and only as a sorcery."
+      }
+    ]
+  }
+}

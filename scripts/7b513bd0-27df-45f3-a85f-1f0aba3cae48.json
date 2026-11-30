@@ -1,0 +1,64 @@
+{
+  "name": "Council of Echoes",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "graveyard": 4,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ]
+        }
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "up to one target nonland permanent other than this creature"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Descend 4 — When this creature enters, if there are four or more permanent cards in your graveyard, return up to one target nonland permanent other than this creature to its owner's hand."
+    }
+  ]
+}

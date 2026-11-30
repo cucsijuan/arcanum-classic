@@ -1,0 +1,39 @@
+{
+  "name": "Waylaying Pirates",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "stun",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, if you control an artifact, tap target artifact or creature an opponent controls and put a stun counter on it."
+    }
+  ]
+}

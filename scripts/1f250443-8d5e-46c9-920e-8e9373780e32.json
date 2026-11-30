@@ -1,0 +1,45 @@
+{
+  "name": "The Millennium Calendar",
+  "abilities": [
+    {
+      "trigger": "youUntapDuringUntapStep",
+      "effects": [
+        {
+          "counters": "triggerAmount",
+          "kind": "time",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you untap one or more permanents during your untap step, put that many time counters on The Millennium Calendar."
+    },
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "doubleCounters": "self",
+          "kind": "time"
+        }
+      ],
+      "text": "{2}, {T}: Double the number of time counters on The Millennium Calendar."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "time",
+      "when": {
+        "counters": 1000,
+        "kind": "time"
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "loseLife": 1000,
+          "who": "opponents"
+        }
+      ],
+      "text": "When there are 1,000 or more time counters on The Millennium Calendar, sacrifice it and each opponent loses 1,000 life."
+    }
+  ]
+}

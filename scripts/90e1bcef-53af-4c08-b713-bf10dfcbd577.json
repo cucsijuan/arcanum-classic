@@ -1,0 +1,65 @@
+{
+  "name": "Clay-Fired Bricks // Cosmium Kiln",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic",
+            "subtype": "Plains"
+          },
+          "to": "hand",
+          "reveal": true
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "When this artifact enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle. You gain 2 life."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{5}{W}{W}",
+      "text": "Craft with artifact {5}{W}{W}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "enters",
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Gnome",
+              "types": "Artifact Creature — Gnome",
+              "power": 1,
+              "toughness": 1
+            }
+          }
+        ],
+        "text": "When this artifact enters, create two 1/1 colorless Gnome artifact creature tokens."
+      },
+      {
+        "static": {
+          "affects": "creatures:you",
+          "pump": [
+            1,
+            1
+          ]
+        },
+        "text": "Creatures you control get +1/+1."
+      }
+    ]
+  }
+}

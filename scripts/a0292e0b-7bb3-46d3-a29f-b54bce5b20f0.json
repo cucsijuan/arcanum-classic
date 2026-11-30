@@ -1,0 +1,45 @@
+{
+  "name": "Hunter's Blowgun",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "while": "yourTurn",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Equipped creature has deathtouch during your turn."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "while": {
+          "not": "yourTurn"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Reach"
+        ]
+      },
+      "text": "Otherwise, it has reach."
+    }
+  ]
+}

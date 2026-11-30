@@ -1,0 +1,80 @@
+{
+  "name": "Dowsing Device // Geode Grotto",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        },
+        {
+          "if": {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "count": 4
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this artifact or another artifact you control enters, up to one target creature you control gets +1/+0 and gains haste until end of turn. Then transform this artifact if you control four or more artifacts."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{R}, {T}",
+        "sorcery": true,
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              {
+                "count": {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              },
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ],
+        "text": "{2}{R}, {T}: Until end of turn, target creature gains haste and gets +X/+0, where X is the number of artifacts you control. Activate only as a sorcery."
+      }
+    ]
+  }
+}

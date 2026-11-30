@@ -1,0 +1,64 @@
+{
+  "name": "Dino DNA",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "Imprint — {1}, {T}: Exile target creature card from a graveyard. Activate only as a sorcery."
+    },
+    {
+      "cost": "{6}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "exiledCard",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "exiledWithSource": true
+          },
+          "text": "target creature card exiled with this artifact"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "setPower": 6,
+          "setToughness": 6,
+          "setColors": [
+            "G"
+          ],
+          "setTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Dinosaur"
+          ],
+          "addKeywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{6}: Create a token that's a copy of target creature card exiled with this artifact, except it's a 6/6 green Dinosaur creature with trample. Activate only as a sorcery."
+    }
+  ]
+}

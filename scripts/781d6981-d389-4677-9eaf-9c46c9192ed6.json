@@ -1,0 +1,48 @@
+{
+  "name": "Dreadmaw's Ire",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "attacking": true
+        },
+        "text": "target attacking creature"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target",
+        "keywords": [
+          "Trample"
+        ]
+      },
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "targets": [
+              {
+                "kind": "artifact",
+                "controlledByTriggeredPlayer": true,
+                "text": "target artifact that player controls"
+              }
+            ],
+            "effects": [
+              {
+                "destroy": "target"
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, destroy target artifact that player controls."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target attacking creature gets +2/+2 and gains trample and \"Whenever this creature deals combat damage to a player, destroy target artifact that player controls.\""
+  }
+}

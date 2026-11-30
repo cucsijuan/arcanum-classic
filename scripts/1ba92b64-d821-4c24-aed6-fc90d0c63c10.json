@@ -1,0 +1,32 @@
+{
+  "name": "Wrathful Raptors",
+  "abilities": [
+    {
+      "trigger": "creatureDealtDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Dinosaur",
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "any",
+          "filter": {
+            "notSubtype": "Dinosaur"
+          },
+          "text": "any target that isn't a Dinosaur"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "from": "triggered",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever a Dinosaur you control is dealt damage, it deals that much damage to any target that isn't a Dinosaur."
+    }
+  ]
+}

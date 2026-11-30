@@ -1,0 +1,34 @@
+{
+  "name": "Savage Stomp",
+  "costReduction": {
+    "amount": 2,
+    "ifTargets": {
+      "types": [
+        "creature"
+      ],
+      "subtype": "Dinosaur",
+      "controller": "you"
+    }
+  },
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "counters": 1,
+        "what": "target"
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Put a +1/+1 counter on target creature you control. Then that creature fights target creature you don't control."
+  }
+}

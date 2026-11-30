@@ -1,0 +1,44 @@
+{
+  "name": "Patron of the Vein",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, destroy target creature an opponent controls."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "exile": "triggered"
+        },
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever a creature an opponent controls dies, exile it and put a +1/+1 counter on each Vampire you control."
+    }
+  ]
+}

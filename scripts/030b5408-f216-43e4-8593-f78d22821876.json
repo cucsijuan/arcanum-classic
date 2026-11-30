@@ -1,0 +1,86 @@
+{
+  "name": "Wail of the Forgotten",
+  "spell": {
+    "text": "Descend 8 — Choose one. If there are eight or more permanent cards in your graveyard as you cast this spell, choose one or more instead.",
+    "allModesIf": {
+      "graveyard": 8,
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "types": [
+              "enchantment"
+            ]
+          },
+          {
+            "types": [
+              "land"
+            ]
+          },
+          {
+            "types": [
+              "planeswalker"
+            ]
+          },
+          {
+            "types": [
+              "battle"
+            ]
+          }
+        ]
+      }
+    },
+    "modes": [
+      {
+        "text": "Return target nonland permanent to its owner's hand.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target opponent discards a card.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discard": 1,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard.",
+        "effects": [
+          {
+            "lookAtTop": 3,
+            "take": 1,
+            "rest": "graveyard"
+          }
+        ]
+      }
+    ]
+  }
+}

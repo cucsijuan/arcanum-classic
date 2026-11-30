@@ -1,0 +1,46 @@
+{
+  "name": "King Narfi's Betrayal",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mill": 4,
+          "who": "everyone"
+        },
+        {
+          "may": "Exile a creature or planeswalker card from each graveyard?",
+          "effects": [
+            {
+              "exileOneFromEachGraveyard": {
+                "types": [
+                  "creature",
+                  "planeswalker"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "I — Each player mills four cards. Then you may exile a creature or planeswalker card from each graveyard."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "playExiledWithThisThisTurn": true,
+          "castOnly": true,
+          "anyColorMana": true
+        }
+      ],
+      "text": "II, III — Until end of turn, you may cast spells from among cards exiled with this Saga, and you may spend mana as though it were mana of any color to cast those spells."
+    }
+  ]
+}

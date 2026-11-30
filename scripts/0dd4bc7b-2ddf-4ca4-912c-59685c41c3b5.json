@@ -1,0 +1,37 @@
+{
+  "name": "Indoraptor, the Perfect Hybrid",
+  "entersWithCounters": "damageToOpponentsThisTurn",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "effects": [
+        {
+          "chooseOpponent": true,
+          "atRandom": true
+        },
+        {
+          "unless": "chosenPlayer",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ],
+                "token": false
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "damage": {
+                "power": "self"
+              },
+              "to": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Enrage — Whenever Indoraptor is dealt damage, choose an opponent at random. Indoraptor deals damage equal to its power to that player unless they sacrifice a nontoken creature of their choice."
+    }
+  ]
+}

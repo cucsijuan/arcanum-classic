@@ -1,0 +1,34 @@
+{
+  "name": "Lifecrafter's Bestiary",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "At the beginning of your upkeep, scry 1."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {G} to draw a card?",
+          "mana": "{G}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a creature spell, you may pay {G}. If you do, draw a card."
+    }
+  ]
+}

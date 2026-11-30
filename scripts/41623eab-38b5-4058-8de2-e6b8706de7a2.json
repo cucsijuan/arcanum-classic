@@ -1,0 +1,40 @@
+{
+  "name": "Otepec Huntmaster",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Dinosaur"
+        },
+        "amount": 1
+      },
+      "text": "Dinosaur spells you cast cost {1} less to cast."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Dinosaur"
+          },
+          "text": "target Dinosaur"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "{T}: Target Dinosaur gains haste until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Cresting Mosasaurus",
+  "emerge": "{6}{U}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "when": "wasCast",
+      "effects": [
+        {
+          "bounce": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "notSubtype": "Dinosaur",
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, if you cast it, return each non-Dinosaur creature to its owner's hand."
+    }
+  ]
+}

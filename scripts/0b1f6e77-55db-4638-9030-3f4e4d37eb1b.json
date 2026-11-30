@@ -1,0 +1,58 @@
+{
+  "name": "Swooping Pteranodon",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Dinosaur",
+        "keyword": "Flying",
+        "controller": "you"
+      },
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying",
+            "Haste"
+          ]
+        },
+        {
+          "atNextEndStepAbout": "target",
+          "targets": [
+            {
+              "kind": "land",
+              "controller": "any",
+              "text": "target land"
+            }
+          ],
+          "effects": [
+            {
+              "damage": 3,
+              "to": "triggered",
+              "from": "target"
+            }
+          ],
+          "text": "At the beginning of the next end step, target land deals 3 damage to that creature."
+        }
+      ],
+      "text": "Whenever this creature or another Dinosaur you control with flying enters, gain control of target creature an opponent controls until end of turn. Untap that creature. It gains flying and haste until end of turn. At the beginning of the next end step, target land deals 3 damage to that creature."
+    }
+  ]
+}

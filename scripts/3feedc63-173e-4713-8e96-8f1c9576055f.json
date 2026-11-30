@@ -1,0 +1,74 @@
+{
+  "name": "Inverted Iceberg // Iceberg Titan",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 1
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this artifact enters, mill a card, then draw a card."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{4}{U}{U}",
+      "text": "Craft with artifact {4}{U}{U}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact",
+                "creature"
+              ]
+            },
+            "text": "target artifact or creature"
+          }
+        ],
+        "effects": [
+          {
+            "chooseEffect": [
+              {
+                "text": "Tap it",
+                "effects": [
+                  {
+                    "tap": "target"
+                  }
+                ]
+              },
+              {
+                "text": "Untap it",
+                "effects": [
+                  {
+                    "untap": "target"
+                  }
+                ]
+              },
+              {
+                "text": "Neither",
+                "effects": []
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature attacks, you may tap or untap target artifact or creature."
+      }
+    ]
+  }
+}

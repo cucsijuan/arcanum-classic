@@ -1,0 +1,33 @@
+{
+  "name": "Malcolm, Alluring Scoundrel",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "chorus",
+          "what": "self"
+        },
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        },
+        {
+          "if": {
+            "counters": 4,
+            "kind": "chorus"
+          },
+          "then": [
+            {
+              "castFreeNow": "discarded"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Malcolm deals combat damage to a player, put a chorus counter on it. Draw a card, then discard a card. If there are four or more chorus counters on Malcolm, you may cast the discarded card without paying its mana cost."
+    }
+  ]
+}

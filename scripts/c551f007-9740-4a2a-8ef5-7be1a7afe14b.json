@@ -1,0 +1,79 @@
+{
+  "name": "Altar of the Wretched // Wretched Bonemass",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Sacrifice a nontoken creature?",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "token": false
+              }
+            },
+            {
+              "draw": "sacrificedPower"
+            },
+            {
+              "mill": "sacrificedPower"
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact enters, you may sacrifice a nontoken creature. If you do, draw X cards, then mill X cards, where X is that creature's power."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "orMore": true
+      },
+      "cost": "{2}{B}{B}",
+      "text": "Craft with one or more creatures {2}{B}{B}"
+    },
+    {
+      "cost": "{2}{B}, fromGraveyard",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "{2}{B}: Return this card from your graveyard to your hand."
+    }
+  ],
+  "back": {
+    "powerFrom": "powerExiledWithSource",
+    "toughnessFrom": "powerExiledWithSource",
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "keywordsFromExiled": [
+            "Flying",
+            "First strike",
+            "Double strike",
+            "Deathtouch",
+            "Haste",
+            "Hexproof",
+            "Indestructible",
+            "Lifelink",
+            "Menace",
+            "Protection",
+            "Reach",
+            "Trample",
+            "Vigilance"
+          ]
+        },
+        "text": "This creature has flying as long as an exiled card used to craft it has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, protection, reach, trample, and vigilance."
+      }
+    ]
+  }
+}

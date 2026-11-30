@@ -1,0 +1,54 @@
+{
+  "name": "The Skullspore Nexus",
+  "costReduction": {
+    "amount": 0,
+    "amountFrom": "greatestPower"
+  },
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "size": "batchTotalPower",
+          "token": {
+            "name": "Fungus Dinosaur",
+            "types": "Creature — Fungus Dinosaur",
+            "colors": [
+              "G"
+            ],
+            "power": 0,
+            "toughness": 0
+          }
+        }
+      ],
+      "text": "Whenever one or more nontoken creatures you control die, create a green Fungus Dinosaur creature token with base power and toughness each equal to the total power of those creatures."
+    },
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "target"
+            },
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{2}, {T}: Double target creature's power until end of turn."
+    }
+  ]
+}

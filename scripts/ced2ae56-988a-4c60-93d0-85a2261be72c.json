@@ -1,0 +1,38 @@
+{
+  "name": "Digsite Conservator",
+  "abilities": [
+    {
+      "cost": "sacrifice",
+      "sorcery": true,
+      "targetRule": "sameGraveyard",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "upTo": 4,
+          "text": "up to four target cards from a single graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        }
+      ],
+      "text": "Sacrifice this creature: Exile up to four target cards from a single graveyard. Activate only as a sorcery."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "mayPay": "Pay {4}?",
+          "mana": "{4}",
+          "effects": [
+            {
+              "discover": 4
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may pay {4}. If you do, discover 4."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Hakbal of the Surging Soul",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "explore": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Merfolk",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of combat on your turn, each Merfolk creature you control explores."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        },
+        {
+          "if": {
+            "not": {
+              "enteredThisWay": {}
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Hakbal attacks, you may put a land card from your hand onto the battlefield. If you don't, draw a card."
+    }
+  ]
+}

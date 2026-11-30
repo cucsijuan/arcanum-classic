@@ -1,0 +1,28 @@
+{
+  "name": "Belligerent Yearling",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Dinosaur",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Have this creature's base power become that creature's power until end of turn?",
+          "effects": [
+            {
+              "become": "self",
+              "powerFrom": "triggeredPower"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another Dinosaur you control enters, you may have this creature's base power become equal to that creature's power until end of turn."
+    }
+  ]
+}

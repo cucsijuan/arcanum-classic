@@ -1,0 +1,32 @@
+{
+  "name": "Mephidross Vampire",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "addSubtypes": [
+          "Vampire"
+        ],
+        "grants": [
+          {
+            "trigger": "dealsDamageTo",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "effects": [
+              {
+                "counters": 1,
+                "what": "self"
+              }
+            ],
+            "text": "Whenever this creature deals damage to a creature, put a +1/+1 counter on this creature."
+          }
+        ]
+      },
+      "text": "Each creature you control is a Vampire in addition to its other creature types and has \"Whenever this creature deals damage to a creature, put a +1/+1 counter on this creature.\""
+    }
+  ]
+}

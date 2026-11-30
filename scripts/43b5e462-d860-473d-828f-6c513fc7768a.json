@@ -1,0 +1,42 @@
+{
+  "name": "Admiral Beckett Brass",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Pirate",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Pirates you control get +1/+1."
+    },
+    {
+      "trigger": "endStep",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "controllerCombatDamagedBy": {
+              "subtype": "Pirate",
+              "count": 3
+            }
+          },
+          "text": "target nonland permanent controlled by a player who was dealt combat damage by three or more Pirates this turn"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, gain control of target nonland permanent controlled by a player who was dealt combat damage by three or more Pirates this turn."
+    }
+  ]
+}

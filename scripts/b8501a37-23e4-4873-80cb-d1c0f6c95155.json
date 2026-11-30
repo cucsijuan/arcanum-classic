@@ -1,0 +1,38 @@
+{
+  "name": "Kalamax, the Stormsire",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant"
+        ]
+      },
+      "nth": 1,
+      "if": {
+        "not": "untapped"
+      },
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "Whenever you cast your first instant spell each turn, if Kalamax is tapped, copy that spell. You may choose new targets for the copy."
+    },
+    {
+      "trigger": "youCopySpell",
+      "filter": {
+        "types": [
+          "instant"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you copy an instant spell, put a +1/+1 counter on Kalamax."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Canonized in Blood",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "descended",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, if you descended this turn, put a +1/+1 counter on target creature you control."
+    },
+    {
+      "cost": "{5}{B}{B}, sacrifice",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire Demon",
+            "types": "Creature — Vampire Demon",
+            "colors": [
+              "W",
+              "B"
+            ],
+            "power": 4,
+            "toughness": 3,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{5}{B}{B}, Sacrifice this enchantment: Create a 4/3 white and black Vampire Demon creature token with flying."
+    }
+  ]
+}

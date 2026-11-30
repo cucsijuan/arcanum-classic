@@ -1,0 +1,46 @@
+{
+  "name": "Poetic Ingenuity",
+  "abilities": [
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Dinosaur",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": "triggerAmount",
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever one or more Dinosaurs you control attack, create that many Treasure tokens."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dinosaur",
+            "types": "Creature — Dinosaur",
+            "colors": [
+              "R"
+            ],
+            "power": 3,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, create a 3/1 red Dinosaur creature token. This ability triggers only once each turn."
+    }
+  ]
+}

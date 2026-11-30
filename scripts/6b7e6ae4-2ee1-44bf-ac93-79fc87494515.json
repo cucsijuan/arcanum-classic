@@ -1,0 +1,54 @@
+{
+  "name": "Merrow Reejerey",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Merfolk",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Merfolk creatures you control get +1/+1."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "subtype": "Merfolk"
+      },
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "may": "Tap or untap target permanent?",
+          "effects": [
+            {
+              "chooseEffect": [
+                {
+                  "text": "Tap it",
+                  "effects": [
+                    {
+                      "tap": "target"
+                    }
+                  ]
+                },
+                {
+                  "text": "Untap it",
+                  "effects": [
+                    {
+                      "untap": "target"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a Merfolk spell, you may tap or untap target permanent."
+    }
+  ]
+}

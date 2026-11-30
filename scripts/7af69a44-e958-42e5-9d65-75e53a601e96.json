@@ -1,0 +1,56 @@
+{
+  "name": "Kellan, Daring Traveler // Journey On",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "revealTop": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "effects": [
+            {
+              "bounce": "found"
+            }
+          ],
+          "else": [
+            {
+              "may": "Put that card into your graveyard?",
+              "effects": [
+                {
+                  "toGraveyard": "found"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Kellan attacks, reveal the top card of your library. If it's a creature card with mana value 3 or less, put it into your hand. Otherwise, you may put it into your graveyard."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "tokens": {
+            "sum": [
+              1,
+              {
+                "opponentsControlling": {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              }
+            ]
+          },
+          "token": "Map"
+        }
+      ],
+      "text": "Create X Map tokens, where X is one plus the number of opponents who control an artifact."
+    }
+  }
+}

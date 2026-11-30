@@ -1,0 +1,59 @@
+{
+  "name": "Bonehoard Dracosaur",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "exileTopPlayable": 2,
+          "chooseOne": false
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Dinosaur",
+                "types": "Creature — Dinosaur",
+                "colors": [
+                  "R"
+                ],
+                "power": 3,
+                "toughness": 1
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "not": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, exile the top two cards of your library. You may play them this turn. If you exiled a land card this way, create a 3/1 red Dinosaur creature token. If you exiled a nonland card this way, create a Treasure token."
+    }
+  ]
+}

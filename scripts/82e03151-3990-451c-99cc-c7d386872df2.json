@@ -1,0 +1,72 @@
+{
+  "name": "Timothar, Baron of Bats",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Vampire",
+        "controller": "you",
+        "other": true,
+        "token": false
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} and exile it to create a Bat?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "exile": "triggered"
+            },
+            {
+              "if": {
+                "atLeast": {
+                  "exiled": {}
+                },
+                "value": 1
+              },
+              "then": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Bat",
+                    "types": "Creature — Bat",
+                    "colors": [
+                      "B"
+                    ],
+                    "power": 1,
+                    "toughness": 1,
+                    "keywords": [
+                      "Flying"
+                    ],
+                    "abilities": [
+                      {
+                        "trigger": "combatDamageToPlayer",
+                        "effects": [
+                          {
+                            "sacrificeIt": "self"
+                          },
+                          {
+                            "returnLinkedExiled": true,
+                            "tapped": true
+                          }
+                        ],
+                        "text": "When this token deals combat damage to a player, sacrifice it and return the exiled card to the battlefield tapped."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "linkExiledToCreated": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken Vampire you control dies, you may pay {1} and exile it. If you do, create a 1/1 black Bat creature token with flying. It gains \"When this token deals combat damage to a player, sacrifice it and return the exiled card to the battlefield tapped.\""
+    }
+  ]
+}

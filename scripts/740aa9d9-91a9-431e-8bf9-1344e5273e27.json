@@ -1,0 +1,55 @@
+{
+  "name": "Twists and Turns // Mycoid Maze",
+  "scryBeforeExplore": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "explore": "target"
+        }
+      ],
+      "text": "When this enchantment enters, target creature you control explores."
+    },
+    {
+      "trigger": "landfall",
+      "if": {
+        "control": {
+          "types": [
+            "land"
+          ]
+        },
+        "count": 7
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When a land you control enters, if you control seven or more lands, transform this enchantment."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{3}{G}, {T}",
+        "effects": [
+          {
+            "lookAtTop": 4,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "take": 1,
+            "reveal": true
+          }
+        ],
+        "text": "{3}{G}, {T}: Look at the top four cards of your library. You may reveal a creature card from among them and put that card into your hand. Put the rest on the bottom of your library in a random order."
+      }
+    ]
+  }
+}

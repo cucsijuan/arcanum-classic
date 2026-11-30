@@ -1,0 +1,54 @@
+{
+  "name": "Stinging Cave Crawler",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "graveyard": 4,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Descend 4 — Whenever this creature attacks, if there are four or more permanent cards in your graveyard, you draw a card and you lose 1 life."
+    }
+  ]
+}

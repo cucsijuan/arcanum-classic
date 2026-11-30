@@ -1,0 +1,52 @@
+{
+  "name": "Restless Ridgeline",
+  "abilities": [
+    {
+      "cost": "{2}{R}{G}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Dinosaur"
+          ],
+          "setColors": [
+            "R",
+            "G"
+          ]
+        }
+      ],
+      "text": "{2}{R}{G}: This land becomes a 3/4 red and green Dinosaur creature until end of turn. It's still a land."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "other": true,
+            "attacking": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "untap": "target"
+        }
+      ],
+      "text": "Whenever this land attacks, another target attacking creature gets +2/+0 until end of turn. Untap that creature."
+    }
+  ]
+}

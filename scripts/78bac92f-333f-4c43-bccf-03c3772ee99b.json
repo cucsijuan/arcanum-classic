@@ -1,0 +1,55 @@
+{
+  "name": "Corpses of the Lost",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Skeleton",
+        "pump": [
+          1,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Skeletons you control get +1/+0 and have haste."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Skeleton Pirate",
+            "types": "Creature — Skeleton Pirate",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 2/2 black Skeleton Pirate creature token."
+    },
+    {
+      "trigger": "endStep",
+      "if": "descended",
+      "effects": [
+        {
+          "mayPay": "Pay 1 life to return this enchantment to its owner's hand?",
+          "cost": {
+            "life": 1
+          },
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you descended this turn, you may pay 1 life. If you do, return this enchantment to its owner's hand."
+    }
+  ]
+}

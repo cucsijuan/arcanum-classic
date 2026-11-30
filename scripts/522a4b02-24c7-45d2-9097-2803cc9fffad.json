@@ -1,0 +1,63 @@
+{
+  "name": "Grasping Shadows // Shadows' Lair",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "triggered",
+          "keywords": [
+            "Deathtouch",
+            "Lifelink"
+          ]
+        },
+        {
+          "counters": 1,
+          "kind": "dread",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 3,
+            "kind": "dread"
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, it gains deathtouch and lifelink until end of turn. Put a dread counter on this enchantment. Then if there are three or more dread counters on it, transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{B}, {T}, removeCounters:1:dread",
+        "effects": [
+          {
+            "draw": 1
+          },
+          {
+            "loseLife": 1
+          }
+        ],
+        "text": "{B}, {T}, Remove a dread counter from this land: You draw a card and you lose 1 life."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Tarrian's Soulcleaver",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Equipped creature has vigilance."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          }
+        ],
+        "controller": "any",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "attached"
+        }
+      ],
+      "text": "Whenever another artifact or creature is put into a graveyard from the battlefield, put a +1/+1 counter on equipped creature."
+    }
+  ]
+}

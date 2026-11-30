@@ -1,0 +1,54 @@
+{
+  "name": "Uchbenbak, the Great Mistake",
+  "abilities": [
+    {
+      "cost": "{4}{U}{B}, fromGraveyard",
+      "sorcery": true,
+      "activateIf": {
+        "graveyard": 8,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "reanimate": "self",
+          "counters": 1,
+          "counterKind": "finality"
+        }
+      ],
+      "text": "Descend 8 — {4}{U}{B}: Return this card from your graveyard to the battlefield with a finality counter on it. Activate only if there are eight or more permanent cards in your graveyard and only as a sorcery."
+    }
+  ]
+}

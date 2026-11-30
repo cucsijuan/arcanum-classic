@@ -1,0 +1,39 @@
+{
+  "name": "Voldaren Estate",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{C}"
+        }
+      ],
+      "text": "{T}: Add {C}."
+    },
+    {
+      "cost": "{T}, life:1",
+      "effects": [
+        {
+          "addManaCombination": 1,
+          "onlyFor": {
+            "subtype": "Vampire"
+          }
+        }
+      ],
+      "text": "{T}, Pay 1 life: Add one mana of any color. Spend this mana only to cast a Vampire spell."
+    },
+    {
+      "cost": "{5}, {T}",
+      "costReductionPer": {
+        "subtype": "Vampire"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "{5}, {T}: Create a Blood token. This ability costs {1} less to activate for each Vampire you control."
+    }
+  ]
+}

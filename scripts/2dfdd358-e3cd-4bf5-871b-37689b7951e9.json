@@ -1,0 +1,66 @@
+{
+  "name": "Master's Guide-Mural // Master's Manufactory",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Golem",
+            "types": "Artifact Creature — Golem",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "W",
+              "U"
+            ]
+          }
+        }
+      ],
+      "text": "When this artifact enters, create a 4/4 white and blue Golem artifact creature token."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{4}{W}{W}{U}",
+      "text": "Craft with artifact {4}{W}{W}{U}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "activateIf": {
+          "enteredThisTurn": {
+            "types": [
+              "artifact"
+            ],
+            "controller": "you"
+          }
+        },
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Golem",
+              "types": "Artifact Creature — Golem",
+              "power": 4,
+              "toughness": 4,
+              "colors": [
+                "W",
+                "U"
+              ]
+            }
+          }
+        ],
+        "text": "{T}: Create a 4/4 white and blue Golem artifact creature token. Activate only if this artifact or another artifact entered the battlefield under your control this turn."
+      }
+    ]
+  }
+}

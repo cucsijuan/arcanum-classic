@@ -1,0 +1,39 @@
+{
+  "name": "Grim Giganotosaurus",
+  "abilities": [
+    {
+      "cost": "{10}{B}{G}",
+      "costReductionPer": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent",
+        "minPower": 4
+      },
+      "effects": [
+        {
+          "monstrosity": 10
+        }
+      ],
+      "text": "{10}{B}{G}: Monstrosity 10. This ability costs {1} less to activate for each creature with power 4 or greater your opponents control."
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "artifact",
+                "creature"
+              ],
+              "controller": "any",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature becomes monstrous, destroy all artifacts and creatures other than this creature."
+    }
+  ]
+}

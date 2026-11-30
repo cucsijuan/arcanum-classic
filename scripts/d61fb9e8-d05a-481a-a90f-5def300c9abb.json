@@ -1,0 +1,48 @@
+{
+  "name": "Cordial Vampire",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature or another creature dies, put a +1/+1 counter on each Vampire you control."
+    },
+    {
+      "trigger": "creatureDies",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature or another creature dies, put a +1/+1 counter on each Vampire you control.",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "other": true
+      }
+    }
+  ]
+}

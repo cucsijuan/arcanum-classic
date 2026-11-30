@@ -1,0 +1,38 @@
+{
+  "name": "Stalactite Stalker",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "descended",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you descended this turn, put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "{2}{B}, sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "self",
+              "times": -1
+            },
+            {
+              "power": "self",
+              "times": -1
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{2}{B}, Sacrifice this creature: Target creature gets -X/-X until end of turn, where X is this creature's power."
+    }
+  ]
+}

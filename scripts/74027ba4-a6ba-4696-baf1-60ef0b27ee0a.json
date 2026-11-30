@@ -1,0 +1,40 @@
+{
+  "name": "Chalice of the Void",
+  "entersWithCounters": "X",
+  "entersWithCounterKind": "charge",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "when": {
+        "all": [
+          {
+            "not": {
+              "lessThan": [
+                "triggeredManaValue",
+                {
+                  "counters": "charge"
+                }
+              ]
+            }
+          },
+          {
+            "not": {
+              "lessThan": [
+                {
+                  "counters": "charge"
+                },
+                "triggeredManaValue"
+              ]
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "counter": "triggered"
+        }
+      ],
+      "text": "Whenever a player casts a spell with mana value equal to the number of charge counters on this artifact, counter that spell."
+    }
+  ]
+}

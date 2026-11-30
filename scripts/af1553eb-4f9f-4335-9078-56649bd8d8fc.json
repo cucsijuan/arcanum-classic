@@ -1,0 +1,104 @@
+{
+  "name": "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "discardAnyNumber": true
+        },
+        {
+          "draw": {
+            "sum": [
+              {
+                "discarded": {}
+              },
+              1
+            ]
+          }
+        }
+      ],
+      "text": "When Brass's Tunnel-Grinder enters, discard any number of cards, then draw that many cards plus one."
+    },
+    {
+      "trigger": "endStep",
+      "if": "descended",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "bore",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 3,
+            "kind": "bore"
+          },
+          "then": [
+            {
+              "removeCounters": {
+                "counters": "bore"
+              },
+              "kind": "bore",
+              "what": "self"
+            },
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you descended this turn, put a bore counter on Brass's Tunnel-Grinder. Then if there are three or more bore counters on it, remove those counters and transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ],
+          "castWithManaFromThis": true
+        },
+        "effects": [
+          {
+            "discover": {
+              "manaValue": "triggered"
+            }
+          }
+        ],
+        "text": "Whenever you cast a permanent spell using mana produced by Tecutlan, discover X, where X is that spell's mana value."
+      }
+    ]
+  }
+}

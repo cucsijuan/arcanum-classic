@@ -1,0 +1,25 @@
+{
+  "name": "Permission Denied",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      },
+      {
+        "opponentsCantCastNoncreatureSpells": true
+      }
+    ],
+    "text": "Counter target noncreature spell. Your opponents can't cast noncreature spells this turn."
+  }
+}

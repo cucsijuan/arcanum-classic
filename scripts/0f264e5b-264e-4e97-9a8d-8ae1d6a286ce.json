@@ -1,0 +1,43 @@
+{
+  "name": "Drown in the Loch",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Counter target spell with mana value less than or equal to the number of cards in its controller's graveyard.",
+        "targets": [
+          {
+            "kind": "spell",
+            "filter": {
+              "maxManaValueControllersGraveyard": true
+            },
+            "text": "target spell with mana value less than or equal to the number of cards in its controller's graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target creature with mana value less than or equal to the number of cards in its controller's graveyard.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "maxManaValueControllersGraveyard": true
+            },
+            "text": "target creature with mana value less than or equal to the number of cards in its controller's graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Jade Seedstones // Jadeheart Attendant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "distributeCounters": 3
+        }
+      ],
+      "text": "When this artifact enters, distribute three +1/+1 counters among one, two, or three target creatures you control."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "cost": "{5}{G}{G}",
+      "text": "Craft with creature {5}{G}{G}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "enters",
+        "effects": [
+          {
+            "gainLife": "manaValueExiledWithSource"
+          }
+        ],
+        "text": "When this creature enters, you gain life equal to the mana value of the exiled card used to craft it."
+      }
+    ]
+  }
+}

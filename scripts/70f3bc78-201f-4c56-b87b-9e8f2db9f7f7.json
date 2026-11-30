@@ -1,0 +1,64 @@
+{
+  "name": "Arm-Mounted Anchor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has menace."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "unless": "you",
+          "options": [
+            {
+              "discard": 1,
+              "discardFilter": {
+                "subtype": "Pirate"
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "discard": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, draw two cards. Then discard two cards unless you discard a Pirate card."
+    },
+    {
+      "cost": "{2}",
+      "sorcery": true,
+      "equip": true,
+      "costReductionIf": {
+        "lessThan": [
+          "handSize",
+          2
+        ]
+      },
+      "costReductionAmount": 2,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip {2}. This ability costs {2} less to activate if you have one or fewer cards in hand."
+    }
+  ]
+}

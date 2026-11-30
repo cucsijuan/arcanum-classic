@@ -1,0 +1,99 @@
+{
+  "name": "The Everflowing Well // The Myriad Pools",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 2
+        },
+        {
+          "draw": 2
+        }
+      ],
+      "text": "When The Everflowing Well enters, mill two cards, then draw two cards."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "graveyard": 8,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Descend 8 — At the beginning of your upkeep, if there are eight or more permanent cards in your graveyard, transform The Everflowing Well."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ],
+          "castWithManaFromThis": true
+        },
+        "targets": [
+          {
+            "kind": "permanent",
+            "optional": true,
+            "controller": "you",
+            "filter": {
+              "other": true
+            },
+            "text": "up to one other target permanent you control"
+          }
+        ],
+        "effects": [
+          {
+            "becomeCopy": "target",
+            "target": "triggered"
+          }
+        ],
+        "text": "Whenever you cast a permanent spell using mana produced by The Myriad Pools, up to one other target permanent you control becomes a copy of that spell until end of turn."
+      }
+    ]
+  }
+}

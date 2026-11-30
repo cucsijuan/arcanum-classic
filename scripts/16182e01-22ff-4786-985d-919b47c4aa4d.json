@@ -1,0 +1,79 @@
+{
+  "name": "Matzalantli, the Great Door // The Core",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1,
+          "who": "you"
+        }
+      ],
+      "text": "{T}: Draw a card, then discard a card."
+    },
+    {
+      "cost": "{4}, {T}",
+      "activateIf": {
+        "atLeast": "permanentTypesInGraveyard",
+        "value": 4
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{4}, {T}: Transform Matzalantli. Activate only if there are four or more permanent types among cards in your graveyard."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": {
+              "graveyard": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "artifact"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "enchantment"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "land"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "planeswalker"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "battle"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "text": "Fathomless descent — {T}: Add X mana of any one color, where X is the number of permanent cards in your graveyard."
+      }
+    ]
+  }
+}

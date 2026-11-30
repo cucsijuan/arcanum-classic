@@ -1,0 +1,43 @@
+{
+  "name": "Glimpse the Core",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Search your library for a basic Forest card, put that card onto the battlefield tapped, then shuffle.",
+        "effects": [
+          {
+            "search": {
+              "supertype": "basic",
+              "types": [
+                "land"
+              ],
+              "subtype": "Forest"
+            },
+            "to": "battlefield",
+            "tapped": true
+          }
+        ]
+      },
+      {
+        "text": "Return target Cave card from your graveyard to the battlefield tapped.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "subtype": "Cave"
+            },
+            "text": "target Cave card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target",
+            "tapped": true
+          }
+        ]
+      }
+    ]
+  }
+}

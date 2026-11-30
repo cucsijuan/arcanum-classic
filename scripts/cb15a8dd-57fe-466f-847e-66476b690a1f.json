@@ -1,0 +1,55 @@
+{
+  "name": "Xenagos, God of Revels",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "R",
+                "G"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to red and green is less than seven, Xenagos isn't a creature."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "target"
+            },
+            {
+              "power": "target"
+            }
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, another target creature you control gains haste and gets +X/+X until end of turn, where X is that creature's power."
+    }
+  ]
+}

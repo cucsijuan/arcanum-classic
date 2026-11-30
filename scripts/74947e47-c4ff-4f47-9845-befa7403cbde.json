@@ -1,0 +1,40 @@
+{
+  "name": "Preacher of the Schism",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "triggeredPlayerMostLife",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks the player with the most life or tied for most life, create a 1/1 white Vampire creature token with lifelink."
+    },
+    {
+      "trigger": "attacks",
+      "when": "youHaveMostLife",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever this creature attacks while you have the most life or are tied for most life, you draw a card and you lose 1 life."
+    }
+  ]
+}

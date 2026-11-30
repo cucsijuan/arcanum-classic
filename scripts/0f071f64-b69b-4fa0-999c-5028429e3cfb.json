@@ -1,0 +1,49 @@
+{
+  "name": "Bridge from Below",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "fromGraveyard": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a nontoken creature is put into your graveyard from the battlefield, if this card is in your graveyard, create a 2/2 black Zombie creature token."
+    },
+    {
+      "trigger": "creatureDies",
+      "fromGraveyard": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "notOwnedByYou": true
+      },
+      "effects": [
+        {
+          "exile": "self"
+        }
+      ],
+      "text": "When a creature is put into an opponent's graveyard from the battlefield, if this card is in your graveyard, exile this card."
+    }
+  ]
+}

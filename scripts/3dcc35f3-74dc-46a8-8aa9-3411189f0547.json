@@ -1,0 +1,47 @@
+{
+  "name": "Charismatic Conqueror",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          }
+        ],
+        "controller": "opponent",
+        "untapped": true
+      },
+      "effects": [
+        {
+          "unlessTapsIt": "triggered",
+          "otherwise": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Vampire",
+                "types": "Creature — Vampire",
+                "colors": [
+                  "W"
+                ],
+                "power": 1,
+                "toughness": 1,
+                "keywords": [
+                  "Lifelink"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a 1/1 white Vampire creature token with lifelink."
+    }
+  ]
+}

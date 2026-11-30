@@ -1,0 +1,55 @@
+{
+  "name": "Spitting Dilophosaurus",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, put a -1/-1 counter on up to one target creature."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, put a -1/-1 counter on up to one target creature."
+    },
+    {
+      "static": {
+        "affects": "creatures:opponents",
+        "filter": {
+          "hasCounterKind": "-1/-1"
+        },
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "Creatures your opponents control with -1/-1 counters on them can't block."
+    }
+  ]
+}

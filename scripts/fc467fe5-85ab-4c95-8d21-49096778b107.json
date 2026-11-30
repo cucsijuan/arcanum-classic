@@ -1,0 +1,39 @@
+{
+  "name": "Apex Altisaur",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        }
+      ],
+      "text": "When this creature enters, it fights up to one target creature you don't control."
+    },
+    {
+      "trigger": "dealtDamage",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        }
+      ],
+      "text": "Enrage — Whenever this creature is dealt damage, it fights up to one target creature you don't control."
+    }
+  ]
+}

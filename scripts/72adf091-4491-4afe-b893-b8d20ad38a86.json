@@ -1,0 +1,39 @@
+{
+  "name": "Illustrious Wanderglyph",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "while": "citysBlessing",
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Other artifact creatures you control get +2/+2 as long as you have the city's blessing."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Gnome",
+            "types": "Artifact Creature — Gnome",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "At the beginning of each upkeep, create a 1/1 colorless Gnome artifact creature token."
+    }
+  ]
+}

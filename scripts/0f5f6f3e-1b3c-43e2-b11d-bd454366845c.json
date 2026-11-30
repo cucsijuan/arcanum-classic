@@ -1,0 +1,52 @@
+{
+  "name": "Bronzebeak Foragers",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "differentControllers",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "optional": true,
+          "anyNumber": true,
+          "text": "up to one target nonland permanent each opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, for each opponent, exile up to one target nonland permanent that player controls until this creature leaves the battlefield."
+    },
+    {
+      "cost": "{X}{W}",
+      "targets": [
+        {
+          "kind": "exiledCard",
+          "controller": "any",
+          "filter": {
+            "exiledWithSource": true,
+            "manaValueIsX": true
+          },
+          "text": "target card with mana value X exiled with this creature"
+        }
+      ],
+      "effects": [
+        {
+          "toGraveyard": "target"
+        },
+        {
+          "gainLife": "X"
+        }
+      ],
+      "text": "{X}{W}: Put target card with mana value X exiled with this creature into its owner's graveyard. You gain X life."
+    }
+  ]
+}

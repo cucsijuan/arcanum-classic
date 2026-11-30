@@ -1,0 +1,74 @@
+{
+  "name": "Quintorius Kand",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "fromExile": true
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "opponents"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever you cast a spell from exile, Quintorius Kand deals 2 damage to each opponent and you gain 2 life."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "colors": [
+              "R",
+              "W"
+            ],
+            "power": 3,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "+1: Create a 3/2 red and white Spirit creature token."
+    },
+    {
+      "cost": "-3",
+      "effects": [
+        {
+          "discover": 4
+        }
+      ],
+      "text": "−3: Discover 4."
+    },
+    {
+      "cost": "-6",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "anyNumber": true,
+          "optional": true,
+          "text": "any number of target cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "mayPlayThisTurn": true
+        },
+        {
+          "addMana": "{R}",
+          "times": {
+            "exiled": {}
+          }
+        }
+      ],
+      "text": "−6: Exile any number of target cards from your graveyard. Add {R} for each card exiled this way. You may play those cards this turn."
+    }
+  ]
+}

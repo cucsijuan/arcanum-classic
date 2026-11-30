@@ -1,0 +1,63 @@
+{
+  "name": "Wedding Ring",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "copy": "self",
+          "for": "target"
+        }
+      ],
+      "text": "When this artifact enters, if it was cast, target opponent creates a token that's a copy of it."
+    },
+    {
+      "trigger": "opponentDraws",
+      "when": {
+        "all": [
+          "triggeredPlayerIsActive",
+          {
+            "triggeredPlayerControls": {
+              "types": [
+                "artifact"
+              ],
+              "name": "Wedding Ring"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an opponent who controls an artifact named Wedding Ring draws a card during their turn, you draw a card."
+    },
+    {
+      "trigger": "opponentGainsLife",
+      "when": {
+        "all": [
+          "triggeredPlayerIsActive",
+          {
+            "triggeredPlayerControls": {
+              "types": [
+                "artifact"
+              ],
+              "name": "Wedding Ring"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "gainLife": "triggerAmount"
+        }
+      ],
+      "text": "Whenever an opponent who controls an artifact named Wedding Ring gains life during their turn, you gain that much life."
+    }
+  ]
+}

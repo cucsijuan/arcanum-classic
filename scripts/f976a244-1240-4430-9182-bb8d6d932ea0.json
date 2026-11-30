@@ -1,0 +1,46 @@
+{
+  "name": "Itzquinth, Firstborn of Gishath",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {2}?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targetRule": "allDifferent",
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "controller": "you",
+                    "filter": {
+                      "subtype": "Dinosaur"
+                    },
+                    "text": "target Dinosaur you control"
+                  },
+                  {
+                    "kind": "creature",
+                    "text": "another target creature"
+                  }
+                ],
+                "effects": [
+                  {
+                    "damage": {
+                      "power": "target"
+                    },
+                    "from": "target",
+                    "to": "target2"
+                  }
+                ],
+                "text": "Target Dinosaur you control deals damage equal to its power to another target creature."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Itzquinth enters, you may pay {2}. When you do, target Dinosaur you control deals damage equal to its power to another target creature."
+    }
+  ]
+}

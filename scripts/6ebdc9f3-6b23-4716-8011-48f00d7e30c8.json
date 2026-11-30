@@ -1,0 +1,47 @@
+{
+  "name": "Mimic Vat",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "token": false
+      },
+      "effects": [
+        {
+          "may": "Exile that card with Mimic Vat?",
+          "effects": [
+            {
+              "exile": "triggered",
+              "linked": true
+            },
+            {
+              "returnOtherExiledWithThisToGraveyard": true
+            }
+          ]
+        }
+      ],
+      "text": "Imprint — Whenever a nontoken creature dies, you may exile that card. If you do, return each other card exiled with this artifact to its owner's graveyard."
+    },
+    {
+      "cost": "{3}, {T}",
+      "effects": [
+        {
+          "copy": {
+            "exiledWithThis": {}
+          },
+          "gainsHaste": true,
+          "atNextEndStep": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "{3}, {T}: Create a token that's a copy of a card exiled with this artifact. It gains haste. Exile it at the beginning of the next end step."
+    }
+  ]
+}

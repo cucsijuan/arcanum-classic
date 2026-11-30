@@ -1,0 +1,91 @@
+{
+  "name": "Ojer Kaslem, Deepest Growth // Temple of Cultivation",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "lookAtTop": "triggerAmount",
+          "revealAll": true,
+          "eachOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            }
+          ],
+          "to": "battlefield"
+        }
+      ],
+      "text": "Whenever Ojer Kaslem deals combat damage to a player, reveal that many cards from the top of your library. You may put a creature card and/or a land card from among them onto the battlefield. Put the rest on the bottom in a random order."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true,
+          "ownerControl": true,
+          "transformed": true
+        }
+      ],
+      "text": "When Ojer Kaslem dies, return it to the battlefield tapped and transformed under its owner's control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{G}, {T}",
+        "sorcery": true,
+        "activateIf": {
+          "control": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "land"
+                ]
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ]
+              },
+              {
+                "types": [
+                  "battle"
+                ]
+              }
+            ]
+          },
+          "count": 10
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "{2}{G}, {T}: Transform this land. Activate only if you control ten or more permanents and only as a sorcery."
+      }
+    ]
+  }
+}

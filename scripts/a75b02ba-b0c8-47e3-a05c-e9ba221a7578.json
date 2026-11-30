@@ -1,0 +1,60 @@
+{
+  "name": "Tarrian's Journal // The Tomb of Aclazotz",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice:creature",
+      "sacrificeFilter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          }
+        ],
+        "other": true
+      },
+      "sorcery": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{T}, Sacrifice another artifact or creature: Draw a card. Activate only as a sorcery."
+    },
+    {
+      "cost": "{2}, {T}, discardhand",
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{2}, {T}, Discard your hand: Transform Tarrian's Journal."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "mayCastFromGraveyard": {
+              "types": [
+                "creature"
+              ]
+            },
+            "finality": true,
+            "addSubtypes": [
+              "Vampire"
+            ]
+          }
+        ],
+        "text": "{T}: You may cast a creature spell from your graveyard this turn. If you do, it enters with a finality counter on it and is a Vampire in addition to its other types."
+      }
+    ]
+  }
+}

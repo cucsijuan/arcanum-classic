@@ -1,0 +1,55 @@
+{
+  "name": "Oteclan Landmark // Oteclan Levitator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When this artifact enters, scry 2."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{2}{W}",
+      "text": "Craft with artifact {2}{W}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "attacking": true,
+              "without": "Flying"
+            },
+            "text": "target attacking creature without flying"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Flying"
+            ]
+          }
+        ],
+        "text": "Whenever this creature attacks, target attacking creature without flying gains flying until end of turn."
+      }
+    ]
+  }
+}

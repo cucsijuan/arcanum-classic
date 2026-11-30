@@ -1,0 +1,42 @@
+{
+  "name": "Coercive Portal",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "vote": [
+            "carnage",
+            "homage"
+          ]
+        },
+        {
+          "if": {
+            "moreVotes": 0
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "destroy": {
+                "each": {
+                  "not": [
+                    "land"
+                  ],
+                  "controller": "any"
+                }
+              }
+            }
+          ],
+          "else": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Will of the council — At the beginning of your upkeep, starting with you, each player votes for carnage or homage. If carnage gets more votes, sacrifice this artifact and destroy all nonland permanents. If homage gets more votes or the vote is tied, draw a card."
+    }
+  ]
+}

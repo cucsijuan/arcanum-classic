@@ -1,0 +1,57 @@
+{
+  "name": "Treasure Map // Treasure Cove",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "scry": 1
+        },
+        {
+          "counters": 1,
+          "kind": "landmark",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 3,
+            "kind": "landmark"
+          },
+          "then": [
+            {
+              "removeCounters": {
+                "counters": "landmark"
+              },
+              "kind": "landmark",
+              "what": "self"
+            },
+            {
+              "transform": "self"
+            },
+            {
+              "tokens": 3,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "{1}, {T}: Scry 1. Put a landmark counter on this artifact. Then if there are three or more landmark counters on it, remove those counters, transform this artifact, and create three Treasure tokens."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}, sacrificeAny:Treasure",
+        "sacrificeFilter": {
+          "subtype": "Treasure"
+        },
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "{T}, Sacrifice a Treasure: Draw a card."
+      }
+    ]
+  }
+}

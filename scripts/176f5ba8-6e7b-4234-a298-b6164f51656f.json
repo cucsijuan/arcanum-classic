@@ -1,0 +1,63 @@
+{
+  "name": "Inti, Seneschal of the Sun",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "mayPay": "Discard a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "filter": {
+                      "attacking": true
+                    },
+                    "text": "target attacking creature"
+                  }
+                ],
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "target"
+                  },
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "target",
+                    "keywords": [
+                      "Trample"
+                    ]
+                  }
+                ],
+                "text": "When you do, put a +1/+1 counter on target attacking creature. It gains trample until end of turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may discard a card. When you do, put a +1/+1 counter on target attacking creature. It gains trample until end of turn."
+    },
+    {
+      "trigger": "playerDiscards",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "untilYourNextEndStep": true
+        }
+      ],
+      "text": "Whenever you discard one or more cards, exile the top card of your library. You may play that card until your next end step."
+    }
+  ]
+}

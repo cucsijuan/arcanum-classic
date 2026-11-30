@@ -1,0 +1,123 @@
+{
+  "name": "Welcome to . . . // Jurassic Park",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "opponent",
+          "perPlayer": true,
+          "optional": true,
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "up to one target noncreature artifact that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "become": "eachTarget",
+          "power": 0,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Wall"
+          ],
+          "keywords": [
+            "Defender"
+          ],
+          "whileYouControlSource": true
+        }
+      ],
+      "text": "I — For each opponent, up to one target noncreature artifact they control becomes a 0/4 Wall artifact creature with defender for as long as you control this Saga."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dinosaur",
+            "types": "Creature — Dinosaur",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "created",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "II — Create a 3/3 green Dinosaur creature token with trample. It gains haste until end of turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "subtype": "Wall",
+              "controller": "any"
+            }
+          }
+        },
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Destroy all Walls. Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "rules": [
+      "GraveyardDinosaursHaveEscape"
+    ],
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addMana": "{G}",
+            "times": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Dinosaur"
+              }
+            }
+          }
+        ],
+        "text": "{T}: Add {G} for each Dinosaur you control."
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Fiery Confluence",
+  "spell": {
+    "chooseCount": 3,
+    "modesRepeat": true,
+    "text": "Choose three. You may choose the same mode more than once.",
+    "modes": [
+      {
+        "text": "Fiery Confluence deals 1 damage to each creature.",
+        "effects": [
+          {
+            "damage": 1,
+            "to": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Fiery Confluence deals 2 damage to each opponent.",
+        "effects": [
+          {
+            "damage": 2,
+            "to": "opponents"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

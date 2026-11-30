@@ -1,0 +1,23 @@
+{
+  "name": "Wakening Sun's Avatar",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "castFromHand",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "notSubtype": "Dinosaur",
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, if you cast it from your hand, destroy all non-Dinosaur creatures."
+    }
+  ]
+}

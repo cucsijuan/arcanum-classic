@@ -1,0 +1,77 @@
+{
+  "name": "Sorin, Lord of Innistrad",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Create a 1/1 black Vampire creature token with lifelink."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "emblem": "Sorin, Lord of Innistrad emblem",
+          "abilities": [
+            {
+              "static": {
+                "affects": "creatures:you",
+                "pump": [
+                  1,
+                  0
+                ]
+              },
+              "text": "Creatures you control get +1/+0."
+            }
+          ]
+        }
+      ],
+      "text": "−2: You get an emblem with \"Creatures you control get +1/+0.\""
+    },
+    {
+      "cost": "-6",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ],
+            "other": true
+          },
+          "upTo": 3,
+          "text": "up to three target creatures and/or other planeswalkers"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "eachTarget"
+        },
+        {
+          "returnFromGraveyard": {},
+          "count": 3,
+          "to": "battlefield",
+          "anyGraveyard": true,
+          "amongDestroyed": true
+        }
+      ],
+      "text": "−6: Destroy up to three target creatures and/or other planeswalkers. Return each card put into a graveyard this way to the battlefield under your control."
+    }
+  ]
+}

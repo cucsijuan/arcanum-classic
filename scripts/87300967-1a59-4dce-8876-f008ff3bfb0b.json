@@ -1,0 +1,81 @@
+{
+  "name": "Song of Stupefaction",
+  "aura": {
+    "kind": "permanent",
+    "filter": {
+      "anyOf": [
+        {
+          "types": [
+            "creature"
+          ]
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Mill two cards?",
+          "effects": [
+            {
+              "mill": 2,
+              "who": "you"
+            }
+          ]
+        }
+      ],
+      "text": "When this Aura enters, you may mill two cards."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          {
+            "graveyard": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "enchantment"
+                  ]
+                },
+                {
+                  "types": [
+                    "land"
+                  ]
+                },
+                {
+                  "types": [
+                    "planeswalker"
+                  ]
+                },
+                {
+                  "types": [
+                    "battle"
+                  ]
+                }
+              ]
+            },
+            "times": -1
+          },
+          0
+        ]
+      },
+      "text": "Fathomless descent — Enchanted permanent gets -X/-0, where X is the number of permanent cards in your graveyard."
+    }
+  ]
+}

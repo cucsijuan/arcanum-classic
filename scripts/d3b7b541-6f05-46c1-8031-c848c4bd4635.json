@@ -1,0 +1,36 @@
+{
+  "name": "Ojer Axonil, Deepest Might // Temple of Power",
+  "redNoncombatDamageAtLeastPower": true,
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true,
+          "ownerControl": true,
+          "transformed": true
+        }
+      ],
+      "text": "When Ojer Axonil dies, return it to the battlefield tapped and transformed under its owner's control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{R}, {T}",
+        "sorcery": true,
+        "activateIf": {
+          "atLeast": "redNoncombatDamageThisTurn",
+          "value": 4
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "{2}{R}, {T}: Transform this land. Activate only if red sources you controlled dealt 4 or more noncombat damage this turn and only as a sorcery."
+      }
+    ]
+  }
+}

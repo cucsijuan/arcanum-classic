@@ -1,0 +1,125 @@
+{
+  "name": "Huatli, Poet of Unity // Roar of the Fifth People",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "types": [
+              "land"
+            ]
+          },
+          "count": 1,
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When Huatli enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{3}{R/W}{R/W}",
+      "sorcery": true,
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true
+        }
+      ],
+      "text": "{3}{R/W}{R/W}: Exile Huatli, then return her to the battlefield transformed under her owner's control. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "chapter",
+        "chapters": [
+          1
+        ],
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Dinosaur",
+              "types": "Creature — Dinosaur",
+              "colors": [
+                "G"
+              ],
+              "power": 3,
+              "toughness": 3
+            }
+          }
+        ],
+        "text": "I — Create two 3/3 green Dinosaur creature tokens."
+      },
+      {
+        "trigger": "chapter",
+        "chapters": [
+          2
+        ],
+        "effects": [
+          {
+            "become": "self",
+            "permanent": true,
+            "abilities": [
+              {
+                "static": {
+                  "affects": "creatures:you",
+                  "grantsMana": "{R}{G}{W}"
+                },
+                "text": "Creatures you control have \"{T}: Add {R}, {G}, or {W}.\""
+              }
+            ]
+          }
+        ],
+        "text": "II — This Saga gains \"Creatures you control have '{T}: Add {R}, {G}, or {W}.'\""
+      },
+      {
+        "trigger": "chapter",
+        "chapters": [
+          3
+        ],
+        "effects": [
+          {
+            "search": {
+              "subtype": "Dinosaur"
+            },
+            "count": 1,
+            "reveal": true,
+            "to": "hand"
+          }
+        ],
+        "text": "III — Search your library for a Dinosaur card, reveal it, put it into your hand, then shuffle."
+      },
+      {
+        "trigger": "chapter",
+        "chapters": [
+          4
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Dinosaur",
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Double strike",
+              "Trample"
+            ]
+          }
+        ],
+        "text": "IV — Dinosaurs you control gain double strike and trample until end of turn."
+      }
+    ]
+  }
+}

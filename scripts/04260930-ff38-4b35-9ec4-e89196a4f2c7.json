@@ -1,0 +1,48 @@
+{
+  "name": "Zegana, Utopian Speaker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "other": true,
+          "hasCounterKind": "+1/+1"
+        }
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When Zegana enters, if you control another creature with a +1/+1 counter on it, draw a card."
+    },
+    {
+      "cost": "{4}{G}{U}",
+      "effects": [
+        {
+          "adapt": 4
+        }
+      ],
+      "text": "{4}{G}{U}: Adapt 4."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounters": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Each creature you control with a +1/+1 counter on it has trample."
+    }
+  ]
+}

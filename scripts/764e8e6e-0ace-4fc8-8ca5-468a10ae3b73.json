@@ -1,0 +1,33 @@
+{
+  "name": "Deeproot Elite",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Merfolk",
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Merfolk"
+          },
+          "text": "target Merfolk you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever another Merfolk you control enters, put a +1/+1 counter on target Merfolk you control."
+    }
+  ]
+}

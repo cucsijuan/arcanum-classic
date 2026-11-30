@@ -1,0 +1,41 @@
+{
+  "name": "Etchings of the Chosen",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "chosenType": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control of the chosen type get +1/+1."
+    },
+    {
+      "cost": "{1}, sacrificeAny:creature",
+      "sacrificeFilter": {
+        "chosenType": true
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "{1}, Sacrifice a creature of the chosen type: Target creature you control gains indestructible until end of turn."
+    }
+  ]
+}

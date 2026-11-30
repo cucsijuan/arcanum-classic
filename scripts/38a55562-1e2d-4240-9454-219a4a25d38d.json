@@ -1,0 +1,94 @@
+{
+  "name": "Lord Windgrace",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "you"
+        },
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "discarded": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "+2: Discard a card, then draw a card. If a land card is discarded this way, draw an additional card."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "upTo": 2,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "up to two target land cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "eachTarget"
+        }
+      ],
+      "text": "−3: Return up to two target land cards from your graveyard to the battlefield."
+    },
+    {
+      "cost": "-11",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "upTo": 6,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to six target nonland permanents"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "eachTarget"
+        },
+        {
+          "tokens": 6,
+          "token": {
+            "name": "Cat Warrior",
+            "types": "Creature — Cat Warrior",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Forestwalk"
+            ]
+          }
+        }
+      ],
+      "text": "−11: Destroy up to six target nonland permanents, then create six 2/2 green Cat Warrior creature tokens with forestwalk."
+    }
+  ]
+}

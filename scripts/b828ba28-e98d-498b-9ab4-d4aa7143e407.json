@@ -1,0 +1,27 @@
+{
+  "name": "Pantlaza, Sun-Favored",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Dinosaur",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Discover X (that creature's toughness)?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "discover": "triggeredToughness"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness. Do this only once each turn."
+    }
+  ]
+}

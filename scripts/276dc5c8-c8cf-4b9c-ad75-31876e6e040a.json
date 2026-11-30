@@ -1,0 +1,46 @@
+{
+  "name": "The Indomitable",
+  "graveyardCastIf": {
+    "control": {
+      "anyOf": [
+        {
+          "subtype": "Pirate"
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ],
+      "tapped": true
+    },
+    "count": 3
+  },
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a player, draw a card."
+    },
+    {
+      "cost": "crew:3",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 3"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Saheeli, the Sun's Brilliance",
+  "abilities": [
+    {
+      "cost": "{U}{R}, {T}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "other": true
+          },
+          "text": "another target creature or artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "addTypes": [
+            "artifact"
+          ],
+          "gainsHaste": true,
+          "atNextEndStep": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "{U}{R}, {T}: Create a token that's a copy of another target creature or artifact you control, except it's an artifact in addition to its other types. It gains haste. Sacrifice it at the beginning of the next end step."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Waterlogged Hulk // Watertight Gondola",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "mill": 1
+        }
+      ],
+      "text": "{T}: Mill a card."
+    },
+    {
+      "craft": {
+        "filter": {
+          "subtype": "Island"
+        }
+      },
+      "cost": "{3}{U}",
+      "text": "Craft with Island {3}{U}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "while": {
+            "atLeast": {
+              "graveyard": {
+                "types": [
+                  "artifact",
+                  "battle",
+                  "creature",
+                  "enchantment",
+                  "land",
+                  "planeswalker"
+                ]
+              }
+            },
+            "value": 8
+          },
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Can't be blocked"
+          ]
+        },
+        "text": "Descend 8 — This Vehicle can't be blocked as long as there are eight or more permanent cards in your graveyard."
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Gemcutter Buccaneer",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Pirate",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever this creature or another Pirate you control enters, create a tapped Treasure token."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "subtype": "Treasure",
+        "addSubtypes": [
+          "Equipment"
+        ],
+        "grants": [
+          {
+            "static": {
+              "affects": "equipped",
+              "pump": [
+                2,
+                0
+              ]
+            },
+            "text": "Equipped creature gets +2/+0."
+          },
+          {
+            "cost": "{1}",
+            "sorcery": true,
+            "equip": true,
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "you",
+                "filter": {
+                  "subtype": "Pirate"
+                },
+                "text": "target Pirate you control"
+              }
+            ],
+            "effects": [
+              {
+                "attach": "target"
+              }
+            ],
+            "text": "Equip Pirate {1}"
+          },
+          {
+            "cost": "{3}",
+            "sorcery": true,
+            "equip": true,
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "attach": "target"
+              }
+            ],
+            "text": "Equip {3}"
+          }
+        ]
+      },
+      "text": "Treasures you control are Equipment in addition to their other types and have \"Equipped creature gets +2/+0,\" equip Pirate {1}, and equip {3}."
+    }
+  ]
+}

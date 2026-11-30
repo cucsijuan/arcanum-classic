@@ -1,0 +1,57 @@
+{
+  "name": "Unstable Glyphbridge // Sandswirl Wanderglyph",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "maxPower": 2
+          },
+          "perPlayer": true
+        },
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ]
+            },
+            "exceptChosen": true
+          }
+        }
+      ],
+      "text": "When this artifact enters, if you cast it, for each player, choose a creature with power 2 or less that player controls. Then destroy all creatures except creatures chosen this way."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{3}{W}{W}",
+      "text": "Craft with artifact {3}{W}{W}"
+    }
+  ],
+  "back": {
+    "opponentsWhoAttackedYouCantCast": true,
+    "abilities": [
+      {
+        "trigger": "opponentCastsSpell",
+        "if": "triggeredPlayerIsActive",
+        "effects": [
+          {
+            "cantAttackYouOrPlaneswalkersThisTurn": "triggeredPlayer"
+          }
+        ],
+        "text": "Whenever an opponent casts a spell during their turn, they can't attack you or planeswalkers you control this turn."
+      }
+    ]
+  }
+}

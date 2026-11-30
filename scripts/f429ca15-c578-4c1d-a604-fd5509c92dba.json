@@ -1,0 +1,60 @@
+{
+  "name": "Lodestone Needle // Guidestone Compass",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "optional": true,
+          "text": "up to one target artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 2,
+          "what": "target",
+          "kind": "stun"
+        }
+      ],
+      "text": "When this artifact enters, tap up to one target artifact or creature and put two stun counters on it."
+    },
+    {
+      "craft": {
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "cost": "{2}{U}",
+      "text": "Craft with artifact {2}{U}"
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{1}, {T}",
+        "sorcery": true,
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "explore": "target"
+          }
+        ],
+        "text": "{1}, {T}: Target creature you control explores. Activate only as a sorcery."
+      }
+    ]
+  }
+}

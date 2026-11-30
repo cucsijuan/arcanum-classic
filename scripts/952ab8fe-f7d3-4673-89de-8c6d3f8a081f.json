@@ -1,0 +1,43 @@
+{
+  "name": "Cavernous Maw",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "activateIf": {
+        "atLeast": {
+          "sum": [
+            {
+              "count": {
+                "types": [
+                  "land"
+                ],
+                "subtype": "Cave",
+                "other": true
+              }
+            },
+            {
+              "graveyard": {
+                "subtype": "Cave"
+              }
+            }
+          ]
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 3,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ]
+        }
+      ],
+      "text": "{2}: This land becomes a 3/3 Elemental creature until end of turn. It's still a Cave land. Activate only if the number of other Caves you control plus the number of Cave cards in your graveyard is three or greater."
+    }
+  ]
+}

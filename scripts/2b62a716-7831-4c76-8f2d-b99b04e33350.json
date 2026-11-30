@@ -1,0 +1,57 @@
+{
+  "name": "Clavileño, First of the Blessed",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "attacking": true,
+            "subtype": "Vampire",
+            "notSubtype": "Demon"
+          },
+          "text": "target attacking Vampire that isn't a Demon"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addSubtypes": [
+            "Demon"
+          ],
+          "permanent": true,
+          "abilities": [
+            {
+              "trigger": "dies",
+              "effects": [
+                {
+                  "draw": 1
+                },
+                {
+                  "tokens": 1,
+                  "tapped": true,
+                  "token": {
+                    "name": "Vampire Demon",
+                    "types": "Creature — Vampire Demon",
+                    "colors": [
+                      "W",
+                      "B"
+                    ],
+                    "power": 4,
+                    "toughness": 3,
+                    "keywords": [
+                      "Flying"
+                    ]
+                  }
+                }
+              ],
+              "text": "When this creature dies, draw a card and create a tapped 4/3 white and black Vampire Demon creature token with flying."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, target attacking Vampire that isn't a Demon becomes a Demon in addition to its other types. It gains \"When this creature dies, draw a card and create a tapped 4/3 white and black Vampire Demon creature token with flying.\""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Explorer's Cache",
+  "entersWithCounters": 2,
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "+1/+1"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature you control with a +1/+1 counter on it dies, put a +1/+1 counter on this artifact."
+    },
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "moveCounter": {
+            "kind": "+1/+1",
+            "from": "self",
+            "to": "target"
+          }
+        }
+      ],
+      "text": "{T}: Move a +1/+1 counter from this artifact onto target creature. Activate only as a sorcery."
+    }
+  ]
+}

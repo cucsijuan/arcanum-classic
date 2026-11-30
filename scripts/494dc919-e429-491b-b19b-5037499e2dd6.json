@@ -1,0 +1,82 @@
+{
+  "name": "Bygone Marvels",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": {
+        "graveyard": 8,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            {
+              "types": [
+                "battle"
+              ]
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "copySpell": "self"
+        },
+        {
+          "copySpell": "self"
+        }
+      ],
+      "text": "Descend 8 — When you cast this spell, if there are eight or more permanent cards in your graveyard, copy this spell twice. You may choose new targets for the copies."
+    }
+  ],
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "text": "target permanent card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return target permanent card from your graveyard to your hand. Exile Bygone Marvels."
+  }
+}

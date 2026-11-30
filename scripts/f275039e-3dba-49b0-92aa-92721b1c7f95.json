@@ -1,0 +1,39 @@
+{
+  "name": "Pact of the Serpent",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "chooseType": true
+      },
+      {
+        "eachPlayer": [
+          {
+            "draw": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "chosenType": true
+              }
+            }
+          },
+          {
+            "loseLife": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "chosenType": true
+              }
+            }
+          }
+        ],
+        "who": "target"
+      }
+    ],
+    "text": "Choose a creature type. Target player draws X cards and loses X life, where X is the number of creatures they control of the chosen type."
+  }
+}

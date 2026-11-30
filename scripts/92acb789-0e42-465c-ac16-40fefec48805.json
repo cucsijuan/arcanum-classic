@@ -1,0 +1,34 @@
+{
+  "name": "Llanowar Reborn",
+  "entersTapped": true,
+  "entersWithCounters": 1,
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "if": {
+        "counters": 1
+      },
+      "effects": [
+        {
+          "may": "Move a +1/+1 counter from this land onto the creature that entered?",
+          "effects": [
+            {
+              "moveCounter": {
+                "kind": "+1/+1",
+                "from": "self",
+                "to": "triggered"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Graft 1 (This land enters with a +1/+1 counter on it. Whenever a creature enters, you may move a +1/+1 counter from this land onto it.)"
+    }
+  ]
+}

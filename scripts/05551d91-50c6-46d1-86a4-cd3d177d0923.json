@@ -1,0 +1,35 @@
+{
+  "name": "Anim Pakal, Thousandth Moon",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "attacking": true,
+          "notSubtype": "Gnome"
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "tokens": "countersOnSelf",
+          "token": {
+            "name": "Gnome",
+            "types": "Artifact Creature — Gnome",
+            "power": 1,
+            "toughness": 1
+          },
+          "tapped": true,
+          "attacking": true
+        }
+      ],
+      "text": "Whenever you attack with one or more non-Gnome creatures, put a +1/+1 counter on Anim Pakal, then create X 1/1 colorless Gnome artifact creature tokens that are tapped and attacking, where X is the number of +1/+1 counters on Anim Pakal."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Contested Game Ball",
+  "abilities": [
+    {
+      "trigger": "combatDamageToYou",
+      "effects": [
+        {
+          "gainControl": "self",
+          "to": "activePlayer"
+        },
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "Whenever you're dealt combat damage, the attacking player gains control of this artifact and untaps it."
+    },
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "counters": 1,
+          "kind": "point",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 5,
+            "kind": "point"
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Draw a card and put a point counter on this artifact. Then if it has five or more point counters on it, sacrifice it and create a Treasure token."
+    }
+  ]
+}

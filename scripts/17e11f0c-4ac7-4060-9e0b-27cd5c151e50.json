@@ -1,0 +1,30 @@
+{
+  "name": "Zoyowa's Justice",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ],
+          "minManaValue": 1
+        },
+        "text": "target artifact or creature with mana value 1 or greater"
+      }
+    ],
+    "effects": [
+      {
+        "shuffleIntoLibrary": "target"
+      },
+      {
+        "discover": {
+          "manaValue": "target"
+        },
+        "who": "targetOwner"
+      }
+    ],
+    "text": "The owner of target artifact or creature with mana value 1 or greater shuffles it into their library. Then that player discovers X, where X is its mana value."
+  }
+}

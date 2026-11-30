@@ -1,0 +1,62 @@
+{
+  "name": "Zoyowa Lava-Tongue",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "descended",
+      "effects": [
+        {
+          "unless": "opponents",
+          "options": [
+            {
+              "discard": 1
+            },
+            {
+              "sacrifice": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "artifact"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "enchantment"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "land"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "planeswalker"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "battle"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "damage": 3,
+              "to": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you descended this turn, each opponent may discard a card or sacrifice a permanent of their choice. Zoyowa deals 3 damage to each opponent who didn't."
+    }
+  ]
+}
