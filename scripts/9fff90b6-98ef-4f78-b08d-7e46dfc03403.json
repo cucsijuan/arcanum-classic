@@ -1,0 +1,27 @@
+{
+  "name": "Bladegriff Prototype",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targetsChosenByTriggeredPlayer": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent of that player's choice that one of your opponents controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, destroy target nonland permanent of that player's choice that one of your opponents controls."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Sandstorm Salvager",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Golem",
+            "types": "Artifact Creature — Golem",
+            "power": 3,
+            "toughness": 3,
+            "colors": []
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 3/3 colorless Golem artifact creature token."
+    },
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "token": true,
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "token": true,
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Put a +1/+1 counter on each creature token you control. They gain trample until end of turn."
+    }
+  ]
+}

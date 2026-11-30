@@ -1,0 +1,41 @@
+{
+  "name": "Hour of Promise",
+  "spell": {
+    "effects": [
+      {
+        "search": {
+          "types": [
+            "land"
+          ]
+        },
+        "count": 2,
+        "to": "battlefield",
+        "tapped": true,
+        "optional": true
+      },
+      {
+        "if": {
+          "control": {
+            "subtype": "Desert"
+          },
+          "count": 3
+        },
+        "then": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Zombie",
+              "types": "Creature — Zombie",
+              "colors": [
+                "B"
+              ],
+              "power": 2,
+              "toughness": 2
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Search your library for up to two land cards, put them onto the battlefield tapped, then shuffle. Then if you control three or more Deserts, create two 2/2 black Zombie creature tokens."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Stoneforge Mystic",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for an Equipment card?",
+          "effects": [
+            {
+              "search": {
+                "subtype": "Equipment"
+              },
+              "count": 1,
+              "reveal": true,
+              "to": "hand"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for an Equipment card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{1}{W}, {T}",
+      "effects": [
+        {
+          "putFromHand": {
+            "subtype": "Equipment"
+          },
+          "one": true
+        }
+      ],
+      "text": "{1}{W}, {T}: You may put an Equipment card from your hand onto the battlefield."
+    }
+  ]
+}

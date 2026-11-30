@@ -1,0 +1,52 @@
+{
+  "name": "Archmage's Charm",
+  "spell": {
+    "chooseCount": 1,
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Counter target spell.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target player draws two cards.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "draw": 2,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Gain control of target nonland permanent with mana value 1 or less.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "not": [
+                "land"
+              ],
+              "maxManaValue": 1
+            },
+            "text": "target nonland permanent with mana value 1 or less"
+          }
+        ],
+        "effects": [
+          {
+            "gainControl": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

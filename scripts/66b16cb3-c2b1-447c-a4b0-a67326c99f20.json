@@ -1,0 +1,32 @@
+{
+  "name": "Hazezon, Shaper of Sand",
+  "rules": [
+    "PlayDesertsFromGraveyard"
+  ],
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Desert",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Sand Warrior",
+            "types": "Creature — Sand Warrior",
+            "colors": [
+              "R",
+              "G",
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever a Desert you control enters, create two 1/1 red, green, and white Sand Warrior creature tokens."
+    }
+  ]
+}

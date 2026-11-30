@@ -1,0 +1,23 @@
+{
+  "name": "Ancient Cornucopia",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colorless": false
+      },
+      "effects": [
+        {
+          "may": "Gain 1 life for each of that spell's colors?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "gainLife": "triggeredColors"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell that's one or more colors, you may gain 1 life for each of that spell's colors. Do this only once each turn."
+    }
+  ]
+}

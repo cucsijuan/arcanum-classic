@@ -1,0 +1,43 @@
+{
+  "name": "Back for More",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "whenYouDo": {
+          "about": "target",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "opponent",
+              "optional": true,
+              "text": "up to one target creature you don't control"
+            }
+          ],
+          "effects": [
+            {
+              "fight": "triggered",
+              "with": "target"
+            }
+          ],
+          "text": "When you do, it fights up to one target creature you don't control."
+        }
+      }
+    ],
+    "text": "Return target creature card from your graveyard to the battlefield. When you do, it fights up to one target creature you don't control."
+  }
+}

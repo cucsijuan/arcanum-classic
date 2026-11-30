@@ -1,0 +1,39 @@
+{
+  "name": "Contagion Engine",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "target"
+          }
+        }
+      ],
+      "text": "When this artifact enters, put a -1/-1 counter on each creature target player controls."
+    },
+    {
+      "cost": "{4}, {T}",
+      "effects": [
+        {
+          "proliferate": true
+        },
+        {
+          "proliferate": true
+        }
+      ],
+      "text": "{4}, {T}: Proliferate twice."
+    }
+  ]
+}

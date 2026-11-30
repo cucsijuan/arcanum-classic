@@ -1,0 +1,54 @@
+{
+  "name": "Vaultborn Tyrant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever this creature or another creature you control with power 4 or greater enters, you gain 3 life and draw a card."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "you",
+        "minPower": 4
+      },
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever this creature or another creature you control with power 4 or greater enters, you gain 3 life and draw a card."
+    },
+    {
+      "trigger": "dies",
+      "if": {
+        "triggered": {
+          "token": false
+        }
+      },
+      "effects": [
+        {
+          "copy": "triggered",
+          "addTypes": [
+            "artifact"
+          ]
+        }
+      ],
+      "text": "When this creature dies, if it's not a token, create a token that's a copy of it, except it's an artifact in addition to its other types."
+    }
+  ]
+}

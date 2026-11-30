@@ -1,0 +1,64 @@
+{
+  "name": "Vihaan, Goldwaker",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Assassin"
+            },
+            {
+              "subtype": "Mercenary"
+            },
+            {
+              "subtype": "Pirate"
+            },
+            {
+              "subtype": "Rogue"
+            },
+            {
+              "subtype": "Warlock"
+            }
+          ]
+        },
+        "keywords": [
+          "Vigilance",
+          "Haste"
+        ]
+      },
+      "text": "Other outlaws you control have vigilance and haste."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "may": "Have your Treasures become 3/3 Construct Assassin artifact creatures?",
+          "effects": [
+            {
+              "become": {
+                "each": {
+                  "subtype": "Treasure",
+                  "controller": "you"
+                }
+              },
+              "power": 3,
+              "toughness": 3,
+              "addTypes": [
+                "artifact",
+                "creature"
+              ],
+              "addSubtypes": [
+                "Construct",
+                "Assassin"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may have Treasures you control become 3/3 Construct Assassin artifact creatures in addition to their other types until end of turn."
+    }
+  ]
+}

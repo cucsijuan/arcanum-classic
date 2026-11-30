@@ -1,0 +1,47 @@
+{
+  "name": "Baleful Mastery",
+  "alternativeCost": {
+    "cost": "{1}{B}"
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            }
+          ]
+        },
+        "controller": "any",
+        "text": "target creature or planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "if": "alternativeCostPaid",
+        "then": [
+          {
+            "chooseOpponent": true
+          },
+          {
+            "draw": 1,
+            "who": "chosenPlayer"
+          }
+        ]
+      },
+      {
+        "exile": "target"
+      }
+    ],
+    "text": "You may pay {1}{B} rather than pay this spell's mana cost. If the {1}{B} cost was paid, an opponent draws a card. Exile target creature or planeswalker."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Gonti, Canny Acquisitor",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "notOwnedByYou": true
+        },
+        "amount": 1
+      },
+      "text": "Spells you cast but don't own cost {1} less to cast."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "of": "triggeredPlayer",
+          "faceDown": true,
+          "forever": true,
+          "anyMana": true
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, look at the top card of that player's library, then exile it face down. You may play that card for as long as it remains exiled, and mana of any type can be spent to cast that spell."
+    }
+  ]
+}

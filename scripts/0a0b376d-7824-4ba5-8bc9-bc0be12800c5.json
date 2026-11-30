@@ -1,0 +1,42 @@
+{
+  "name": "Detention Sphere",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "notNamedLikeSource": true
+          },
+          "text": "target nonland permanent not named Detention Sphere"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exile that permanent and all other permanents with the same name?",
+          "effects": [
+            {
+              "exile": "target",
+              "alsoSameName": true,
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "When this enchantment enters, you may exile target nonland permanent not named Detention Sphere and all other permanents with the same name as that permanent."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        }
+      ],
+      "text": "When this enchantment leaves the battlefield, return the exiled cards to the battlefield under their owner's control."
+    }
+  ]
+}

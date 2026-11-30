@@ -1,0 +1,42 @@
+{
+  "name": "Thieving Skydiver",
+  "minX": 1,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "maxManaValueX": true
+          },
+          "text": "target artifact with mana value X or less"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Equipment"
+            }
+          },
+          "then": [
+            {
+              "attach": "target",
+              "to": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if it was kicked, gain control of target artifact with mana value X or less. If that artifact is an Equipment, attach it to this creature."
+    }
+  ]
+}

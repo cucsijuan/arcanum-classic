@@ -1,0 +1,79 @@
+{
+  "name": "Yuma, Proud Protector",
+  "costReduction": {
+    "amount": 1,
+    "perGraveyardCard": {
+      "types": [
+        "land"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a land to draw a card?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Yuma enters or attacks, you may sacrifice a land. If you do, draw a card."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a land to draw a card?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Yuma enters or attacks, you may sacrifice a land. If you do, draw a card."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "filter": {
+        "subtype": "Desert"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Plant Warrior",
+            "types": "Creature — Plant Warrior",
+            "colors": [
+              "G"
+            ],
+            "power": 4,
+            "toughness": 2,
+            "keywords": [
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior creature token with reach."
+    }
+  ]
+}

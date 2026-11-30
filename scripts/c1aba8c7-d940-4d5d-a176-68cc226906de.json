@@ -1,0 +1,41 @@
+{
+  "name": "Savvy Trader",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "target permanent card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "ownerMayPlay": true
+        }
+      ],
+      "text": "When this creature enters, exile target permanent card from your graveyard. You may play that card for as long as it remains exiled."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "inHand": false
+        },
+        "amount": 1
+      },
+      "text": "Spells you cast from anywhere other than your hand cost {1} less to cast."
+    }
+  ]
+}

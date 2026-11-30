@@ -1,0 +1,41 @@
+{
+  "name": "Vengeful Regrowth",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "optional": true,
+        "upTo": 3,
+        "text": "up to three target land cards from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "eachTarget",
+        "tapped": true
+      },
+      {
+        "tokens": "enteredThisWay",
+        "token": {
+          "name": "Plant Warrior",
+          "types": "Creature — Plant Warrior",
+          "colors": [
+            "G"
+          ],
+          "power": 4,
+          "toughness": 2,
+          "keywords": [
+            "Reach"
+          ]
+        }
+      }
+    ],
+    "text": "Return up to three target land cards from your graveyard to the battlefield tapped. Create that many 4/2 green Plant Warrior creature tokens with reach."
+  }
+}

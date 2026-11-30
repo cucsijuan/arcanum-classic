@@ -1,0 +1,47 @@
+{
+  "name": "Bristlebud Farmer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": "Food"
+        }
+      ],
+      "text": "When this creature enters, create two Food tokens."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a Food?",
+          "cost": {
+            "sacrifice": {
+              "subtype": "Food"
+            }
+          },
+          "effects": [
+            {
+              "mill": 3
+            },
+            {
+              "takeMilled": {
+                "types": [
+                  "artifact",
+                  "creature",
+                  "enchantment",
+                  "land",
+                  "planeswalker",
+                  "battle"
+                ]
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may sacrifice a Food. If you do, mill three cards. You may put a permanent card from among them into your hand."
+    }
+  ]
+}

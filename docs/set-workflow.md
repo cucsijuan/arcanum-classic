@@ -59,6 +59,16 @@ one per treatment, and the slot weights are those odds (the per-slot percentages
 When a set's official collation article gives the draft or set booster odds only as images, read the odds from the charts. Where a
 published slot odd is missing, derive it from the public collation dataset, and say in the booster's `description` how it was derived.
 
+Play Booster odds that the article does not publish come from the public draft data that `tools/draft_ratings.py` caches
+(`~/.cache/arcanum/17lands/draft_data_public.<SET>.PremierDraft.csv.gz`). Take the first pick of each pack (`pick_number` 0) and
+count its cards by set and rarity. Subtract the fixed slots (the commons, the uncommons, the rare, the bonus-sheet card, and the
+land: basic or dual). Two extra cards remain per pack: the wildcard and the foil slot, which the data does not tell apart. Fit the
+two slots' rarity splits by maximum likelihood over the packs, with the published odds held fixed (for example, the wildcard's
+rare-or-mythic 1 in 12). Count the bonus-sheet card only in the foil slot, since no pack had two. Check the same data for how often
+a card that the article places in the land slot (a dual land) shows up in the common slots. Say in the booster's `description`
+that the odds are derived, and give the number of packs. When the article's slot odds add up to less than 100% "due to rounding",
+scale them up in proportion and say so in the `description`.
+
 A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. Other special foils (such as facet or double rainbow) are shown as traditional foils.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that

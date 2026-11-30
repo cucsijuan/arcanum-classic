@@ -1,0 +1,39 @@
+{
+  "name": "Octavia, Living Thesis",
+  "costReduction": {
+    "amount": 8,
+    "if": {
+      "atLeast": {
+        "graveyard": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        }
+      },
+      "value": 8
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "castOrCopy",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 8,
+          "toughness": 8
+        }
+      ],
+      "text": "Magecraft — Whenever you cast or copy an instant or sorcery spell, target creature has base power and toughness 8/8 until end of turn."
+    }
+  ]
+}

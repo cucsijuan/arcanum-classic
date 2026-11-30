@@ -1,0 +1,29 @@
+{
+  "name": "Orochi Soul-Reaver",
+  "abilities": [
+    {
+      "cost": "{3}{B}, ninjutsu",
+      "effects": [
+        {
+          "ninjutsuEnter": true
+        }
+      ],
+      "text": "Ninjutsu {3}{B}"
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        },
+        {
+          "manifest": 1,
+          "of": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, create a Treasure token and manifest the top card of that player's library."
+    }
+  ]
+}

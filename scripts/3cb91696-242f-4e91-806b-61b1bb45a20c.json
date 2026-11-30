@@ -1,0 +1,53 @@
+{
+  "name": "Oltec Matterweaver",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "chooseCount": 1,
+      "text": "Whenever you cast a creature spell, choose one —",
+      "modes": [
+        {
+          "text": "Create a 1/1 colorless Gnome artifact creature token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Gnome",
+                "types": "Artifact Creature — Gnome",
+                "power": 1,
+                "toughness": 1,
+                "colors": []
+              }
+            }
+          ]
+        },
+        {
+          "text": "Create a token that's a copy of target artifact token you control.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "artifact"
+                ],
+                "token": true
+              },
+              "text": "target artifact token you control"
+            }
+          ],
+          "effects": [
+            {
+              "copy": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

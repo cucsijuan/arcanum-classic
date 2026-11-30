@@ -1,0 +1,45 @@
+{
+  "name": "Scaretiller",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "modes": [
+        {
+          "text": "You may put a land card from your hand onto the battlefield tapped.",
+          "effects": [
+            {
+              "putFromHand": {
+                "types": [
+                  "land"
+                ]
+              },
+              "one": true,
+              "tapped": true
+            }
+          ]
+        },
+        {
+          "text": "Return target land card from your graveyard to the battlefield tapped.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "land"
+                ]
+              }
+            }
+          ],
+          "effects": [
+            {
+              "reanimate": "target",
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature becomes tapped, choose one —"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Leyline Dowser",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "mill": 1
+        },
+        {
+          "takeMilled": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "count": 1
+        }
+      ],
+      "text": "{1}, {T}: Mill a card. You may put an instant or sorcery card milled this way into your hand."
+    },
+    {
+      "cost": "tapPermanents:1:creature",
+      "tapFilter": {
+        "types": [
+          "creature"
+        ],
+        "supertype": "legendary"
+      },
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "Tap an untapped legendary creature you control: Untap this artifact."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Generous Plunderer",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Create a Treasure token?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            },
+            {
+              "whenYouDo": {
+                "targets": [
+                  "opponent"
+                ],
+                "effects": [
+                  {
+                    "tokens": 1,
+                    "token": "Treasure",
+                    "for": "target",
+                    "tapped": true
+                  }
+                ],
+                "text": "When you do, target opponent creates a tapped Treasure token."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may create a Treasure token. When you do, target opponent creates a tapped Treasure token."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "types": [
+                "artifact"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "defendingPlayer"
+          },
+          "to": "defendingPlayer"
+        }
+      ],
+      "text": "Whenever this creature attacks, it deals damage to defending player equal to the number of artifacts they control."
+    }
+  ]
+}

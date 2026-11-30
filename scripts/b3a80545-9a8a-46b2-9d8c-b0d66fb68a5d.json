@@ -1,0 +1,39 @@
+{
+  "name": "Sword of Wealth and Power",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "protectionFromTypes": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has protection from instants and from sorceries."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        },
+        {
+          "copyNextInstantOrSorcery": true
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, create a Treasure token. When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy."
+    }
+  ]
+}

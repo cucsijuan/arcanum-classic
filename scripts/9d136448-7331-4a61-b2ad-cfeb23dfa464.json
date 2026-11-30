@@ -1,0 +1,30 @@
+{
+  "name": "Ride Down",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "blocking": true
+        },
+        "text": "target blocking creature"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "attackersBlockedByTarget",
+        "keywords": [
+          "Trample"
+        ]
+      }
+    ],
+    "text": "Destroy target blocking creature. Creatures that were blocked by that creature this combat gain trample until end of turn."
+  }
+}

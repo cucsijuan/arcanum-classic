@@ -1,0 +1,38 @@
+{
+  "name": "Hypothesizzle",
+  "spell": {
+    "effects": [
+      {
+        "draw": 2
+      },
+      {
+        "mayPay": "Discard a nonland card?",
+        "cost": {
+          "discard": 1,
+          "discardFilter": {
+            "not": [
+              "land"
+            ]
+          }
+        },
+        "effects": [
+          {
+            "whenYouDo": {
+              "targets": [
+                "creature"
+              ],
+              "effects": [
+                {
+                  "damage": 4,
+                  "to": "target"
+                }
+              ],
+              "text": "When you do, Hypothesizzle deals 4 damage to target creature."
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Draw two cards. Then you may discard a nonland card. When you do, Hypothesizzle deals 4 damage to target creature."
+  }
+}

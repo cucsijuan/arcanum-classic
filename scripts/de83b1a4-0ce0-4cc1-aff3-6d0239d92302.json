@@ -1,0 +1,30 @@
+{
+  "name": "Hostile Investigator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "target"
+        }
+      ],
+      "text": "When this creature enters, target opponent discards a card."
+    },
+    {
+      "trigger": "playerDiscards",
+      "batched": true,
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever one or more players discard one or more cards, investigate. This ability triggers only once each turn."
+    }
+  ]
+}

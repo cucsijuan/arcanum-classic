@@ -1,0 +1,44 @@
+{
+  "name": "Shefet Dunes",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{C}"
+        }
+      ],
+      "text": "{T}: Add {C}."
+    },
+    {
+      "cost": "{T}, life:1",
+      "effects": [
+        {
+          "addMana": "{W}"
+        }
+      ],
+      "text": "{T}, Pay 1 life: Add {W}."
+    },
+    {
+      "cost": "{2}{W}{W}, {T}, sacrificeAny:Desert",
+      "sorcery": true,
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{2}{W}{W}, {T}, Sacrifice a Desert: Creatures you control get +1/+1 until end of turn. Activate only as a sorcery."
+    }
+  ]
+}

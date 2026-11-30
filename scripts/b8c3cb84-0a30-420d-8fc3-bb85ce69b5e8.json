@@ -1,0 +1,34 @@
+{
+  "name": "Ukkima, Stalking Shadow",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "Ukkima can't be blocked."
+    },
+    {
+      "trigger": "leaves",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "power": "self"
+          },
+          "to": "target"
+        },
+        {
+          "gainLife": {
+            "power": "self"
+          }
+        }
+      ],
+      "text": "When Ukkima leaves the battlefield, it deals X damage to target player and you gain X life, where X is its power."
+    }
+  ]
+}

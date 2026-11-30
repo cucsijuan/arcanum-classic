@@ -1,0 +1,50 @@
+{
+  "name": "Turntimber Sower",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "batched": true,
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Plant",
+            "types": "Creature — Plant",
+            "colors": [
+              "G"
+            ],
+            "power": 0,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever one or more land cards are put into your graveyard from anywhere, create a 0/1 green Plant creature token."
+    },
+    {
+      "cost": "{G}, sacrificeAny:creature*3",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "target land card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{G}, Sacrifice three creatures: Return target land card from your graveyard to your hand."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Force of Vigor",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": {
+      "not": "yourTurn"
+    },
+    "extra": {
+      "exileFromHand": {
+        "colors": [
+          "G"
+        ]
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "enchantment"
+          ]
+        },
+        "upTo": 2,
+        "text": "up to two target artifacts and/or enchantments"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      }
+    ],
+    "text": "Destroy up to two target artifacts and/or enchantments."
+  }
+}

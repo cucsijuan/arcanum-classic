@@ -1,0 +1,64 @@
+{
+  "name": "Simulacrum Synthesizer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When this artifact enters, scry 2."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "other": true,
+        "controller": "you",
+        "minManaValue": 3
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "power": 0,
+            "toughness": 0,
+            "colors": [],
+            "keywords": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "pump": [
+                    {
+                      "count": {
+                        "types": [
+                          "artifact"
+                        ]
+                      }
+                    },
+                    {
+                      "count": {
+                        "types": [
+                          "artifact"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "text": "This token gets +1/+1 for each artifact you control."
+              }
+            ],
+            "text": "This token gets +1/+1 for each artifact you control."
+          }
+        }
+      ],
+      "text": "Whenever another artifact you control with mana value 3 or greater enters, create a 0/0 colorless Construct artifact creature token with \"This token gets +1/+1 for each artifact you control.\""
+    }
+  ]
+}

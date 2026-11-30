@@ -1,0 +1,27 @@
+{
+  "name": "Plasm Capture",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "atYourNextFirstMainPhase": {
+          "effects": [
+            {
+              "addManaCombination": "triggerAmount"
+            }
+          ],
+          "text": "Add X mana in any combination of colors, where X is the countered spell's mana value."
+        },
+        "amount": {
+          "manaValue": "target"
+        }
+      },
+      {
+        "counter": "target"
+      }
+    ],
+    "text": "Counter target spell. At the beginning of your next first main phase, add X mana in any combination of colors, where X is that spell's mana value."
+  }
+}

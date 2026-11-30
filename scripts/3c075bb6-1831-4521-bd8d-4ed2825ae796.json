@@ -1,0 +1,33 @@
+{
+  "name": "World Shaper",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "may": "Mill three cards?",
+          "effects": [
+            {
+              "mill": 3
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may mill three cards."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimateAll": {
+            "types": [
+              "land"
+            ]
+          },
+          "tapped": true
+        }
+      ],
+      "text": "When this creature dies, return all land cards from your graveyard to the battlefield tapped."
+    }
+  ]
+}

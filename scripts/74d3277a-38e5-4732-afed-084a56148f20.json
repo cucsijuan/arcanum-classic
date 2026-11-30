@@ -1,0 +1,28 @@
+{
+  "name": "Mana Drain",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "atYourNextMainPhase": {
+          "effects": [
+            {
+              "addMana": "{C}",
+              "times": "triggerAmount"
+            }
+          ],
+          "text": "Add an amount of {C} equal to that spell's mana value."
+        },
+        "amount": {
+          "manaValue": "target"
+        }
+      },
+      {
+        "counter": "target"
+      }
+    ],
+    "text": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value."
+  }
+}

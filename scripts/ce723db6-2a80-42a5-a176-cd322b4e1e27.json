@@ -1,0 +1,41 @@
+{
+  "name": "Back in Town",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Assassin"
+            },
+            {
+              "subtype": "Mercenary"
+            },
+            {
+              "subtype": "Pirate"
+            },
+            {
+              "subtype": "Rogue"
+            },
+            {
+              "subtype": "Warlock"
+            }
+          ],
+          "types": [
+            "creature"
+          ]
+        },
+        "countOf": "X",
+        "text": "X target outlaw creature cards from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "eachTarget"
+      }
+    ],
+    "text": "Return X target outlaw creature cards from your graveyard to the battlefield."
+  }
+}

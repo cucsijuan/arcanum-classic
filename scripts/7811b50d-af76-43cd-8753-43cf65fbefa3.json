@@ -1,0 +1,52 @@
+{
+  "name": "Dune Chanter",
+  "rules": [
+    "YourLandCardsOffBattlefieldAreDeserts"
+  ],
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "addSubtypes": [
+          "Desert"
+        ]
+      },
+      "text": "Lands you control and land cards you own that aren't on the battlefield are Deserts in addition to their other types."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "grantsMana": "any"
+      },
+      "text": "Lands you control have \"{T}: Add one mana of any color.\""
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "mill": 2
+        },
+        {
+          "gainLife": {
+            "milled": {
+              "types": [
+                "land"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "{T}: Mill two cards. You gain 1 life for each land card milled this way."
+    }
+  ]
+}

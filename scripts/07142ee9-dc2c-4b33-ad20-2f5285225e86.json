@@ -1,0 +1,46 @@
+{
+  "name": "Nexus of Becoming",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "exileFromOwnHand": 1,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "upTo": true
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {}
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "copy": "exiled",
+              "setPower": 3,
+              "setToughness": 3,
+              "addTypes": [
+                "artifact",
+                "creature"
+              ],
+              "addSubtypes": [
+                "Golem"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, draw a card. Then you may exile an artifact or creature card from your hand. If you do, create a token that's a copy of the exiled card, except it's a 3/3 Golem artifact creature in addition to its other types."
+    }
+  ]
+}

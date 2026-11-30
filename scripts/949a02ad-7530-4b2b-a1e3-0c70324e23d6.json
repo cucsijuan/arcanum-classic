@@ -1,0 +1,81 @@
+{
+  "name": "Dead Before Sunrise",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": {
+          "each": {
+            "anyOf": [
+              {
+                "subtype": "Assassin"
+              },
+              {
+                "subtype": "Mercenary"
+              },
+              {
+                "subtype": "Pirate"
+              },
+              {
+                "subtype": "Rogue"
+              },
+              {
+                "subtype": "Warlock"
+              }
+            ],
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "become": {
+          "each": {
+            "anyOf": [
+              {
+                "subtype": "Assassin"
+              },
+              {
+                "subtype": "Mercenary"
+              },
+              {
+                "subtype": "Pirate"
+              },
+              {
+                "subtype": "Rogue"
+              },
+              {
+                "subtype": "Warlock"
+              }
+            ],
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "abilities": [
+          {
+            "cost": "{T}",
+            "targets": [
+              "creature"
+            ],
+            "effects": [
+              {
+                "bite": "self",
+                "to": "target"
+              }
+            ],
+            "text": "{T}: This creature deals damage equal to its power to target creature."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, outlaw creatures you control get +1/+0 and gain \"{T}: This creature deals damage equal to its power to target creature.\""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Smirking Spelljacker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "opponent",
+          "text": "target spell an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileSpell": "target",
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, exile target spell an opponent controls."
+    },
+    {
+      "trigger": "attacks",
+      "if": "cardsExiledWithThis",
+      "effects": [
+        {
+          "castOneExiledWithThisFree": true
+        }
+      ],
+      "text": "Whenever this creature attacks, if a card is exiled with it, you may cast the exiled card without paying its mana cost."
+    }
+  ]
+}

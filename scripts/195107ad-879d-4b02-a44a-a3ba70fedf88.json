@@ -1,0 +1,27 @@
+{
+  "name": "Desert",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "step": "EndCombat"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "{T}: This land deals 1 damage to target attacking creature. Activate only during the end of combat step."
+    }
+  ]
+}

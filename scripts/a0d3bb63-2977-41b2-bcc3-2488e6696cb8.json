@@ -1,0 +1,42 @@
+{
+  "name": "Harvester of Misery",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "pump": [
+            -2,
+            -2
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "other": true,
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, other creatures get -2/-2 until end of turn."
+    },
+    {
+      "cost": "{1}{B}, discardThis",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            -2,
+            -2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{1}{B}, Discard this card: Target creature gets -2/-2 until end of turn."
+    }
+  ]
+}

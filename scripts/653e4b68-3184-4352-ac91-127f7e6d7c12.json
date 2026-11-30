@@ -1,0 +1,25 @@
+{
+  "name": "Port Razer",
+  "cantAttackPlayerAttackedThisTurn": true,
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "additionalCombat": true
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, untap each creature you control. After this phase, there is an additional combat phase."
+    }
+  ]
+}

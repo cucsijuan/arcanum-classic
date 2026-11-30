@@ -1,0 +1,57 @@
+{
+  "name": "Kirri, Talented Sprout",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Plant"
+            },
+            {
+              "subtype": "Treefolk"
+            }
+          ]
+        },
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Other Plants and Treefolk you control get +2/+0."
+    },
+    {
+      "trigger": "postcombatMain",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Plant"
+              },
+              {
+                "subtype": "Treefolk"
+              },
+              {
+                "types": [
+                  "land"
+                ]
+              }
+            ]
+          },
+          "text": "target Plant, Treefolk, or land card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "At the beginning of each of your postcombat main phases, return target Plant, Treefolk, or land card from your graveyard to your hand."
+    }
+  ]
+}

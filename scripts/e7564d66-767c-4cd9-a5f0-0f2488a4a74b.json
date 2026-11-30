@@ -1,0 +1,53 @@
+{
+  "name": "Heliod's Intervention",
+  "spell": {
+    "modes": [
+      {
+        "text": "Destroy X target artifacts and/or enchantments.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "enchantment"
+                  ]
+                }
+              ]
+            },
+            "countOf": "X",
+            "text": "X target artifacts and/or enchantments"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "eachTarget"
+          }
+        ]
+      },
+      {
+        "text": "Target player gains twice X life.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "gainLife": {
+              "quantity": "X",
+              "times": 2
+            },
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

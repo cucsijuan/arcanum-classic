@@ -1,0 +1,46 @@
+{
+  "name": "Queen Marchesa",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When Queen Marchesa enters, you become the monarch."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "all": [
+          {
+            "not": "monarch"
+          },
+          {
+            "not": "noMonarch"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Assassin",
+            "types": "Creature — Assassin",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Deathtouch",
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, if an opponent is the monarch, create a 1/1 black Assassin creature token with deathtouch and haste."
+    }
+  ]
+}

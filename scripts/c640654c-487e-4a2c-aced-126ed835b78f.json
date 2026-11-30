@@ -1,0 +1,32 @@
+{
+  "name": "Unlicensed Hearse",
+  "powerFrom": "cardsExiledWithSource",
+  "toughnessFrom": "cardsExiledWithSource",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targetRule": "sameGraveyard",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "optional": true
+        },
+        {
+          "kind": "graveyardCard",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "exile": "target2",
+          "linked": true
+        }
+      ],
+      "text": "{T}: Exile up to two target cards from a single graveyard."
+    }
+  ]
+}

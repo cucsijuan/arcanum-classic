@@ -1,0 +1,53 @@
+{
+  "name": "Ghostly Pilferer",
+  "abilities": [
+    {
+      "trigger": "becomesUntapped",
+      "filter": {
+        "self": true,
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2} to draw a card?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature becomes untapped, you may pay {2}. If you do, draw a card."
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "controller": "opponent",
+        "notCastFromHand": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an opponent casts a spell from anywhere other than their hand, draw a card."
+    },
+    {
+      "cost": "discard",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "Discard a card: This creature can't be blocked this turn."
+    }
+  ]
+}

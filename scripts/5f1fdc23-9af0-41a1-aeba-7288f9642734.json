@@ -1,0 +1,68 @@
+{
+  "name": "Mari, the Killing Quill",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "exile": "triggered",
+          "withCounter": "hit"
+        }
+      ],
+      "text": "Whenever a creature an opponent controls dies, exile it with a hit counter on it."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Assassin"
+            },
+            {
+              "subtype": "Mercenary"
+            },
+            {
+              "subtype": "Rogue"
+            }
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "mayRemoveCounterFromExiled": "hit",
+                "ownedBy": "triggeredPlayer",
+                "then": [
+                  {
+                    "draw": 1
+                  },
+                  {
+                    "tokens": 2,
+                    "token": "Treasure"
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, you may remove a hit counter from a card that player owns in exile. If you do, draw a card and create two Treasure tokens."
+          }
+        ]
+      },
+      "text": "Assassins, Mercenaries, and Rogues you control have deathtouch and \"Whenever this creature deals combat damage to a player, you may remove a hit counter from a card that player owns in exile. If you do, draw a card and create two Treasure tokens.\""
+    }
+  ]
+}

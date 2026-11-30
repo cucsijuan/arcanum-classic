@@ -1,0 +1,80 @@
+{
+  "name": "Oko, Thief of Crowns",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "+2: Create a Food token."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "permanent": true,
+          "loseAbilities": true,
+          "setTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Elk"
+          ],
+          "setColors": [
+            "G"
+          ],
+          "power": 3,
+          "toughness": 3
+        }
+      ],
+      "text": "+1: Target artifact or creature loses all abilities and becomes a green Elk creature with base power and toughness 3/3."
+    },
+    {
+      "cost": "-5",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "maxPower": 3
+          },
+          "text": "target creature an opponent controls with power 3 or less"
+        }
+      ],
+      "effects": [
+        {
+          "exchangeControl": "target",
+          "with": "target2"
+        }
+      ],
+      "text": "−5: Exchange control of target artifact or creature you control and target creature an opponent controls with power 3 or less."
+    }
+  ]
+}

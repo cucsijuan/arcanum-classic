@@ -1,0 +1,59 @@
+{
+  "name": "Fain, the Broker",
+  "abilities": [
+    {
+      "cost": "{T}, sacrificeAny:creature",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "{T}, Sacrifice a creature: Put two +1/+1 counters on target creature."
+    },
+    {
+      "cost": "{T}, removeCounterFrom:creature",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "{T}, Remove a counter from a creature you control: Create a Treasure token."
+    },
+    {
+      "cost": "{T}, sacrificeAny:artifact",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Inkling",
+            "types": "Creature — Inkling",
+            "colors": [
+              "W",
+              "B"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice an artifact: Create a 2/1 white and black Inkling creature token with flying."
+    },
+    {
+      "cost": "{3}{B}",
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "{3}{B}: Untap Fain, the Broker."
+    }
+  ]
+}

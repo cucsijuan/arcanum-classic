@@ -1,0 +1,40 @@
+{
+  "name": "Descend upon the Sinful",
+  "spell": {
+    "effects": [
+      {
+        "exile": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        }
+      },
+      {
+        "if": {
+          "cardTypesInGraveyard": 4
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Angel",
+              "types": "Creature — Angel",
+              "colors": [
+                "W"
+              ],
+              "power": 4,
+              "toughness": 4,
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Exile all creatures.\nDelirium — Create a 4/4 white Angel creature token with flying if there are four or more card types among cards in your graveyard."
+  }
+}

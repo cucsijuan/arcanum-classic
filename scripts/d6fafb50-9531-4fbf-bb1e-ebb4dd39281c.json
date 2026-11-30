@@ -1,0 +1,57 @@
+{
+  "name": "Finale of Promise",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "instant"
+          ],
+          "maxManaValueX": true
+        },
+        "optional": true,
+        "text": "up to one target instant card from your graveyard with mana value X or less"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "sorcery"
+          ],
+          "maxManaValueX": true
+        },
+        "optional": true,
+        "text": "up to one target sorcery card from your graveyard with mana value X or less"
+      }
+    ],
+    "effects": [
+      {
+        "castFromGraveyard": {},
+        "card": "target",
+        "free": true,
+        "maxManaValue": "X"
+      },
+      {
+        "castFromGraveyard": {},
+        "card": "target2",
+        "free": true,
+        "maxManaValue": "X"
+      },
+      {
+        "if": {
+          "xAtLeast": 10
+        },
+        "then": [
+          {
+            "copySpell": "castThisWay",
+            "count": 2
+          }
+        ]
+      }
+    ],
+    "text": "You may cast up to one target instant card and/or up to one target sorcery card from your graveyard each with mana value X or less without paying their mana costs. If a spell cast this way would be put into your graveyard, exile it instead. If X is 10 or more, copy each of those spells twice. You may choose new targets for the copies."
+  }
+}

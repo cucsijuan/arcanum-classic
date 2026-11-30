@@ -1,0 +1,31 @@
+{
+  "name": "Arcane Bombardment",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "nth": 1,
+      "effects": [
+        {
+          "exileRandomFromGraveyard": 1,
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "linked": true
+        },
+        {
+          "castCopiesOfExiledFree": "exiledWithThis"
+        }
+      ],
+      "text": "Whenever you cast your first instant or sorcery spell each turn, exile an instant or sorcery card at random from your graveyard. Then copy each card exiled with this enchantment. You may cast any number of the copies without paying their mana costs."
+    }
+  ]
+}

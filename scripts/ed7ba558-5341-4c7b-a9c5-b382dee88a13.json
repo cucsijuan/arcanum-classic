@@ -1,0 +1,21 @@
+{
+  "name": "Crackling Spellslinger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "effects": [
+        {
+          "nextSpellThisTurnHas": "storm",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, if you cast it, the next instant or sorcery spell you cast this turn has storm."
+    }
+  ]
+}

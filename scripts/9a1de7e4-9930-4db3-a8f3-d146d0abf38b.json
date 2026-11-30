@@ -1,0 +1,33 @@
+{
+  "name": "Edric, Spymaster of Trest",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "when": {
+        "not": "triggeredPlayerIsYou"
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "may": "Draw a card?",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ],
+          "who": "triggered"
+        }
+      ],
+      "text": "Whenever a creature deals combat damage to one of your opponents, its controller may draw a card."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Crime // Punishment",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "opponent",
+            "filter": {
+              "types": [
+                "creature",
+                "enchantment"
+              ]
+            },
+            "text": "target creature or enchantment card from an opponent's graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ],
+        "text": "Put target creature or enchantment card from an opponent's graveyard onto the battlefield under your control."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "artifact",
+                  "creature",
+                  "enchantment"
+                ],
+                "controller": "any",
+                "manaValueIsX": true
+              }
+            }
+          }
+        ],
+        "text": "Destroy each artifact, creature, and enchantment with mana value X."
+      }
+    }
+  ]
+}

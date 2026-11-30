@@ -1,0 +1,32 @@
+{
+  "name": "Diluvian Primordial",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "perPlayer": true,
+          "optional": true,
+          "text": "up to one target instant or sorcery card from that player's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyard": {},
+          "card": "eachTarget",
+          "free": true,
+          "perPlayer": true
+        }
+      ],
+      "text": "When this creature enters, for each opponent, you may cast up to one target instant or sorcery card from that player's graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead."
+    }
+  ]
+}

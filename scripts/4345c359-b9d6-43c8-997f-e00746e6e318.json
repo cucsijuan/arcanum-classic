@@ -1,0 +1,32 @@
+{
+  "name": "Genesis Hydra",
+  "entersWithCounters": "X",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "lookAtTop": "spellX",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker",
+              "battle"
+            ],
+            "not": [
+              "land"
+            ]
+          },
+          "maxManaValue": "spellX",
+          "take": 1,
+          "to": "battlefield",
+          "revealAll": true,
+          "rest": "shuffle"
+        }
+      ],
+      "text": "When you cast this spell, reveal the top X cards of your library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield. Then shuffle the rest into your library."
+    }
+  ]
+}

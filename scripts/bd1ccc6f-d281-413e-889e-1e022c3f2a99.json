@@ -1,0 +1,143 @@
+{
+  "name": "Misfortune Teller",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "exile": "target"
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Rogue",
+                "types": "Creature — Rogue",
+                "colors": [
+                  "B"
+                ],
+                "power": 2,
+                "toughness": 2
+              }
+            }
+          ],
+          "else": [
+            {
+              "if": {
+                "target": "target",
+                "is": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "exile": "target"
+                },
+                {
+                  "tokens": 1,
+                  "token": "Treasure"
+                }
+              ],
+              "else": [
+                {
+                  "exile": "target"
+                },
+                {
+                  "gainLife": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or deals combat damage to a player, exile target card from a graveyard. If it was a creature card, create a 2/2 black Rogue creature token. If it was a land card, create a Treasure token. Otherwise, you gain 3 life."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "exile": "target"
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Rogue",
+                "types": "Creature — Rogue",
+                "colors": [
+                  "B"
+                ],
+                "power": 2,
+                "toughness": 2
+              }
+            }
+          ],
+          "else": [
+            {
+              "if": {
+                "target": "target",
+                "is": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "exile": "target"
+                },
+                {
+                  "tokens": 1,
+                  "token": "Treasure"
+                }
+              ],
+              "else": [
+                {
+                  "exile": "target"
+                },
+                {
+                  "gainLife": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or deals combat damage to a player, exile target card from a graveyard. If it was a creature card, create a 2/2 black Rogue creature token. If it was a land card, create a Treasure token. Otherwise, you gain 3 life."
+    }
+  ]
+}

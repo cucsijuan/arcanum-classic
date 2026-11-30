@@ -1,0 +1,35 @@
+{
+  "name": "Brainstealer Dragon",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "of": "opponents",
+          "chooseOne": false,
+          "forever": true,
+          "anyColorMana": true
+        }
+      ],
+      "text": "At the beginning of your end step, exile the top card of each opponent's library. You may play those cards for as long as they remain exiled. If you cast a spell this way, you may spend mana as though it were mana of any color to cast it."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "not": [
+          "land"
+        ],
+        "controller": "you",
+        "notOwnedByYou": true
+      },
+      "effects": [
+        {
+          "loseLife": "triggeredManaValue",
+          "who": "triggeredOwner"
+        }
+      ],
+      "text": "Whenever a nonland permanent an opponent owns enters the battlefield under your control, they lose life equal to its mana value."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Cruel Ultimatum",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "sacrifice": 1,
+        "who": "target",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "discard": 3,
+        "who": "target"
+      },
+      {
+        "loseLife": 5,
+        "who": "target"
+      },
+      {
+        "returnFromGraveyard": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you"
+        }
+      },
+      {
+        "draw": 3
+      },
+      {
+        "gainLife": 5
+      }
+    ],
+    "text": "Target opponent sacrifices a creature of their choice, discards three cards, then loses 5 life. You return a creature card from your graveyard to your hand, draw three cards, then gain 5 life."
+  }
+}

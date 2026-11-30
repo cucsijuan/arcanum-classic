@@ -1,0 +1,45 @@
+{
+  "name": "Wreck and Rebuild",
+  "spell": {
+    "modes": [
+      {
+        "text": "Destroy target artifact or enchantment.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            }
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Mill five cards, then you may put a land card from your graveyard onto the battlefield tapped.",
+        "effects": [
+          {
+            "mill": 5
+          },
+          {
+            "returnFromGraveyard": {
+              "types": [
+                "land"
+              ]
+            },
+            "to": "battlefield",
+            "upTo": true,
+            "tapped": true
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

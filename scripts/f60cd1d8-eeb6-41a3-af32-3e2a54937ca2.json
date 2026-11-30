@@ -1,0 +1,38 @@
+{
+  "name": "Thieving Amalgam",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "effects": [
+        {
+          "manifest": 1,
+          "of": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, you manifest the top card of that player's library."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "notOwnedByYou": true
+      },
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredOwner"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever a creature you control but don't own dies, its owner loses 2 life and you gain 2 life."
+    }
+  ]
+}

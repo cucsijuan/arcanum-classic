@@ -1,0 +1,39 @@
+{
+  "name": "Esoteric Duplicator",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2}?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "atNextEndStepAbout": "triggered",
+              "effects": [
+                {
+                  "copy": "triggered"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice this artifact or another artifact, you may pay {2}. If you do, at the beginning of the next end step, create a token that's a copy of that artifact."
+    },
+    {
+      "cost": "{2}, sacrifice",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}, Sacrifice this artifact: Draw a card."
+    }
+  ]
+}

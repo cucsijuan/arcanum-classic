@@ -1,0 +1,65 @@
+{
+  "name": "Primal Command",
+  "spell": {
+    "chooseCount": 2,
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Target player gains 7 life.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "gainLife": 7,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Put target noncreature permanent on top of its owner's library.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "not": [
+                "creature"
+              ]
+            },
+            "text": "target noncreature permanent"
+          }
+        ],
+        "effects": [
+          {
+            "toLibrary": "target",
+            "top": true
+          }
+        ]
+      },
+      {
+        "text": "Target player shuffles their graveyard into their library.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "shuffleGraveyard": "target"
+          }
+        ]
+      },
+      {
+        "text": "Search your library for a creature card, reveal it, put it into your hand, then shuffle.",
+        "effects": [
+          {
+            "search": {
+              "types": [
+                "creature"
+              ]
+            },
+            "reveal": true
+          }
+        ]
+      }
+    ]
+  }
+}

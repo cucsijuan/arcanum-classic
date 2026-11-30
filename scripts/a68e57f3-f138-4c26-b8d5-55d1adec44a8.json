@@ -1,0 +1,64 @@
+{
+  "name": "Transmutation Font",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Create a Blood token",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": "Blood"
+                }
+              ]
+            },
+            {
+              "text": "Create a Clue token",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": "Clue"
+                }
+              ]
+            },
+            {
+              "text": "Create a Food token",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": "Food"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Create your choice of a Blood token, a Clue token, or a Food token."
+    },
+    {
+      "cost": "{3}, {T}, sacrificeAny:artifact*3",
+      "sacrificeFilter": {
+        "types": [
+          "artifact"
+        ],
+        "token": true
+      },
+      "sacrificeDifferentNames": true,
+      "sorcery": true,
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "to": "battlefield"
+        }
+      ],
+      "text": "{3}, {T}, Sacrifice three artifact tokens with different names: Search your library for an artifact card, put it onto the battlefield, then shuffle. Activate only as a sorcery."
+    }
+  ]
+}

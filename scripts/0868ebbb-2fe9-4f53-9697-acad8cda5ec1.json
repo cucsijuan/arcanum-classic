@@ -1,0 +1,76 @@
+{
+  "name": "Greed's Gambit",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 3
+        },
+        {
+          "gainLife": 6
+        },
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Bat",
+            "types": "Creature — Bat",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, you draw three cards, gain 6 life, and create three 2/1 black Bat creature tokens with flying."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "you"
+        },
+        {
+          "loseLife": 2
+        },
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "you"
+        }
+      ],
+      "text": "At the beginning of your end step, you discard a card, lose 2 life, and sacrifice a creature."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "discard": 3,
+          "who": "you"
+        },
+        {
+          "loseLife": 6
+        },
+        {
+          "sacrifice": 3,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "you"
+        }
+      ],
+      "text": "When this enchantment leaves the battlefield, you discard three cards, lose 6 life, and sacrifice three creatures."
+    }
+  ]
+}

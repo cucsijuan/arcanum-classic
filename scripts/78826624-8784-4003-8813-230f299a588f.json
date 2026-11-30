@@ -1,0 +1,97 @@
+{
+  "name": "Outlaws' Merriment",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "3/1 Human Warrior with trample and haste.",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Human Warrior",
+                    "types": "Creature — Human Warrior",
+                    "colors": [
+                      "R",
+                      "W"
+                    ],
+                    "power": 3,
+                    "toughness": 1,
+                    "keywords": [
+                      "Trample",
+                      "Haste"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "text": "2/1 Human Cleric with lifelink and haste.",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Human Cleric",
+                    "types": "Creature — Human Cleric",
+                    "colors": [
+                      "R",
+                      "W"
+                    ],
+                    "power": 2,
+                    "toughness": 1,
+                    "keywords": [
+                      "Lifelink",
+                      "Haste"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "text": "1/2 Human Rogue with haste and \"When this token enters, it deals 1 damage to any target.\"",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Human Rogue",
+                    "types": "Creature — Human Rogue",
+                    "colors": [
+                      "R",
+                      "W"
+                    ],
+                    "power": 1,
+                    "toughness": 2,
+                    "keywords": [
+                      "Haste"
+                    ],
+                    "abilities": [
+                      {
+                        "trigger": "enters",
+                        "targets": [
+                          "any"
+                        ],
+                        "effects": [
+                          {
+                            "damage": 1,
+                            "to": "target"
+                          }
+                        ],
+                        "text": "When this token enters, it deals 1 damage to any target."
+                      }
+                    ],
+                    "text": "Haste\nWhen this token enters, it deals 1 damage to any target."
+                  }
+                }
+              ]
+            }
+          ],
+          "atRandom": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, choose one at random. Create a red and white creature token with those characteristics."
+    }
+  ]
+}

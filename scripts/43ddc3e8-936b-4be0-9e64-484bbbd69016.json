@@ -1,0 +1,56 @@
+{
+  "name": "Collective Defiance",
+  "escalate": "{1}",
+  "spell": {
+    "chooseCount": 3,
+    "upTo": true,
+    "text": "Choose one or more —",
+    "modes": [
+      {
+        "text": "Target player discards all the cards in their hand, then draws that many cards.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "discardHand": "target"
+          },
+          {
+            "draw": {
+              "discarded": {}
+            },
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Collective Defiance deals 4 damage to target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Collective Defiance deals 3 damage to target opponent or planeswalker.",
+        "targets": [
+          {
+            "kind": "playerOrPlaneswalker",
+            "controller": "opponent",
+            "text": "target opponent or planeswalker"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

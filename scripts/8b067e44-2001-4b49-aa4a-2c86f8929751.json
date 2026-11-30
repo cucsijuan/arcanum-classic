@@ -1,0 +1,31 @@
+{
+  "name": "Omenpath Journey",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "searchExileWithThis": {
+            "types": [
+              "land"
+            ]
+          },
+          "count": 5,
+          "differentNames": true
+        }
+      ],
+      "text": "When this enchantment enters, search your library for up to five land cards that have different names, exile them, then shuffle."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "putRandomExiledWithThis": {
+            "tapped": true
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, choose a card at random exiled with this enchantment and put it onto the battlefield tapped."
+    }
+  ]
+}

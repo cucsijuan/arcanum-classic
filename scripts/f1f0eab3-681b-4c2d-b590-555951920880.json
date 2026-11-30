@@ -1,0 +1,27 @@
+{
+  "name": "Buried in the Garden",
+  "landManaBonus": "enchantedAnyColor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this Aura enters, exile target nonland permanent you don't control until this Aura leaves the battlefield."
+    }
+  ]
+}

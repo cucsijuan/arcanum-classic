@@ -1,0 +1,35 @@
+{
+  "name": "Smoldering Stagecoach",
+  "powerFrom": {
+    "graveyard": {
+      "types": [
+        "instant",
+        "sorcery"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "nextSpellThisTurnHas": "cascade",
+          "filter": {
+            "types": [
+              "instant"
+            ]
+          }
+        },
+        {
+          "nextSpellThisTurnHas": "cascade",
+          "filter": {
+            "types": [
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, the next instant spell and the next sorcery spell you cast this turn each have cascade."
+    }
+  ]
+}

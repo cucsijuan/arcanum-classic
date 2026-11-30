@@ -1,0 +1,78 @@
+{
+  "name": "Discreet Retreat",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addManaOneColor": 2,
+                "onlyFor": {
+                  "anyOf": [
+                    {
+                      "subtype": "Assassin"
+                    },
+                    {
+                      "subtype": "Mercenary"
+                    },
+                    {
+                      "subtype": "Pirate"
+                    },
+                    {
+                      "subtype": "Rogue"
+                    },
+                    {
+                      "subtype": "Warlock"
+                    }
+                  ]
+                },
+                "abilitiesToo": true
+              }
+            ],
+            "text": "{T}: Add two mana of any one color. Spend this mana only to cast outlaw spells or activate abilities of outlaw sources."
+          }
+        ]
+      },
+      "text": "Enchanted land has \"{T}: Add two mana of any one color. Spend this mana only to cast outlaw spells or activate abilities of outlaw sources.\""
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Assassin"
+          },
+          {
+            "subtype": "Mercenary"
+          },
+          {
+            "subtype": "Pirate"
+          },
+          {
+            "subtype": "Rogue"
+          },
+          {
+            "subtype": "Warlock"
+          }
+        ]
+      },
+      "nth": 1,
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever you cast your first outlaw spell each turn, you draw a card and you lose 1 life."
+    }
+  ]
+}

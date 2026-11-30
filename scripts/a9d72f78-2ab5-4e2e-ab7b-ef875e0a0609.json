@@ -1,0 +1,68 @@
+{
+  "name": "Lost Jitte",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage, put a charge counter on Lost Jitte."
+    },
+    {
+      "cost": "removeCounters:1:charge",
+      "chooseCount": 1,
+      "text": "Remove a charge counter from Lost Jitte: Choose one —",
+      "modes": [
+        {
+          "text": "Untap target land.",
+          "targets": [
+            "land"
+          ],
+          "effects": [
+            {
+              "untap": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target creature can't block this turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Can't block"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Put a +1/+1 counter on equipped creature.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "attached"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
