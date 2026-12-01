@@ -1,0 +1,50 @@
+{
+  "name": "Nim Deathmantle",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Intimidate"
+        ],
+        "setColors": [
+          "B"
+        ],
+        "setSubtypes": [
+          "Zombie"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2, has intimidate, and is a black Zombie."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {4} to return that card to the battlefield and attach Nim Deathmantle to it?",
+          "mana": "{4}",
+          "effects": [
+            {
+              "reanimate": "triggered"
+            },
+            {
+              "attach": "enteredThisWay"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken creature is put into your graveyard from the battlefield, you may pay {4}. If you do, return that card to the battlefield and attach this Equipment to it."
+    }
+  ]
+}

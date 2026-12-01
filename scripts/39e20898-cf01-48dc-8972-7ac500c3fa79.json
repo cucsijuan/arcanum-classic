@@ -1,0 +1,35 @@
+{
+  "name": "Ghoulish Procession",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "batched": true,
+      "oncePerTurn": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "token": false
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2,
+            "keywords": [
+              "Decayed"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever one or more nontoken creatures die, create a 2/2 black Zombie creature token with decayed. This ability triggers only once each turn."
+    }
+  ]
+}

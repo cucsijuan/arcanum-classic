@@ -1,0 +1,25 @@
+{
+  "name": "Vindictive Vampire",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever another creature you control dies, this creature deals 1 damage to each opponent and you gain 1 life."
+    }
+  ]
+}
