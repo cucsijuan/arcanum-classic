@@ -452,6 +452,29 @@
     }
   ],
 
+  // The online singles market, the computer's second website (from "since" on). Printings and real-world prices come
+  // from career/mart.json.gz (tools/mart_prices.py, run before each release). A copy's base price is "base" cents plus
+  // "perEuro" cents per euro cent, never under "floor" times the most the store or the forum asks. Each day a printing
+  // is listed by chance ("listed" by rarity, times "eras" by its set's era, "specialFactor" for special arts,
+  // "foilFactor" for the foil copies of a card that also comes non-foil), by 1-4 sellers ("sellers": weights by era):
+  // the cheapest at the base plus up to "noise", the others up to "most" times the base.
+  "mart": {
+    "since": "2026-12-01",
+    "name": "CardMart",
+    "base": 200, "perEuro": 2, "floor": 1.25,
+    "listed": { "common": 0.9, "uncommon": 0.75, "rare": 0.55, "mythic": 0.25, "special": 0.3, "bonus": 0.3 },
+    "eras": { "new": 1, "mid": 0.6, "old": 0.3 },
+    "specialFactor": 0.6, "foilFactor": 0.3,
+    "sellers": { "new": [25, 30, 25, 20], "mid": [40, 30, 20, 10], "old": [55, 30, 10, 5] },
+    "copies": [50, 25, 15, 10],
+    "noise": 0.05, "most": 3,
+    "nicknames": ["binderdragon", "TopdeckTina", "mana_screwed", "CardboardKing", "sleevesnstuff", "PlaysetPete",
+                  "foilfiend99", "TheBulkBin", "ManaFlood", "lgs_rat", "DraftChamp", "graveyard_greg", "TappedOut_Tom",
+                  "mulligan_mia", "SecondaryMarketSam", "shuffle_up", "CollectorKai", "netdecker", "the_card_cave",
+                  "PauperPaula", "rare_drawer", "tokens4days", "SideboardSue", "OldBorderOtto", "commander_carl",
+                  "MintCondition", "deckbox_dan", "LandDropLuis", "stack_resolver", "BoosterBrewer"]
+  },
+
   // Visitors fill an event's seats after the regulars.
   "visitors": ["Alex Moreno", "Priya Nair", "Tomasz Wolski", "Grace Lin", "Diego Herrera", "Hana Sato", "Owen Clarke",
                "Fatima Diallo", "Lukas Becker", "Maya Cohen", "Rafael Souza", "Nora Lindqvist", "Ivan Petrov", "Aisha Karim",

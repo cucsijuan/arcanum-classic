@@ -159,6 +159,14 @@ A game still running after 30 s is reported with its turn, its event count and i
 
 ## 10. Release
 
+Run `python3 tools/mart_prices.py` before each release. It rewrites `career/mart.json.gz`, the printings and real-world prices
+the online singles market (CardMart) lists. It keeps the card data source's paper, English, non-digital printings of cards
+legal in the formats `sources.json` includes, and skips token-like set types. Prices are frozen per run, so every player and
+the career service work out the same market. Commit the new file with the release. A set's era (new, mid, old) comes from
+its release date, so a set added since the last run is listed only after this run. `mart.since` in `career/career.json` is the
+first day the market is open. It only needs to be set once, to a date no later than the release that first ships the market
+(it is 2026-12-01). Later releases leave it. Careers before that day replay unchanged, since the market changes nothing but its own purchases.
+
 Bump the module version (and the engine API version when the module needs new engine features), then follow the release workflow.
 The workflow makes `card-data.bin` with `tools/PrepareCardData` from the game repository's `main` branch, so that branch must
 have the tool before the tag is pushed.
