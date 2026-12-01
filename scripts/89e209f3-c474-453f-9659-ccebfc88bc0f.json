@@ -1,0 +1,36 @@
+{
+  "name": "Ride's End",
+  "costReduction": {
+    "amount": 3,
+    "ifTargets": {
+      "tapped": true
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      }
+    ],
+    "text": "Exile target creature or Vehicle."
+  }
+}

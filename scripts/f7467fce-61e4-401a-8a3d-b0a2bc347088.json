@@ -1,0 +1,66 @@
+{
+  "name": "Cloudspire Skycycle",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ],
+            "other": true
+          },
+          "text": "other target Vehicle or creature you control"
+        },
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ],
+            "other": true
+          },
+          "optional": true,
+          "text": "other target Vehicle or creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "distributeCounters": 2
+        }
+      ],
+      "text": "When this Vehicle enters, distribute two +1/+1 counters among one or two other target Vehicles and/or creatures you control."
+    },
+    {
+      "cost": "crew:1",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 1"
+    }
+  ]
+}

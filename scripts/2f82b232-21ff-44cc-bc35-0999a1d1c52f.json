@@ -1,0 +1,35 @@
+{
+  "name": "Lightning Runner",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "getEnergy": 2
+        },
+        {
+          "mayPay": "Pay eight {E}?",
+          "cost": {
+            "energy": 8
+          },
+          "effects": [
+            {
+              "untap": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              }
+            },
+            {
+              "additionalCombat": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you get {E}{E}, then you may pay eight {E}. If you pay, untap all creatures you control, and after this phase, there is an additional combat phase."
+    }
+  ]
+}

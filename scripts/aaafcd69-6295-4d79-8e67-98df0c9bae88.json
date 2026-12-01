@@ -1,0 +1,65 @@
+{
+  "name": "Mu Yanling, Wind Rider",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vehicle",
+            "types": "Artifact — Vehicle",
+            "power": 3,
+            "toughness": 2,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "crew:1",
+                "effects": [
+                  {
+                    "become": "self",
+                    "addTypes": [
+                      "creature"
+                    ]
+                  }
+                ],
+                "text": "Crew 1"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When Mu Yanling enters, create a 3/2 colorless Vehicle artifact token with crew 1."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Vehicle"
+        },
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Vehicles you control have flying."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more creatures you control with flying deal combat damage to a player, draw a card."
+    }
+  ]
+}

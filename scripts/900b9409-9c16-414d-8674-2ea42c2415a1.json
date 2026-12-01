@@ -1,0 +1,29 @@
+{
+  "name": "Magmakin Artillerist",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever you discard one or more cards, this creature deals that much damage to each opponent."
+    },
+    {
+      "trigger": "cycled",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "When you cycle this card, it deals 1 damage to each opponent."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Tune Up",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "text": "target artifact card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "if": {
+          "enteredThisWay": {
+            "subtype": "Vehicle"
+          }
+        },
+        "then": [
+          {
+            "become": "enteredThisWay",
+            "addTypes": [
+              "artifact",
+              "creature"
+            ],
+            "permanent": true
+          }
+        ]
+      }
+    ],
+    "text": "Return target artifact card from your graveyard to the battlefield. If it's a Vehicle, it becomes an artifact creature."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Oviya, Automech Artisan",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "attackingYourOpponent": true
+        },
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Each creature that's attacking one of your opponents has trample."
+    },
+    {
+      "cost": "{G}, {T}",
+      "effects": [
+        {
+          "putFromHand": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "one": true
+        },
+        {
+          "if": {
+            "enteredThisWay": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "enteredThisWay"
+            }
+          ]
+        }
+      ],
+      "text": "{G}, {T}: You may put a creature or Vehicle card from your hand onto the battlefield. If you put an artifact onto the battlefield this way, put two +1/+1 counters on it."
+    }
+  ]
+}

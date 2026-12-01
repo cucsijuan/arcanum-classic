@@ -1,0 +1,37 @@
+{
+  "name": "Zombie Master",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "subtype": "Zombie",
+        "other": true,
+        "keywords": [
+          "Swampwalk"
+        ]
+      },
+      "text": "Other Zombie creatures have swampwalk."
+    },
+    {
+      "static": {
+        "affects": "permanents",
+        "other": true,
+        "filter": {
+          "subtype": "Zombie"
+        },
+        "grants": [
+          {
+            "cost": "{B}",
+            "effects": [
+              {
+                "regenerate": "self"
+              }
+            ],
+            "text": "{B}: Regenerate this permanent."
+          }
+        ]
+      },
+      "text": "Other Zombies have \"{B}: Regenerate this permanent.\""
+    }
+  ]
+}

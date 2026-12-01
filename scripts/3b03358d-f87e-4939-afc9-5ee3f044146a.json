@@ -1,0 +1,46 @@
+{
+  "name": "God-Eternal Oketra",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie Warrior",
+            "types": "Creature — Zombie Warrior",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a creature spell, create a 4/4 black Zombie Warrior creature token with vigilance."
+    },
+    {
+      "trigger": "diesOrExiled",
+      "effects": [
+        {
+          "may": "Put her into her owner's library third from the top?",
+          "effects": [
+            {
+              "toLibrary": "self",
+              "position": 3
+            }
+          ]
+        }
+      ],
+      "text": "When God-Eternal Oketra dies or is put into exile from the battlefield, you may put it into its owner's library third from the top."
+    }
+  ]
+}

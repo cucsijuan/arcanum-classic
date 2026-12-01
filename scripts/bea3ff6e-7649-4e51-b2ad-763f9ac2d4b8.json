@@ -1,0 +1,32 @@
+{
+  "name": "Renewed Solidarity",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "chosenType": true
+        },
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Creatures you control of the chosen type get +1/+0."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "copyEachYouControl": {
+            "token": true,
+            "chosenType": true,
+            "enteredThisTurn": true
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, for each token you control of the chosen type that entered this turn, create a token that's a copy of it."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Lagorin, Soul of Alacria",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Mount"
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "optional": true,
+          "text": "up to two target Mounts and/or Vehicles"
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Mount"
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "optional": true,
+          "text": "up to two target Mounts and/or Vehicles"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "eachTarget"
+        }
+      ],
+      "text": "Whenever Lagorin attacks while saddled, put a +1/+1 counter on each of up to two target Mounts and/or Vehicles."
+    }
+  ]
+}

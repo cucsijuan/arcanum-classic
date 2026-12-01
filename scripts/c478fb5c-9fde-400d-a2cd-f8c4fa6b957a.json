@@ -1,0 +1,36 @@
+{
+  "name": "Trade the Helm",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature you control"
+      },
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "exchangeControl": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Exchange control of target artifact or creature you control and target artifact or creature an opponent controls."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Cursecloth Wrappings",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Zombie"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Zombies you control get +1/+1."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "grantEmbalm": "target"
+        }
+      ],
+      "text": "{T}: Target creature card in your graveyard gains embalm until end of turn. The embalm cost is equal to its mana cost."
+    }
+  ]
+}

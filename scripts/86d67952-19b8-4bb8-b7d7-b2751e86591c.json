@@ -1,0 +1,43 @@
+{
+  "name": "Gastal Thrillroller",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "When this Vehicle enters, it becomes an artifact creature until end of turn."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    },
+    {
+      "cost": "{2}{R}, discard:1",
+      "fromGraveyard": true,
+      "sorcery": true,
+      "effects": [
+        {
+          "reanimate": "self",
+          "counters": 1,
+          "counterKind": "finality"
+        }
+      ],
+      "text": "{2}{R}, Discard a card: Return this card from your graveyard to the battlefield with a finality counter on it. Activate only as a sorcery."
+    }
+  ]
+}

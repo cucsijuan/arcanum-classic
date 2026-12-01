@@ -1,0 +1,48 @@
+{
+  "name": "Aetherwind Basker",
+  "abilities": [
+    {
+      "effects": [
+        {
+          "getEnergy": {
+            "count": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        }
+      ],
+      "trigger": "enters",
+      "text": "Whenever this creature enters or attacks, you get {E} for each creature you control."
+    },
+    {
+      "effects": [
+        {
+          "getEnergy": {
+            "count": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        }
+      ],
+      "trigger": "attacks",
+      "text": "Whenever this creature enters or attacks, you get {E} for each creature you control."
+    },
+    {
+      "cost": "energy:1",
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Pay {E}: This creature gets +1/+1 until end of turn."
+    }
+  ]
+}

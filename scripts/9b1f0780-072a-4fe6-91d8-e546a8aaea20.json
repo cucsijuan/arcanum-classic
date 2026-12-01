@@ -1,0 +1,27 @@
+{
+  "name": "Rampaging Aetherhood",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "getEnergy": {
+            "power": "self"
+          }
+        },
+        {
+          "mayPayX": "Pay how much {E}?",
+          "energy": true,
+          "min": 1,
+          "effects": [
+            {
+              "counters": "X",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you get an amount of {E} equal to this creature's power. Then you may pay one or more {E}. If you do, put that many +1/+1 counters on this creature."
+    }
+  ]
+}

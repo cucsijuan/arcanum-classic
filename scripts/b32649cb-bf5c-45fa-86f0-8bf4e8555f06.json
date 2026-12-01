@@ -1,0 +1,40 @@
+{
+  "name": "Dune Drifter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "maxManaValueSourceX": true
+          },
+          "text": "target artifact or creature card with mana value X or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "When this Vehicle enters, return target artifact or creature card with mana value X or less from your graveyard to the battlefield."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

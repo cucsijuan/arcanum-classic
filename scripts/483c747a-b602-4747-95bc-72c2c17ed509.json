@@ -1,0 +1,65 @@
+{
+  "name": "The Aetherspark",
+  "cantBeAttackedWhileAttached": true,
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "when": "yourTurn",
+      "effects": [
+        {
+          "counters": "triggerAmount",
+          "what": "self",
+          "kind": "loyalty"
+        }
+      ],
+      "text": "As long as The Aetherspark is attached to a creature, The Aetherspark can't be attacked and has \"Whenever equipped creature deals combat damage during your turn, put that many loyalty counters on The Aetherspark.\""
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "self",
+          "to": "target"
+        },
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "+1: Attach The Aetherspark to up to one target creature you control. Put a +1/+1 counter on that creature."
+    },
+    {
+      "cost": "-5",
+      "effects": [
+        {
+          "draw": 2
+        }
+      ],
+      "text": "−5: Draw two cards."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "addManaOneColor": 10
+        }
+      ],
+      "text": "−10: Add ten mana of any one color."
+    }
+  ]
+}

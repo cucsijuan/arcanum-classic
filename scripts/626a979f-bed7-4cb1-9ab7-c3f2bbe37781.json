@@ -1,0 +1,57 @@
+{
+  "name": "Lost Monarch of Ifnir",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Afflict 3"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Zombie",
+          "other": true
+        },
+        "grants": [
+          {
+            "trigger": "becomesBlocked",
+            "effects": [
+              {
+                "loseLife": 3,
+                "who": "defendingPlayer"
+              }
+            ],
+            "text": "Afflict 3 (Whenever this creature becomes blocked, defending player loses 3 life.)"
+          }
+        ]
+      },
+      "text": "Other Zombies you control have afflict 3."
+    },
+    {
+      "trigger": "yourSecondMainPhase",
+      "if": {
+        "playerCombatDamagedBy": "Zombie"
+      },
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "returnFromGraveyard": {
+            "types": [
+              "creature"
+            ]
+          },
+          "upTo": true
+        }
+      ],
+      "text": "At the beginning of your second main phase, if a player was dealt combat damage by a Zombie this turn, mill three cards, then you may return a creature card from your graveyard to your hand."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Momentum Breaker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "who": "opponents",
+          "otherwiseDiscard": 1
+        }
+      ],
+      "text": "When this enchantment enters, each opponent sacrifices a creature or Vehicle of their choice. Each opponent who can't discards a card."
+    },
+    {
+      "cost": "{2}, sacrifice",
+      "effects": [
+        {
+          "gainLife": "speed"
+        }
+      ],
+      "text": "{2}, Sacrifice this enchantment: You gain life equal to your speed."
+    }
+  ]
+}

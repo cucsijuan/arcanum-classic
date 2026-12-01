@@ -1,0 +1,47 @@
+{
+  "name": "Gonti, Night Minister",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "controller": "any",
+        "notOwnedByController": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure",
+          "for": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player casts a spell they don't own, that player creates a Treasure token."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "when": {
+        "not": "triggeredPlayerIsYou"
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "exileTopPlayable": 1,
+              "of": "triggeredPlayer",
+              "faceDown": true,
+              "forever": true,
+              "anyMana": true
+            }
+          ],
+          "who": "triggered"
+        }
+      ],
+      "text": "Whenever a creature deals combat damage to one of your opponents, its controller looks at the top card of that opponent's library and exiles it face down. They may play that card for as long as it remains exiled. Mana of any type can be spent to cast a spell this way."
+    }
+  ]
+}

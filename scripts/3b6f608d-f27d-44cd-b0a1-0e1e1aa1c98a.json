@@ -1,0 +1,50 @@
+{
+  "name": "On Wings of Gold",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Zombie"
+            },
+            {
+              "token": true
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Creatures you control that are Zombies and/or tokens get +1/+1 and have flying."
+    },
+    {
+      "trigger": "leavesGraveyard",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever one or more cards leave your graveyard, create a 1/1 white Zombie creature token."
+    }
+  ]
+}

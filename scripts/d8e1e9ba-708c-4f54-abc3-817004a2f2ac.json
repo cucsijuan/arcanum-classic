@@ -1,0 +1,51 @@
+{
+  "name": "Basri, Tomorrow's Champion",
+  "abilities": [
+    {
+      "cost": "{W}, {T}, exert",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Cat",
+            "types": "Creature — Cat",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "{W}, {T}, Exert Basri: Create a 1/1 white Cat creature token with lifelink."
+    },
+    {
+      "trigger": "cycled",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Cat",
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Hexproof",
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "When you cycle this card, Cats you control gain hexproof and indestructible until end of turn."
+    }
+  ]
+}

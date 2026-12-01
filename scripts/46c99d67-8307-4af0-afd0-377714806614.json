@@ -1,0 +1,37 @@
+{
+  "name": "Captain Howler, Sea Scourge",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "quantity": "triggerAmount",
+              "times": 2
+            },
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "whenDealsCombatDamageThisTurn": "target",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ],
+          "text": "Whenever that creature deals combat damage to a player this turn, you draw a card."
+        }
+      ],
+      "text": "Whenever you discard one or more cards, target creature gets +2/+0 until end of turn for each card discarded this way. Whenever that creature deals combat damage to a player this turn, you draw a card."
+    }
+  ]
+}

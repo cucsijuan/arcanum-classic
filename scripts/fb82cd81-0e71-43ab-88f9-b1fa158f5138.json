@@ -1,0 +1,42 @@
+{
+  "name": "Zahur, Glory's Past",
+  "abilities": [
+    {
+      "cost": "sacrifice:creature",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "Sacrifice another creature: Surveil 1. Activate only once each turn."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2
+          },
+          "tapped": true
+        }
+      ],
+      "maxSpeed": true,
+      "text": "Max speed — Whenever a nontoken creature you control dies, create a tapped 2/2 black Zombie creature token."
+    }
+  ]
+}

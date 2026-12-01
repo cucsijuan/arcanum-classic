@@ -1,0 +1,40 @@
+{
+  "name": "Sab-Sunen, Luxa Embodied",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "not": "sourceCountersEven"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ]
+      },
+      "text": "Sab-Sunen can't attack or block unless it has an even number of counters on it."
+    },
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "if": "sourceCountersOdd",
+          "then": [
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, put a +1/+1 counter on Sab-Sunen. Then if it has an odd number of counters on it, draw two cards."
+    }
+  ]
+}

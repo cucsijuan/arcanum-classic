@@ -1,0 +1,52 @@
+{
+  "name": "Marshals' Pathcruiser",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "types": [
+              "land"
+            ]
+          },
+          "count": 1,
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "When this Vehicle enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{W}{U}{B}{R}{G}",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "permanent": true
+        },
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — {W}{U}{B}{R}{G}: This Vehicle becomes an artifact creature. Put two +1/+1 counters on it."
+    },
+    {
+      "cost": "crew:5",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 5"
+    }
+  ]
+}

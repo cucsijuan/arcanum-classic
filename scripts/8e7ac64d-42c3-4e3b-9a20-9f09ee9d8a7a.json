@@ -1,0 +1,44 @@
+{
+  "name": "Rangers' Refueler",
+  "abilities": [
+    {
+      "trigger": "youActivateExhaust",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you activate an exhaust ability, draw a card."
+    },
+    {
+      "cost": "{4}",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "permanent": true
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — {4}: This Vehicle becomes an artifact creature. Put a +1/+1 counter on it."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

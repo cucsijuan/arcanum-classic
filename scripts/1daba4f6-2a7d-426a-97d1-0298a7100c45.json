@@ -1,0 +1,32 @@
+{
+  "name": "Decoction Module",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever a creature you control enters, you get {E}."
+    },
+    {
+      "cost": "{4}, {T}",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{4}, {T}: Return target creature you control to its owner's hand."
+    }
+  ]
+}

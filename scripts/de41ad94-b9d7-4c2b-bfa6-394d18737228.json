@@ -1,0 +1,41 @@
+{
+  "name": "Ketramose, the New Dawn",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "not": {
+            "cardsInExile": 7
+          }
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ]
+      },
+      "text": "Ketramose can't attack or block unless there are seven or more cards in exile."
+    },
+    {
+      "trigger": "exiledFromGraveyardOrBattlefield",
+      "batched": true,
+      "filter": {
+        "controller": "any"
+      },
+      "when": "yourTurn",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever one or more cards are put into exile from graveyards and/or the battlefield during your turn, you draw a card and lose 1 life."
+    }
+  ]
+}

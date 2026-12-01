@@ -1,0 +1,35 @@
+{
+  "name": "Hashaton, Scarab's Fist",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2}{U} to create a 4/4 Zombie copy?",
+          "mana": "{2}{U}",
+          "effects": [
+            {
+              "copy": "triggered",
+              "tapped": true,
+              "setPower": 4,
+              "setToughness": 4,
+              "setColors": [
+                "B"
+              ],
+              "setSubtypes": [
+                "Zombie"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you discard a creature card, you may pay {2}{U}. If you do, create a tapped token that's a copy of that card, except it's a 4/4 black Zombie."
+    }
+  ]
+}

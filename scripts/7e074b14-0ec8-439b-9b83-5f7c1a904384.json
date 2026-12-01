@@ -1,0 +1,43 @@
+{
+  "name": "Haunt the Network",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "tokens": 2,
+        "token": {
+          "name": "Thopter",
+          "types": "Artifact Creature — Thopter",
+          "colors": [],
+          "power": 1,
+          "toughness": 1,
+          "keywords": [
+            "Flying"
+          ]
+        }
+      },
+      {
+        "loseLife": {
+          "count": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        "who": "target"
+      },
+      {
+        "gainLife": {
+          "count": {
+            "types": [
+              "artifact"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "Choose target opponent. Create two 1/1 colorless Thopter artifact creature tokens with flying. Then the chosen player loses X life and you gain X life, where X is the number of artifacts you control."
+  }
+}

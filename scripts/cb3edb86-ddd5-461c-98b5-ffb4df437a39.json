@@ -1,0 +1,45 @@
+{
+  "name": "Boommobile",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "addManaOneColor": 4,
+          "onlyFor": "none",
+          "abilitiesToo": true
+        }
+      ],
+      "text": "When this Vehicle enters, add four mana of any one color. Spend this mana only to activate abilities."
+    },
+    {
+      "cost": "{X}{2}{R}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": "X",
+          "to": "target"
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — {X}{2}{R}: This Vehicle deals X damage to any target. Put a +1/+1 counter on this Vehicle."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

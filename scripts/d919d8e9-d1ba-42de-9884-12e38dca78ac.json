@@ -1,0 +1,49 @@
+{
+  "name": "Hellish Sideswipe",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "artifact",
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "sacrificed": {
+            "subtype": "Vehicle"
+          }
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target creature or Vehicle. If the sacrificed permanent was a Vehicle, draw a card."
+  }
+}

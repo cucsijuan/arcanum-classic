@@ -1,0 +1,40 @@
+{
+  "name": "Guidelight Pathmaker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for an artifact card?",
+          "effects": [
+            {
+              "search": {
+                "types": [
+                  "artifact"
+                ]
+              },
+              "count": 1,
+              "to": "hand",
+              "battlefieldInsteadIfFound": {
+                "maxManaValue": 2
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this Vehicle enters, you may search your library for an artifact card and reveal it. Put it onto the battlefield if its mana value is 2 or less. Otherwise, put it into your hand. If you search your library this way, shuffle."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

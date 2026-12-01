@@ -1,0 +1,34 @@
+{
+  "name": "Unholy Grotto",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{C}"
+        }
+      ],
+      "text": "{T}: Add {C}."
+    },
+    {
+      "cost": "{B}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Zombie"
+          },
+          "text": "target Zombie card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "top": true
+        }
+      ],
+      "text": "{B}, {T}: Put target Zombie card from your graveyard on top of your library."
+    }
+  ]
+}

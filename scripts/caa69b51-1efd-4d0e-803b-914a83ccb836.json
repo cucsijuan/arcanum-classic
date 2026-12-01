@@ -1,0 +1,42 @@
+{
+  "name": "Lifecraft Engine",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Vehicle"
+        },
+        "addChosenType": true
+      },
+      "text": "Vehicle creatures you control are the chosen creature type in addition to their other types."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "chosenType": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Each creature you control of the chosen type other than this Vehicle gets +1/+1."
+    },
+    {
+      "cost": "crew:3",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 3"
+    }
+  ]
+}

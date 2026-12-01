@@ -1,0 +1,57 @@
+{
+  "name": "Aatchik, Emerald Radian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": {
+            "graveyard": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            }
+          },
+          "token": {
+            "name": "Insect",
+            "types": "Creature — Insect",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When Aatchik enters, create a 1/1 green Insect creature token for each artifact and/or creature card in your graveyard."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "subtype": "Insect",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever another Insect you control dies, put a +1/+1 counter on Aatchik. Each opponent loses 1 life."
+    }
+  ]
+}

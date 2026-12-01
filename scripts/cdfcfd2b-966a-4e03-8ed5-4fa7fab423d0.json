@@ -1,0 +1,48 @@
+{
+  "name": "Bespoke Battlewagon",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "{T}: You get {E}{E}."
+    },
+    {
+      "cost": "{T}, energy:2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "{T}, Pay {E}{E}: Tap target creature."
+    },
+    {
+      "cost": "{T}, energy:3",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{T}, Pay {E}{E}{E}: Draw a card."
+    },
+    {
+      "cost": "energy:4",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "Pay {E}{E}{E}{E}: This Vehicle becomes an artifact creature until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Lazotep Chancellor",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mayPay": "Pay {1} to amass Zombies 2?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "amass": 2,
+              "type": "Zombie"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you discard a card, you may pay {1}. If you do, amass Zombies 2."
+    }
+  ]
+}

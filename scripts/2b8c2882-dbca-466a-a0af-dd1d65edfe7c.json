@@ -1,0 +1,41 @@
+{
+  "name": "Mimeoplasm, Revered One",
+  "asEntersExileFromGraveyard": {
+    "filter": {
+      "types": [
+        "creature"
+      ]
+    },
+    "countersEach": 3
+  },
+  "abilities": [
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "exiledCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "exiledWithSource": true
+          },
+          "text": "target creature card exiled with it"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "ofExiledCard": true,
+          "lasting": true,
+          "setPower": 0,
+          "setToughness": 0,
+          "keepThisAbility": true
+        }
+      ],
+      "text": "{2}: Mimeoplasm becomes a copy of target creature card exiled with it, except it's 0/0 and has this ability."
+    }
+  ]
+}

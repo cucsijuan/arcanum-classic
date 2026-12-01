@@ -1,0 +1,52 @@
+{
+  "name": "Gastal Blockbuster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature or Vehicle?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "opponent",
+                    "filter": {
+                      "types": [
+                        "artifact"
+                      ]
+                    },
+                    "text": "target artifact an opponent controls"
+                  }
+                ],
+                "effects": [
+                  {
+                    "destroy": "target"
+                  }
+                ],
+                "text": "Destroy target artifact an opponent controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice a creature or Vehicle. When you do, destroy target artifact an opponent controls."
+    }
+  ]
+}

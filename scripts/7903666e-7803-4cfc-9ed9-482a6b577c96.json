@@ -1,0 +1,55 @@
+{
+  "name": "Salvation Engine",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Other artifact creatures you control get +2/+2."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "optional": true,
+          "text": "up to one target artifact card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, return up to one target artifact card from your graveyard to the battlefield."
+    },
+    {
+      "cost": "crew:6",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 6"
+    }
+  ]
+}

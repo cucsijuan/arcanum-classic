@@ -1,0 +1,66 @@
+{
+  "name": "Saheeli, Sublime Artificer",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Servo",
+            "types": "Artifact Creature — Servo",
+            "colors": [],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, create a 1/1 colorless Servo artifact creature token."
+    },
+    {
+      "cost": "-2",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "text": "target artifact you control"
+        },
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              }
+            ]
+          },
+          "text": "another target artifact or creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "target",
+          "target": "target2",
+          "addTypes": [
+            "artifact"
+          ]
+        }
+      ],
+      "text": "−2: Target artifact you control becomes a copy of another target artifact or creature you control until end of turn, except it's an artifact in addition to its other types."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Mendicant Core, Guidelight",
+  "powerFrom": {
+    "count": {
+      "types": [
+        "artifact"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "maxSpeed": true,
+      "effects": [
+        {
+          "mayPay": "Pay {1} to copy that artifact spell?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "copySpell": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Max speed — Whenever you cast an artifact spell, you may pay {1}. If you do, copy it."
+    }
+  ]
+}

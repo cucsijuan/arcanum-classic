@@ -1,0 +1,38 @@
+{
+  "name": "Fang Guardian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ],
+            "other": true
+          },
+          "text": "another target creature or Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, another target creature or Vehicle you control gets +2/+2 until end of turn."
+    }
+  ]
+}

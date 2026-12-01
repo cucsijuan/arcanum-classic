@@ -1,0 +1,53 @@
+{
+  "name": "Kickoff Celebrations",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Discard a card to draw two cards?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this enchantment enters, you may discard a card. If you do, draw two cards."
+    },
+    {
+      "cost": "sacrifice",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "maxSpeed": true,
+      "text": "Max speed — Sacrifice this enchantment: Creatures and Vehicles you control gain haste until end of turn."
+    }
+  ]
+}

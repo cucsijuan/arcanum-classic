@@ -1,0 +1,33 @@
+{
+  "name": "Galvanic Blast",
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "count": 3
+        },
+        "then": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": 2,
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Galvanic Blast deals 2 damage to any target.\nMetalcraft — Galvanic Blast deals 4 damage instead if you control three or more artifacts."
+  }
+}

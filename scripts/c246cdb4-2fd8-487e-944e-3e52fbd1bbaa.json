@@ -1,0 +1,35 @@
+{
+  "name": "Confiscation Coup",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature"
+      }
+    ],
+    "effects": [
+      {
+        "getEnergy": 4
+      },
+      {
+        "mayPay": "Pay {E} equal to its mana value to gain control of it?",
+        "energyFrom": {
+          "manaValue": "target"
+        },
+        "effects": [
+          {
+            "gainControl": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose target artifact or creature. You get {E}{E}{E}{E}, then you may pay an amount of {E} equal to that permanent's mana value. If you do, gain control of it."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Daretti, Rocketeer Engineer",
+  "powerFrom": {
+    "greatestManaValue": {
+      "types": [
+        "artifact"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact to return the chosen card to the battlefield?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "trigger": "enters",
+      "text": "Whenever Daretti enters or attacks, choose target artifact card in your graveyard. You may sacrifice an artifact. If you do, return the chosen card to the battlefield."
+    },
+    {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact to return the chosen card to the battlefield?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "trigger": "attacks",
+      "text": "Whenever Daretti enters or attacks, choose target artifact card in your graveyard. You may sacrifice an artifact. If you do, return the chosen card to the battlefield."
+    }
+  ]
+}

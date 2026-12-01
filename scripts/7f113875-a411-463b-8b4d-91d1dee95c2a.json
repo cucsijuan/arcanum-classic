@@ -1,0 +1,46 @@
+{
+  "name": "Scrap Compactor",
+  "abilities": [
+    {
+      "cost": "{3}, {T}, sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "{3}, {T}, Sacrifice this artifact: It deals 3 damage to target creature."
+    },
+    {
+      "cost": "{6}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "text": "target creature or Vehicle"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{6}, {T}, Sacrifice this artifact: Destroy target creature or Vehicle."
+    }
+  ]
+}

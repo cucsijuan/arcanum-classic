@@ -1,0 +1,40 @@
+{
+  "name": "Sabotage Strategist",
+  "abilities": [
+    {
+      "trigger": "playerAttacks",
+      "when": {
+        "atLeast": "triggerAmount",
+        "value": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            -1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "attackingYouDirectly": true
+            }
+          }
+        }
+      ],
+      "text": "Whenever one or more creatures attack you, those creatures get -1/-0 until end of turn."
+    },
+    {
+      "cost": "{5}{U}{U}",
+      "effects": [
+        {
+          "counters": 3,
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — {5}{U}{U}: Put three +1/+1 counters on this creature."
+    }
+  ]
+}

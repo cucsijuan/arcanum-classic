@@ -1,0 +1,54 @@
+{
+  "name": "Accursed Duneyard",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{C}"
+        }
+      ],
+      "text": "{T}: Add {C}."
+    },
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Shade"
+              },
+              {
+                "subtype": "Skeleton"
+              },
+              {
+                "subtype": "Specter"
+              },
+              {
+                "subtype": "Spirit"
+              },
+              {
+                "subtype": "Vampire"
+              },
+              {
+                "subtype": "Wraith"
+              },
+              {
+                "subtype": "Zombie"
+              }
+            ]
+          },
+          "text": "target Shade, Skeleton, Specter, Spirit, Vampire, Wraith, or Zombie"
+        }
+      ],
+      "effects": [
+        {
+          "regenerate": "target"
+        }
+      ],
+      "text": "{2}, {T}: Regenerate target Shade, Skeleton, Specter, Spirit, Vampire, Wraith, or Zombie."
+    }
+  ]
+}

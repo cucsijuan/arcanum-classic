@@ -1,0 +1,44 @@
+{
+  "name": "Collision Course",
+  "spell": {
+    "modes": [
+      {
+        "text": "Collision Course deals X damage to target creature, where X is the number of permanents you control that are creatures and/or Vehicles.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": {
+              "count": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  {
+                    "subtype": "Vehicle"
+                  }
+                ]
+              }
+            },
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

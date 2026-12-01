@@ -1,0 +1,53 @@
+{
+  "name": "Gate to the Afterlife",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken creature you control dies, you gain 1 life. Then you may draw a card. If you do, discard a card."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "activateIf": {
+        "graveyard": 6,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "searchHandOrLibrary": {
+            "name": "God-Pharaoh's Gift"
+          },
+          "alsoGraveyard": true,
+          "to": "battlefield"
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice this artifact: Search your graveyard, hand, and/or library for a card named God-Pharaoh's Gift and put it onto the battlefield. If you search your library this way, shuffle. Activate only if there are six or more creature cards in your graveyard."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Retrofitter Foundry",
+  "abilities": [
+    {
+      "cost": "{3}",
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "{3}: Untap this artifact."
+    },
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Servo",
+            "types": "Artifact Creature — Servo",
+            "colors": [],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "{2}, {T}: Create a 1/1 colorless Servo artifact creature token."
+    },
+    {
+      "cost": "{1}, {T}, sacrifice:Servo",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice a Servo: Create a 1/1 colorless Thopter artifact creature token with flying."
+    },
+    {
+      "cost": "{T}, sacrifice:Thopter",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "colors": [],
+            "power": 4,
+            "toughness": 4
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice a Thopter: Create a 4/4 colorless Construct artifact creature token."
+    }
+  ]
+}

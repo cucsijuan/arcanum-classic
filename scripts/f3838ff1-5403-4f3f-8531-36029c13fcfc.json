@@ -1,0 +1,30 @@
+{
+  "name": "Riptide Gearhulk",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "differentControllers",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "optional": true,
+          "anyNumber": true,
+          "text": "up to one target nonland permanent each opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "eachTarget",
+          "position": 3
+        }
+      ],
+      "text": "When this creature enters, for each opponent, put up to one target nonland permanent that player controls into its owner's library third from the top."
+    }
+  ]
+}

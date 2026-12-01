@@ -1,0 +1,42 @@
+{
+  "name": "Era of Innovation",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "subtype": "Artificer"
+          }
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to get {E}{E}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "getEnergy": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an artifact or Artificer you control enters, you may pay {1}. If you do, you get {E}{E}."
+    },
+    {
+      "cost": "energy:6, sacrifice",
+      "effects": [
+        {
+          "draw": 3
+        }
+      ],
+      "text": "Pay six {E}, Sacrifice this enchantment: Draw three cards."
+    }
+  ]
+}

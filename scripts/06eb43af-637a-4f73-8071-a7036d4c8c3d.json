@@ -1,0 +1,34 @@
+{
+  "name": "Corpse Augur",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "draw": {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            },
+            "of": "target"
+          }
+        },
+        {
+          "loseLife": {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            },
+            "of": "target"
+          }
+        }
+      ],
+      "text": "When this creature dies, you draw X cards and you lose X life, where X is the number of creature cards in target player's graveyard."
+    }
+  ]
+}

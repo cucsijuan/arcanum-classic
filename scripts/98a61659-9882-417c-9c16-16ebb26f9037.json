@@ -1,0 +1,41 @@
+{
+  "name": "Carrion Cruiser",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 2
+        },
+        {
+          "returnFromGraveyard": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "count": 1
+        }
+      ],
+      "text": "When this Vehicle enters, mill two cards. Then return a creature or Vehicle card from your graveyard to your hand."
+    },
+    {
+      "cost": "crew:1",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 1"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Plague Belcher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put two -1/-1 counters on target creature you control."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "subtype": "Zombie",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever another Zombie you control dies, each opponent loses 1 life."
+    }
+  ]
+}

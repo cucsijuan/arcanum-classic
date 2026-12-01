@@ -1,0 +1,59 @@
+{
+  "name": "Cavalier of Dawn",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Golem",
+            "types": "Artifact Creature — Golem",
+            "colors": [],
+            "power": 3,
+            "toughness": 3
+          },
+          "for": "targetController"
+        }
+      ],
+      "text": "When this creature enters, destroy up to one target nonland permanent. Its controller creates a 3/3 colorless Golem artifact creature token."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature dies, return target artifact or enchantment card from your graveyard to your hand."
+    }
+  ]
+}

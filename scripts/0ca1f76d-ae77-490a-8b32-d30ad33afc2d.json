@@ -1,0 +1,44 @@
+{
+  "name": "Apocalypse Runner",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "maxPower": 2
+          },
+          "text": "target creature you control with power 2 or less"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Lifelink",
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{T}: Target creature you control with power 2 or less gains lifelink until end of turn and can't be blocked this turn."
+    },
+    {
+      "cost": "crew:3",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 3"
+    }
+  ]
+}

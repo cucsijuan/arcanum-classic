@@ -1,0 +1,55 @@
+{
+  "name": "Rise from the Wreck",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "optional": true,
+        "text": "up to one target creature card"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "subtype": "Mount"
+        },
+        "optional": true,
+        "text": "up to one target Mount card"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "subtype": "Vehicle"
+        },
+        "optional": true,
+        "text": "up to one target Vehicle card"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "noAbilities": true
+        },
+        "optional": true,
+        "text": "up to one target creature card with no abilities"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "eachTarget"
+      }
+    ],
+    "text": "Return up to one target creature card, up to one target Mount card, up to one target Vehicle card, and up to one target creature card with no abilities from your graveyard to your hand."
+  }
+}

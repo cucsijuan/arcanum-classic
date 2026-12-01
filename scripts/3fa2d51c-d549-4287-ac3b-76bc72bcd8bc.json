@@ -1,0 +1,63 @@
+{
+  "name": "Alacrian Armory",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          1
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Creatures you control get +0/+1 and have vigilance."
+    },
+    {
+      "trigger": "beginCombat",
+      "when": "yourTurn",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Mount"
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "optional": true,
+          "text": "up to one target Mount or Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeSaddled": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Vehicle"
+            }
+          },
+          "then": [
+            {
+              "become": "target",
+              "addTypes": [
+                "artifact",
+                "creature"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, choose up to one target Mount or Vehicle you control. Until end of turn, that permanent becomes saddled if it's a Mount and becomes an artifact creature if it's a Vehicle."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Pia Nalaar, Chief Mechanic",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "Whenever one or more artifact creatures you control deal combat damage to a player, you get {E}{E}."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPayX": "Pay how much {E}?",
+          "energy": true,
+          "min": 1,
+          "effects": [
+            {
+              "tokens": 1,
+              "size": "X",
+              "token": {
+                "name": "Nalaar Aetherjet",
+                "types": "Artifact — Vehicle",
+                "colors": [],
+                "power": 0,
+                "toughness": 0,
+                "keywords": [
+                  "Flying"
+                ],
+                "abilities": [
+                  {
+                    "cost": "crew:2",
+                    "effects": [
+                      {
+                        "become": "self",
+                        "addTypes": [
+                          "creature"
+                        ]
+                      }
+                    ],
+                    "text": "Crew 2"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may pay one or more {E}. If you do, create an X/X colorless Vehicle artifact token named Nalaar Aetherjet with flying and crew 2, where X is the amount of {E} paid this way."
+    }
+  ]
+}

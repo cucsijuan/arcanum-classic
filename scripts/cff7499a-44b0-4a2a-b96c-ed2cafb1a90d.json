@@ -1,0 +1,56 @@
+{
+  "name": "Perilous Snare",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "text": "target creature or Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "maxSpeed": true,
+      "text": "Max speed — {T}: Put a +1/+1 counter on target creature or Vehicle you control. Activate only as a sorcery."
+    }
+  ]
+}

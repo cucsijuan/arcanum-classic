@@ -1,0 +1,26 @@
+{
+  "name": "Adrenaline Jockey",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "if": "notTriggeredPlayersTurn",
+      "effects": [
+        {
+          "damage": 4,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player casts a spell, if it's not their turn, this creature deals 4 damage to them."
+    },
+    {
+      "trigger": "youActivateExhaust",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you activate an exhaust ability, put a +1/+1 counter on this creature."
+    }
+  ]
+}

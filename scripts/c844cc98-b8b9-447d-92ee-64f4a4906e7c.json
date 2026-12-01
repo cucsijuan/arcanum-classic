@@ -1,0 +1,35 @@
+{
+  "name": "Explosive Getaway",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "optional": true,
+        "text": "up to one target artifact or creature"
+      }
+    ],
+    "effects": [
+      {
+        "flicker": "target"
+      },
+      {
+        "damage": 4,
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "Exile up to one target artifact or creature. Return it to the battlefield under its owner's control at the beginning of the next end step."
+  }
+}

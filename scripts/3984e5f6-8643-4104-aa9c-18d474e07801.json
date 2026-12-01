@@ -1,0 +1,60 @@
+{
+  "name": "Bone Miser",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you discard a creature card, create a 2/2 black Zombie creature token."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "addMana": "{B}{B}"
+        }
+      ],
+      "text": "Whenever you discard a land card, add {B}{B}."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "not": [
+          "creature",
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you discard a noncreature, nonland card, draw a card."
+    }
+  ]
+}

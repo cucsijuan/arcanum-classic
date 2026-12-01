@@ -1,0 +1,52 @@
+{
+  "name": "Howlsquad Heavy",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Goblin",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other Goblins you control have haste."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Goblin",
+            "types": "Creature — Goblin",
+            "colors": [
+              "R"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        },
+        {
+          "attacksThisCombat": "created"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, create a 1/1 red Goblin creature token. That token attacks this combat if able."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{R}",
+          "times": {
+            "count": {
+              "subtype": "Goblin"
+            }
+          }
+        }
+      ],
+      "maxSpeed": true,
+      "text": "Max speed — {T}: Add {R} for each Goblin you control."
+    }
+  ]
+}

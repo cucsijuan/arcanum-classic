@@ -1,0 +1,57 @@
+{
+  "name": "Guidelight Matrix",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this artifact enters, draw a card."
+    },
+    {
+      "cost": "{2}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Mount"
+          },
+          "text": "target Mount you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeSaddled": "target"
+        }
+      ],
+      "text": "{2}, {T}: Target Mount you control becomes saddled until end of turn. Activate only as a sorcery."
+    },
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Vehicle"
+          },
+          "text": "target Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Target Vehicle you control becomes an artifact creature until end of turn."
+    }
+  ]
+}

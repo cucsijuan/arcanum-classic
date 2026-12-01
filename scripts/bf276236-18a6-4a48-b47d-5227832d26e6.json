@@ -1,0 +1,46 @@
+{
+  "name": "Never // Return",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creatureOrPlaneswalker"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "Destroy target creature or planeswalker."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "text": "target card from a graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Zombie",
+              "types": "Creature — Zombie",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "B"
+              ]
+            }
+          }
+        ],
+        "text": "Exile target card from a graveyard. Create a 2/2 black Zombie creature token."
+      }
+    }
+  ]
+}

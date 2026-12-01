@@ -1,0 +1,43 @@
+{
+  "name": "Embalmed Ascendant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 2/2 black Zombie creature token."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "maxSpeed": true,
+      "text": "Max speed — Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Outpace Oblivion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ]
+          },
+          "upTo": 1,
+          "text": "up to one target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 5,
+          "to": "target"
+        }
+      ],
+      "text": "When this enchantment enters, it deals 5 damage to up to one target creature or planeswalker."
+    },
+    {
+      "cost": "{2}, sacrifice",
+      "effects": [
+        {
+          "damage": 2,
+          "to": "playersWithoutMaxSpeed"
+        }
+      ],
+      "text": "{2}, Sacrifice this enchantment: It deals 2 damage to each player who doesn't have max speed."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Roadside Assistance",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "filter": {
+      "anyOf": [
+        {
+          "types": [
+            "creature"
+          ]
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ]
+    },
+    "text": "creature or Vehicle"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Pilot",
+            "types": "Creature — Pilot",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "crewsAsThoughPowerGreater": 2,
+            "text": "This token saddles Mounts and crews Vehicles as though its power were 2 greater."
+          }
+        }
+      ],
+      "text": "When this Aura enters, create a 1/1 colorless Pilot creature token with \"This token saddles Mounts and crews Vehicles as though its power were 2 greater.\""
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      "text": "Enchanted permanent gets +1/+1 and has lifelink."
+    }
+  ]
+}

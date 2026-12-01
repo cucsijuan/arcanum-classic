@@ -1,0 +1,39 @@
+{
+  "name": "Territorial Aetherkite",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        },
+        {
+          "mayPayX": "Pay how much {E}?",
+          "energy": true,
+          "min": 1,
+          "effects": [
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "damage": "X",
+                    "to": {
+                      "each": {
+                        "types": [
+                          "creature"
+                        ],
+                        "other": true
+                      }
+                    }
+                  }
+                ],
+                "text": "This creature deals that much damage to each other creature."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}. Then you may pay one or more {E}. When you do, this creature deals that much damage to each other creature."
+    }
+  ]
+}

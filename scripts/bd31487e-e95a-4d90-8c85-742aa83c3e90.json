@@ -1,0 +1,37 @@
+{
+  "name": "Grim Javelineer",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "whenDiesThisTurn": "target",
+          "effects": [
+            {
+              "surveil": 1
+            }
+          ],
+          "text": "When that creature dies this turn, surveil 1."
+        }
+      ],
+      "text": "Whenever you attack, target attacking creature gets +1/+0 until end of turn. When that creature dies this turn, surveil 1."
+    }
+  ]
+}

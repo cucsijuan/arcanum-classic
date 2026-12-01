@@ -1,0 +1,58 @@
+{
+  "name": "Spire Mechcycle",
+  "abilities": [
+    {
+      "cost": "tapPermanents:1",
+      "tapFilter": {
+        "anyOf": [
+          {
+            "subtype": "Mount"
+          },
+          {
+            "subtype": "Vehicle"
+          }
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "permanent": true
+        },
+        {
+          "counters": {
+            "count": {
+              "anyOf": [
+                {
+                  "subtype": "Mount"
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ],
+              "other": true
+            }
+          },
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — Tap another untapped Mount or Vehicle you control: This Vehicle becomes an artifact creature. Put a +1/+1 counter on it for each Mount and/or Vehicle you control other than this Vehicle."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Back on Track",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Pilot",
+          "types": "Creature — Pilot",
+          "colors": [],
+          "power": 1,
+          "toughness": 1,
+          "crewsAsThoughPowerGreater": 2
+        }
+      }
+    ],
+    "text": "Return target creature or Vehicle card from your graveyard to the battlefield. Create a 1/1 colorless Pilot creature token with \"This token saddles Mounts and crews Vehicles as though its power were 2 greater.\""
+  }
+}

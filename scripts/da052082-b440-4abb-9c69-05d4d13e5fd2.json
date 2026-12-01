@@ -1,0 +1,27 @@
+{
+  "name": "Road Rage",
+  "spell": {
+    "targets": [
+      "creatureOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "damage": {
+          "count": {
+            "anyOf": [
+              {
+                "subtype": "Mount"
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "offset": 2
+        },
+        "to": "target"
+      }
+    ],
+    "text": "Road Rage deals X damage to target creature or planeswalker, where X is 2 plus the number of Mounts and Vehicles you control."
+  }
+}

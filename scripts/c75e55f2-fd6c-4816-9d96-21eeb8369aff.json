@@ -1,0 +1,72 @@
+{
+  "name": "The Scarab God",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "loseLife": {
+            "count": {
+              "subtype": "Zombie"
+            }
+          },
+          "who": "opponents"
+        },
+        {
+          "scry": {
+            "count": {
+              "subtype": "Zombie"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, each opponent loses X life and you scry X, where X is the number of Zombies you control."
+    },
+    {
+      "cost": "{2}{U}{B}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "copy": "target",
+          "setPower": 4,
+          "setToughness": 4,
+          "setColors": [
+            "B"
+          ],
+          "setSubtypes": [
+            "Zombie"
+          ]
+        }
+      ],
+      "text": "{2}{U}{B}: Exile target creature card from a graveyard. Create a token that's a copy of it, except it's a 4/4 black Zombie."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "atNextEndStepAbout": "self",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "When The Scarab God dies, return it to its owner's hand at the beginning of the next end step."
+    }
+  ]
+}

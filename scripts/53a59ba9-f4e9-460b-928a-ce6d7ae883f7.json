@@ -1,0 +1,44 @@
+{
+  "name": "Silken Strength",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "filter": {
+      "anyOf": [
+        {
+          "types": [
+            "creature"
+          ]
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ]
+    },
+    "text": "creature or Vehicle"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "untap": "attached"
+        }
+      ],
+      "text": "When this Aura enters, untap enchanted permanent."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          2
+        ],
+        "keywords": [
+          "Reach"
+        ]
+      },
+      "text": "Enchanted permanent gets +1/+2 and has reach."
+    }
+  ]
+}

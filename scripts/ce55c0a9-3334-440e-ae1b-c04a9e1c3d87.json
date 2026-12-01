@@ -1,0 +1,35 @@
+{
+  "name": "Stall Out",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle"
+      }
+    ],
+    "effects": [
+      {
+        "tap": "target"
+      },
+      {
+        "counters": 3,
+        "kind": "stun",
+        "what": "target"
+      }
+    ],
+    "text": "Tap target creature or Vehicle, then put three stun counters on it."
+  }
+}

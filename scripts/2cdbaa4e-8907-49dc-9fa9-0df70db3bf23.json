@@ -1,0 +1,48 @@
+{
+  "name": "Coalstoke Gearhulk",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 4
+          },
+          "text": "target creature card with mana value 4 or less from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counters": 1,
+          "counterKind": "finality"
+        },
+        {
+          "become": "enteredThisWay",
+          "permanent": true,
+          "keywords": [
+            "Menace",
+            "Deathtouch",
+            "Haste"
+          ]
+        },
+        {
+          "atNextEndStepOf": "you",
+          "about": "enteredThisWay",
+          "effects": [
+            {
+              "exile": "triggered"
+            }
+          ],
+          "text": "At the beginning of your next end step, exile that creature."
+        }
+      ],
+      "text": "When this creature enters, put target creature card with mana value 4 or less from a graveyard onto the battlefield under your control with a finality counter on it. That creature gains menace, deathtouch, and haste. At the beginning of your next end step, exile that creature."
+    }
+  ]
+}

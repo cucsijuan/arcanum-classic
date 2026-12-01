@@ -1,0 +1,49 @@
+{
+  "name": "Dredger's Insight",
+  "abilities": [
+    {
+      "trigger": "leavesGraveyard",
+      "batched": true,
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          }
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever one or more artifact and/or creature cards leave your graveyard, you gain 1 life."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 4
+        },
+        {
+          "takeMilled": {
+            "types": [
+              "artifact",
+              "creature",
+              "land"
+            ]
+          },
+          "count": 1
+        }
+      ],
+      "text": "When this enchantment enters, mill four cards. You may put an artifact, creature, or land card from among the milled cards into your hand."
+    }
+  ]
+}

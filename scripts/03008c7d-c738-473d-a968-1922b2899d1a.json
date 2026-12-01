@@ -1,0 +1,40 @@
+{
+  "name": "Roadside Blowout",
+  "costReduction": {
+    "amount": 2,
+    "ifTargets": {
+      "minManaValue": 1,
+      "maxManaValue": 1
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Return target creature or Vehicle an opponent controls to its owner's hand.\nDraw a card."
+  }
+}

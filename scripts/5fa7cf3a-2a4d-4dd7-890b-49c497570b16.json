@@ -1,0 +1,29 @@
+{
+  "name": "District Mascot",
+  "entersWithCounters": 1,
+  "abilities": [
+    {
+      "cost": "{1}{G}, removeCounters:2",
+      "targets": [
+        "artifact"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{1}{G}, Remove two +1/+1 counters from this creature: Destroy target artifact."
+    },
+    {
+      "trigger": "attacks",
+      "when": "saddled",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature attacks while saddled, put a +1/+1 counter on it."
+    }
+  ]
+}

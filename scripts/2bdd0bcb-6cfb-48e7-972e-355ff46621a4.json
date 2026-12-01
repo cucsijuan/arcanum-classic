@@ -1,0 +1,40 @@
+{
+  "name": "Cryptcaller Chariot",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": "triggerAmount",
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          },
+          "tapped": true
+        }
+      ],
+      "text": "Whenever you discard one or more cards, create that many tapped 2/2 black Zombie creature tokens."
+    },
+    {
+      "cost": "crew:2",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ]
+        }
+      ],
+      "text": "Crew 2"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Fearless Swashbuckler",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Vehicle"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Vehicles you control have haste."
+    },
+    {
+      "trigger": "youAttack",
+      "if": {
+        "all": [
+          {
+            "atLeast": {
+              "count": {
+                "subtype": "Pirate",
+                "controller": "you",
+                "attackedThisCombat": true
+              }
+            },
+            "value": 1
+          },
+          {
+            "atLeast": {
+              "count": {
+                "subtype": "Vehicle",
+                "controller": "you",
+                "attackedThisCombat": true
+              }
+            },
+            "value": 1
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 3
+        },
+        {
+          "discard": 2
+        }
+      ],
+      "text": "Whenever you attack, if a Pirate and a Vehicle attacked this combat, draw three cards, then discard two cards."
+    }
+  ]
+}

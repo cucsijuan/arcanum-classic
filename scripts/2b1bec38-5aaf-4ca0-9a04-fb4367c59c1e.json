@@ -1,0 +1,33 @@
+{
+  "name": "Run Over",
+  "costReduction": {
+    "amount": 1,
+    "ifTargets": {
+      "anyOf": [
+        {
+          "subtype": "Mount"
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ],
+      "controller": "you"
+    }
+  },
+  "spell": {
+    "text": "Target creature you control deals damage equal to its power to target creature an opponent controls.",
+    "targets": [
+      "creature:you",
+      "creature:opponent"
+    ],
+    "effects": [
+      {
+        "damage": {
+          "power": "target"
+        },
+        "from": "target",
+        "to": "target2"
+      }
+    ]
+  }
+}

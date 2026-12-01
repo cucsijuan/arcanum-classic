@@ -1,0 +1,66 @@
+{
+  "name": "Saheeli, Radiant Creator",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "subtype": "Artificer"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever you cast an Artificer or artifact spell, you get {E}."
+    },
+    {
+      "trigger": "beginCombat",
+      "when": "yourTurn",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}{E}?",
+          "cost": {
+            "energy": 3
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "you",
+                    "text": "target permanent you control"
+                  }
+                ],
+                "effects": [
+                  {
+                    "copy": "target",
+                    "haste": true,
+                    "sacrificeAtEndStep": true,
+                    "setPower": 5,
+                    "setToughness": 5,
+                    "addTypes": [
+                      "artifact",
+                      "creature"
+                    ]
+                  }
+                ],
+                "text": "Create a token that's a copy of target permanent you control, except it's a 5/5 artifact creature in addition to its other types and has haste. Sacrifice it at the beginning of the next end step."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {E}{E}{E}. When you do, create a token that's a copy of target permanent you control, except it's a 5/5 artifact creature in addition to its other types and has haste. Sacrifice it at the beginning of the next end step."
+    }
+  ]
+}

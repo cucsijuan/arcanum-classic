@@ -1,0 +1,54 @@
+{
+  "name": "Kolodin, Triumph Caster",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Mount"
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Mounts and Vehicles you control have haste."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Mount",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "becomeSaddled": "triggered"
+        }
+      ],
+      "text": "Whenever a Mount you control enters, it becomes saddled until end of turn."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Vehicle",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "become": "triggered",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "Whenever a Vehicle you control enters, it becomes an artifact creature until end of turn."
+    }
+  ]
+}

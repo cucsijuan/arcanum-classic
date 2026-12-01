@@ -1,0 +1,43 @@
+{
+  "name": "Caradora, Heart of Alacria",
+  "plusOneCountersPlusOneOn": {
+    "anyOf": [
+      {
+        "types": [
+          "creature"
+        ]
+      },
+      {
+        "subtype": "Vehicle"
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a Mount or Vehicle card?",
+          "effects": [
+            {
+              "search": {
+                "anyOf": [
+                  {
+                    "subtype": "Mount"
+                  },
+                  {
+                    "subtype": "Vehicle"
+                  }
+                ]
+              },
+              "count": 1,
+              "to": "hand",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When Caradora enters, you may search your library for a Mount or Vehicle card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}
