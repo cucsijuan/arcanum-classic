@@ -21,10 +21,87 @@
       "fdn-starter-learn-from-the-land", "fdn-starter-might-of-the-legion", "fdn-starter-morbid-machinations",
       "fdn-starter-path-of-power", "fdn-starter-reckless-raid", "fdn-starter-vampiric-hunger",
       "fdn-starter-wondrous-wizardry"
-    ]
+    ],
+    // How each starter deck is shown to a new player choosing one: its signature card, how it wins in plain words, its
+    // style and how easy it is to play (1 easy, 2 some experience, 3 for experienced players).
+    "pitches": {
+      "fdn-starter-arcane-aerialists": { "keyCard": "Lyra Dawnbringer", "style": "Flyers", "difficulty": 1, "also": ["Serra Angel", "Empyrean Eagle", "Stasis Snare"],
+        "text": "Angels, birds and spirits that fight from the sky. Walls and turtles hold the ground while your flyers attack over everything the other player has. Most decks can't block what they can't reach." },
+      "fdn-starter-cat-attack": { "keyCard": "Arahbo, the First Fang", "style": "Go wide", "difficulty": 1, "also": ["Helpful Hunter", "Savannah Lions", "Claws Out"],
+        "text": "A pride of cats that come out early and grow together. Play lots of small creatures, make them bigger with auras and tricks, and attack before the other player gets going." },
+      "fdn-starter-graveyard-gifts": { "keyCard": "Arcanis the Omnipotent", "style": "Graveyard", "difficulty": 3, "also": ["Zombify", "Dreadwing Scavenger", "Kiora, the Rising Tide"],
+        "text": "Your graveyard is a second hand. Draw and discard to fill it, then bring a huge creature straight back from it for cheap. Patient and tricky, with counterspells to keep you safe." },
+      "fdn-starter-learn-from-the-land": { "keyCard": "Tatyova, Benthic Druid", "style": "Lands", "difficulty": 2, "also": ["Llanowar Elves", "Druid of the Cowl", "Rampaging Baloths"],
+        "text": "Every land you play is worth more here: it draws you cards, gains you life, makes creatures. Grow your mana fast and finish with creatures far bigger than anything the other player has." },
+      "fdn-starter-might-of-the-legion": { "keyCard": "Krenko, Mob Boss", "style": "Aggressive", "difficulty": 1, "also": ["Crusader of Odric", "Resolute Reinforcements", "Burst Lightning"],
+        "text": "Goblins and soldiers that come in crowds. Fill the table with creatures and tokens, attack every turn and burn whatever stands in the way. The other player runs out of blockers long before you run out of attackers." },
+      "fdn-starter-morbid-machinations": { "keyCard": "Midnight Reaper", "style": "Sacrifice", "difficulty": 2, "also": ["Scavenging Ooze", "Reassembling Skeleton", "Vampiric Rites"],
+        "text": "Your creatures are worth more when they die. Every loss draws you a card or feeds something bigger, and some of them crawl back from the graveyard. Trade creatures happily and grind the other player down." },
+      "fdn-starter-path-of-power": { "keyCard": "Halana and Alena, Partners", "style": "Big creatures", "difficulty": 1, "also": ["Giant Cindermaw", "Nessian Hornbeetle", "Snakeskin Veil"],
+        "text": "Elves for mana, then big beasts and giants. Make your creatures stronger every turn and trample over whatever blocks. Simple, strong and a lot of fun." },
+      "fdn-starter-reckless-raid": { "keyCard": "Alesha, Who Laughs at Fate", "style": "Aggressive", "difficulty": 2, "also": ["Massacre Wurm", "Battlesong Berserker", "Hero's Downfall"],
+        "text": "Attack, attack and attack again. Creatures that hit hard and come back from the graveyard, with burn and removal to clear the way. Every turn you don't attack is a turn wasted." },
+      "fdn-starter-vampiric-hunger": { "keyCard": "Ajani's Pridemate", "style": "Life gain", "difficulty": 1, "also": ["Vampire Nighthawk", "Elenda, Saint of Dusk", "Sanguine Syphoner"],
+        "text": "Vampires and angels that feed on life. Every time you gain life your creatures grow, and the other player loses what you gain. Hard to race and harder to kill." },
+      "fdn-starter-wondrous-wizardry": { "keyCard": "Archmage of Runes", "style": "Spells", "difficulty": 3, "also": ["Tolarian Terror", "Niv-Mizzet, Visionary", "Burst Lightning"],
+        "text": "Wizards who love instants and sorceries. Cast lots of cheap spells to draw cards, burn creatures and make your wizards stronger, then finish with a sea monster that costs next to nothing. Rewarding once you know the game." }
+    }
   },
 
   "dailies": { "perDay": 2, "win": 450, "loss": 100, "winBoosters": 1 },
+
+  // The player's mailbox on the computer: the store owner's welcome (its link chooses the first deck) and gift, and the
+  // regulars' challenges for the daily matches. Placeholders: {owner}, {store}, {forum}, {player}, {cash}, {boosters},
+  // {featured}, {perDay}, {win}; in a challenge also {name}, {style} and {colors}.
+  "mail": {
+    "service": "Postbox",
+    "owner": "Gus",
+    "welcomeSubject": "Welcome to the neighborhood!",
+    "welcome": [
+      "Hey {player}!",
+      "I'm Gus, I run {store}, the little card shop around the corner from your place. Word travels fast around here: somebody new moved in, and somebody told me you might like card games. You came to the right street.",
+      "Here's how it goes at my store. Every day the regulars are looking for someone to play, and they'll mail you their challenges: {perDay} a day. Win and you take home {win} or a fresh booster; lose and you still get a little something for showing up.",
+      "Win enough and people start to know your name. Keep an eye on the {forum}: that's where the day's events and tournaments go up. Do well at the Regional qualifiers and you get a seat at the Regional championship, the big one. Who knows how far you can go from there.",
+      "But first things first: you need a deck. Come pick one of our starter decks, it's on the house.",
+      "See you at the store,\nGus"
+    ],
+    "welcomeLink": "Choose your deck",
+    "giftSubject": "A little something to get you started",
+    "gift": [
+      "Great choice! I put {cash} in your account and {boosters} boosters of {featured} on your shelf. Open them on the \"My log\" page of the store's website: who knows what's in there.",
+      "Your first challenge is already in your inbox. Go get 'em!\nGus"
+    ],
+    "challengeSubjects": ["{name} challenges you", "Game today?", "Up for a match?", "You and me, today", "Heard you're new here", "Let's play!"],
+    "challenges": [
+      "Hey! I've got a {colors} deck that's itching to be played. Meet me at the store for a match?\n{name}",
+      "Heard there's a new face at {store}. I'm free today if you want a game. Fair warning: I play {colors}.\n{name}",
+      "One game, you and me. Winner gets the prize Gus puts up, loser gets bragging rights next time.\n{name}",
+      "I've been tuning my {colors} deck all week and I need someone to test it against. You in?\n{name}",
+      "Got a table at the back and my cards are shuffled. Bring your best deck.\n{name}",
+      "{style} Think you can handle it? Come find out.\n{name}"
+    ]
+  },
+
+  // The store owner's guided tour of a new career: each step shows a target ("mail", "web:<page>", "tab:mart",
+  // "room:<spot>", "store:<spot>", "" for none) while Gus says the text.
+  "tour": [
+    { "target": "mail", "text": "This is your mailbox. Every day the regulars send you their challenges here: open one, pick your deck and your prize, and you're playing. Challenges you don't play are gone the next day, so don't let them pile up!" },
+    { "target": "web:forum", "text": "And this is my store's website. The {forum} is where everything happens: the day's events and tournaments, players looking for a practice game or an ante match, cards for sale. The Regional qualifiers go up here too. Give those your best: a good finish gets you into the Regional championship!" },
+    { "target": "web:regulars", "text": "These are the regulars: who plays at my store, how good they are and what they like to play. Beat them and your reputation grows. Some of them only show up once you've made a name for yourself." },
+    { "target": "web:challenges", "text": "Every week I post a few challenges: win so many matches, play a few drafts... Finish them and there's cash or boosters in it for you." },
+    { "target": "web:standings", "text": "The standings: how you rank against everyone who plays at the store. Let's see how high you can climb!" },
+    { "target": "web:cards", "text": "And this is your log: your unopened boosters wait here, with your news. Open your welcome boosters whenever you like." },
+    { "target": "room:decks", "text": "Back in your room. Those boxes on the shelf are your decks: open them to tweak your deck or build new ones with the cards you open and buy." },
+    { "target": "room:collection", "text": "That stack on your desk is your collection: every card you own and what it's worth. Got cards you don't need? You can put them up for sale on the forum from there." },
+    { "target": "room:computer", "text": "The computer: your mailbox and my store's website, and later on an online market for single cards. You'll be on it a lot." },
+    { "target": "room:door", "text": "And the door, of course: my store is just around the corner. Come on, I'll show you around!" },
+    { "target": "store:boosters", "text": "Welcome to {store}! This is the booster rack: boosters of every set we carry. This week's featured set is {featured}." },
+    { "target": "store:precons", "text": "Ready-to-play decks, for when you want a new deck without building it yourself." },
+    { "target": "store:counter", "text": "The counter: I buy cards. I pay half of what they're worth. You'll usually get more selling to players on the forum, but I pay right away." },
+    { "target": "store:offers", "text": "The regulars' offers: a few cards at a bargain, and trades. They change every day, so check them often." },
+    { "target": "store:mats", "text": "Playmats! Buy one you like and it goes on your side of the table in every match." },
+    { "target": "mail", "text": "That's the tour! Your first challenge is waiting in your mailbox. Good luck, and have fun out there!" }
+  ],
 
   // Practice against any regular you can meet: the first ones each day pay a little.
   "practice": { "paidPerDay": 3, "win": 50, "loss": 20 },

@@ -144,6 +144,20 @@ events that take all archetype decks (the Saturday tournament and the monthly ch
 60-card decks are the ten official Foundations Starter Decks (`fdn-starter-*`), so a new set's archetype decks go to neither
 `starter` nor `precons`; a set's official 60-card products (theme decks, starter kits) do go to `precons`.
 
+### Career texts
+
+The mailbox's texts, the owner's guided tour and the starter decks' pitches are in `career/career.json` too. A starter deck
+without a pitch still shows, with its most valuable card as the key card.
+
+| Key | Meaning |
+|---|---|
+| `starter.pitches` | by starter deck name: `keyCard` (a card of that deck), `text` (how it wins, in plain words), `style`, `difficulty` (1 easy to 3 for experienced players) and `also` (a few more cards of the deck). The cards named must be in the deck |
+| `mail` | the mailbox: `service` (the mail service's name), `owner` (the store owner), `welcomeSubject`, `welcome` (paragraphs), `welcomeLink`, `giftSubject`, `gift`, `challengeSubjects` and `challenges` (a daily match's challenge, picked for that day's match). The texts may hold `{owner}`, `{store}`, `{forum}`, `{mart}`, `{player}`, `{cash}`, `{boosters}`, `{featured}`, `{perDay}`, `{win}`, `{winBoosters}`; a challenge also `{name}`, `{style}` and `{colors}` |
+| `tour` | the owner's guided tour: a list of `{target, text}`. Targets: `mail`, `tab:mail`, `tab:store`, `tab:mart`, `web:<page>` (forum, regulars, challenges, standings, cards), `room:<spot>`, `store:<spot>`, or `""` for a step that lights nothing |
+
+The owner's portrait for the tour is `kit/career/owner.png` in the art pack; without it the owner's initial is shown.
+How they are shown is in the game's `docs/career-mode.md`, *Mailbox* and *Guided tour*.
+
 When the scripts use new vocabulary, the manifest's `apiVersion` must match the engine's `ContentModule.SupportedApiVersion`
 (`src/Arcanum.Data/Modules/ContentModule.cs` in the main repository).
 
