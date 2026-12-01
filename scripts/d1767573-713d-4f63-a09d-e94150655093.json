@@ -1,0 +1,40 @@
+{
+  "name": "Burden of Proof",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "subtype": "Detective",
+          "controller": "you"
+        },
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Enchanted creature gets +2/+2 as long as it's a Detective you control."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "anyOf": [
+            {
+              "notSubtype": "Detective"
+            },
+            {
+              "controller": "opponent"
+            }
+          ]
+        },
+        "setPower": 1,
+        "setToughness": 1,
+        "cantBlock": {
+          "subtype": "Detective"
+        }
+      },
+      "text": "Otherwise, it has base power and toughness 1/1 and can't block Detectives."
+    }
+  ]
+}

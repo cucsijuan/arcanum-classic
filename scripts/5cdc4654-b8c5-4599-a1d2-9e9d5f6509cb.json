@@ -1,0 +1,40 @@
+{
+  "name": "Duelist's Heritage",
+  "abilities": [
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have target attacking creature gain double strike?",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Double strike"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more creatures attack, you may have target attacking creature gain double strike until end of turn."
+    }
+  ]
+}

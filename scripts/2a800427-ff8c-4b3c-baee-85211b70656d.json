@@ -1,0 +1,45 @@
+{
+  "name": "Aurelia, the Law Above",
+  "abilities": [
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "when": {
+        "atLeast": "triggerAmount",
+        "value": 3
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a player attacks with three or more creatures, you draw a card."
+    },
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "when": {
+        "atLeast": "triggerAmount",
+        "value": 5
+      },
+      "effects": [
+        {
+          "damage": 3,
+          "to": "opponents"
+        },
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "Whenever a player attacks with five or more creatures, Aurelia deals 3 damage to each of your opponents and you gain 3 life."
+    }
+  ]
+}

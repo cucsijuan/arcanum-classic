@@ -1,0 +1,36 @@
+{
+  "name": "Proft's Eidetic Memory",
+  "replaces": [
+    "NoMaximumHandSize"
+  ],
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When Proft's Eidetic Memory enters, draw a card."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "drawn": 2
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": {
+            "quantity": "cardsDrawnThisTurn",
+            "offset": -1
+          },
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've drawn more than one card this turn, put X +1/+1 counters on target creature you control, where X is the number of cards you've drawn this turn minus one."
+    }
+  ]
+}

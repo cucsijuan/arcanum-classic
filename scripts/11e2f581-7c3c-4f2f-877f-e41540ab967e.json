@@ -1,0 +1,32 @@
+{
+  "name": "Expedited Inheritance",
+  "abilities": [
+    {
+      "trigger": "creatureDealtDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "may": "Exile that many cards from the top of your library? You may play them until the end of your next turn.",
+              "effects": [
+                {
+                  "exileTopPlayable": "triggerAmount",
+                  "chooseOne": false,
+                  "untilNextTurn": true
+                }
+              ]
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a creature is dealt damage, its controller may exile that many cards from the top of their library. They may play those cards until the end of their next turn."
+    }
+  ]
+}

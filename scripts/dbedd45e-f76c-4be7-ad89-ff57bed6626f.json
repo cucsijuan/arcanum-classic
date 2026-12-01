@@ -1,0 +1,41 @@
+{
+  "name": "Absolving Lammasu",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "unsuspect": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "suspected": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, all suspected creatures are no longer suspected."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "suspect": "target"
+        }
+      ],
+      "text": "When this creature dies, you gain 3 life and suspect up to one target creature an opponent controls."
+    }
+  ]
+}

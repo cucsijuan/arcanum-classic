@@ -1,0 +1,34 @@
+{
+  "name": "Vein Ripper",
+  "wardCost": {
+    "sacrifice": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "target"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever a creature dies, target opponent loses 2 life and you gain 2 life."
+    }
+  ]
+}

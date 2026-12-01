@@ -1,0 +1,56 @@
+{
+  "name": "Tolsimir, Midnight's Light",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Voja Fenstalker",
+            "types": "Legendary Creature — Wolf",
+            "power": 5,
+            "toughness": 5,
+            "colors": [
+              "G",
+              "W"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "When Tolsimir enters, create Voja Fenstalker, a legendary 5/5 green and white Wolf creature token with trample."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Wolf"
+      },
+      "if": {
+        "sourceIs": {
+          "attackedThisCombat": true
+        }
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "blocksThisCombatIfAble": "target",
+          "attacker": "triggered"
+        }
+      ],
+      "text": "Whenever a Wolf you control attacks, if Tolsimir attacked this combat, target creature an opponent controls blocks that Wolf this combat if able."
+    }
+  ]
+}

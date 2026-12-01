@@ -1,0 +1,67 @@
+{
+  "name": "Tenth District Hero",
+  "abilities": [
+    {
+      "cost": "{1}{W}",
+      "collectEvidence": 2,
+      "effects": [
+        {
+          "become": "self",
+          "power": 4,
+          "toughness": 4,
+          "setSubtypes": [
+            "Human",
+            "Detective"
+          ],
+          "keywords": [
+            "Vigilance"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "{1}{W}, Collect evidence 2: This creature becomes a Human Detective with base power and toughness 4/4 and gains vigilance."
+    },
+    {
+      "cost": "{2}{W}",
+      "collectEvidence": 4,
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Detective"
+            }
+          },
+          "then": [
+            {
+              "become": "self",
+              "power": 5,
+              "toughness": 5,
+              "setName": "Mileva, the Stalwart",
+              "addSupertypes": [
+                "legendary"
+              ],
+              "permanent": true,
+              "abilities": [
+                {
+                  "static": {
+                    "affects": "creatures:you",
+                    "other": true,
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "keywords": [
+                      "Indestructible"
+                    ]
+                  },
+                  "text": "Other creatures you control have indestructible."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}{W}, Collect evidence 4: If this creature is a Detective, it becomes a legendary creature named Mileva, the Stalwart, it has base power and toughness 5/5, and it gains \"Other creatures you control have indestructible.\""
+    }
+  ]
+}

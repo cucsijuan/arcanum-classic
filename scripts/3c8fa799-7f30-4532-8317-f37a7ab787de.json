@@ -1,0 +1,57 @@
+{
+  "name": "Unyielding Gatekeeper",
+  "abilities": [
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "other": true,
+            "not": [
+              "land"
+            ]
+          },
+          "text": "another target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "targetControlledByYou": "target"
+          },
+          "then": [
+            {
+              "exile": "target"
+            },
+            {
+              "reanimate": "exiled",
+              "tapped": true,
+              "ownerControl": true
+            }
+          ],
+          "else": [
+            {
+              "exile": "target"
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Detective",
+                "types": "Creature — Detective",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "W",
+                  "U"
+                ]
+              },
+              "for": "targetController"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature is turned face up, exile another target nonland permanent. If you controlled it, return it to the battlefield tapped. Otherwise, its controller creates a 2/2 white and blue Detective creature token."
+    }
+  ]
+}

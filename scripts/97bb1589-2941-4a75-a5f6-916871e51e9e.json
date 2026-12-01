@@ -1,0 +1,56 @@
+{
+  "name": "Alandra, Sky Dreamer",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Drake",
+            "types": "Creature — Drake",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, create a 2/2 blue Drake creature token with flying."
+    },
+    {
+      "trigger": "draw",
+      "nth": 5,
+      "effects": [
+        {
+          "pump": [
+            "handSize",
+            "handSize"
+          ],
+          "what": "self"
+        },
+        {
+          "pump": [
+            "handSize",
+            "handSize"
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Drake"
+            }
+          }
+        }
+      ],
+      "text": "Whenever you draw your fifth card each turn, Alandra and Drakes you control each get +X/+X until end of turn, where X is the number of cards in your hand."
+    }
+  ]
+}

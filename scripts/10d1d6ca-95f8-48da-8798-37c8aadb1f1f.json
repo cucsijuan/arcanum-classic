@@ -1,0 +1,42 @@
+{
+  "name": "Detective of the Month",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Detective"
+        },
+        "while": "citysBlessing",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "As long as you have the city's blessing, Detectives you control can't be blocked."
+    },
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Detective",
+            "types": "Creature — Detective",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "W",
+              "U"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, create a 2/2 white and blue Detective creature token."
+    }
+  ]
+}

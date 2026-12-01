@@ -1,0 +1,37 @@
+{
+  "name": "Cerebral Confiscation",
+  "spell": {
+    "chooseCount": 1,
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Target opponent discards two cards.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discard": 2,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target opponent reveals their hand. You choose a nonland card from it. That player discards that card.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Yarus, Roar of the Old Gods",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other creatures you control have haste."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "faceDown": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more face-down creatures you control deal combat damage to a player, draw a card."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "faceDown": true
+      },
+      "effects": [
+        {
+          "reanimate": "triggered",
+          "ownerControl": true,
+          "faceDown": true,
+          "permanentCardsOnly": true
+        },
+        {
+          "turnFaceUp": "enteredThisWay"
+        }
+      ],
+      "text": "Whenever a face-down creature you control dies, return it to the battlefield face down under its owner's control if it's a permanent card, then turn it face up."
+    }
+  ]
+}

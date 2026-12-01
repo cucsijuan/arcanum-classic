@@ -1,0 +1,40 @@
+{
+  "name": "Felonious Rage",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "whenDiesThisTurn": "target",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Detective",
+              "types": "Creature — Detective",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "W",
+                "U"
+              ]
+            }
+          }
+        ],
+        "text": "When that creature dies this turn, create a 2/2 white and blue Detective creature token."
+      }
+    ],
+    "text": "Target creature you control gets +2/+0 and gains haste until end of turn. When that creature dies this turn, create a 2/2 white and blue Detective creature token."
+  }
+}

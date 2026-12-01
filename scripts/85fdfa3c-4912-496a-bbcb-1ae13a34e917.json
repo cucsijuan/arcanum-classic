@@ -1,0 +1,48 @@
+{
+  "name": "Krovod Haunch",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice this Equipment: You gain 3 life."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {1}{W} to create two 1/1 white Dog creature tokens?",
+          "mana": "{1}{W}",
+          "effects": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Dog",
+                "types": "Creature — Dog",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "W"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment is put into a graveyard from the battlefield, you may pay {1}{W}. If you do, create two 1/1 white Dog creature tokens."
+    }
+  ]
+}

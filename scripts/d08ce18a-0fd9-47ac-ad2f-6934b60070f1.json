@@ -1,0 +1,33 @@
+{
+  "name": "Rakdos, Patron of Chaos",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "unless": "target",
+          "options": [
+            {
+              "sacrifice": {
+                "not": [
+                  "land"
+                ],
+                "token": false
+              },
+              "sacrificeCount": 2
+            }
+          ],
+          "otherwise": [
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, target opponent may sacrifice two nonland, nontoken permanents of their choice. If they don't, you draw two cards."
+    }
+  ]
+}

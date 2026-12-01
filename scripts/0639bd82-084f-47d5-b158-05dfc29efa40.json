@@ -1,0 +1,27 @@
+{
+  "name": "No Witnesses",
+  "spell": {
+    "effects": [
+      {
+        "eachPlayer": [
+          {
+            "tokens": 1,
+            "token": "Clue"
+          }
+        ],
+        "onlyIf": "youControlMostCreatures"
+      },
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        }
+      }
+    ],
+    "text": "Each player who controls the most creatures investigates. Then destroy all creatures."
+  }
+}

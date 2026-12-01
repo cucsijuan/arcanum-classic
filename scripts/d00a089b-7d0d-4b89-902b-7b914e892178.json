@@ -1,0 +1,65 @@
+{
+  "name": "Case of the Shattered Pact",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic"
+          },
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When this Case enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "atLeast": {
+              "colorsAmong": {}
+            },
+            "value": 5
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — There are five colors among permanents you control. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "trigger": "beginCombat",
+      "if": "solved",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying",
+            "Double strike",
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "Solved — At the beginning of combat on your turn, target creature you control gains flying, double strike, and vigilance until end of turn."
+    }
+  ]
+}

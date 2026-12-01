@@ -1,0 +1,35 @@
+{
+  "name": "Ongoing Investigation",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, investigate."
+    },
+    {
+      "cost": "{1}{G}, exileGraveyardCards:1:creature",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "{1}{G}, Exile a creature card from your graveyard: Investigate. You gain 2 life."
+    }
+  ]
+}

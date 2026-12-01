@@ -1,0 +1,40 @@
+{
+  "name": "Anzrag, the Quake-Mole",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "additionalCombat": true
+        }
+      ],
+      "text": "Whenever Anzrag becomes blocked, untap each creature you control. After this phase, there is an additional combat phase."
+    },
+    {
+      "cost": "{3}{R}{R}{G}{G}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Must be blocked"
+          ]
+        }
+      ],
+      "text": "{3}{R}{R}{G}{G}: Anzrag must be blocked each combat this turn if able."
+    }
+  ]
+}

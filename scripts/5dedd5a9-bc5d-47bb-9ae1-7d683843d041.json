@@ -1,0 +1,117 @@
+{
+  "name": "Tezzeret, Betrayer of Flesh",
+  "abilities": [
+    {
+      "abilityCost": {
+        "sources": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "amount": 2,
+        "firstOfArtifactEachTurn": true
+      },
+      "text": "The first activated ability of an artifact you activate each turn costs {2} less to activate."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "unless": "you",
+          "options": [
+            {
+              "discard": 1,
+              "discardFilter": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "discard": 2
+            }
+          ]
+        }
+      ],
+      "text": "+1: Draw two cards. Then discard two cards unless you discard an artifact card."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Vehicle"
+            }
+          },
+          "then": [
+            {
+              "become": "target",
+              "addTypes": [
+                "artifact",
+                "creature"
+              ],
+              "permanent": true
+            }
+          ],
+          "else": [
+            {
+              "become": "target",
+              "power": 4,
+              "toughness": 4,
+              "addTypes": [
+                "artifact",
+                "creature"
+              ],
+              "permanent": true
+            }
+          ]
+        }
+      ],
+      "text": "−2: Target artifact becomes an artifact creature. If it isn't a Vehicle, it has base power and toughness 4/4."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Tezzeret, Betrayer of Flesh emblem",
+          "abilities": [
+            {
+              "trigger": "permanentBecomesTapped",
+              "filter": {
+                "types": [
+                  "artifact"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ],
+              "text": "Whenever an artifact you control becomes tapped, draw a card."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"Whenever an artifact you control becomes tapped, draw a card.\""
+    }
+  ]
+}

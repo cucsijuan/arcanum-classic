@@ -1,0 +1,53 @@
+{
+  "name": "Case of the Burning Masks",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "When this Case enters, it deals 3 damage to target creature an opponent controls."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "atLeast": "yourSourcesThatDealtDamageThisTurn",
+            "value": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — Three or more sources you controlled dealt damage this turn. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "cost": "sacrifice",
+      "activateIf": "solved",
+      "effects": [
+        {
+          "exileTopPlayable": 3,
+          "chooseOne": true
+        }
+      ],
+      "text": "Solved — Sacrifice this Case: Exile the top three cards of your library. Choose one of them. You may play that card this turn."
+    }
+  ]
+}

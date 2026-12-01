@@ -1,0 +1,40 @@
+{
+  "name": "Combine Chrysalis",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Creature tokens you control have flying."
+    },
+    {
+      "cost": "{2}{G}{U}, {T}, sacrificeAny:token",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Beast",
+            "types": "Creature — Beast",
+            "colors": [
+              "G"
+            ],
+            "power": 4,
+            "toughness": 4
+          }
+        }
+      ],
+      "text": "{2}{G}{U}, {T}, Sacrifice a token: Create a 4/4 green Beast creature token. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Slime Against Humanity",
+  "spell": {
+    "effects": [
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Ooze",
+          "types": "Creature — Ooze",
+          "power": 0,
+          "toughness": 0,
+          "colors": [
+            "G"
+          ],
+          "keywords": [
+            "Trample"
+          ]
+        }
+      },
+      {
+        "counters": {
+          "sum": [
+            2,
+            {
+              "ownedInExile": {
+                "anyOf": [
+                  {
+                    "subtype": "Ooze"
+                  },
+                  {
+                    "name": "Slime Against Humanity"
+                  }
+                ]
+              }
+            },
+            {
+              "graveyard": {
+                "anyOf": [
+                  {
+                    "subtype": "Ooze"
+                  },
+                  {
+                    "name": "Slime Against Humanity"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "what": "created"
+      }
+    ],
+    "text": "Create a 0/0 green Ooze creature token with trample. Put X +1/+1 counters on it, where X is two plus the total number of cards you own in exile and in your graveyard that are Oozes or are named Slime Against Humanity."
+  }
+}

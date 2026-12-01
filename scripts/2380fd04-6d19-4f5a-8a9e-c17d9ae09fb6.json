@@ -1,0 +1,41 @@
+{
+  "name": "Case of the Locked Hothouse",
+  "extraLandPlays": 1,
+  "rules": [
+    "LookAtLibraryTopWhileSolved"
+  ],
+  "playFromLibraryTop": {
+    "types": [
+      "land",
+      "creature",
+      "enchantment"
+    ]
+  },
+  "playFromLibraryTopIf": "solved",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "control": {
+              "types": [
+                "land"
+              ]
+            },
+            "count": 7
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — You control seven or more lands. (If unsolved, solve at the beginning of your end step.)"
+    }
+  ]
+}

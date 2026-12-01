@@ -1,0 +1,47 @@
+{
+  "name": "Foreboding Steamboat",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "token": false,
+            "notSubtype": "Vehicle"
+          },
+          "chooser": "everyone",
+          "count": 2
+        },
+        {
+          "exileUntilLeaves": "chosen"
+        }
+      ],
+      "text": "When this Vehicle enters, each player chooses two nontoken, non-Vehicle creatures they control. Exile them until this Vehicle leaves the battlefield."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "putExiledWithThisIntoGraveyard": true,
+          "ifLand": [
+            {
+              "tokens": 1,
+              "token": "Clue"
+            }
+          ],
+          "ifNonland": [
+            {
+              "tokens": 1,
+              "token": "Clue"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, put a card exiled with it into its owner's graveyard. If you do, investigate."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Soul Search",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "discardChosen": "target",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "exileInstead": true
+      },
+      {
+        "if": {
+          "atLeast": {
+            "exiled": {
+              "maxManaValue": 1
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W",
+                "B"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals their hand. You choose a nonland card from it. Exile that card. If the card's mana value is 1 or less, create a 1/1 white and black Spirit creature token with flying."
+  }
+}

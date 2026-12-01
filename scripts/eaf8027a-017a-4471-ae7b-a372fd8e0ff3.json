@@ -1,0 +1,68 @@
+{
+  "name": "Sophia, Dogged Detective",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Tiny",
+            "types": "Legendary Creature — Dog Detective",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "When Sophia enters, create Tiny, a legendary 2/2 green Dog Detective creature token with trample."
+    },
+    {
+      "cost": "{1}, sacrificeAny:artifact",
+      "sacrificeFilter": {
+        "types": [
+          "artifact"
+        ],
+        "token": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Dog"
+            }
+          }
+        }
+      ],
+      "text": "{1}, Sacrifice an artifact token: Put a +1/+1 counter on each Dog you control."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "subtype": "Dog",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        },
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever a Dog you control deals combat damage to a player, create a Food token, then investigate."
+    }
+  ]
+}

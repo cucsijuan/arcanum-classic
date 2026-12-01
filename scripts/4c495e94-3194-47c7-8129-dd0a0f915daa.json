@@ -1,0 +1,48 @@
+{
+  "name": "Coveted Falcon",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "ownedByYou": true,
+            "notOwnedByController": true
+          },
+          "text": "target permanent you own but don't control"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, gain control of target permanent you own but don't control."
+    },
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        "opponent",
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target permanents you control"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target2",
+          "to": "target"
+        },
+        {
+          "draw": "controlGainedThisWay"
+        }
+      ],
+      "text": "When this creature is turned face up, target opponent gains control of any number of target permanents you control. Draw a card for each one they gained control of this way."
+    }
+  ]
+}

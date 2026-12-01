@@ -1,0 +1,44 @@
+{
+  "name": "Harried Dronesmith",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "created",
+          "keywords": [
+            "Haste"
+          ]
+        },
+        {
+          "atNextEndStepOf": "you",
+          "about": "created",
+          "effects": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ],
+          "text": "At the beginning of your next end step, sacrifice it."
+        }
+      ],
+      "text": "At the beginning of combat on your turn, create a 1/1 colorless Thopter artifact creature token with flying. It gains haste until end of turn. Sacrifice it at the beginning of your next end step."
+    }
+  ]
+}

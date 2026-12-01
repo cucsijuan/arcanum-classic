@@ -1,0 +1,24 @@
+{
+  "name": "Homicide Investigator",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "batched": true,
+      "oncePerTurn": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever one or more nontoken creatures you control die, investigate. This ability triggers only once each turn."
+    }
+  ]
+}

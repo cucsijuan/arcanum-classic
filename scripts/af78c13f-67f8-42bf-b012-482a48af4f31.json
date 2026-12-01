@@ -1,0 +1,41 @@
+{
+  "name": "Kaust, Eyes of the Glade",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "turnedFaceUpThisTurn": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature you control that was turned face up this turn deals combat damage to a player, draw a card."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "faceDown": true,
+            "attacking": true
+          },
+          "text": "target face-down attacking creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "turnFaceUp": "target"
+        }
+      ],
+      "text": "{T}: Turn target face-down attacking creature you control face up."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Deadly Complication",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Destroy target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Put a +1/+1 counter on target suspected creature you control. You may have it become no longer suspected.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "filter": {
+              "suspected": true
+            },
+            "text": "target suspected creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "counters": 1,
+            "what": "target"
+          },
+          {
+            "may": "Have it become no longer suspected?",
+            "effects": [
+              {
+                "unsuspect": "target"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

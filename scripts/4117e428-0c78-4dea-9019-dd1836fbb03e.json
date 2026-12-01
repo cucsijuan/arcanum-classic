@@ -1,0 +1,46 @@
+{
+  "name": "Tesak, Judith's Hellhound",
+  "otherSubtypeHaveUnleash": "Dog",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Dog",
+        "keywords": [
+          "Unleash"
+        ]
+      },
+      "text": "Other Dogs you control have unleash."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounters": true
+        },
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Creatures you control with counters on them have haste."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "addMana": "{R}",
+          "times": {
+            "attacking": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "Whenever Tesak attacks, add {R} for each attacking creature."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Rubblebelt Braggart",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "sourceIs": {
+          "suspected": false
+        }
+      },
+      "effects": [
+        {
+          "may": "Suspect this creature?",
+          "effects": [
+            {
+              "suspect": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, if it's not suspected, you may suspect it."
+    }
+  ]
+}

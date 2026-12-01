@@ -1,0 +1,62 @@
+{
+  "name": "Hot Pursuit",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "suspect": "target"
+        },
+        {
+          "goad": "target",
+          "whileSource": true
+        }
+      ],
+      "text": "When this enchantment enters, suspect target creature an opponent controls. As long as this enchantment remains on the battlefield, that creature is also goaded."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "playersLostAtLeast": 2
+      },
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "anyOf": [
+                {
+                  "goaded": true
+                },
+                {
+                  "suspected": true
+                }
+              ]
+            }
+          },
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "lastControlled"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "lastControlled",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if two or more players have lost the game, gain control of all goaded and/or suspected creatures until end of turn. Untap them. They gain haste until end of turn."
+    }
+  ]
+}

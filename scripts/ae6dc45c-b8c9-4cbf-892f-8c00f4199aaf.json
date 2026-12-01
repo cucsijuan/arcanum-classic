@@ -1,0 +1,37 @@
+{
+  "name": "Laid to Rest",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Human",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a Human you control dies, draw a card."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "+1/+1"
+      },
+      "effects": [
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever a creature you control with a +1/+1 counter on it dies, you gain 2 life."
+    }
+  ]
+}

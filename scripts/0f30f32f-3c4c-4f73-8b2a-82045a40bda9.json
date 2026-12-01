@@ -1,0 +1,44 @@
+{
+  "name": "Killer Service",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "opponentCount",
+          "token": "Food"
+        }
+      ],
+      "text": "When this enchantment enters, create a number of Food tokens equal to the number of opponents you have."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Pay {2} and sacrifice a token to create a 4/4 Rhino Warrior?",
+          "mana": "{2}",
+          "cost": {
+            "sacrifice": {
+              "token": true
+            }
+          },
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Rhino Warrior",
+                "types": "Creature — Rhino Warrior",
+                "power": 4,
+                "toughness": 4,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may pay {2} and sacrifice a token. If you do, create a 4/4 green Rhino Warrior creature token."
+    }
+  ]
+}

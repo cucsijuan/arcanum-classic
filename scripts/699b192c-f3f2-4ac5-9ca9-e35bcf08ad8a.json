@@ -1,0 +1,37 @@
+{
+  "name": "Necromancy",
+  "flashExtraCost": "{0}",
+  "sacrificeAtCleanupIfFlashed": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "becomeAuraAnimating": "target"
+        }
+      ],
+      "text": "When this enchantment enters, if it's on the battlefield, it becomes an Aura with \"enchant creature put onto the battlefield with Necromancy.\" Put target creature card from a graveyard onto the battlefield under your control and attach this enchantment to it."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "sacrificeAnimated": true
+        }
+      ],
+      "text": "When this enchantment leaves the battlefield, that creature's controller sacrifices it."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Mob Verdict",
+  "spell": {
+    "effects": [
+      {
+        "vote": "anotherPlayer",
+        "secret": true
+      },
+      {
+        "simultaneously": [
+          {
+            "eachPlayer": [
+              {
+                "damage": {
+                  "quantity": "votesReceived",
+                  "times": 2
+                },
+                "to": "you"
+              },
+              {
+                "damage": {
+                  "quantity": "votesReceived",
+                  "times": 2
+                },
+                "to": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "you"
+                  }
+                }
+              }
+            ],
+            "who": "opponents"
+          }
+        ]
+      },
+      {
+        "draw": "votesReceived"
+      }
+    ],
+    "text": "Secret council — Each player secretly votes for another player, then those votes are revealed. For each vote an opponent received, Mob Verdict deals 2 damage to that player and each creature that player controls. For each vote you received, draw a card."
+  }
+}

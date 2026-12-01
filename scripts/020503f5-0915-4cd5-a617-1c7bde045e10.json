@@ -1,0 +1,28 @@
+{
+  "name": "Reasonable Doubt",
+  "spell": {
+    "targets": [
+      "spell",
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one target creature"
+      }
+    ],
+    "effects": [
+      {
+        "playerMayPay": 2,
+        "who": "targetController",
+        "ifNot": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "suspect": "target2"
+      }
+    ],
+    "text": "Counter target spell unless its controller pays {2}. Suspect up to one target creature."
+  }
+}

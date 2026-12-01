@@ -1,0 +1,99 @@
+{
+  "name": "Kaya, Spirits' Justice",
+  "abilities": [
+    {
+      "trigger": "exiledFromGraveyardOrBattlefield",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "token": true
+          },
+          "text": "target token you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "target",
+          "target": "batch",
+          "mayChooseAmong": {
+            "types": [
+              "creature"
+            ]
+          },
+          "ofExiledCard": true,
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever one or more creatures you control and/or creature cards in your graveyard are put into exile, you may choose a creature card from among them. Until end of turn, target token you control becomes a copy of it, except it has flying."
+    },
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "surveil": 2
+        },
+        {
+          "exileFromGraveyardChosen": {},
+          "oneFromAnyGraveyard": true
+        }
+      ],
+      "text": "+2: Surveil 2, then exile a card from a graveyard."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W",
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Create a 1/1 white and black Spirit creature token with flying."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "perPlayer": true,
+          "optional": true,
+          "text": "up to one target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        }
+      ],
+      "text": "−2: Exile target creature you control. For each other player, exile up to one target creature that player controls."
+    }
+  ]
+}

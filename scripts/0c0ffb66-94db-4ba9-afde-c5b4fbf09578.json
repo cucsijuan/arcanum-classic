@@ -1,0 +1,36 @@
+{
+  "name": "Drag the Canal",
+  "spell": {
+    "effects": [
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Detective",
+          "types": "Creature — Detective",
+          "power": 2,
+          "toughness": 2,
+          "colors": [
+            "W",
+            "U"
+          ]
+        }
+      },
+      {
+        "if": "morbid",
+        "then": [
+          {
+            "gainLife": 2
+          },
+          {
+            "surveil": 2
+          },
+          {
+            "tokens": 1,
+            "token": "Clue"
+          }
+        ]
+      }
+    ],
+    "text": "Create a 2/2 white and blue Detective creature token. If a creature died this turn, you gain 2 life, surveil 2, then investigate."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Sample Collector",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Collect evidence 3?",
+          "cost": {
+            "collectEvidence": 3
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "target"
+                  }
+                ],
+                "text": "When you do, put a +1/+1 counter on target creature you control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may collect evidence 3. When you do, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Insidious Roots",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true
+        },
+        "grantsMana": "any",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Creature tokens you control have \"{T}: Add one mana of any color.\""
+    },
+    {
+      "trigger": "leavesGraveyard",
+      "batched": true,
+      "filter": {
+        "controller": "you",
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Plant",
+            "types": "Creature — Plant",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        },
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Plant"
+            }
+          }
+        }
+      ],
+      "text": "Whenever one or more creature cards leave your graveyard, create a 0/1 green Plant creature token, then put a +1/+1 counter on each Plant you control."
+    }
+  ]
+}

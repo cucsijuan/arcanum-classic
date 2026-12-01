@@ -1,0 +1,45 @@
+{
+  "name": "Undercity Eliminator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact or creature?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:opponent"
+                ],
+                "effects": [
+                  {
+                    "exile": "target"
+                  }
+                ],
+                "text": "When you do, exile target creature an opponent controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice an artifact or creature. When you do, exile target creature an opponent controls."
+    }
+  ]
+}

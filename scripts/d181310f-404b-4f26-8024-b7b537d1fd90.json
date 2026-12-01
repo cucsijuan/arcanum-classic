@@ -1,0 +1,47 @@
+{
+  "name": "Frantic Scapegoat",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "suspect": "self"
+        }
+      ],
+      "text": "When this creature enters, suspect it."
+    },
+    {
+      "trigger": "creatureEnters",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "if": {
+        "sourceIs": {
+          "suspected": true
+        }
+      },
+      "effects": [
+        {
+          "may": "Suspect one of the other creatures? If you do, this creature is no longer suspected.",
+          "effects": [
+            {
+              "chooseOneOf": "batch"
+            },
+            {
+              "suspect": "found"
+            },
+            {
+              "unsuspect": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more other creatures you control enter, if this creature is suspected, you may suspect one of the other creatures. If you do, this creature is no longer suspected."
+    }
+  ]
+}

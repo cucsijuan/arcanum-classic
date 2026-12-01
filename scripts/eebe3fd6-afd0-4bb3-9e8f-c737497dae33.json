@@ -1,0 +1,29 @@
+{
+  "name": "Glint Weaver",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature",
+        {
+          "kind": "creature",
+          "optional": true
+        },
+        {
+          "kind": "creature",
+          "optional": true
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "distributeCounters": 3
+        },
+        {
+          "gainLife": "greatestToughness"
+        }
+      ],
+      "text": "When this creature enters, distribute three +1/+1 counters among one, two, or three target creatures, then you gain life equal to the greatest toughness among creatures you control."
+    }
+  ]
+}

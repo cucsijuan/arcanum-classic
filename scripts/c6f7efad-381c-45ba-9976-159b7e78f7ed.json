@@ -1,0 +1,44 @@
+{
+  "name": "Lamplight Phoenix",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "zone": "graveyard"
+            }
+          },
+          "then": [
+            {
+              "mayPay": "Exile this card and collect evidence 4 to return it to the battlefield tapped?",
+              "cost": {
+                "collectEvidence": 4
+              },
+              "effects": [
+                {
+                  "exile": "self"
+                },
+                {
+                  "if": {
+                    "sourceIs": {
+                      "zone": "exile"
+                    }
+                  },
+                  "then": [
+                    {
+                      "reanimate": "self",
+                      "tapped": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may exile it and collect evidence 4. If you do, return this card to the battlefield tapped."
+    }
+  ]
+}

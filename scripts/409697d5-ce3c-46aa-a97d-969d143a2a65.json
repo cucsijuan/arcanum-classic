@@ -1,0 +1,49 @@
+{
+  "name": "Case of the Shifting Visage",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "graveyard": 15
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — There are fifteen or more cards in your graveyard. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "notSupertype": "legendary"
+      },
+      "if": "solved",
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "Solved — Whenever you cast a nonlegendary creature spell, copy that spell."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "At the beginning of your upkeep, surveil 1."
+    }
+  ]
+}

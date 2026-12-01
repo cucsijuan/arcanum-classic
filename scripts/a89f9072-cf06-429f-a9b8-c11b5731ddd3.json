@@ -1,0 +1,63 @@
+{
+  "name": "Case of the Gorgon's Kiss",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "filter": {
+            "dealtDamageThisTurn": true
+          },
+          "text": "up to one target creature that was dealt damage this turn"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this Case enters, destroy up to one target creature that was dealt damage this turn."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "atLeast": "creatureCardsPutIntoGraveyardsThisTurn",
+            "value": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — Three or more creature cards were put into graveyards from anywhere this turn. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": "solved",
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Gorgon"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Deathtouch",
+          "Lifelink"
+        ]
+      },
+      "text": "Solved — This Case is a 4/4 Gorgon creature with deathtouch and lifelink in addition to its other types."
+    }
+  ]
+}

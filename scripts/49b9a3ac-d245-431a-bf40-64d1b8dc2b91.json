@@ -1,0 +1,58 @@
+{
+  "name": "Keeper of the Accord",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "all": [
+          "triggeredPlayerIsOpponent",
+          {
+            "triggeredPlayerHasMore": "creatures"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "At the beginning of each opponent's end step, if that player controls more creatures than you, create a 1/1 white Soldier creature token."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "all": [
+          "triggeredPlayerIsOpponent",
+          {
+            "triggeredPlayerHasMore": "lands"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "subtype": "Plains",
+            "supertype": "basic"
+          },
+          "to": "battlefield",
+          "tapped": true,
+          "optional": true
+        }
+      ],
+      "text": "At the beginning of each opponent's end step, if that player controls more lands than you, you may search your library for a basic Plains card, put it onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

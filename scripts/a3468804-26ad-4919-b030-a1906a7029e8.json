@@ -1,0 +1,28 @@
+{
+  "name": "Evidence Examiner",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Collect evidence 4?",
+          "cost": {
+            "collectEvidence": 4
+          },
+          "effects": []
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may collect evidence 4."
+    },
+    {
+      "trigger": "youCollectEvidence",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever you collect evidence, investigate."
+    }
+  ]
+}

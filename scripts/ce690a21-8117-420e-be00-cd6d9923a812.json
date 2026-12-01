@@ -1,0 +1,43 @@
+{
+  "name": "Anzrag's Rampage",
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "artifact"
+            ],
+            "controller": "opponent"
+          }
+        }
+      },
+      {
+        "exileTop": "artifactsPutIntoGraveyardThisTurn"
+      },
+      {
+        "putOneExiledOntoBattlefield": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "become": "found",
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      },
+      {
+        "atNextEndStepAbout": "found",
+        "effects": [
+          {
+            "bounce": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy all artifacts you don't control, then exile the top X cards of your library, where X is the number of artifacts that were put into graveyards from the battlefield this turn. You may put a creature card exiled this way onto the battlefield. It gains haste. Return it to your hand at the beginning of the next end step."
+  }
+}

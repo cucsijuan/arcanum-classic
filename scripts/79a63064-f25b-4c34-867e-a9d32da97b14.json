@@ -1,0 +1,41 @@
+{
+  "name": "Krenko's Buzzcrusher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "land"
+            ],
+            "notSupertype": "basic",
+            "controller": "any"
+          },
+          "perPlayer": true,
+          "optional": true
+        },
+        {
+          "destroy": "chosen"
+        },
+        {
+          "eachPlayer": [
+            {
+              "search": {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              "to": "battlefield",
+              "tapped": true,
+              "optional": true
+            }
+          ],
+          "who": "controllersOfDestroyed"
+        }
+      ],
+      "text": "When this creature enters, for each player, destroy up to one nonbasic land that player controls. For each land destroyed this way, its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

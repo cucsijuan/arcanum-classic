@@ -1,0 +1,49 @@
+{
+  "name": "Unshakable Tail",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "When this creature enters and at the beginning of your upkeep, surveil 1."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "When this creature enters and at the beginning of your upkeep, surveil 1."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "batched": true,
+      "fromZone": "library",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever one or more creature cards are put into your graveyard from your library, investigate."
+    },
+    {
+      "cost": "{2}, fromGraveyard, sacrificeAny:Clue",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "{2}, Sacrifice a Clue: Return this card from your graveyard to your hand."
+    }
+  ]
+}

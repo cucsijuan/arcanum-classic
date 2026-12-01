@@ -1,0 +1,43 @@
+{
+  "name": "Etrata, Deadly Fugitive",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "faceDown": true
+        },
+        "grants": [
+          {
+            "cost": "{2}{U}{B}",
+            "effects": [
+              {
+                "turnFaceUpElseExileCast": "self"
+              }
+            ],
+            "text": "{2}{U}{B}: Turn this creature face up. If you can't, exile it, then you may cast the exiled card without paying its mana cost."
+          }
+        ]
+      },
+      "text": "Face-down creatures you control have \"{2}{U}{B}: Turn this creature face up. If you can't, exile it, then you may cast the exiled card without paying its mana cost.\""
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Assassin"
+      },
+      "when": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "cloak": 1,
+          "of": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an Assassin you control deals combat damage to an opponent, cloak the top card of that player's library."
+    }
+  ]
+}

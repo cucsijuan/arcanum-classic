@@ -1,0 +1,40 @@
+{
+  "name": "Magnetic Snuffler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "target Equipment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "attachTo": "self"
+        }
+      ],
+      "text": "When this creature enters, return target Equipment card from your graveyard to the battlefield attached to this creature."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you sacrifice an artifact, put a +1/+1 counter on this creature."
+    }
+  ]
+}

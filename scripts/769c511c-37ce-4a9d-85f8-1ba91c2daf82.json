@@ -1,0 +1,27 @@
+{
+  "name": "Havoc Eater",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "perPlayer": true,
+          "optional": true,
+          "text": "up to one target creature that opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "goad": "eachTarget"
+        },
+        {
+          "counters": "targetsTotalPower",
+          "what": "self"
+        }
+      ],
+      "text": "When this creature enters, for each opponent, goad up to one target creature that opponent controls. Put X +1/+1 counters on this creature, where X is the total power of creatures goaded this way."
+    }
+  ]
+}

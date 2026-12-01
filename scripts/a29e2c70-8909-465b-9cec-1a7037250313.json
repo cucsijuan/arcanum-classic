@@ -1,0 +1,30 @@
+{
+  "name": "Connecting the Dots",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "exileTopFaceDown": "you",
+          "unseen": true
+        }
+      ],
+      "text": "Whenever a creature you control attacks, exile the top card of your library face down."
+    },
+    {
+      "cost": "{1}{R}, discardHand, sacrifice",
+      "effects": [
+        {
+          "bounce": "exiledWithThis"
+        }
+      ],
+      "text": "{1}{R}, Discard your hand, Sacrifice this enchantment: Put all cards exiled with this enchantment into their owners' hands."
+    }
+  ]
+}

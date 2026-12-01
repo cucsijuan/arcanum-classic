@@ -1,0 +1,44 @@
+{
+  "name": "Detective's Satchel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": "Clue"
+        }
+      ],
+      "text": "When this artifact enters, investigate twice."
+    },
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "atLeast": {
+          "youSacrificedThisTurn": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{T}: Create a 1/1 colorless Thopter artifact creature token with flying. Activate only if you've sacrificed an artifact this turn."
+    }
+  ]
+}

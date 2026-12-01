@@ -1,0 +1,40 @@
+{
+  "name": "Flourishing Bloom-Kin",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "subtype": "Forest",
+              "controller": "you"
+            }
+          },
+          {
+            "count": {
+              "subtype": "Forest",
+              "controller": "you"
+            }
+          }
+        ]
+      },
+      "text": "This creature gets +1/+1 for each Forest you control."
+    },
+    {
+      "trigger": "turnedFaceUp",
+      "effects": [
+        {
+          "search": {
+            "subtype": "Forest"
+          },
+          "count": 2,
+          "upTo": true,
+          "split": true,
+          "reveal": true
+        }
+      ],
+      "text": "When this creature is turned face up, search your library for up to two Forest cards and reveal them. Put one of them onto the battlefield tapped and the other into your hand, then shuffle."
+    }
+  ]
+}

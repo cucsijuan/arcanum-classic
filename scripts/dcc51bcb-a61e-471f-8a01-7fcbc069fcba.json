@@ -1,0 +1,55 @@
+{
+  "name": "Relive the Past",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "text": "up to one target artifact card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "text": "up to one target land card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "enchantment"
+          ],
+          "notSubtype": "Aura"
+        },
+        "text": "up to one target non-Aura enchantment card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "eachTarget",
+        "setPower": 5,
+        "setToughness": 5,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ]
+      }
+    ],
+    "text": "Return up to one target artifact card, up to one target land card, and up to one target non-Aura enchantment card from your graveyard to the battlefield. They are 5/5 Elemental creatures in addition to their other types."
+  }
+}

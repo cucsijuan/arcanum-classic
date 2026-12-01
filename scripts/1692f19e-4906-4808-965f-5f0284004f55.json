@@ -1,0 +1,44 @@
+{
+  "name": "Mirko, Obsessive Theorist",
+  "abilities": [
+    {
+      "trigger": "youSurveil",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you surveil, put a +1/+1 counter on Mirko."
+    },
+    {
+      "trigger": "endStep",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "lesserPower": true
+          },
+          "text": "target creature card with power less than Mirko's from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that creature card to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "target",
+              "counters": 1,
+              "counterKind": "finality"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may return target creature card with power less than Mirko's from your graveyard to the battlefield with a finality counter on it."
+    }
+  ]
+}

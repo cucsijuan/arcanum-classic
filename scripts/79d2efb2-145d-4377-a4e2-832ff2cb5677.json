@@ -1,0 +1,26 @@
+{
+  "name": "Exit Specialist",
+  "cantBeBlockedBy": {
+    "minPower": 3
+  },
+  "abilities": [
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature is turned face up, return another target creature to its owner's hand."
+    }
+  ]
+}

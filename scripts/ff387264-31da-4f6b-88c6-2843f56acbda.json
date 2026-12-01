@@ -1,0 +1,34 @@
+{
+  "name": "Bite Down on Crime",
+  "optionalAdditionalCost": {
+    "collectEvidence": 6
+  },
+  "costReduction": {
+    "amount": 2,
+    "ifAdditionalCostPaid": true
+  },
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "bite": "target",
+        "to": "target2"
+      }
+    ],
+    "text": "As an additional cost to cast this spell, you may collect evidence 6. This spell costs {2} less to cast if evidence was collected.\nTarget creature you control gets +2/+0 until end of turn. It deals damage equal to its power to target creature you don't control."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Rune-Brand Juggler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "suspect": "target"
+        }
+      ],
+      "text": "When this creature enters, suspect up to one target creature you control."
+    },
+    {
+      "cost": "{3}{B}{R}, sacrificeAny:creature",
+      "sacrificeFilter": {
+        "types": [
+          "creature"
+        ],
+        "suspected": true
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            -5,
+            -5
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{3}{B}{R}, Sacrifice a suspected creature: Target creature gets -5/-5 until end of turn."
+    }
+  ]
+}

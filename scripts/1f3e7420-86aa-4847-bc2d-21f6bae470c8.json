@@ -1,0 +1,53 @@
+{
+  "name": "Gearbane Orangutan",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Destroy up to one target artifact.",
+          "targets": [
+            {
+              "kind": "artifact",
+              "optional": true,
+              "text": "up to one target artifact"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "Sacrifice an artifact. If you do, put two +1/+1 counters on this creature.",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "who": "you",
+              "filter": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            },
+            {
+              "if": {
+                "atLeast": "sacrificedThisWay",
+                "value": 1
+              },
+              "then": [
+                {
+                  "counters": 2,
+                  "what": "self"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one — • Destroy up to one target artifact. • Sacrifice an artifact. If you do, put two +1/+1 counters on this creature."
+    }
+  ]
+}

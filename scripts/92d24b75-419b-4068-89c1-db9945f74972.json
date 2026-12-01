@@ -1,0 +1,41 @@
+{
+  "name": "Furtive Courier",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "atLeast": {
+            "youSacrificedThisTurn": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "value": 1
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "This creature can't be blocked as long as you've sacrificed an artifact this turn."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1,
+          "who": "you"
+        }
+      ],
+      "text": "Whenever this creature attacks, draw a card, then discard a card."
+    }
+  ]
+}

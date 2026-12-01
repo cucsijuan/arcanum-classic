@@ -1,0 +1,39 @@
+{
+  "name": "Lonis, Cryptozoologist",
+  "abilities": [
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "effects": [
+        {
+          "tokens": "triggerAmount",
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever one or more +1/+1 counters are put on Lonis, investigate that many times."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Clue"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you sacrifice a Clue, put a +1/+1 counter on another target creature you control."
+    }
+  ]
+}

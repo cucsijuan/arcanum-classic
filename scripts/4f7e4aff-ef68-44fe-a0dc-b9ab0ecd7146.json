@@ -1,0 +1,49 @@
+{
+  "name": "Expose the Culprit",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Turn target face-down creature face up.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "faceDown": true
+            },
+            "text": "target face-down creature"
+          }
+        ],
+        "effects": [
+          {
+            "turnFaceUp": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile any number of face-up creatures you control with disguise in a face-down pile, shuffle that pile, then cloak them.",
+        "effects": [
+          {
+            "choose": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "hasDisguise": true
+            },
+            "count": 99,
+            "optional": true
+          },
+          {
+            "exile": "chosen"
+          },
+          {
+            "cloakCards": "exiled"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Jace, Wielder of Mysteries",
+  "winInsteadOfEmptyLibraryDraw": true,
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": 2,
+          "who": "target"
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "+1: Target player mills two cards. Draw a card."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "draw": 7
+        },
+        {
+          "if": "libraryEmpty",
+          "then": [
+            {
+              "winGame": true
+            }
+          ]
+        }
+      ],
+      "text": "−8: Draw seven cards. Then if your library has no cards in it, you win the game."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Armed with Proof",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": "Clue"
+        }
+      ],
+      "text": "When this enchantment enters, investigate twice."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Clue"
+        },
+        "addSubtypes": [
+          "Equipment"
+        ],
+        "grants": [
+          {
+            "static": {
+              "affects": "equipped",
+              "pump": [
+                2,
+                0
+              ]
+            },
+            "text": "Equipped creature gets +2/+0."
+          },
+          {
+            "cost": "{2}",
+            "sorcery": true,
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "attach": "self",
+                "to": "target"
+              }
+            ],
+            "text": "Equip {2}"
+          }
+        ]
+      },
+      "text": "Clues you control are Equipment in addition to their other types and have \"Equipped creature gets +2/+0\" and equip {2}."
+    }
+  ]
+}

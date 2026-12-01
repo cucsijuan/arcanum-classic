@@ -1,0 +1,72 @@
+{
+  "name": "Blood Spatter Analysis",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "When this enchantment enters, it deals 3 damage to target creature an opponent controls."
+    },
+    {
+      "trigger": "creatureDies",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "mill": 1
+        },
+        {
+          "counters": 1,
+          "kind": "bloodstain",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 5,
+            "kind": "bloodstain"
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "types": [
+                        "creature"
+                      ]
+                    },
+                    "text": "target creature card from your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "bounce": "target"
+                  }
+                ],
+                "text": "When you do, return target creature card from your graveyard to your hand."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more creatures die, mill a card and put a bloodstain counter on this enchantment. Then sacrifice it if it has five or more bloodstain counters on it. When you do, return target creature card from your graveyard to your hand."
+    }
+  ]
+}

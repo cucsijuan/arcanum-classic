@@ -1,0 +1,42 @@
+{
+  "name": "Ugin's Mastery",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "colorless": true
+      },
+      "effects": [
+        {
+          "manifest": 1
+        }
+      ],
+      "text": "Whenever you cast a colorless creature spell, manifest the top card of your library."
+    },
+    {
+      "trigger": "youAttack",
+      "when": {
+        "attackingPower": 6
+      },
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "faceDown": true
+          },
+          "optional": true
+        },
+        {
+          "turnFaceUp": "chosen"
+        }
+      ],
+      "text": "Whenever you attack with creatures with total power 6 or greater, you may turn a face-down creature you control face up."
+    }
+  ]
+}

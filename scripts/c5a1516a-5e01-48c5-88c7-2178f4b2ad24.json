@@ -1,0 +1,30 @@
+{
+  "name": "Dogged Detective",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "surveil": 2
+        }
+      ],
+      "text": "When this creature enters, surveil 2."
+    },
+    {
+      "trigger": "opponentDraws",
+      "nth": 2,
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Return this card from your graveyard to your hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent draws their second card each turn, you may return this card from your graveyard to your hand."
+    }
+  ]
+}

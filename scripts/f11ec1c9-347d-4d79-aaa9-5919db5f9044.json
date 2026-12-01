@@ -1,0 +1,41 @@
+{
+  "name": "Clandestine Meddler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "suspect": "target"
+        }
+      ],
+      "text": "When this creature enters, suspect up to one other target creature you control."
+    },
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "suspected": true
+      },
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "Whenever one or more suspected creatures you control attack, surveil 1."
+    }
+  ]
+}

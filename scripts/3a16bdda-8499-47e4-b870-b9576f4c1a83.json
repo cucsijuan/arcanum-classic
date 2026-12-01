@@ -1,0 +1,32 @@
+{
+  "name": "Master of Death",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "surveil": 2
+        }
+      ],
+      "text": "When this creature enters, surveil 2."
+    },
+    {
+      "trigger": "upkeep",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "mayPay": "Pay 1 life to return this card to your hand?",
+          "cost": {
+            "life": 1
+          },
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this card is in your graveyard, you may pay 1 life. If you do, return it to your hand."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Serene Sleuth",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "When this creature enters, investigate."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "goaded": true
+            }
+          },
+          "token": "Clue"
+        },
+        {
+          "ungoad": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of combat on your turn, investigate for each goaded creature you control. Then each creature you control is no longer goaded."
+    }
+  ]
+}

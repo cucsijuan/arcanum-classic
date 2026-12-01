@@ -1,0 +1,32 @@
+{
+  "name": "Forensic Gadgeteer",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, investigate."
+    },
+    {
+      "abilityCost": {
+        "sources": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "amount": 1,
+        "leavesOneMana": true
+      },
+      "text": "Activated abilities of artifacts you control cost {1} less to activate. This effect can't reduce the mana in that cost to less than one mana."
+    }
+  ]
+}

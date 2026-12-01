@@ -1,0 +1,42 @@
+{
+  "name": "Leyline of the Guildpact",
+  "startsOnBattlefield": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "setColors": [
+          "W",
+          "U",
+          "B",
+          "R",
+          "G"
+        ]
+      },
+      "text": "Each nonland permanent you control is all colors."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "addSubtypes": [
+          "Plains",
+          "Island",
+          "Swamp",
+          "Mountain",
+          "Forest"
+        ]
+      },
+      "text": "Lands you control are every basic land type in addition to their other types."
+    }
+  ]
+}

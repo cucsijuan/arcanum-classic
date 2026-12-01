@@ -1,0 +1,85 @@
+{
+  "name": "Izoni, Center of the Web",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Collect evidence 4 to create two Spiders?",
+          "cost": {
+            "collectEvidence": 4
+          },
+          "effects": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Spider",
+                "types": "Creature — Spider",
+                "power": 2,
+                "toughness": 1,
+                "colors": [
+                  "B",
+                  "G"
+                ],
+                "keywords": [
+                  "Reach",
+                  "Menace"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Izoni enters or attacks, you may collect evidence 4. If you do, create two 2/1 black and green Spider creature tokens with reach and menace."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Collect evidence 4 to create two Spiders?",
+          "cost": {
+            "collectEvidence": 4
+          },
+          "effects": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Spider",
+                "types": "Creature — Spider",
+                "power": 2,
+                "toughness": 1,
+                "colors": [
+                  "B",
+                  "G"
+                ],
+                "keywords": [
+                  "Reach",
+                  "Menace"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Izoni enters or attacks, you may collect evidence 4. If you do, create two 2/1 black and green Spider creature tokens with reach and menace."
+    },
+    {
+      "cost": "sacrificeAny:artifact|creature|enchantment|land|planeswalker|battle*4",
+      "sacrificeFilter": {
+        "token": true
+      },
+      "effects": [
+        {
+          "surveil": 2
+        },
+        {
+          "draw": 2
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Sacrifice four tokens: Surveil 2, then draw two cards. You gain 2 life."
+    }
+  ]
+}

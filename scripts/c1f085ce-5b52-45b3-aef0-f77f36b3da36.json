@@ -1,0 +1,51 @@
+{
+  "name": "Overseer of the Damned",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "text": "target creature"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy target creature?",
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may destroy target creature."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          },
+          "tapped": true
+        }
+      ],
+      "text": "Whenever a nontoken creature an opponent controls dies, create a tapped 2/2 black Zombie creature token."
+    }
+  ]
+}

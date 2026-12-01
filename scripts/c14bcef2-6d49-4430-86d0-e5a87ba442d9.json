@@ -1,0 +1,42 @@
+{
+  "name": "Lazav, the Multifarious",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "When Lazav enters, surveil 1."
+    },
+    {
+      "cost": "{X}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target creature card in your graveyard with mana value X"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "ofGraveyardCard": true,
+          "lasting": true,
+          "exceptName": "Lazav, the Multifarious",
+          "addLegendary": true,
+          "keepThisAbility": true
+        }
+      ],
+      "text": "{X}: Lazav becomes a copy of target creature card in your graveyard with mana value X, except its name is Lazav, the Multifarious, it's legendary in addition to its other types, and it has this ability."
+    }
+  ]
+}

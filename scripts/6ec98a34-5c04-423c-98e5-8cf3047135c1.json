@@ -1,0 +1,49 @@
+{
+  "name": "Stalking Leonin",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "chooseOpponent": true,
+          "secret": true
+        },
+        {
+          "rememberChosen": true
+        }
+      ],
+      "text": "When this creature enters, secretly choose an opponent."
+    },
+    {
+      "cost": "",
+      "revealChosenPlayer": true,
+      "onlyOnce": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attackingYou": true
+          },
+          "text": "target creature that's attacking you"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "controlledByChosenPlayer": true
+            }
+          },
+          "then": [
+            {
+              "exile": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Reveal the player you chose: Exile target creature that's attacking you if it's controlled by the chosen player. Activate only once."
+    }
+  ]
+}

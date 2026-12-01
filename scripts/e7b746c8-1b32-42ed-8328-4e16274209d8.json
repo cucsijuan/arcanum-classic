@@ -1,0 +1,36 @@
+{
+  "name": "Kylox's Voltstrider",
+  "abilities": [
+    {
+      "cost": "",
+      "collectEvidence": 6,
+      "exileLinked": true,
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "Collect evidence 6: This Vehicle becomes an artifact creature until end of turn."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "castExiledNow": "exiledWithThis",
+          "oneOf": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "bottomInstead": true
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, you may cast an instant or sorcery spell from among cards exiled with it. If that spell would be put into a graveyard, put it on the bottom of its owner's library instead."
+    }
+  ]
+}

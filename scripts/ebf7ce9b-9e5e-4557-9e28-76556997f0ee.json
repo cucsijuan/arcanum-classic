@@ -1,0 +1,39 @@
+{
+  "name": "Chulane, Teller of Tales",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "Whenever you cast a creature spell, draw a card, then you may put a land card from your hand onto the battlefield."
+    },
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{3}, {T}: Return target creature you control to its owner's hand."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Due Diligence",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "notAttachedToSource": true
+          },
+          "text": "target creature you control other than enchanted creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "target",
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "When this Aura enters, target creature you control other than enchanted creature gets +2/+2 and gains vigilance until end of turn."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Enchanted creature gets +2/+2 and has vigilance."
+    }
+  ]
+}

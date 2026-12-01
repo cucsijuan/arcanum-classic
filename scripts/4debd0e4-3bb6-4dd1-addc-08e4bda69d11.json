@@ -1,0 +1,42 @@
+{
+  "name": "Reckless Detective",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact or discard a card?",
+          "options": [
+            {
+              "cost": {
+                "sacrifice": {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              }
+            },
+            {
+              "cost": {
+                "discard": 1
+              }
+            }
+          ],
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may sacrifice an artifact or discard a card. If you do, draw a card and this creature gets +2/+0 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Torch the Witness",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": {
+          "quantity": "X",
+          "times": 2
+        },
+        "to": "target"
+      },
+      {
+        "if": {
+          "atLeast": "excessDamage",
+          "value": 1
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": "Clue"
+          }
+        ]
+      }
+    ],
+    "text": "Torch the Witness deals twice X damage to target creature. If excess damage was dealt to that creature this way, investigate."
+  }
+}

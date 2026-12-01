@@ -1,0 +1,49 @@
+{
+  "name": "Nelly Borca, Impulsive Accuser",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "suspect": "target"
+        },
+        {
+          "goad": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "suspected": true
+            }
+          }
+        }
+      ],
+      "text": "Whenever Nelly Borca attacks, suspect target creature. Then goad all suspected creatures."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerController": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "when": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "draw": 1,
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever one or more creatures an opponent controls deal combat damage to one or more of your opponents, you and the controller of those creatures each draw a card."
+    }
+  ]
+}

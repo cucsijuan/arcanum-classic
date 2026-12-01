@@ -1,0 +1,62 @@
+{
+  "name": "Case of the Stashed Skeleton",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Skeleton",
+            "types": "Creature — Skeleton",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ]
+          }
+        },
+        {
+          "suspect": "created"
+        }
+      ],
+      "text": "When this Case enters, create a 2/1 black Skeleton creature token and suspect it."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "not": {
+              "control": {
+                "subtype": "Skeleton",
+                "suspected": true
+              }
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — You control no suspected Skeletons. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "cost": "{1}{B}, sacrifice",
+      "sorcery": true,
+      "activateIf": "solved",
+      "effects": [
+        {
+          "search": {},
+          "to": "hand"
+        }
+      ],
+      "text": "Solved — {1}{B}, Sacrifice this Case: Search your library for a card, put it into your hand, then shuffle. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Case of the Ransacked Lab",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Instant and sorcery spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "atLeast": {
+              "spellsCast": {
+                "types": [
+                  "instant",
+                  "sorcery"
+                ],
+                "controller": "you"
+              }
+            },
+            "value": 4
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — You've cast four or more instant and sorcery spells this turn. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "if": "solved",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Solved — Whenever you cast an instant or sorcery spell, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Illicit Masquerade",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "impostor",
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When this enchantment enters, put an impostor counter on each creature you control."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "impostor"
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "notTriggeredCard": true
+          },
+          "text": "up to one other target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "triggered"
+        },
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Whenever a creature you control with an impostor counter on it dies, exile it. Return up to one other target creature card from your graveyard to the battlefield."
+    }
+  ]
+}

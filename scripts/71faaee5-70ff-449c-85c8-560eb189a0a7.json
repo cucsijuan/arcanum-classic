@@ -1,0 +1,79 @@
+{
+  "name": "Unexplained Absence",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "optional": true,
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "up to one target nonland permanent that player controls"
+      },
+      {
+        "kind": "permanent",
+        "optional": true,
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "up to one target nonland permanent that player controls"
+      },
+      {
+        "kind": "permanent",
+        "optional": true,
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "up to one target nonland permanent that player controls"
+      },
+      {
+        "kind": "permanent",
+        "optional": true,
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "up to one target nonland permanent that player controls"
+      }
+    ],
+    "targetRule": "differentControllers",
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "cloak": 1,
+        "who": "targetController"
+      },
+      {
+        "exile": "target2"
+      },
+      {
+        "cloak": 1,
+        "who": "targetController2"
+      },
+      {
+        "exile": "target3"
+      },
+      {
+        "cloak": 1,
+        "who": "targetController3"
+      },
+      {
+        "exile": "target4"
+      },
+      {
+        "cloak": 1,
+        "who": "targetController4"
+      }
+    ],
+    "text": "For each player, exile up to one target nonland permanent that player controls. For each permanent exiled this way, its controller cloaks the top card of their library."
+  }
+}

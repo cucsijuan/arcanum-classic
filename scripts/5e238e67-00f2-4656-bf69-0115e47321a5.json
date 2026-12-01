@@ -1,0 +1,30 @@
+{
+  "name": "Crimestopper Sprite",
+  "optionalAdditionalCost": {
+    "collectEvidence": 6
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "if": "additionalCostPaid",
+          "then": [
+            {
+              "counters": 1,
+              "kind": "stun",
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, tap target creature. If evidence was collected, put a stun counter on it."
+    }
+  ]
+}

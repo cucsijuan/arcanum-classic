@@ -1,0 +1,50 @@
+{
+  "name": "Leonin Relic-Warder",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              }
+            ]
+          },
+          "text": "target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exile the target?",
+          "effects": [
+            {
+              "exile": "target",
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may exile target artifact or enchantment."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnExiledWithThis": true,
+          "to": "battlefield"
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return the exiled card to the battlefield under its owner's control."
+    }
+  ]
+}

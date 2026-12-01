@@ -1,0 +1,63 @@
+{
+  "name": "Hustle // Bustle",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Attacks each combat",
+              "Blocks each combat if able"
+            ]
+          }
+        ],
+        "text": "Target creature attacks or blocks this turn if able."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Trample"
+            ]
+          },
+          {
+            "choose": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "faceDown": true
+            },
+            "optional": true
+          },
+          {
+            "turnFaceUp": "chosen"
+          }
+        ],
+        "text": "Creatures you control get +2/+2 and gain trample until end of turn. You may turn a creature you control face up."
+      }
+    }
+  ]
+}

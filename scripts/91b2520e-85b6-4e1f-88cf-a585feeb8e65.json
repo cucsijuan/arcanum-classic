@@ -1,0 +1,54 @@
+{
+  "name": "Krenko, Baron of Tin Street",
+  "abilities": [
+    {
+      "cost": "{T}, sacrificeAny:artifact",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Goblin"
+            }
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice an artifact: Put a +1/+1 counter on each Goblin you control."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {R} to create a 1/1 red Goblin?",
+          "mana": "{R}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Goblin",
+                "types": "Creature — Goblin",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "R"
+                ]
+              },
+              "hasteUntilEndOfTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an artifact is put into a graveyard from the battlefield, you may pay {R}. If you do, create a 1/1 red Goblin creature token. It gains haste until end of turn."
+    }
+  ]
+}

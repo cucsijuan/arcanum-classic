@@ -1,0 +1,53 @@
+{
+  "name": "Case of the Crimson Pulse",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "you"
+        },
+        {
+          "draw": 2
+        }
+      ],
+      "text": "When this Case enters, discard a card, then draw two cards."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "not": {
+              "atLeast": "handSize",
+              "value": 1
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — You have no cards in hand. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "trigger": "upkeep",
+      "if": "solved",
+      "effects": [
+        {
+          "discardHand": "you"
+        },
+        {
+          "draw": 2
+        }
+      ],
+      "text": "Solved — At the beginning of your upkeep, discard your hand, then draw two cards."
+    }
+  ]
+}

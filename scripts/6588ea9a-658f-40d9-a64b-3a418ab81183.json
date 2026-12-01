@@ -1,0 +1,43 @@
+{
+  "name": "Ulvenwald Mysteries",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever a nontoken creature you control dies, investigate."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Clue"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Soldier",
+            "types": "Creature — Human Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you sacrifice a Clue, create a 1/1 white Human Soldier creature token."
+    }
+  ]
+}

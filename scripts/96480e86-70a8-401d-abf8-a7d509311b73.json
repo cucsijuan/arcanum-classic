@@ -1,0 +1,32 @@
+{
+  "name": "Extract a Confession",
+  "optionalAdditionalCost": {
+    "collectEvidence": 6
+  },
+  "spell": {
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "sacrifice": 1,
+            "who": "opponents",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "greatestPower": true
+            }
+          }
+        ],
+        "else": [
+          {
+            "sacrifice": 1,
+            "who": "opponents"
+          }
+        ]
+      }
+    ],
+    "text": "Each opponent sacrifices a creature of their choice. If evidence was collected, instead each opponent sacrifices a creature with the greatest power among creatures they control."
+  }
+}

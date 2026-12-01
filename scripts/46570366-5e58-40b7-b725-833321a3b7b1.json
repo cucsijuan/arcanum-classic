@@ -1,0 +1,35 @@
+{
+  "name": "Niv-Mizzet, Guildpact",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Hexproof from multicolored"
+        ]
+      },
+      "text": "Hexproof from multicolored"
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        "any",
+        "player"
+      ],
+      "effects": [
+        {
+          "damage": "colorPairsAmongYourPermanents",
+          "to": "target"
+        },
+        {
+          "draw": "colorPairsAmongYourPermanents",
+          "who": "target2"
+        },
+        {
+          "gainLife": "colorPairsAmongYourPermanents"
+        }
+      ],
+      "text": "Whenever Niv-Mizzet deals combat damage to a player, it deals X damage to any target, target player draws X cards, and you gain X life, where X is the number of different color pairs among permanents you control that are exactly two colors."
+    }
+  ]
+}

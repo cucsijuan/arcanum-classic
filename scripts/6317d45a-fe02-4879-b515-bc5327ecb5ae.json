@@ -1,0 +1,51 @@
+{
+  "name": "Wispdrinker Vampire",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "maxPower": 2
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever another creature you control with power 2 or less enters, each opponent loses 1 life and you gain 1 life."
+    },
+    {
+      "cost": "{5}{W}{B}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "maxPower": 2
+            }
+          },
+          "keywords": [
+            "Deathtouch",
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "{5}{W}{B}: Creatures you control with power 2 or less gain deathtouch and lifelink until end of turn."
+    }
+  ]
+}

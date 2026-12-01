@@ -1,0 +1,49 @@
+{
+  "name": "Rite of the Raging Storm",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "name": "Lightning Rager"
+        },
+        "cantAttackYou": true
+      },
+      "text": "Creatures named Lightning Rager can't attack you or planeswalkers you control."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Lightning Rager",
+            "types": "Creature — Elemental",
+            "power": 5,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Trample",
+              "Haste"
+            ],
+            "abilities": [
+              {
+                "trigger": "eachEndStep",
+                "effects": [
+                  {
+                    "sacrificeIt": "self"
+                  }
+                ],
+                "text": "At the beginning of the end step, sacrifice this token."
+              }
+            ]
+          },
+          "for": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player creates a 5/1 red Elemental creature token named Lightning Rager. It has trample, haste, and \"At the beginning of the end step, sacrifice this token.\""
+    }
+  ]
+}

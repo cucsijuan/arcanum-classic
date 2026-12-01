@@ -1,0 +1,37 @@
+{
+  "name": "Hunted Bonebrute",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Dog",
+            "types": "Creature — Dog",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          },
+          "for": "target"
+        }
+      ],
+      "text": "When this creature enters, target opponent creates two 1/1 white Dog creature tokens."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "opponents"
+        }
+      ],
+      "text": "When this creature dies, each opponent loses 3 life."
+    }
+  ]
+}

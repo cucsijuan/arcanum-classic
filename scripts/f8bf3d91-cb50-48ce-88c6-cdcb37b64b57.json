@@ -1,0 +1,36 @@
+{
+  "name": "Kazuul, Tyrant of the Cliffs",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent",
+        "attackingYou": true
+      },
+      "effects": [
+        {
+          "playerMayPay": 3,
+          "who": "triggeredController",
+          "ifNot": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Ogre",
+                "types": "Creature — Ogre",
+                "power": 3,
+                "toughness": 3,
+                "colors": [
+                  "R"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature an opponent controls attacks, if you're the defending player, create a 3/3 red Ogre creature token unless that creature's controller pays {3}."
+    }
+  ]
+}

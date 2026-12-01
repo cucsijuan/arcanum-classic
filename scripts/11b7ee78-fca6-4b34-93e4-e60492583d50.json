@@ -1,0 +1,69 @@
+{
+  "name": "Agrus Kos, Spirit of Justice",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "suspected": true
+            }
+          },
+          "then": [
+            {
+              "exile": "target"
+            }
+          ],
+          "else": [
+            {
+              "suspect": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Agrus Kos enters or attacks, choose up to one target creature. If it's suspected, exile it. Otherwise, suspect it."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "suspected": true
+            }
+          },
+          "then": [
+            {
+              "exile": "target"
+            }
+          ],
+          "else": [
+            {
+              "suspect": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Agrus Kos enters or attacks, choose up to one target creature. If it's suspected, exile it. Otherwise, suspect it."
+    }
+  ]
+}

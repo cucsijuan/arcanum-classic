@@ -1,0 +1,43 @@
+{
+  "name": "Veiled Ascension",
+  "othersEnterWithCounters": 1,
+  "othersEnterCounterKind": "flying",
+  "othersEnterFilter": {
+    "faceDown": true
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "flying",
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "faceDown": true
+            }
+          }
+        }
+      ],
+      "text": "When this enchantment enters, put a flying counter on each face-down creature you control."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Cloak the top card of your library?",
+          "effects": [
+            {
+              "cloak": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may cloak the top card of your library."
+    }
+  ]
+}

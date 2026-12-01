@@ -1,0 +1,46 @@
+{
+  "name": "Innocuous Researcher",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "parley": true
+        },
+        {
+          "tokens": "nonlandRevealed",
+          "token": "Clue"
+        },
+        {
+          "draw": 1,
+          "who": "everyone"
+        }
+      ],
+      "text": "Parley — Whenever this creature attacks, each player reveals the top card of their library. For each nonland card revealed this way, you investigate. Then each player draws a card."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "may": "Untap all lands you control? If you do, you can't cast spells until your next turn.",
+          "effects": [
+            {
+              "untap": {
+                "each": {
+                  "types": [
+                    "land"
+                  ],
+                  "controller": "you"
+                }
+              }
+            },
+            {
+              "youCantCastSpellsUntilYourNextTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may untap all lands you control. If you do, you can't cast spells until your next turn."
+    }
+  ]
+}

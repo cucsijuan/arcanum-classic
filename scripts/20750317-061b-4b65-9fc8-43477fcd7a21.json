@@ -1,0 +1,46 @@
+{
+  "name": "Private Eye",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "subtype": "Detective"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Detectives you control get +1/+1."
+    },
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Detective"
+          },
+          "text": "target Detective"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, target Detective can't be blocked this turn."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Concealed Weapon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +3/+0."
+    },
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment is turned face up, attach it to target creature you control."
+    }
+  ]
+}

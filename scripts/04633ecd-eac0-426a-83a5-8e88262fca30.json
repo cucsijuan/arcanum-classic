@@ -1,0 +1,43 @@
+{
+  "name": "Macabre Reconstruction",
+  "costReduction": {
+    "amount": 2,
+    "if": {
+      "atLeast": "creatureCardsPutIntoGraveyardThisTurn",
+      "value": 1
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "optional": true
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "optional": true
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "bounce": "target2"
+      }
+    ],
+    "text": "This spell costs {2} less to cast if a creature card was put into your graveyard from anywhere this turn.\nReturn up to two target creature cards from your graveyard to your hand."
+  }
+}

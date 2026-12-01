@@ -1,0 +1,72 @@
+{
+  "name": "Archdruid's Charm",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Search your library for a creature or land card and reveal it. Put it onto the battlefield tapped if it's a land card. Otherwise, put it into your hand. Then shuffle.",
+        "effects": [
+          {
+            "search": {
+              "types": [
+                "creature",
+                "land"
+              ]
+            },
+            "to": "hand",
+            "reveal": true,
+            "battlefieldInsteadIf": "always",
+            "battlefieldInsteadIfFound": {
+              "types": [
+                "land"
+              ]
+            },
+            "tapped": true
+          }
+        ]
+      },
+      {
+        "text": "Put a +1/+1 counter on target creature you control. It deals damage equal to its power to target creature you don't control.",
+        "targets": [
+          "creature:you",
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "text": "target creature you don't control"
+          }
+        ],
+        "effects": [
+          {
+            "counters": 1,
+            "what": "target"
+          },
+          {
+            "bite": "target",
+            "to": "target2"
+          }
+        ]
+      },
+      {
+        "text": "Exile target artifact or enchantment.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            },
+            "text": "target artifact or enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

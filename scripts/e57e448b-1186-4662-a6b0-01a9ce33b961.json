@@ -1,0 +1,28 @@
+{
+  "name": "Officious Interrogation",
+  "extraTargetCost": "{W}{U}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "player",
+        "anyNumber": true,
+        "text": "any number of target players"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "tokens": {
+          "count": {
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledBy": "eachTarget"
+        },
+        "token": "Clue"
+      }
+    ],
+    "text": "This spell costs {W}{U} more to cast for each target beyond the first.\nChoose any number of target players. Investigate X times, where X is the total number of creatures those players control."
+  }
+}

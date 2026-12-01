@@ -1,0 +1,46 @@
+{
+  "name": "Analyze the Pollen",
+  "optionalAdditionalCost": {
+    "collectEvidence": 8
+  },
+  "spell": {
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "search": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "land"
+                  ]
+                }
+              ]
+            },
+            "reveal": true,
+            "to": "hand"
+          }
+        ],
+        "else": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic"
+            },
+            "reveal": true,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "text": "Search your library for a basic land card. If evidence was collected, instead search your library for a creature or land card. Reveal that card, put it into your hand, then shuffle."
+  }
+}

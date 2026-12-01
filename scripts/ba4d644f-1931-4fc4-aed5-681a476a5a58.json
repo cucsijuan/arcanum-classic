@@ -1,0 +1,57 @@
+{
+  "name": "Cease // Desist",
+  "split": [
+    {
+      "spell": {
+        "targetRule": "sameGraveyard",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "optional": true,
+            "text": "up to two target cards from a single graveyard"
+          },
+          {
+            "kind": "graveyardCard",
+            "optional": true,
+            "text": "up to two target cards from a single graveyard"
+          },
+          "player"
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "exile": "target2"
+          },
+          {
+            "gainLife": 2,
+            "who": "target3"
+          },
+          {
+            "draw": 1,
+            "who": "target3"
+          }
+        ],
+        "text": "Exile up to two target cards from a single graveyard. Target player gains 2 life and draws a card."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "artifact",
+                  "enchantment"
+                ]
+              }
+            }
+          }
+        ],
+        "text": "Destroy all artifacts and enchantments."
+      }
+    }
+  ]
+}

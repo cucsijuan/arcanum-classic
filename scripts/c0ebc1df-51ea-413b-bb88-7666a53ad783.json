@@ -1,0 +1,47 @@
+{
+  "name": "Otherworldly Escort",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "if": {
+        "not": {
+          "triggered": {
+            "subtype": "Spirit"
+          }
+        }
+      },
+      "effects": [
+        {
+          "reanimate": "self",
+          "ownerControl": true,
+          "counters": 4,
+          "counterKind": "charge",
+          "setSubtypes": [
+            "Spirit",
+            "Detective"
+          ]
+        }
+      ],
+      "text": "When this creature dies, if it's not a Spirit, return it to the battlefield under its owner's control with four charge counters on it. It's a Spirit Detective."
+    },
+    {
+      "cost": "{1}{W}, {T}, removeCounters:1:charge",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "dealtDamageToYouThisTurn": true
+          },
+          "text": "target creature that dealt damage to you this turn"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{1}{W}, {T}, Remove a charge counter from this creature: Destroy target creature that dealt damage to you this turn."
+    }
+  ]
+}

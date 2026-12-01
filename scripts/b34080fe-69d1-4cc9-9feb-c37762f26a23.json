@@ -1,0 +1,33 @@
+{
+  "name": "Immortal Obligation",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "opponent",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from an opponent's graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target",
+        "ownerControl": true,
+        "counters": 1,
+        "counterKind": "duty"
+      },
+      {
+        "restrict": "enteredThisWay",
+        "goad": true,
+        "cantAttackYou": true,
+        "cantBlockYourCreatures": true,
+        "whileCounter": "duty"
+      }
+    ],
+    "text": "Return target creature card from an opponent's graveyard to the battlefield under their control with a duty counter on it. For as long as that creature has a duty counter on it, it is goaded, can't attack you or a permanent you control, and can't block creatures you control."
+  }
+}

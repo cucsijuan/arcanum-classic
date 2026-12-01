@@ -1,0 +1,44 @@
+{
+  "name": "Duskana, the Rage Mother",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "basePower": 2,
+              "baseToughness": 2
+            }
+          }
+        }
+      ],
+      "text": "When Duskana enters, draw a card for each creature you control with base power and toughness 2/2."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "basePower": 2,
+        "baseToughness": 2
+      },
+      "effects": [
+        {
+          "pump": [
+            3,
+            3
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control with base power and toughness 2/2 attacks, it gets +3/+3 until end of turn."
+    }
+  ]
+}

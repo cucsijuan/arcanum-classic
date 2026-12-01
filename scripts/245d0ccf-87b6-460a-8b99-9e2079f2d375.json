@@ -1,0 +1,30 @@
+{
+  "name": "Delney, Streetwise Lookout",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "maxPower": 2
+        },
+        "cantBeBlockedBy": {
+          "minPower": 3
+        }
+      },
+      "text": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "maxPower": 2
+        },
+        "extraTriggers": true
+      },
+      "text": "If a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time."
+    }
+  ]
+}

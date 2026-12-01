@@ -1,0 +1,46 @@
+{
+  "name": "Public Thoroughfare",
+  "entersTapped": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Tap an untapped artifact or land you control? (Otherwise sacrifice this land.)",
+          "cost": {
+            "tap": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "land"
+                  ]
+                }
+              ]
+            }
+          },
+          "effects": [],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this land enters, sacrifice it unless you tap an untapped artifact or land you control."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Take the Bait",
+  "castOnlyIf": {
+    "all": [
+      "duringCombat",
+      {
+        "not": "yourTurn"
+      }
+    ]
+  },
+  "spell": {
+    "effects": [
+      {
+        "preventDamage": "toYou",
+        "toYourPlaneswalkers": true,
+        "combatOnly": true
+      },
+      {
+        "untap": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "attacking": true,
+            "controller": "any"
+          }
+        }
+      },
+      {
+        "goad": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "attacking": true,
+            "controller": "any"
+          }
+        }
+      },
+      {
+        "additionalCombat": true
+      }
+    ],
+    "text": "Cast this spell only during combat on an opponent's turn.\nPrevent all combat damage that would be dealt to you and planeswalkers you control this turn. Untap all attacking creatures and goad them. After this phase, there is an additional combat phase."
+  }
+}

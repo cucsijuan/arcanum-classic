@@ -1,0 +1,33 @@
+{
+  "name": "Disorder in the Court",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "countOf": "X",
+        "text": "X target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "eachTarget"
+      },
+      {
+        "tokens": "X",
+        "token": "Clue"
+      },
+      {
+        "atNextEndStepAbout": "exiled",
+        "effects": [
+          {
+            "reanimate": "triggered",
+            "tapped": true,
+            "ownerControl": true
+          }
+        ]
+      }
+    ],
+    "text": "Exile X target creatures, then investigate X times. Return the exiled cards to the battlefield tapped under their owners' control at the beginning of the next end step."
+  }
+}

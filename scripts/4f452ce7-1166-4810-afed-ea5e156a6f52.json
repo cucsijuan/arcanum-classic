@@ -1,0 +1,37 @@
+{
+  "name": "Aurelia's Vindicator",
+  "abilities": [
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        {
+          "kind": "creatureOrGraveyardCreatureCard",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "optional": true,
+          "anyNumber": true,
+          "upTo": "triggerAmount",
+          "text": "up to X other target creatures from the battlefield and/or creature cards from graveyards"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "linked": true
+        }
+      ],
+      "text": "When this creature is turned face up, exile up to X other target creatures from the battlefield and/or creature cards from graveyards."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnExiledWithThis": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return the exiled cards to their owners' hands."
+    }
+  ]
+}

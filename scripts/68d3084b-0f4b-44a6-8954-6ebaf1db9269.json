@@ -1,0 +1,67 @@
+{
+  "name": "Case of the Pilfered Proof",
+  "rules": [
+    "ExtraClueWithTokensWhileSolved"
+  ],
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Detective"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Detective you control enters or is turned face up, put a +1/+1 counter on it."
+    },
+    {
+      "trigger": "yourPermanentTurnedFaceUp",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Detective"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Detective you control enters or is turned face up, put a +1/+1 counter on it."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "control": {
+              "subtype": "Detective",
+              "types": [
+                "creature"
+              ]
+            },
+            "count": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — You control three or more Detectives. (If unsolved, solve at the beginning of your end step.)"
+    }
+  ]
+}

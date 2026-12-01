@@ -1,0 +1,40 @@
+{
+  "name": "Incinerator of the Guilty",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mayPay": "Collect evidence X?",
+          "cost": {
+            "collectEvidence": "X"
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "evidenceX",
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": {
+                      "each": {
+                        "types": [
+                          "creature",
+                          "planeswalker"
+                        ],
+                        "controller": "any"
+                      },
+                      "controlledBy": "triggeredPlayer"
+                    }
+                  }
+                ],
+                "text": "When you do, this creature deals X damage to each creature and planeswalker that player controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may collect evidence X. When you do, this creature deals X damage to each creature and planeswalker that player controls."
+    }
+  ]
+}

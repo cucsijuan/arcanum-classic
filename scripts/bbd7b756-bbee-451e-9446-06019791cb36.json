@@ -1,0 +1,44 @@
+{
+  "name": "The Pride of Hull Clade",
+  "costReduction": {
+    "amount": 0,
+    "amountFrom": "totalToughness"
+  },
+  "abilities": [
+    {
+      "cost": "{2}{U}{U}",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can attack as though it didn't have defender"
+          ]
+        },
+        {
+          "become": "target",
+          "abilities": [
+            {
+              "trigger": "combatDamageToPlayer",
+              "effects": [
+                {
+                  "draw": {
+                    "toughness": "self"
+                  }
+                }
+              ],
+              "text": "Whenever this creature deals combat damage to a player, draw cards equal to its toughness."
+            }
+          ]
+        }
+      ],
+      "text": "{2}{U}{U}: Until end of turn, target creature you control gets +1/+0, gains \"Whenever this creature deals combat damage to a player, draw cards equal to its toughness,\" and can attack as though it didn't have defender."
+    }
+  ]
+}

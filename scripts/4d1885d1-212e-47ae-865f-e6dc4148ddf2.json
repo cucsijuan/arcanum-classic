@@ -1,0 +1,29 @@
+{
+  "name": "Repeat Offender",
+  "abilities": [
+    {
+      "cost": "{2}{B}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "suspected": true
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ],
+          "else": [
+            {
+              "suspect": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{2}{B}: If this creature is suspected, put a +1/+1 counter on it. Otherwise, suspect it."
+    }
+  ]
+}

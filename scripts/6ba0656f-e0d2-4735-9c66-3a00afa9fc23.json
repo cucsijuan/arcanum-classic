@@ -1,0 +1,60 @@
+{
+  "name": "Koma, Cosmos Serpent",
+  "uncounterable": true,
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Koma's Coil",
+            "types": "Creature — Serpent",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "U"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each upkeep, create a 3/3 blue Serpent creature token named Koma's Coil."
+    },
+    {
+      "cost": "sacrifice:Serpent",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Tap target permanent. Its activated abilities can't be activated this turn.",
+          "targets": [
+            "permanent"
+          ],
+          "effects": [
+            {
+              "tap": "target"
+            },
+            {
+              "cantActivateThisTurn": "target"
+            }
+          ]
+        },
+        {
+          "text": "Koma gains indestructible until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "self",
+              "keywords": [
+                "Indestructible"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Sacrifice another Serpent: Choose one — • Tap target permanent. Its activated abilities can't be activated this turn. • Koma gains indestructible until end of turn."
+    }
+  ]
+}

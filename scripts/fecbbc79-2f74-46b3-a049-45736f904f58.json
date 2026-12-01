@@ -1,0 +1,63 @@
+{
+  "name": "Prisoner's Dilemma",
+  "spell": {
+    "effects": [
+      {
+        "secretlyChoose": [
+          "silence",
+          "snitch"
+        ],
+        "who": "opponents"
+      },
+      {
+        "if": {
+          "allChose": 0
+        },
+        "then": [
+          {
+            "eachPlayer": [
+              {
+                "damage": 4,
+                "to": "you"
+              }
+            ],
+            "who": "opponents"
+          }
+        ],
+        "else": [
+          {
+            "if": {
+              "allChose": 1
+            },
+            "then": [
+              {
+                "eachPlayer": [
+                  {
+                    "damage": 8,
+                    "to": "you"
+                  }
+                ],
+                "who": "opponents"
+              }
+            ],
+            "else": [
+              {
+                "eachPlayer": [
+                  {
+                    "damage": 12,
+                    "to": "you"
+                  }
+                ],
+                "who": "opponents",
+                "onlyIf": {
+                  "playerChose": 0
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Each opponent secretly chooses silence or snitch, then the choices are revealed. If each opponent chose silence, Prisoner's Dilemma deals 4 damage to each of them. If each opponent chose snitch, Prisoner's Dilemma deals 8 damage to each of them. Otherwise, Prisoner's Dilemma deals 12 damage to each opponent who chose silence."
+  }
+}

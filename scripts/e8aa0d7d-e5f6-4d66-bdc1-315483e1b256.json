@@ -1,0 +1,38 @@
+{
+  "name": "Vannifar, Evolved Enigma",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Cloak a card from your hand.",
+          "effects": [
+            {
+              "cloak": 1,
+              "from": "hand"
+            }
+          ]
+        },
+        {
+          "text": "Put a +1/+1 counter on each colorless creature you control.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "colorless": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, choose one — • Cloak a card from your hand. • Put a +1/+1 counter on each colorless creature you control."
+    }
+  ]
+}

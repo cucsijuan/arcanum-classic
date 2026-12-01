@@ -1,0 +1,36 @@
+{
+  "name": "Thelonite Hermit",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "subtype": "Saproling"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "All Saprolings get +1/+1."
+    },
+    {
+      "trigger": "turnedFaceUp",
+      "effects": [
+        {
+          "tokens": 4,
+          "token": {
+            "name": "Saproling",
+            "types": "Creature — Saproling",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature is turned face up, create four 1/1 green Saproling creature tokens."
+    }
+  ]
+}

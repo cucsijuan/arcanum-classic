@@ -1,0 +1,50 @@
+{
+  "name": "Kellan, Inquisitive Prodigy // Tail the Suspect",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "optional": true,
+          "text": "up to one target artifact"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "if": {
+            "targetControlledByYou": "target"
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Kellan attacks, destroy up to one target artifact. If you controlled that permanent, draw a card."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        },
+        {
+          "additionalLand": true
+        }
+      ],
+      "text": "Investigate. You may play an additional land this turn."
+    }
+  }
+}

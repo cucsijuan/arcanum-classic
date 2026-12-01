@@ -1,0 +1,42 @@
+{
+  "name": "Teysa, Opulent Oligarch",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": "opponentsWhoLostLifeThisTurn",
+          "token": "Clue"
+        }
+      ],
+      "text": "At the beginning of your end step, investigate for each opponent who lost life this turn."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "subtype": "Clue",
+        "controller": "you"
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W",
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a Clue you control is put into a graveyard from the battlefield, create a 1/1 white and black Spirit creature token with flying. This ability triggers only once each turn."
+    }
+  ]
+}

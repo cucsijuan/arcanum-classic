@@ -1,0 +1,36 @@
+{
+  "name": "Cryptex",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "collectEvidence": 3,
+      "effects": [
+        {
+          "addManaOneColor": 1
+        },
+        {
+          "counters": 1,
+          "kind": "unlock",
+          "what": "self"
+        }
+      ],
+      "text": "{T}, Collect evidence 3: Add one mana of any color. Put an unlock counter on this artifact."
+    },
+    {
+      "cost": "sacrifice",
+      "activateIf": {
+        "counters": 5,
+        "kind": "unlock"
+      },
+      "effects": [
+        {
+          "surveil": 3
+        },
+        {
+          "draw": 3
+        }
+      ],
+      "text": "Sacrifice this artifact: Surveil 3, then draw three cards. Activate only if this artifact has five or more unlock counters on it."
+    }
+  ]
+}

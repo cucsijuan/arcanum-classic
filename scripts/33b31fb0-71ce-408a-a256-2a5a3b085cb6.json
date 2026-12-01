@@ -1,0 +1,76 @@
+{
+  "name": "Case of the Filched Falcon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "When this Case enters, investigate."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "count": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — You control three or more artifacts. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "cost": "{2}{U}, sacrifice",
+      "activateIf": "solved",
+      "targets": [
+        {
+          "kind": "artifact",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 4,
+          "what": "target"
+        },
+        {
+          "become": "target",
+          "power": 0,
+          "toughness": 0,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Bird"
+          ],
+          "keywords": [
+            "Flying"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "Solved — {2}{U}, Sacrifice this Case: Put four +1/+1 counters on target noncreature artifact. It becomes a 0/0 Bird creature with flying in addition to its other types."
+    }
+  ]
+}

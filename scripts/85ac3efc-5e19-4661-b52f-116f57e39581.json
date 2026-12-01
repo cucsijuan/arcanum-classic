@@ -1,0 +1,48 @@
+{
+  "name": "Behind the Mask",
+  "optionalAdditionalCost": {
+    "collectEvidence": 6
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature"
+      }
+    ],
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "become": "target",
+            "power": 1,
+            "toughness": 1,
+            "addTypes": [
+              "artifact",
+              "creature"
+            ]
+          }
+        ],
+        "else": [
+          {
+            "become": "target",
+            "power": 4,
+            "toughness": 3,
+            "addTypes": [
+              "artifact",
+              "creature"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target artifact or creature becomes an artifact creature with base power and toughness 4/3. If evidence was collected, it has base power and toughness 1/1 until end of turn instead."
+  }
+}

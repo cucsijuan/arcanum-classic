@@ -1,0 +1,45 @@
+{
+  "name": "Sharp-Eyed Rookie",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "greaterPower": true
+          },
+          {
+            "greaterToughness": true
+          }
+        ]
+      },
+      "if": {
+        "triggered": {
+          "anyOf": [
+            {
+              "greaterPower": true
+            },
+            {
+              "greaterToughness": true
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever a creature you control enters, if its power is greater than this creature's power or its toughness is greater than this creature's toughness, put a +1/+1 counter on this creature and investigate."
+    }
+  ]
+}

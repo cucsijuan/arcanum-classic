@@ -1,0 +1,61 @@
+{
+  "name": "Case of the Gateway Express",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "eachDealsDamageEqualToPower": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "to": "target",
+          "amount": 1
+        }
+      ],
+      "text": "When this Case enters, choose target creature you don't control. Each creature you control deals 1 damage to that creature."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "atLeast": "creaturesAttackedThisTurn",
+            "value": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — Three or more creatures attacked this turn. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "while": "solved",
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Solved — Creatures you control get +1/+0."
+    }
+  ]
+}

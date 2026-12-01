@@ -1,0 +1,44 @@
+{
+  "name": "Lazav, Wearer of Faces",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever Lazav attacks, exile target card from a graveyard, then investigate."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Clue"
+      },
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "exiledWithThis",
+          "mayChooseAmong": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you sacrifice a Clue, you may have Lazav become a copy of a creature card exiled with it until end of turn."
+    }
+  ]
+}

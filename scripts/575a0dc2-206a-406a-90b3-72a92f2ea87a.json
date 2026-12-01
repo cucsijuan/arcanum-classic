@@ -1,0 +1,72 @@
+{
+  "name": "Case of the Trampled Garden",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "distributeCounters": 2
+        }
+      ],
+      "text": "When this Case enters, distribute two +1/+1 counters among one or two target creatures you control."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "solved"
+          },
+          {
+            "totalPower": 8
+          }
+        ]
+      },
+      "effects": [
+        {
+          "solve": true
+        }
+      ],
+      "text": "To solve — Creatures you control have total power 8 or greater. (If unsolved, solve at the beginning of your end step.)"
+    },
+    {
+      "trigger": "youAttack",
+      "if": "solved",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "Solved — Whenever you attack, put a +1/+1 counter on target attacking creature. It gains trample until end of turn."
+    }
+  ]
+}

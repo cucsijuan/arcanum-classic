@@ -1,0 +1,34 @@
+{
+  "name": "Out Cold",
+  "uncounterable": true,
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "counters": 1,
+        "kind": "stun",
+        "what": "eachTarget"
+      },
+      {
+        "tokens": 1,
+        "token": "Clue"
+      }
+    ],
+    "text": "This spell can't be countered. Tap up to two target creatures and put a stun counter on each of them. Investigate."
+  }
+}
