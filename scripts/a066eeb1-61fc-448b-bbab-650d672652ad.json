@@ -1,0 +1,20 @@
+{
+  "name": "Targ Wrangler",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "attackedThisTurn",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, if this creature attacked this turn, sacrifice a nonland permanent."
+    }
+  ]
+}

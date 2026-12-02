@@ -1,0 +1,42 @@
+{
+  "name": "U.S.S. Excelsior, Cutting Edge",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When U.S.S. Excelsior enters, destroy target tapped creature an opponent controls."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "8+ | Flying"
+    }
+  ]
+}

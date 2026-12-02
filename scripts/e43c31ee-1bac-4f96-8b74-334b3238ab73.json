@@ -1,0 +1,45 @@
+{
+  "name": "Earth Kingdom General",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": 2
+        }
+      ],
+      "text": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)"
+    },
+    {
+      "trigger": "countersPlaced",
+      "counterKind": "+1/+1",
+      "placedByYou": true,
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "may": "Gain that much life?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "gainLife": "triggerAmount"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you put one or more +1/+1 counters on a creature, you may gain that much life. Do this only once each turn."
+    }
+  ]
+}

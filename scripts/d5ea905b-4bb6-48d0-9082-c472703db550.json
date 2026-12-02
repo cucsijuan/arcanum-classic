@@ -1,0 +1,50 @@
+{
+  "name": "Bloodchief Ascension",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "atLeast": "greatestOpponentLifeLostThisTurn",
+        "value": 2
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Bloodchief Ascension?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "quest"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each end step, if an opponent lost 2 or more life this turn, you may put a quest counter on this enchantment."
+    },
+    {
+      "trigger": "cardPutIntoAnyGraveyard",
+      "filter": {
+        "notOwnedByYou": true
+      },
+      "if": {
+        "counters": 3,
+        "kind": "quest"
+      },
+      "effects": [
+        {
+          "may": "Have that player lose 2 life? (If you do, you gain 2 life.)",
+          "effects": [
+            {
+              "loseLife": 2,
+              "who": "triggeredOwner"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a card is put into an opponent's graveyard from anywhere, if this enchantment has three or more quest counters on it, you may have that player lose 2 life. If you do, you gain 2 life."
+    }
+  ]
+}

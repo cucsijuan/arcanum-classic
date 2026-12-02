@@ -1,0 +1,47 @@
+{
+  "name": "Test of Loyalty",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Plain, Simple Garak — Exile target card from a graveyard. Draw a card.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "text": "target card from a graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "draw": 1
+          }
+        ]
+      },
+      {
+        "text": "Of the Obsidian Order — Return target creature card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Plain, Simple Garak — Exile target card from a graveyard. Draw a card. • Of the Obsidian Order — Return target creature card from your graveyard to your hand."
+  }
+}

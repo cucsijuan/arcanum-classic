@@ -1,0 +1,40 @@
+{
+  "name": "Quark's Bar",
+  "entersTappedUnless": {
+    "control": {
+      "types": [
+        "land"
+      ],
+      "other": true
+    },
+    "count": 2
+  },
+  "tapForMana": "{R}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "untapped",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "This land deals 1 damage to each opponent.",
+          "effects": [
+            {
+              "damage": 1,
+              "to": "opponents"
+            }
+          ]
+        },
+        {
+          "text": "Surveil 1.",
+          "effects": [
+            {
+              "surveil": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this land enters untapped, choose one — • This land deals 1 damage to each opponent. • Surveil 1."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Phoenix Fleet Airship",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "sacrificedThisTurn": {}
+      },
+      "effects": [
+        {
+          "copy": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you sacrificed a permanent this turn, create a token that's a copy of this Vehicle."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "control": {
+            "name": "Phoenix Fleet Airship"
+          },
+          "count": 8
+        },
+        "addTypes": [
+          "artifact",
+          "creature"
+        ]
+      },
+      "text": "As long as you control eight or more permanents named Phoenix Fleet Airship, this Vehicle is an artifact creature."
+    }
+  ]
+}

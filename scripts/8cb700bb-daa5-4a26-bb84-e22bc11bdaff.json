@@ -1,0 +1,54 @@
+{
+  "name": "Test of Identity",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "I Am Klingon — Target Klingon gets +1/+1 and gains double strike until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "subtype": "Klingon"
+            },
+            "text": "target Klingon"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "Double strike"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "I Am Starfleet — Discard a card. If you do, draw two cards.",
+        "effects": [
+          {
+            "discard": 1
+          },
+          {
+            "if": {
+              "atLeast": {
+                "discarded": {}
+              },
+              "value": 1
+            },
+            "then": [
+              {
+                "draw": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • I Am Klingon — Target Klingon gets +1/+1 and gains double strike until end of turn. • I Am Starfleet — Discard a card. If you do, draw two cards."
+  }
+}

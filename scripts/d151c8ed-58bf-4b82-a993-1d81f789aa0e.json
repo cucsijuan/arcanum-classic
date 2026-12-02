@@ -1,0 +1,30 @@
+{
+  "name": "Dominion Supervisor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on target creature."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounters": true
+        },
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Creatures you control with counters on them have trample."
+    }
+  ]
+}

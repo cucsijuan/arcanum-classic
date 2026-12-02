@@ -1,0 +1,37 @@
+{
+  "name": "Khan, Vengeful Heart",
+  "castFromExile": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature or artifact to draw two cards?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "When Khan enters, you may sacrifice another creature or artifact. If you do, draw two cards."
+    }
+  ]
+}

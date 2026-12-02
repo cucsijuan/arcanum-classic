@@ -1,0 +1,30 @@
+{
+  "name": "Gray and Adira, Forever Joined",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "haste": true,
+          "notLegendary": true,
+          "sacrificeAtEndStep": true
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, create a token that's a copy of target creature you control, except it isn't legendary. It gains haste until end of turn. Sacrifice it at the beginning of the next end step."
+    }
+  ]
+}

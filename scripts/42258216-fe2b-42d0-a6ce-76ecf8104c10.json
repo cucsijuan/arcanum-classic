@@ -1,0 +1,38 @@
+{
+  "name": "Rutherford, Upgraded Ensign",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 6,
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "take": 1,
+          "reveal": true,
+          "rest": "bottom"
+        }
+      ],
+      "text": "When Rutherford enters, look at the top six cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "subtype": "Spacecraft"
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you cast a Spacecraft spell, put a +1/+1 counter on target creature."
+    }
+  ]
+}

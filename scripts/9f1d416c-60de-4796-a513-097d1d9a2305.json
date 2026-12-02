@@ -1,0 +1,44 @@
+{
+  "name": "Consider the Prime Directive",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Interfere — Counter target spell unless its controller pays {3}.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target",
+            "unlessPays": "{3}"
+          }
+        ]
+      },
+      {
+        "text": "Observe — Tap up to one target creature and put a stun counter on it. Draw a card.",
+        "targets": [
+          {
+            "kind": "creature",
+            "optional": true,
+            "text": "up to one target creature"
+          }
+        ],
+        "effects": [
+          {
+            "tap": "target"
+          },
+          {
+            "counters": 1,
+            "kind": "stun",
+            "what": "target"
+          },
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Interfere — Counter target spell unless its controller pays {3}. • Observe — Tap up to one target creature and put a stun counter on it. Draw a card."
+  }
+}

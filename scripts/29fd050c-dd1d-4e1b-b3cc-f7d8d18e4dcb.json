@@ -1,0 +1,53 @@
+{
+  "name": "Buzzard-Wasp Colony",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact or creature to draw a card?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            }
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice an artifact or creature. If you do, draw a card."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "if": "triggeredHadCounters",
+      "effects": [
+        {
+          "takeCountersOfTriggered": true,
+          "onto": "self"
+        }
+      ],
+      "text": "Whenever another creature you control dies, if it had counters on it, put its counters on this creature."
+    }
+  ]
+}

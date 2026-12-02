@@ -1,0 +1,38 @@
+{
+  "name": "Airbender's Reversal",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target attacking creature.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "attacking": true
+            },
+            "text": "target attacking creature"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Airbend target creature you control. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "exile": "target",
+            "airbend": true
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

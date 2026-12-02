@@ -1,0 +1,48 @@
+{
+  "name": "Jet, Freedom Fighter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "to": "target"
+        }
+      ],
+      "text": "When Jet enters, he deals damage equal to the number of creatures you control to target creature an opponent controls."
+    },
+    {
+      "trigger": "dies",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "eachTarget"
+        }
+      ],
+      "text": "When Jet dies, put a +1/+1 counter on each of up to two target creatures."
+    }
+  ]
+}

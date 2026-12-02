@@ -1,0 +1,38 @@
+{
+  "name": "Tuvok, Chief Tactical Officer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "when": {
+        "step": "DeclareAttackers"
+      },
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "attacking": true
+          },
+          "text": "up to two target attacking creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "attacking": true
+          },
+          "text": "up to two target attacking creatures"
+        }
+      ],
+      "effects": [
+        {
+          "reselectAttack": "eachTarget"
+        }
+      ],
+      "text": "When Tuvok enters during the declare attackers step, choose up to two target attacking creatures. For each of them, you may reselect which player or permanent that creature is attacking."
+    }
+  ]
+}

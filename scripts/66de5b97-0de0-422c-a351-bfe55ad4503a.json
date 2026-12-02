@@ -1,0 +1,45 @@
+{
+  "name": "Master's Guidance",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "if": {
+        "attackedWith": 2,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "supertype": "legendary"
+        }
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "upTo": 2,
+          "filter": {
+            "attacking": true
+          },
+          "text": "up to two target attacking creatures"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "eachTarget"
+        }
+      ],
+      "text": "Whenever you attack with two or more legendary creatures, put a +1/+1 counter on each of up to two target attacking creatures."
+    },
+    {
+      "trigger": "endStep",
+      "if": "ferocious",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "At the beginning of your end step, if you control a creature with power 4 or greater, draw a card."
+    }
+  ]
+}

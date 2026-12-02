@@ -1,0 +1,39 @@
+{
+  "name": "Smellerbee, Rebel Fighter",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other creatures you control have haste."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "may": "Discard your hand and draw a card for each attacking creature?",
+          "effects": [
+            {
+              "discardHand": "you"
+            },
+            {
+              "draw": {
+                "attacking": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "any"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Smellerbee attacks, you may discard your hand. If you do, draw cards equal to the number of attacking creatures."
+    }
+  ]
+}

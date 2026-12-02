@@ -1,0 +1,34 @@
+{
+  "name": "Zhao, the Moon Slayer",
+  "nonbasicLandsEnterTapped": true,
+  "abilities": [
+    {
+      "cost": "{7}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "conqueror"
+        }
+      ],
+      "text": "{7}: Put a conqueror counter on Zhao."
+    },
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "land"
+          ],
+          "notSupertype": "basic"
+        },
+        "setLandType": "Mountain",
+        "while": {
+          "counters": 1,
+          "kind": "conqueror"
+        }
+      },
+      "text": "As long as Zhao has a conqueror counter on him, nonbasic lands are Mountains. (They lose all other land types and abilities and they gain \"{T}: Add {R}.\")"
+    }
+  ]
+}

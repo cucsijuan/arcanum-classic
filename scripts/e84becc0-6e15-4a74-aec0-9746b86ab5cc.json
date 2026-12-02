@@ -1,0 +1,63 @@
+{
+  "name": "Sokka and Suki",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Ally",
+            "other": true
+          }
+        ]
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "up to one target Equipment you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target",
+          "to": "triggered"
+        }
+      ],
+      "text": "Whenever Sokka and Suki or another Ally you control enters, attach up to one target Equipment you control to that creature."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Equipment",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever an Equipment you control enters, create a 1/1 white Ally creature token."
+    }
+  ]
+}

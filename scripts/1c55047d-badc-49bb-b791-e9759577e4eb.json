@@ -1,0 +1,36 @@
+{
+  "name": "The Duke, Rebel Sentry",
+  "entersWithCounters": 1,
+  "abilities": [
+    {
+      "cost": "{T}, removeCounterFrom:self",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Hexproof"
+          ]
+        }
+      ],
+      "text": "{T}, Remove a counter from The Duke: Put a +1/+1 counter on another target creature you control. It gains hexproof until end of turn."
+    }
+  ]
+}

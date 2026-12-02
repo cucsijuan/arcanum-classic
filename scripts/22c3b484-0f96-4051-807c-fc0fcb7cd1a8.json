@@ -1,0 +1,46 @@
+{
+  "name": "Seven of Nine, Tertiary Adjunct",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "discarded": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            "targets": [
+              {
+                "kind": "artifact",
+                "optional": true,
+                "text": "up to one target artifact"
+              }
+            ],
+            "effects": [
+              {
+                "counters": 2,
+                "kind": "charge",
+                "what": "target"
+              }
+            ],
+            "text": "When you discard a nonland card this way, put two charge counters on up to one target artifact."
+          }
+        }
+      ],
+      "text": "That Is Irrelevant — {T}: Draw a card, then discard a card. When you discard a nonland card this way, put two charge counters on up to one target artifact."
+    }
+  ]
+}

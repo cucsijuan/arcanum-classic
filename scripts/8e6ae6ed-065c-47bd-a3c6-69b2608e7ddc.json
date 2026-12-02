@@ -1,0 +1,35 @@
+{
+  "name": "Hive Mind Coprocessor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "mayPay": "Pay 1 life to draw a card?",
+                "cost": {
+                  "life": 1
+                },
+                "effects": [
+                  {
+                    "draw": 1
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, you may pay 1 life. If you do, draw a card."
+          }
+        ]
+      },
+      "text": "Artifact creatures you control have \"Whenever this creature deals combat damage to a player, you may pay 1 life. If you do, draw a card.\""
+    }
+  ]
+}

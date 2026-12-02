@@ -1,0 +1,37 @@
+{
+  "name": "Jeong Jeong, the Deserter",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 1
+        }
+      ],
+      "text": "Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)"
+    },
+    {
+      "cost": "{3}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "whenYouNextCastThisTurn": {
+            "spells": {
+              "subtype": "Lesson"
+            },
+            "effects": [
+              {
+                "copySpell": "triggered"
+              }
+            ],
+            "text": "When you next cast a Lesson spell this turn, copy it and you may choose new targets for the copy."
+          }
+        }
+      ],
+      "text": "Exhaust — {3}: Put a +1/+1 counter on Jeong Jeong. When you next cast a Lesson spell this turn, copy it and you may choose new targets for the copy."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "The Blue Spirit",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "creature"
+          ]
+        },
+        "amount": 0,
+        "grantsFlash": true,
+        "firstOfTurn": true
+      },
+      "text": "You may cast the first creature spell you cast each turn as though it had flash."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "when": "duringCombat",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a nontoken creature you control enters during combat, draw a card."
+    }
+  ]
+}

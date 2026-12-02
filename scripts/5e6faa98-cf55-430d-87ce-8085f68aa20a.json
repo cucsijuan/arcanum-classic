@@ -1,0 +1,47 @@
+{
+  "name": "Price of Freedom",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            }
+          ]
+        },
+        "text": "target artifact or land an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "search": {
+          "types": [
+            "land"
+          ],
+          "supertype": "basic"
+        },
+        "to": "battlefield",
+        "tapped": true,
+        "who": "targetController",
+        "optional": true
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Destroy target artifact or land an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.\nDraw a card."
+  }
+}

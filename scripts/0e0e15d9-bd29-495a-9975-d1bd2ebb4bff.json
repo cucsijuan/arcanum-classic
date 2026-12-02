@@ -1,0 +1,23 @@
+{
+  "name": "Battle-Scarred Survivalist",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature dies, put a +1/+1 counter on this creature. This ability triggers only once each turn."
+    }
+  ]
+}

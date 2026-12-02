@@ -1,0 +1,68 @@
+{
+  "name": "The Measure of a Man",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "I — Exile up to one target nontoken artifact or creature.",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              }
+            ],
+            "token": false
+          },
+          "text": "up to one target nontoken artifact or creature"
+        }
+      ]
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "II — Investigate."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "III — Return the exiled card to the battlefield under its owner's control. You gain 2 life."
+    }
+  ]
+}

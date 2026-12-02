@@ -1,0 +1,48 @@
+{
+  "name": "Warp Core",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a basic land card?",
+          "effects": [
+            {
+              "search": {
+                "supertype": "basic",
+                "types": [
+                  "land"
+                ]
+              },
+              "count": 1,
+              "reveal": true,
+              "to": "hand"
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{1}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "subtype": "Spacecraft"
+          },
+          "text": "target Spacecraft"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "kind": "charge",
+          "what": "target"
+        }
+      ],
+      "text": "{1}, {T}: Put two charge counters on target Spacecraft. Activate only as a sorcery."
+    }
+  ]
+}

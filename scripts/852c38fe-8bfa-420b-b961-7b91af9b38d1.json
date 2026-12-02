@@ -1,0 +1,76 @@
+{
+  "name": "Gwyndala, the Progeny",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Neuroflux Heirloom",
+            "types": "Artifact — Equipment",
+            "colors": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "equipped",
+                  "pump": [
+                    1,
+                    1
+                  ]
+                },
+                "text": "Equipped creature gets +1/+1."
+              },
+              {
+                "cost": "{2}",
+                "sorcery": true,
+                "equip": true,
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "attach": "target"
+                  }
+                ],
+                "text": "Equip {2}"
+              }
+            ],
+            "text": "Equipped creature gets +1/+1.\nEquip {2}"
+          }
+        },
+        {
+          "attach": "created",
+          "to": "self"
+        }
+      ],
+      "text": "When Gwyndala enters, create a colorless Equipment artifact token named Neuroflux Heirloom with \"Equipped creature gets +1/+1\" and equip {2}. Attach it to Gwyndala."
+    },
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "target Equipment you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": {
+            "each": {
+              "subtype": "Equipment",
+              "token": true,
+              "controller": "you"
+            }
+          },
+          "target": "target"
+        }
+      ],
+      "text": "{2}: Each Equipment token you control becomes a copy of target Equipment you control until end of turn."
+    }
+  ]
+}

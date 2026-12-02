@@ -1,0 +1,83 @@
+{
+  "name": "Wesley Crusher, Starfleet Cadet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 2,
+      "modes": [
+        {
+          "text": "Counter target noncreature spell unless its controller pays {2}.",
+          "targets": [
+            {
+              "kind": "spell",
+              "filter": {
+                "not": [
+                  "creature"
+                ]
+              },
+              "text": "target noncreature spell"
+            }
+          ],
+          "effects": [
+            {
+              "counter": "target",
+              "unlessPays": "{2}"
+            }
+          ]
+        },
+        {
+          "text": "Return target creature with mana value 2 or less to its owner's hand.",
+          "targets": [
+            {
+              "kind": "creature",
+              "filter": {
+                "maxManaValue": 2
+              },
+              "text": "target creature with mana value 2 or less"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target creature can't be blocked this turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Can't be blocked"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Target player draws two cards, then discards two cards.",
+          "targets": [
+            "player"
+          ],
+          "effects": [
+            {
+              "draw": 2,
+              "who": "target"
+            },
+            {
+              "discard": 2,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Wesley Crusher enters, choose two — • Counter target noncreature spell unless its controller pays {2}. • Return target creature with mana value 2 or less to its owner's hand. • Target creature can't be blocked this turn. • Target player draws two cards, then discards two cards."
+    }
+  ]
+}

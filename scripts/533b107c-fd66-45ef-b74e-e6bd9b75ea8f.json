@@ -1,0 +1,25 @@
+{
+  "name": "Combustion Man",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "unlessDealtDamage": {
+            "power": "self"
+          },
+          "who": "targetController",
+          "otherwise": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Combustion Man attacks, destroy target permanent unless its controller has Combustion Man deal damage to them equal to his power."
+    }
+  ]
+}

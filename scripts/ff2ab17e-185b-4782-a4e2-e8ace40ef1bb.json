@@ -1,0 +1,50 @@
+{
+  "name": "Type-03 Borg Vessel",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Artifact spells you cast cost {1} less to cast."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 7,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 5,
+        "setToughness": 5,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "7+ | Flying"
+    },
+    {
+      "trigger": "castSpell",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Borg",
+            "types": "Artifact Creature — Borg",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "Whenever you cast a spell, create a 1/1 colorless Borg artifact creature token."
+    }
+  ]
+}

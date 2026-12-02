@@ -1,0 +1,61 @@
+{
+  "name": "Team Avatar",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, it gets +X/+X until end of turn, where X is the number of creatures you control."
+    },
+    {
+      "cost": "{2}{W}, discardThis",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "to": "target"
+        }
+      ],
+      "text": "{2}{W}, Discard this card: It deals damage equal to the number of creatures you control to target creature."
+    }
+  ]
+}

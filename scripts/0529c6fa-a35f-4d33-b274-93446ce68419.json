@@ -1,0 +1,33 @@
+{
+  "name": "Una Chin-Riley, Number One",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "totalPower": 8
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "First strike"
+          ]
+        }
+      ],
+      "text": "Whenever you attack while creatures you control have total power 8 or greater, target attacking creature gets +2/+0 and gains first strike until end of turn."
+    }
+  ]
+}

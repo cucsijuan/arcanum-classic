@@ -1,0 +1,53 @@
+{
+  "name": "Dark Depths",
+  "entersWithCounters": 10,
+  "entersWithCounterKind": "ice",
+  "abilities": [
+    {
+      "cost": "{3}",
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "self",
+          "kind": "ice"
+        }
+      ],
+      "text": "{3}: Remove an ice counter from Dark Depths."
+    },
+    {
+      "trigger": "state",
+      "when": {
+        "counters": 0,
+        "kind": "ice",
+        "atMost": 0
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Marit Lage",
+                "types": "Legendary Creature — Avatar",
+                "power": 20,
+                "toughness": 20,
+                "colors": [
+                  "B"
+                ],
+                "keywords": [
+                  "Flying",
+                  "Indestructible"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Dark Depths has no ice counters on it, sacrifice it. If you do, create Marit Lage, a legendary 20/20 black Avatar creature token with flying and indestructible."
+    }
+  ]
+}

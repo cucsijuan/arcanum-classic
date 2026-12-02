@@ -1,0 +1,39 @@
+{
+  "name": "Arcum Dagsson",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "sacrificeIt": "target"
+        },
+        {
+          "search": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ]
+          },
+          "to": "battlefield",
+          "who": "targetController",
+          "optional": true
+        }
+      ],
+      "text": "{T}: Target artifact creature's controller sacrifices it. That player may search their library for a noncreature artifact card, put it onto the battlefield, then shuffle."
+    }
+  ]
+}

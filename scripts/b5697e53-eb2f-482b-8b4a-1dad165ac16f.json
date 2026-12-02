@@ -1,0 +1,46 @@
+{
+  "name": "Gagh Slinger",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "anyOf": [
+            {
+              "subtype": "Klingon"
+            },
+            {
+              "subtype": "Warrior"
+            }
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Klingon spells and Warrior spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "anyOf": [
+          {
+            "subtype": "Klingon"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever another Klingon or Warrior you control enters, this creature deals 1 damage to each opponent."
+    }
+  ]
+}

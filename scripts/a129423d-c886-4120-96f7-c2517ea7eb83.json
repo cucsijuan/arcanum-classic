@@ -1,0 +1,57 @@
+{
+  "name": "Fire Lord Zuko",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": {
+            "power": "self"
+          }
+        }
+      ],
+      "text": "Firebending X, where X is Fire Lord Zuko's power. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "fromExile": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever you cast a spell from exile, put a +1/+1 counter on each creature you control."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "controller": "you",
+        "enteredFromExile": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever a permanent you control enters from exile, put a +1/+1 counter on each creature you control."
+    }
+  ]
+}

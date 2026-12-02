@@ -1,0 +1,55 @@
+{
+  "name": "Seven of Nine, Unassimilated",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": {
+              "atLeast": {
+                "differentlyNamed": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "value": 5
+            }
+          },
+          "then": [
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, draw a card. Then discard a card unless you control five or more differently named lands."
+    },
+    {
+      "cost": "{6}{U}",
+      "activateIf": {
+        "atLeast": {
+          "differentlyNamed": {
+            "types": [
+              "land"
+            ]
+          }
+        },
+        "value": 7
+      },
+      "effects": [
+        {
+          "become": "self",
+          "power": 7,
+          "toughness": 9,
+          "permanent": true
+        }
+      ],
+      "text": "{6}{U}: Seven of Nine's base power and toughness become 7/9. Activate only if you control seven or more differently named lands."
+    }
+  ]
+}

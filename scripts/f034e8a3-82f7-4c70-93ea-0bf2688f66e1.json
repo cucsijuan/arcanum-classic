@@ -1,0 +1,34 @@
+{
+  "name": "Zuko's Conviction",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "reanimate": "target",
+            "tapped": true
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature card from your graveyard to your hand. If this spell was kicked, instead put that card onto the battlefield tapped."
+  }
+}

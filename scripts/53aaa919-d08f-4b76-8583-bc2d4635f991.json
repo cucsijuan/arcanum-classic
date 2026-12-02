@@ -1,0 +1,32 @@
+{
+  "name": "Saavik, Stoic Student",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "anyOf": [
+              {
+                "attacking": true
+              },
+              {
+                "blocking": true
+              }
+            ]
+          },
+          "text": "target attacking or blocking creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "creatureTypesAmongNonBorg",
+          "to": "target"
+        }
+      ],
+      "text": "Federation — When Saavik enters, she deals X damage to target attacking or blocking creature an opponent controls, where X is the number of creature types among non-Borg creatures you control."
+    }
+  ]
+}

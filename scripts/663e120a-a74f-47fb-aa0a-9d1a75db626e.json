@@ -1,0 +1,34 @@
+{
+  "name": "De-evolve",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          -4,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ],
+        "setSubtypes": [
+          "Salamander"
+        ]
+      },
+      "text": "Enchanted creature gets -4/-0, can't block, and is a Salamander."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "graveyard": 7
+      },
+      "effects": [
+        {
+          "exile": "attached"
+        }
+      ],
+      "text": "Threshold — At the beginning of each upkeep, if there are seven or more cards in your graveyard, exile enchanted creature."
+    }
+  ]
+}

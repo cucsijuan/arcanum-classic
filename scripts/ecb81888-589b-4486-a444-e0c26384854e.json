@@ -1,0 +1,58 @@
+{
+  "name": "Avatar Destiny",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        ],
+        "addSubtypes": [
+          "Avatar"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 for each creature card in your graveyard and is an Avatar in addition to its other types."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "mill": "triggeredPower"
+        },
+        {
+          "bounce": "self"
+        },
+        {
+          "takeMilled": {
+            "types": [
+              "creature"
+            ]
+          },
+          "count": 1,
+          "to": "battlefield"
+        }
+      ],
+      "text": "When enchanted creature dies, mill cards equal to its power. Return this card to its owner's hand and up to one creature card milled this way to the battlefield under your control."
+    }
+  ]
+}

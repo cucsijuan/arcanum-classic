@@ -1,0 +1,41 @@
+{
+  "name": "Enterprise NX-01",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "stun"
+        }
+      ],
+      "text": "When Enterprise NX-01 enters, tap target creature an opponent controls and put a stun counter on it."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 6,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 3,
+        "keywords": [
+          "Flying",
+          "Vigilance"
+        ]
+      },
+      "text": "6+ | Flying, vigilance"
+    }
+  ]
+}

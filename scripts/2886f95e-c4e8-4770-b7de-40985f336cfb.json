@@ -1,0 +1,57 @@
+{
+  "name": "Crescent Island Temple",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "subtype": "Shrine",
+              "controller": "you"
+            }
+          },
+          "token": {
+            "name": "Monk",
+            "types": "Creature — Monk",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Prowess"
+            ]
+          }
+        }
+      ],
+      "text": "When Crescent Island Temple enters, for each Shrine you control, create a 1/1 red Monk creature token with prowess. (Whenever you cast a noncreature spell, it gets +1/+1 until end of turn.)"
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Shrine",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Monk",
+            "types": "Creature — Monk",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Prowess"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever another Shrine you control enters, create a 1/1 red Monk creature token with prowess."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "The Cabbage Merchant",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "Whenever an opponent casts a noncreature spell, create a Food token."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "subtype": "Food",
+            "token": true
+          }
+        }
+      ],
+      "text": "Whenever a creature deals combat damage to you, sacrifice a Food token."
+    },
+    {
+      "cost": "tapPermanents:2:Food",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "Tap two untapped Foods you control: Add one mana of any color."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "First Contact",
+  "spell": {
+    "effects": [
+      {
+        "mill": 4
+      },
+      {
+        "takeMilled": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "count": 1
+      },
+      {
+        "if": "firstSpellOfGame",
+        "then": [
+          {
+            "gainLife": 2
+          }
+        ]
+      }
+    ],
+    "text": "Mill four cards. You may put a permanent card from among them into your hand. If this spell is the first spell you've cast this game, you gain 2 life."
+  }
+}

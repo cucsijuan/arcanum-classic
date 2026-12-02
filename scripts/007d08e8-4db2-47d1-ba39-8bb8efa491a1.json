@@ -1,0 +1,40 @@
+{
+  "name": "Mirror Universe Intrusion",
+  "spell": {
+    "targets": [
+      "creature:opponent"
+    ],
+    "effects": [
+      {
+        "copy": "target",
+        "addKeywords": [
+          "Menace"
+        ]
+      }
+    ],
+    "whenKicked": {
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "copy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "target"
+          },
+          "each": true,
+          "addKeywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "For each creature target opponent controls, create a token that's a copy of that creature, except it has menace."
+    },
+    "text": "Create a token that's a copy of target creature an opponent controls, except it has menace. If this spell was kicked, instead for each creature target opponent controls, create a token that's a copy of that creature, except it has menace."
+  }
+}

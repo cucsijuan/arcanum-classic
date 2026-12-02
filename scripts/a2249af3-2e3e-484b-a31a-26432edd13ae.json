@@ -1,0 +1,38 @@
+{
+  "name": "Worf, Son of Mogh",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "subtype": "Officer"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Officers you control get +1/+1."
+    },
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Officer",
+            "types": "Creature — Officer",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "Seek out — Whenever you draw your second card each turn, create a 1/1 red Officer creature token."
+    }
+  ]
+}

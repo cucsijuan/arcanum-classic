@@ -1,0 +1,69 @@
+{
+  "name": "Koh, the Face Stealer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "When Koh enters, exile up to one other target creature."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "token": false,
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Exile that card with Koh?",
+          "effects": [
+            {
+              "exile": "triggered",
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken creature dies, you may exile it."
+    },
+    {
+      "cost": "life:1",
+      "effects": [
+        {
+          "chooseExiledWithThis": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "Pay 1 life: Choose a creature card exiled with Koh."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "chosenExiledCardAbilities": true
+      },
+      "text": "Koh has all activated and triggered abilities of the last chosen card."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Tolls of War",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "When this enchantment enters, create a Clue token."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "types": [
+              "enchantment"
+            ]
+          },
+          {
+            "types": [
+              "land"
+            ]
+          },
+          {
+            "types": [
+              "planeswalker"
+            ]
+          },
+          {
+            "types": [
+              "battle"
+            ]
+          }
+        ]
+      },
+      "if": "yourTurn",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you sacrifice a permanent during your turn, create a 1/1 white Ally creature token. This ability triggers only once each turn."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Lost in the Spirit World",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one target creature"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Spirit",
+          "types": "Creature — Spirit",
+          "power": 1,
+          "toughness": 1,
+          "colors": [],
+          "abilities": [
+            {
+              "static": {
+                "affects": "self",
+                "cantBlock": {
+                  "notSubtype": "Spirit"
+                },
+                "cantBeBlockedBy": {
+                  "notSubtype": "Spirit"
+                }
+              },
+              "text": "This token can't block or be blocked by non-Spirit creatures."
+            }
+          ]
+        }
+      }
+    ],
+    "text": "Return up to one target creature to its owner's hand. Create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\""
+  }
+}

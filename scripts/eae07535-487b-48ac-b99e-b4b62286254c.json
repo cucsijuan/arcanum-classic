@@ -1,0 +1,43 @@
+{
+  "name": "Vengeance Mission",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "quest"
+        },
+        {
+          "if": {
+            "counters": 7,
+            "kind": "quest"
+          },
+          "then": [
+            {
+              "loseLife": 2,
+              "who": "target"
+            }
+          ],
+          "else": [
+            {
+              "loseLife": 1,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature dies, put a quest counter on this enchantment. Target opponent loses 1 life. That player loses 2 life instead if there are seven or more quest counters on this enchantment."
+    }
+  ]
+}

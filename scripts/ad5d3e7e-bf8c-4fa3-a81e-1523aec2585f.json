@@ -1,0 +1,30 @@
+{
+  "name": "Toph, Earthbending Master",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "getExperienceCounter": true
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you get an experience counter."
+    },
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": "experience"
+        }
+      ],
+      "text": "Whenever you attack, earthbend X, where X is the number of experience counters you have."
+    }
+  ]
+}

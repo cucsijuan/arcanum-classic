@@ -1,0 +1,37 @@
+{
+  "name": "Hit It!",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Creatures you control have haste."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 5,
+          "reveal": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "take": 1,
+          "to": "battlefield",
+          "tapped": true,
+          "rest": "graveyard"
+        }
+      ],
+      "text": "When this enchantment enters, reveal the top five cards of your library. Put a land card from among them onto the battlefield tapped and the rest into your graveyard."
+    }
+  ]
+}

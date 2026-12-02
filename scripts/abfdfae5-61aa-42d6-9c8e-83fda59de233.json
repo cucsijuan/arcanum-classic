@@ -1,0 +1,45 @@
+{
+  "name": "Tell Me What You See",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "opponentChooses": "Let them draw a card? (If not, you lose 4 life and they surveil 1.)",
+          "yes": [
+            {
+              "draw": 1
+            }
+          ],
+          "no": [
+            {
+              "loseLife": 4,
+              "who": "target"
+            },
+            {
+              "surveil": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this enchantment enters, target opponent may have you draw a card. If they don't, they lose 4 life and you surveil 1."
+    },
+    {
+      "trigger": "youFaceDilemma",
+      "effects": [
+        {
+          "may": "Return this enchantment to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you face a dilemma, you may return this enchantment to its owner's hand."
+    }
+  ]
+}

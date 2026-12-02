@@ -1,0 +1,39 @@
+{
+  "name": "Encounter the Unknown",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Come in Peace — Exile the top two cards of your library. Until the end of your next turn, you may play those cards.",
+        "effects": [
+          {
+            "exileTopPlayable": 2,
+            "chooseOne": false,
+            "untilNextTurn": true
+          }
+        ]
+      },
+      {
+        "text": "Shoot to Kill — Encounter the Unknown deals 2 damage to each creature and each player.",
+        "effects": [
+          {
+            "damage": 2,
+            "to": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              }
+            }
+          },
+          {
+            "damage": 2,
+            "to": "everyone"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Come in Peace — Exile the top two cards of your library. Until the end of your next turn, you may play those cards. • Shoot to Kill — Encounter the Unknown deals 2 damage to each creature and each player."
+  }
+}

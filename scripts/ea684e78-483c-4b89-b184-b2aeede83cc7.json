@@ -1,0 +1,58 @@
+{
+  "name": "L'Rell, Fierce Visionary",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Klingon Warrior",
+            "types": "Creature — Klingon Warrior",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Haste"
+            ]
+          }
+        },
+        {
+          "atNextEndStepAbout": "created",
+          "effects": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, create a 2/1 red Klingon Warrior creature token with haste. Sacrifice it at the beginning of the next end step."
+    },
+    {
+      "cost": "{2}, sacrifice:creature",
+      "sacrificeFilter": {
+        "anyOf": [
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "types": [
+              "artifact"
+            ]
+          }
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "{2}, Sacrifice another creature or artifact: Surveil 1."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "U.S.S. Enterprise-D, Galaxy-Class",
+  "abilities": [
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "charge",
+      "firstOfKindThisTurn": true,
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "Whenever one or more charge counters are put on U.S.S. Enterprise-D for the first time each turn, exile the top card of your library. You may play that card this turn."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 7,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 5,
+        "keywords": [
+          "Flying",
+          "Vigilance"
+        ]
+      },
+      "text": "7+ | Flying, vigilance"
+    }
+  ]
+}

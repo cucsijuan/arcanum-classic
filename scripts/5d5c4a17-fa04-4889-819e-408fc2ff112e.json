@@ -1,0 +1,27 @@
+{
+  "name": "Uhura, Xenolinguist",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "notSubtype": "Human"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to draw a card?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a non-Human creature enters, you may pay {1}. If you do, draw a card."
+    }
+  ]
+}

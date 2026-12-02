@@ -1,0 +1,93 @@
+{
+  "name": "The City on the Edge of Forever",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "phaseOut": {
+            "each": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ],
+              "controller": "any"
+            }
+          }
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "permanentsCantPhaseIn": true,
+            "text": "Permanents can't phase in."
+          }
+        }
+      ],
+      "text": "I — All artifacts and creatures phase out. Create a 0/1 white Human creature token with \"Permanents can't phase in.\""
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "loseLife": 2,
+          "who": "everyone"
+        }
+      ],
+      "text": "II — You draw two cards and each player loses 2 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "token": true
+          }
+        },
+        {
+          "if": {
+            "atLeast": "sacrificedThisWay",
+            "value": 1
+          },
+          "then": [
+            {
+              "gainLife": 5
+            }
+          ]
+        }
+      ],
+      "text": "III — Sacrifice a creature token. If you do, you gain 5 life."
+    }
+  ]
+}

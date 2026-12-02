@@ -1,0 +1,30 @@
+{
+  "name": "Dragonfly Swarm",
+  "powerFrom": {
+    "graveyard": {
+      "not": [
+        "creature",
+        "land"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "dies",
+      "if": {
+        "atLeast": {
+          "graveyard": {
+            "subtype": "Lesson"
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this creature dies, if there's a Lesson card in your graveyard, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Zhao, Ruthless Admiral",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 2
+        }
+      ],
+      "text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)"
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "types": [
+              "enchantment"
+            ]
+          },
+          {
+            "types": [
+              "land"
+            ]
+          },
+          {
+            "types": [
+              "planeswalker"
+            ]
+          },
+          {
+            "types": [
+              "battle"
+            ]
+          }
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever you sacrifice another permanent, creatures you control get +1/+0 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Kes, Evolving Telepath",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "time",
+          "what": "self"
+        },
+        {
+          "draw": {
+            "counters": "time"
+          }
+        },
+        {
+          "if": {
+            "counters": 9,
+            "kind": "time"
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, put a time counter on Kes, then draw X cards, where X is the number of time counters on her. Then if she has nine or more time counters on her, sacrifice her."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "The Rise of Sozin // Fire Lord Sozin",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "I — Destroy all creatures."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "nameAndExile": "target",
+          "upTo": 4
+        }
+      ],
+      "text": "II — Choose a card name. Search target opponent's graveyard, hand, and library for up to four cards with that name and exile them. Then that player shuffles."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "firebend": 3
+          }
+        ],
+        "text": "Firebending 3 (Whenever this creature attacks, add {R}{R}{R}. This mana lasts until end of combat.)"
+      },
+      {
+        "trigger": "combatDamageToPlayer",
+        "effects": [
+          {
+            "mayPayX": "Pay {X} to put creature cards with total mana value X or less from that player's graveyard onto the battlefield?",
+            "effects": [
+              {
+                "whenYouDo": {
+                  "targets": [
+                    {
+                      "kind": "graveyardCard",
+                      "controller": "opponent",
+                      "controlledByTriggeredPlayer": true,
+                      "anyNumber": true,
+                      "optional": true,
+                      "filter": {
+                        "types": [
+                          "creature"
+                        ]
+                      },
+                      "text": "any number of target creature cards with total mana value X or less from that player's graveyard"
+                    }
+                  ],
+                  "targetsTotalManaValueAtMost": "triggerAmount",
+                  "amount": "X",
+                  "effects": [
+                    {
+                      "reanimate": "eachTarget"
+                    }
+                  ],
+                  "text": "When you do, put any number of target creature cards with total mana value X or less from that player's graveyard onto the battlefield under your control."
+                }
+              }
+            ]
+          }
+        ],
+        "text": "Whenever Fire Lord Sozin deals combat damage to a player, you may pay {X}. When you do, put any number of target creature cards with total mana value X or less from that player's graveyard onto the battlefield under your control."
+      }
+    ]
+  }
+}

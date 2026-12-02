@@ -1,0 +1,37 @@
+{
+  "name": "Lost Days",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            }
+          ]
+        },
+        "text": "target creature or enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "toLibrary": "target",
+        "position": 2,
+        "orBottom": true
+      },
+      {
+        "tokens": 1,
+        "token": "Clue"
+      }
+    ],
+    "text": "The owner of target creature or enchantment puts it into their library second from the top or on the bottom. You create a Clue token."
+  }
+}

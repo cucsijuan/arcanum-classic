@@ -1,0 +1,91 @@
+{
+  "name": "The Legend of Roku // Avatar Roku",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "exileTopPlayable": 3,
+          "untilNextTurn": true,
+          "chooseOne": false
+        }
+      ],
+      "text": "I — Exile the top three cards of your library. Until the end of your next turn, you may play those cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "II — Add one mana of any color."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "firebend": 4
+          }
+        ],
+        "text": "Firebending 4 (Whenever this creature attacks, add {R}{R}{R}{R}. This mana lasts until end of combat.)"
+      },
+      {
+        "cost": "{8}",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Dragon",
+              "types": "Creature — Dragon",
+              "power": 4,
+              "toughness": 4,
+              "colors": [
+                "R"
+              ],
+              "keywords": [
+                "Flying",
+                "Firebending"
+              ],
+              "abilities": [
+                {
+                  "trigger": "attacks",
+                  "effects": [
+                    {
+                      "firebend": 4
+                    }
+                  ],
+                  "text": "Firebending 4 (Whenever this token attacks, add {R}{R}{R}{R}. This mana lasts until end of combat.)"
+                }
+              ]
+            }
+          }
+        ],
+        "text": "{8}: Create a 4/4 red Dragon creature token with flying and firebending 4."
+      }
+    ]
+  }
+}

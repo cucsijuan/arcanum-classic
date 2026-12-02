@@ -265,8 +265,8 @@
 
 
   // Boosters on the shelf; the featured set changes every Monday (UTC) in this order.
-  "sets": ["fdn", "m19", "ori", "hob", "ltr", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm"],
-  "featured": ["fdn", "hob", "m19", "ltr", "ori", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm"],
+  "sets": ["fdn", "m19", "ori", "hob", "ltr", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm", "tla", "trk"],
+  "featured": ["fdn", "hob", "m19", "ltr", "ori", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm", "tla", "trk"],
 
   "precons": [
     // The set's ten Starter Decks (official lists; also the starter decks).
@@ -304,9 +304,13 @@
     { "deck": "drc-eternal-might", "price": 4500 }, { "deck": "drc-living-energy", "price": 4500 },
     { "deck": "mkc-blame-game", "price": 4500 }, { "deck": "mkc-deadly-disguise", "price": 4500 },
     { "deck": "mkc-deep-clue-sea", "price": 4500 }, { "deck": "mkc-revenant-recon", "price": 4500 },
+    { "deck": "trc-federation-fleet", "price": 4500 }, { "deck": "trc-klingon-fury", "price": 4500 },
+    { "deck": "trc-landing-party", "price": 4500 }, { "deck": "trc-we-are-the-borg", "price": 4500 },
     // Collector's Editions: the same lists with every card a surge foil, sold separately (priced by the real ones' ratio to the regular decks).
     { "deck": "fic-counter-blitz-collectors-edition", "price": 9500 }, { "deck": "fic-limit-break-collectors-edition", "price": 9500 },
     { "deck": "fic-revival-trance-collectors-edition", "price": 9500 }, { "deck": "fic-scions-spellcraft-collectors-edition", "price": 9500 },
+    { "deck": "trc-federation-fleet-collectors-edition", "price": 9600 }, { "deck": "trc-klingon-fury-collectors-edition", "price": 9600 },
+    { "deck": "trc-landing-party-collectors-edition", "price": 9600 }, { "deck": "trc-we-are-the-borg-collectors-edition", "price": 9600 },
     // Intro-level Commander decks, the cheapest in the store: a first base of Commander cards for commander night.
     { "deck": "fdc-calling-all-angels", "price": 1500 }, { "deck": "fdc-keen-engineering", "price": 1500 }, { "deck": "fdc-wretched-ranks", "price": 1500 },
     { "deck": "fdc-reign-of-dragons", "price": 1500 }, { "deck": "fdc-tramplesaurus-rex", "price": 1500 }
@@ -369,6 +373,7 @@
                 "lcc-ahoy-mateys", "lcc-blood-rites", "lcc-explorers-of-the-deep", "lcc-veloci-ramp-tor",
                 "drc-eternal-might", "drc-living-energy",
                 "mkc-blame-game", "mkc-deadly-disguise", "mkc-deep-clue-sea", "mkc-revenant-recon",
+                "trc-federation-fleet", "trc-klingon-fury", "trc-landing-party", "trc-we-are-the-borg",
                 "fdc-calling-all-angels", "fdc-keen-engineering", "fdc-wretched-ranks", "fdc-reign-of-dragons", "fdc-tramplesaurus-rex"],
       "field": { "levels": [20, 35, 30, 10, 5] },
       "prizes": [
@@ -385,7 +390,7 @@
       "decks": ["fdn-starter-arcane-aerialists", "fdn-starter-cat-attack", "fdn-starter-graveyard-gifts", "fdn-starter-learn-from-the-land", "fdn-starter-might-of-the-legion", "fdn-starter-morbid-machinations",
                 "fdn-starter-path-of-power", "fdn-starter-reckless-raid", "fdn-starter-vampiric-hunger", "fdn-starter-wondrous-wizardry", "blb-starter-hare-raising", "blb-starter-otter-limits",
                 "fin-starter-blue-black", "fin-starter-red-white", "sos-welcome-black", "sos-welcome-blue", "sos-welcome-green", "sos-welcome-red",
-                "sos-welcome-white", "sos-theme-eerie", "sos-theme-lifegain", "blb-bg", "blb-br", "blb-rg",
+                "sos-welcome-white", "trk-welcome-black", "trk-welcome-blue", "trk-welcome-green", "trk-welcome-red", "trk-welcome-white", "sos-theme-eerie", "sos-theme-lifegain", "blb-bg", "blb-br", "blb-rg",
                 "blb-ub", "blb-ug", "blb-ur", "blb-wb", "blb-wg", "blb-wr",
                 "blb-wu", "dsk-bg", "dsk-br", "dsk-rg", "dsk-ub", "dsk-ug",
                 "dsk-ur", "dsk-wb", "dsk-wg", "dsk-wr", "dsk-wu", "ecl-bg",
@@ -444,7 +449,9 @@
                 "otj-bg", "otj-br", "otj-rg", "otj-ub", "otj-ubg", "otj-ubr", "otj-ug", "otj-ur", "otj-wb", "otj-wbg", "otj-wg", "otj-wr", "otj-wrg", "otj-wu",
                 "lci-bg", "lci-br", "lci-rg", "lci-ub", "lci-ug", "lci-ur", "lci-wb", "lci-wg", "lci-wr", "lci-wu",
                 "dft-bg", "dft-br", "dft-rg", "dft-ub", "dft-ug", "dft-ur", "dft-wb", "dft-wg", "dft-wr", "dft-wu",
-                "mkm-bg", "mkm-br", "mkm-rg", "mkm-ub", "mkm-ubg", "mkm-ug", "mkm-ur", "mkm-wb", "mkm-wg", "mkm-wr", "mkm-wu", "mkm-wug"],
+                "mkm-bg", "mkm-br", "mkm-rg", "mkm-ub", "mkm-ubg", "mkm-ug", "mkm-ur", "mkm-wb", "mkm-wg", "mkm-wr", "mkm-wu", "mkm-wug",
+                "tla-bg", "tla-br", "tla-rg", "tla-ub", "tla-ug", "tla-ur", "tla-urg", "tla-wb", "tla-wg", "tla-wr", "tla-wu", "tla-wug",
+                "trk-bg", "trk-br", "trk-rg", "trk-ub", "trk-ug", "trk-ur", "trk-wb", "trk-wg", "trk-wr", "trk-wu"],
       "field": { "levels": [10, 25, 35, 20, 10], "powers": [15, 55, 30] },
       "prizes": [
         { "place": 1, "cash": 10000, "boosters": 4, "tokens": 1, "reputation": 15 },
@@ -482,7 +489,9 @@
                 "otj-bg", "otj-br", "otj-rg", "otj-ub", "otj-ubg", "otj-ubr", "otj-ug", "otj-ur", "otj-wb", "otj-wbg", "otj-wg", "otj-wr", "otj-wrg", "otj-wu",
                 "lci-bg", "lci-br", "lci-rg", "lci-ub", "lci-ug", "lci-ur", "lci-wb", "lci-wg", "lci-wr", "lci-wu",
                 "dft-bg", "dft-br", "dft-rg", "dft-ub", "dft-ug", "dft-ur", "dft-wb", "dft-wg", "dft-wr", "dft-wu",
-                "mkm-bg", "mkm-br", "mkm-rg", "mkm-ub", "mkm-ubg", "mkm-ug", "mkm-ur", "mkm-wb", "mkm-wg", "mkm-wr", "mkm-wu", "mkm-wug"],
+                "mkm-bg", "mkm-br", "mkm-rg", "mkm-ub", "mkm-ubg", "mkm-ug", "mkm-ur", "mkm-wb", "mkm-wg", "mkm-wr", "mkm-wu", "mkm-wug",
+                "tla-bg", "tla-br", "tla-rg", "tla-ub", "tla-ug", "tla-ur", "tla-urg", "tla-wb", "tla-wg", "tla-wr", "tla-wu", "tla-wug",
+                "trk-bg", "trk-br", "trk-rg", "trk-ub", "trk-ug", "trk-ur", "trk-wb", "trk-wg", "trk-wr", "trk-wu"],
       "field": { "levels": [5, 20, 35, 25, 15], "powers": [5, 45, 50] },
       "prizes": [
         { "place": 1, "cash": 15000, "boosters": 5, "reputation": 25 },
@@ -574,31 +583,31 @@
     "since": "2026-11-30",
     "lineup": 14, "lineupWeeks": 4,
     "levelRatings": [800, 950, 1100, 1250, 1400], "powerRatings": [-100, 0, 100],
-    "deckPower": { "std-": 3, "fdn-starter-": 1, "blb-starter-": 1, "fin-starter-": 1, "sos-welcome-": 1, "sos-theme-": 1 },
+    "deckPower": { "std-": 3, "fdn-starter-": 1, "blb-starter-": 1, "fin-starter-": 1, "sos-welcome-": 1, "trk-welcome-": 1, "sos-theme-": 1 },
     "k": 32, "dailyMiddle": 0.9, "dailyLevel": 3, "highRating": 1300
   },
 
   // The store's regulars: the daily matches' opponents. "level": how well they play, 1 (a newcomer) to 5 (the
   // strongest; 4 and 5 think ahead). "core" (and rivals): always at the store; the others come and go (see "matchmaking").
   "opponents": [
-    { "id": "rosa", "name": "Rosa Quintero", "style": "Attacks every turn and dares you to keep up.", "decks": ["std-boros-dragons", "std-rakdos-aggro", "fdn-br", "blb-wr", "dsk-wr", "woe-br", "otj-br", "lci-wr", "dft-wr", "mkm-wr"], "tier": 1, "level": 4, "rival": true },
-    { "id": "theo", "name": "Theo Marsh", "style": "Big creatures, bigger smiles.", "decks": ["fdn-wg", "blb-bg", "tdm-wbg", "hob-bg", "std-mono-green-landfall", "woe-bg", "otj-bg", "lci-rg", "dft-rg", "mkm-rg"], "tier": 0, "level": 2, "core": true },
-    { "id": "ines", "name": "Ines Calder", "style": "Counts every card and answers every threat.", "decks": ["std-dimir-control", "std-azorius-control", "fdn-ub", "eoe-ub", "sos-ubg", "woe-ub", "otj-ub", "lci-ub", "dft-ub", "mkm-ub"], "tier": 1, "level": 4, "core": true },
-    { "id": "kofi", "name": "Kofi Mensah", "style": "Flyers, tricks and a grin when the trick works.", "decks": ["fdn-wu", "dsk-wu", "ltr-wu", "m19-wu", "std-azorius-fliers", "woe-wu", "otj-wu", "lci-wu", "dft-wu", "mkm-wu"], "tier": 0, "level": 3, "core": true },
-    { "id": "lena", "name": "Lena Varga", "style": "Plays whatever came out of the last booster.", "decks": ["ecl-br", "eoe-rg", "fin-wr", "tmt-ur", "fra-rg", "m10-br", "woe-rg", "otj-rg", "lci-ug", "dft-ug", "mkm-ug"], "tier": 0, "level": 2 },
+    { "id": "rosa", "name": "Rosa Quintero", "style": "Attacks every turn and dares you to keep up.", "decks": ["std-boros-dragons", "std-rakdos-aggro", "fdn-br", "blb-wr", "dsk-wr", "woe-br", "otj-br", "lci-wr", "dft-wr", "mkm-wr", "tla-wr", "trk-wr"], "tier": 1, "level": 4, "rival": true },
+    { "id": "theo", "name": "Theo Marsh", "style": "Big creatures, bigger smiles.", "decks": ["fdn-wg", "blb-bg", "tdm-wbg", "hob-bg", "std-mono-green-landfall", "woe-bg", "otj-bg", "lci-rg", "dft-rg", "mkm-rg", "tla-rg", "trk-rg"], "tier": 0, "level": 2, "core": true },
+    { "id": "ines", "name": "Ines Calder", "style": "Counts every card and answers every threat.", "decks": ["std-dimir-control", "std-azorius-control", "fdn-ub", "eoe-ub", "sos-ubg", "woe-ub", "otj-ub", "lci-ub", "dft-ub", "mkm-ub", "tla-ub", "trk-ub"], "tier": 1, "level": 4, "core": true },
+    { "id": "kofi", "name": "Kofi Mensah", "style": "Flyers, tricks and a grin when the trick works.", "decks": ["fdn-wu", "dsk-wu", "ltr-wu", "m19-wu", "std-azorius-fliers", "woe-wu", "otj-wu", "lci-wu", "dft-wu", "mkm-wu", "tla-wu", "trk-wu"], "tier": 0, "level": 3, "core": true },
+    { "id": "lena", "name": "Lena Varga", "style": "Plays whatever came out of the last booster.", "decks": ["ecl-br", "eoe-rg", "fin-wr", "tmt-ur", "fra-rg", "m10-br", "woe-rg", "otj-rg", "lci-ug", "dft-ug", "mkm-ug", "tla-ug", "trk-ug"], "tier": 0, "level": 2 },
     { "id": "sam", "name": "Sam Okafor", "style": "New to the game and learning fast.", "decks": ["fdn-starter-cat-attack", "fdn-starter-might-of-the-legion", "m10-rg", "m19-wg", "fin-starter-red-white", "fin-starter-blue-black"], "tier": 0, "level": 1, "core": true },
     { "id": "marcus", "name": "Marcus Bell", "style": "The store's old-timer; has seen every trick twice.", "decks": ["m10-ub", "ori-wu", "m19-ub", "ltr-wb", "ori-bg"], "tier": 2, "level": 4, "core": true },
     { "id": "yuki", "name": "Yuki Arai", "style": "Saturday tournament regular, practicing on weekdays.", "decks": ["std-jund-sacrifice", "std-dimir-tempo", "std-four-color-control", "std-izzet-prowess", "std-dimir-reanimator"], "tier": 3, "level": 5, "rival": true },
     { "id": "arjun", "name": "Arjun Mehta", "style": "Never attacks before turn five, then never stops.", "decks": ["std-izzet-control", "std-golgari-control", "sos-ubg", "tdm-ubg", "fin-ub"], "tier": 0, "level": 3, "core": true },
-    { "id": "camila", "name": "Camila Rojas", "style": "Burns first, asks questions later.", "decks": ["fdn-ur", "eoe-wr", "tdm-wbr", "m19-br", "std-boros-fliers", "woe-ur", "otj-ur", "lci-ur", "dft-ur", "mkm-ur"], "tier": 0, "level": 3 },
-    { "id": "felix", "name": "Felix Brandt", "style": "Swears by small white flyers, and lots of them.", "decks": ["fdn-wb", "eoe-wb", "tmt-wb", "blb-wu", "std-orzhov-lifegain", "woe-wb", "otj-wb", "lci-wb", "dft-wb", "mkm-wb"], "tier": 0, "level": 3 },
+    { "id": "camila", "name": "Camila Rojas", "style": "Burns first, asks questions later.", "decks": ["fdn-ur", "eoe-wr", "tdm-wbr", "m19-br", "std-boros-fliers", "woe-ur", "otj-ur", "lci-ur", "dft-ur", "mkm-ur", "tla-ur", "trk-ur"], "tier": 0, "level": 3 },
+    { "id": "felix", "name": "Felix Brandt", "style": "Swears by small white flyers, and lots of them.", "decks": ["fdn-wb", "eoe-wb", "tmt-wb", "blb-wu", "std-orzhov-lifegain", "woe-wb", "otj-wb", "lci-wb", "dft-wb", "mkm-wb", "tla-wb", "trk-wb"], "tier": 0, "level": 3 },
     { "id": "bea", "name": "Bea Fontaine", "style": "Trades for the shiniest rares and plays them all.", "decks": ["std-selesnya-aggro", "fra-ub", "fin-ubg", "sos-wur", "tdm-wur"], "tier": 1, "level": 3 },
     { "id": "nico", "name": "Nico Ferrante", "style": "Borrowed a starter deck and loves every minute of it.", "decks": ["fin-starter-red-white", "blb-starter-hare-raising", "sos-welcome-red", "fdn-starter-reckless-raid"], "tier": 0, "level": 1 },
     { "id": "ama", "name": "Ama Owusu", "style": "Picks cards for the art; every deck has a theme.", "decks": ["sos-theme-eerie", "sos-theme-lifegain", "blb-wg", "eoe-ug", "ltr-wg"], "tier": 0, "level": 2 },
     { "id": "mei", "name": "Mei Tanaka", "style": "Builds every deck around one favorite card.", "decks": ["blb-ur", "m10-ug", "ori-ug", "hob-ug", "fin-ug"], "tier": 0, "level": 2 },
-    { "id": "pavel", "name": "Pavel Novak", "style": "Counts lethal out loud, every single turn.", "decks": ["m19-br", "dsk-br", "tmt-wr", "fra-br", "std-rakdos-aggro", "lci-br", "dft-br", "mkm-br"], "tier": 0, "level": 3 },
+    { "id": "pavel", "name": "Pavel Novak", "style": "Counts lethal out loud, every single turn.", "decks": ["m19-br", "dsk-br", "tmt-wr", "fra-br", "std-rakdos-aggro", "lci-br", "dft-br", "mkm-br", "tla-br", "trk-br"], "tier": 0, "level": 3 },
     { "id": "lucia", "name": "Lucía Benítez", "style": "Graveyard decks, the stranger the better.", "decks": ["dsk-bg", "ltr-bg", "fra-ubg", "sos-bg", "std-dimir-reanimator"], "tier": 0, "level": 3 },
-    { "id": "olu", "name": "Olu Adeyemi", "style": "Trades early, attacks often, never stops talking.", "decks": ["fdn-wr", "ori-wr", "eoe-wr", "ltr-wr", "std-selesnya-aggro", "lci-wg", "dft-wg", "mkm-wg"], "tier": 0, "level": 3 },
+    { "id": "olu", "name": "Olu Adeyemi", "style": "Trades early, attacks often, never stops talking.", "decks": ["fdn-wr", "ori-wr", "eoe-wr", "ltr-wr", "std-selesnya-aggro", "lci-wg", "dft-wg", "mkm-wg", "tla-wg", "trk-wg"], "tier": 0, "level": 3 },
     { "id": "jonah", "name": "Jonah Reyes", "style": "Drives to every qualifier in the region.", "decks": ["std-izzet-prowess", "std-azorius-fliers", "std-golgari-control", "eoe-ur", "tdm-urg"], "tier": 1, "level": 4 },
     { "id": "sofia", "name": "Sofía Marchetti", "style": "A former regional champion who drops in now and then.", "decks": ["std-four-color-control", "std-dimir-tempo", "std-boros-dragons", "std-orzhov-lifegain", "std-izzet-control"], "tier": 2, "level": 5 }
   ]

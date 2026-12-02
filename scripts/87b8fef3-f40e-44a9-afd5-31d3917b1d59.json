@@ -1,0 +1,54 @@
+{
+  "name": "U.S.S. Defiant, Tough Little Ship",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              }
+            ]
+          },
+          "text": "up to one target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When U.S.S. Defiant enters, destroy up to one target artifact or enchantment."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 5,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 7,
+        "setToughness": 4,
+        "keywords": [
+          "Flying",
+          "Hexproof"
+        ]
+      },
+      "text": "5+ | Flying, hexproof"
+    }
+  ]
+}

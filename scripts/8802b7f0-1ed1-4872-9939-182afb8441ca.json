@@ -1,0 +1,43 @@
+{
+  "name": "Academy Instructor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "subtype": "Officer",
+              "token": true
+            }
+          },
+          0
+        ]
+      },
+      "text": "This creature gets +1/+0 for each Officer token you control."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Officer",
+            "types": "Creature — Officer",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, create a 1/1 red Officer creature token."
+    }
+  ]
+}

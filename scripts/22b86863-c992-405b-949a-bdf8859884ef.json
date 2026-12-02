@@ -1,0 +1,60 @@
+{
+  "name": "Sarcophagus, Ship of the Dead",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          0
+        ],
+        "other": true
+      },
+      "text": "Other creatures you control get +1/+0."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "if": {
+        "not": {
+          "sourceIs": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature dies, if Sarcophagus isn't a creature, put a charge counter on it."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 10,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "10+ | Flying"
+    }
+  ]
+}

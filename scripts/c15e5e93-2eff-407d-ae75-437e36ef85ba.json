@@ -1,0 +1,42 @@
+{
+  "name": "Allies at Last",
+  "costReduction": {
+    "amount": 1,
+    "perPermanent": {
+      "subtype": "Ally"
+    }
+  },
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to two target creatures you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to two target creatures you control"
+      },
+      "creature:opponent"
+    ],
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "bite": "target",
+            "to": "target3"
+          },
+          {
+            "bite": "target2",
+            "to": "target3"
+          }
+        ]
+      }
+    ],
+    "text": "Affinity for Allies (This spell costs {1} less to cast for each Ally you control.)\nUp to two target creatures you control each deal damage equal to their power to target creature an opponent controls."
+  }
+}

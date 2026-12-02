@@ -1,0 +1,58 @@
+{
+  "name": "Gowron, Eager for Battle",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature dies, put a +1/+1 counter on Gowron."
+    },
+    {
+      "cost": "sacrifice:creature",
+      "sacrificeFilter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Trample"
+          ]
+        },
+        {
+          "if": {
+            "sacrificed": {
+              "subtype": "Klingon"
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            },
+            {
+              "loseLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Sacrifice another creature: Gowron gains trample until end of turn. If you sacrificed a Klingon this way, you draw a card and lose 1 life."
+    }
+  ]
+}

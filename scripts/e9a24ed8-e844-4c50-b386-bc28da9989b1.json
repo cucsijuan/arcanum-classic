@@ -1,0 +1,38 @@
+{
+  "name": "Bitter Work",
+  "abilities": [
+    {
+      "trigger": "youAttackPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "minPower": 4
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you attack a player with one or more creatures with power 4 or greater, draw a card."
+    },
+    {
+      "cost": "{4}",
+      "activateIf": "yourTurn",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": 4
+        }
+      ],
+      "text": "Exhaust — {4}: Earthbend 4. Activate only during your turn. (Target land you control becomes a 0/0 creature with haste that's still a land. Put four +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)"
+    }
+  ]
+}

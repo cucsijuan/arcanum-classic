@@ -1,0 +1,64 @@
+{
+  "name": "Kobayashi Maru Scenario",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "modesOnce": true,
+      "modes": [
+        {
+          "text": "Hail — Return up to one target creature an opponent controls with mana value 3 or less to its owner's hand.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "opponent",
+              "optional": true,
+              "filter": {
+                "maxManaValue": 3
+              },
+              "text": "up to one target creature an opponent controls with mana value 3 or less"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Sensors — Draw two cards.",
+          "effects": [
+            {
+              "draw": 2
+            }
+          ]
+        },
+        {
+          "text": "Transport — Create two 1/1 red Officer creature tokens.",
+          "effects": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Officer",
+                "types": "Creature — Officer",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "R"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "Abandon Ship — You lose the game.",
+          "effects": [
+            {
+              "loseGame": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, choose one that hasn't been chosen — • Hail — Return up to one target creature an opponent controls with mana value 3 or less to its owner's hand. • Sensors — Draw two cards. • Transport — Create two 1/1 red Officer creature tokens. • Abandon Ship — You lose the game."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Iroh, Dragon of the West",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "hasCounters": true
+            }
+          },
+          "abilities": [
+            {
+              "trigger": "attacks",
+              "effects": [
+                {
+                  "firebend": 2
+                }
+              ],
+              "text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, each creature you control with a counter on it gains firebending 2 until end of turn."
+    }
+  ]
+}

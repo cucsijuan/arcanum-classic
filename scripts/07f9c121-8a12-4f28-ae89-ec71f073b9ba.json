@@ -1,0 +1,56 @@
+{
+  "name": "Chief Montgomery Scott",
+  "abilities": [
+    {
+      "cost": "{6}, {T}",
+      "effects": [
+        {
+          "putFromHand": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Spacecraft"
+              }
+            ]
+          },
+          "one": true,
+          "enterCountersIf": [
+            {
+              "kind": "+1/+1",
+              "count": {
+                "differentlyNamed": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "if": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            {
+              "kind": "charge",
+              "count": {
+                "differentlyNamed": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "if": {
+                "subtype": "Spacecraft"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Strange new worlds — {6}, {T}: You may put a creature or Spacecraft card from your hand onto the battlefield. It enters with X additional +1/+1 counters on it if it's a creature and X additional charge counters on it if it's a Spacecraft, where X is the number of differently named lands you control."
+    }
+  ]
+}

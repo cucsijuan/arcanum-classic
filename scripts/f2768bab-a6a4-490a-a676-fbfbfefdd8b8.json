@@ -1,0 +1,61 @@
+{
+  "name": "U.S.S. Enterprise-C, Time-Tossed",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Discard your hand?",
+          "effects": [
+            {
+              "discardHand": "you"
+            },
+            {
+              "draw": {
+                "discarded": {}
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When U.S.S. Enterprise-C enters or dies, you may discard your hand. If you do, draw a card for each card discarded this way."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "may": "Discard your hand?",
+          "effects": [
+            {
+              "discardHand": "you"
+            },
+            {
+              "draw": {
+                "discarded": {}
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When U.S.S. Enterprise-C enters or dies, you may discard your hand. If you do, draw a card for each card discarded this way."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 6,
+        "setToughness": 6,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "3+ | Flying"
+    }
+  ]
+}

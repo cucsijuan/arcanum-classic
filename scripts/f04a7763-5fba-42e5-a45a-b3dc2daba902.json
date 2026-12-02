@@ -1,0 +1,38 @@
+{
+  "name": "Earth Rumble",
+  "spell": {
+    "targets": [
+      {
+        "kind": "land",
+        "controller": "you",
+        "text": "target land you control"
+      }
+    ],
+    "effects": [
+      {
+        "earthbend": 2
+      },
+      {
+        "whenYouDo": {
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "you",
+              "optional": true,
+              "text": "up to one target creature you control"
+            },
+            "creature:opponent"
+          ],
+          "effects": [
+            {
+              "fight": "target",
+              "with": "target2"
+            }
+          ],
+          "text": "When you do, up to one target creature you control fights target creature an opponent controls."
+        }
+      }
+    ],
+    "text": "Earthbend 2. When you do, up to one target creature you control fights target creature an opponent controls. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)"
+  }
+}

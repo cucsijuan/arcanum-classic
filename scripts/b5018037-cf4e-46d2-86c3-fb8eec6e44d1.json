@@ -1,0 +1,54 @@
+{
+  "name": "Lo and Li, Royal Advisors",
+  "abilities": [
+    {
+      "trigger": "opponentDiscards",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Advisor",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever an opponent discards a card or mills one or more cards, put a +1/+1 counter on each Advisor you control."
+    },
+    {
+      "trigger": "opponentMills",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Advisor",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever an opponent discards a card or mills one or more cards, put a +1/+1 counter on each Advisor you control."
+    },
+    {
+      "cost": "{2}{U/B}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": 4,
+          "who": "target"
+        }
+      ],
+      "text": "{2}{U/B}: Target player mills four cards. (They put the top four cards of their library into their graveyard.)"
+    }
+  ]
+}

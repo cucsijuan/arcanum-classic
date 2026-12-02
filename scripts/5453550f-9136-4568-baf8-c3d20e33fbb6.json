@@ -1,0 +1,38 @@
+{
+  "name": "Yip Yip!",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Ally"
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Flying"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target creature you control gets +2/+2 until end of turn. If that creature is an Ally, it also gains flying until end of turn."
+  }
+}

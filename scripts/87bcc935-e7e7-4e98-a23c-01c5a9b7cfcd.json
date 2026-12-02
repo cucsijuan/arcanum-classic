@@ -1,0 +1,49 @@
+{
+  "name": "Blastoneuron",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target creature card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "copy": "target",
+          "gainsHaste": true,
+          "sacrificeAtEndStep": true
+        }
+      ],
+      "text": "When this creature enters, exile target creature card with mana value 3 or less from your graveyard. Create a token that's a copy of it. That token gains haste. Sacrifice it at the beginning of the next end step."
+    },
+    {
+      "trigger": "leavesGraveyard",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever one or more cards leave your graveyard, each opponent loses 1 life and you gain 1 life."
+    }
+  ]
+}

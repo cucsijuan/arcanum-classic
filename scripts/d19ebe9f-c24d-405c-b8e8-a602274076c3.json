@@ -1,0 +1,46 @@
+{
+  "name": "U.S.S. Prometheus, Prototype",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 4,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 6,
+        "setToughness": 6,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "4+ | Flying"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "when": "triggeredPlayerIsOpponent",
+            "effects": [
+              {
+                "damage": "triggerAmount",
+                "to": "otherOpponents"
+              }
+            ],
+            "text": "Whenever U.S.S. Prometheus deals combat damage to an opponent, it deals that much damage to each other opponent."
+          }
+        ]
+      },
+      "text": "8+ | Multivector Assault Mode — Whenever U.S.S. Prometheus deals combat damage to an opponent, it deals that much damage to each other opponent."
+    }
+  ]
+}

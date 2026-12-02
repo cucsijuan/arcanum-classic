@@ -1,0 +1,57 @@
+{
+  "name": "Bumi Bash",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Bumi Bash deals damage equal to the number of lands you control to target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": {
+              "count": {
+                "types": [
+                  "land"
+                ],
+                "controller": "you"
+              }
+            },
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target land creature or nonbasic land.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "land"
+              ],
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "notSupertype": "basic"
+                }
+              ]
+            },
+            "text": "target land creature or nonbasic land"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

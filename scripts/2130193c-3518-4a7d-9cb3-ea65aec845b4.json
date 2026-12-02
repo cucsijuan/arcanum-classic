@@ -1,0 +1,51 @@
+{
+  "name": "Janice Rand, Essential Aide",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "commander": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        },
+        {
+          "revealUntil": {
+            "types": [
+              "land"
+            ]
+          },
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever a commander you control enters or attacks, put a +1/+1 counter on it, then reveal cards from the top of your library until you reveal a land card. Put that card onto the battlefield tapped and the rest on the bottom of your library in a random order."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "commander": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        },
+        {
+          "revealUntil": {
+            "types": [
+              "land"
+            ]
+          },
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever a commander you control enters or attacks, put a +1/+1 counter on it, then reveal cards from the top of your library until you reveal a land card. Put that card onto the battlefield tapped and the rest on the bottom of your library in a random order."
+    }
+  ]
+}

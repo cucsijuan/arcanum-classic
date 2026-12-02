@@ -1,0 +1,45 @@
+{
+  "name": "Indelicate Healer",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Klingon"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Klingon or Warrior you control enters, creatures you control gain lifelink until end of turn."
+    }
+  ]
+}

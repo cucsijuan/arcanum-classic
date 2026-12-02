@@ -1,0 +1,41 @@
+{
+  "name": "Grilka, Widowed Warrior",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "become": "target",
+          "keywords": [
+            "Trample",
+            "Haste"
+          ],
+          "abilities": [
+            {
+              "trigger": "combatDamageToPlayer",
+              "effects": [
+                {
+                  "tokens": "triggerAmount",
+                  "token": "Treasure",
+                  "tapped": true
+                }
+              ],
+              "text": "Whenever this creature deals combat damage to a player, create that many tapped Treasure tokens."
+            }
+          ]
+        }
+      ],
+      "text": "When Grilka enters, gain control of target creature an opponent controls until end of turn. Untap it. Until end of turn, it gains trample, haste, and \"Whenever this creature deals combat damage to a player, create that many tapped Treasure tokens.\""
+    }
+  ]
+}

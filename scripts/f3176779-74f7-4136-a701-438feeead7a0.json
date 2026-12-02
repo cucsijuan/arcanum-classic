@@ -1,0 +1,59 @@
+{
+  "name": "Aang, Airbending Master",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "airbend": true
+        }
+      ],
+      "text": "When Aang enters, airbend another target creature. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)"
+    },
+    {
+      "trigger": "creatureLeaves",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "notZone": "graveyard"
+      },
+      "effects": [
+        {
+          "getExperienceCounter": true
+        }
+      ],
+      "text": "Whenever one or more creatures you control leave the battlefield without dying, you get an experience counter."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "tokens": "experience",
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, create a 1/1 white Ally creature token for each experience counter you have."
+    }
+  ]
+}

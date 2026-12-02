@@ -1,0 +1,64 @@
+{
+  "name": "Toph, Hardheaded Teacher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Discard a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Toph enters, you may discard a card. If you do, return target instant or sorcery card from your graveyard to your hand."
+    },
+    {
+      "trigger": "castSpell",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": 1
+        },
+        {
+          "if": {
+            "triggered": {
+              "subtype": "Lesson"
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell, earthbend 1. If that spell is a Lesson, put an additional +1/+1 counter on that land. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)"
+    }
+  ]
+}

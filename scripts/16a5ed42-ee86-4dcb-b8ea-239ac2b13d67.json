@@ -1,0 +1,32 @@
+{
+  "name": "Kai Winn, Faithless Leader",
+  "chooseOnEnter": "nonlandCardName",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "chosenName": true
+      },
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent casts a spell with the chosen name or activates an ability of a source with the chosen name, that player loses 3 life."
+    },
+    {
+      "trigger": "opponentActivatesAnyAbility",
+      "filter": {
+        "chosenName": true
+      },
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent casts a spell with the chosen name or activates an ability of a source with the chosen name, that player loses 3 life."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Merciful Mandate",
+  "spell": {
+    "effects": [
+      {
+        "untap": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "if": "duringCombat",
+        "then": [
+          {
+            "may": "End the combat phase?",
+            "effects": [
+              {
+                "endCombatPhase": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Untap all creatures you control. If it's a combat phase, you may end the combat phase. (Remove all attackers and blockers from combat. Exile all spells and abilities from the stack, including this spell.)"
+  }
+}

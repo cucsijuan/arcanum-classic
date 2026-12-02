@@ -1,0 +1,43 @@
+{
+  "name": "Sylvia Tilly, Joy of Discovery",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "surveil": 2
+        }
+      ],
+      "text": "When Sylvia Tilly enters, surveil 2."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Pay {1} and exile a card from your graveyard?",
+          "mana": "{1}",
+          "cost": {
+            "exileGraveyard": 1
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature"
+                ],
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "target"
+                  }
+                ],
+                "text": "When you do, put a +1/+1 counter on target creature."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {1} and exile a card from your graveyard. When you do, put a +1/+1 counter on target creature."
+    }
+  ]
+}

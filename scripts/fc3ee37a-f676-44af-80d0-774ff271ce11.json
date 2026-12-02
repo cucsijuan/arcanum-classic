@@ -1,0 +1,32 @@
+{
+  "name": "That's Rough Buddy",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "atLeast": "creaturesLeftYourControlThisTurn",
+          "value": 1
+        },
+        "then": [
+          {
+            "counters": 2,
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "counters": 1,
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Put a +1/+1 counter on target creature. Put two +1/+1 counters on that creature instead if a creature left the battlefield under your control this turn.\nDraw a card."
+  }
+}

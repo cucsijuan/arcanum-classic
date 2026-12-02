@@ -1,0 +1,58 @@
+{
+  "name": "Starfleet Communicator",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "copySpell": "self"
+        }
+      ],
+      "text": "When you cast this spell, copy it. (The copy becomes a token.)"
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "draw": {
+                  "count": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "you",
+                    "other": true,
+                    "hasAttachedSubtype": "Communicator"
+                  }
+                }
+              },
+              {
+                "putFromHand": {
+                  "types": [
+                    "land"
+                  ]
+                },
+                "upTo": {
+                  "count": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "you",
+                    "other": true,
+                    "hasAttachedSubtype": "Communicator"
+                  }
+                },
+                "tapped": true
+              }
+            ],
+            "text": "Whenever this creature attacks, draw X cards, then you may put up to X land cards from your hand onto the battlefield tapped, where X is the number of other creatures you control with a Communicator attached to them."
+          }
+        ]
+      },
+      "text": "Equipped creature has \"Whenever this creature attacks, draw X cards, then you may put up to X land cards from your hand onto the battlefield tapped, where X is the number of other creatures you control with a Communicator attached to them.\""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Tal Shiar Analyst",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "{T}: This creature deals 1 damage to each opponent."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, untap this creature."
+    }
+  ]
+}

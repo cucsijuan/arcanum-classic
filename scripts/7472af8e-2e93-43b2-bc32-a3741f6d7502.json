@@ -1,0 +1,33 @@
+{
+  "name": "Ozai, the Phoenix King",
+  "unspentManaBecomesRed": true,
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 4
+        }
+      ],
+      "text": "Firebending 4 (Whenever Ozai attacks, add {R}{R}{R}{R}. This mana lasts until end of combat.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "atLeast": "unspentMana",
+          "value": 6
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying",
+          "Indestructible"
+        ]
+      },
+      "text": "Ozai has flying and indestructible as long as you have six or more unspent mana."
+    }
+  ]
+}

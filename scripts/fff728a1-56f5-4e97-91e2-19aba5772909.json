@@ -1,0 +1,34 @@
+{
+  "name": "The Lion-Turtle",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "When The Lion-Turtle enters, you gain 3 life."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "graveyard": {
+                "subtype": "Lesson"
+              }
+            },
+            "value": 3
+          }
+        }
+      },
+      "text": "The Lion-Turtle can't attack or block unless there are three or more Lesson cards in your graveyard."
+    }
+  ]
+}

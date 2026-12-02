@@ -1,0 +1,41 @@
+{
+  "name": "Koloth, Tribble Hunter",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Tribble",
+            "types": "Creature — Tribble",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Can't block"
+            ]
+          },
+          "for": "everyone"
+        }
+      ],
+      "text": "At the beginning of your end step, each player creates two 1/1 white Tribble creature tokens with \"This token can't block.\""
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "subtype": "Tribble"
+        },
+        "pump": [
+          1,
+          0
+        ],
+        "goads": true
+      },
+      "text": "All Tribbles get +1/+0 and are goaded."
+    }
+  ]
+}

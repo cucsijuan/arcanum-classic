@@ -1,0 +1,47 @@
+{
+  "name": "Fire Nation Cadets",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "atLeast": {
+            "graveyard": {
+              "subtype": "Lesson"
+            }
+          },
+          "value": 1
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "firebend": 2
+              }
+            ],
+            "text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)"
+          }
+        ]
+      },
+      "text": "This creature has firebending 2 as long as there's a Lesson card in your graveyard."
+    },
+    {
+      "cost": "{2}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{2}: This creature gets +1/+0 until end of turn."
+    }
+  ]
+}

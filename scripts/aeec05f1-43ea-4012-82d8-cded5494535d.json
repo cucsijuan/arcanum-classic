@@ -1,0 +1,44 @@
+{
+  "name": "Death Is Irrelevant",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      "text": "Artifact creatures you control have indestructible."
+    },
+    {
+      "trigger": "endStep",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "assimilate": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, assimilate target creature card from a graveyard."
+    }
+  ]
+}

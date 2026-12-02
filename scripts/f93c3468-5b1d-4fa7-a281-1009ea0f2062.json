@@ -1,0 +1,31 @@
+{
+  "name": "Longshot, Rebel Bowman",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "not": [
+            "creature"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Noncreature spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, Longshot, Rebel Bowman deals 2 damage to each opponent."
+    }
+  ]
+}

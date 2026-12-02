@@ -1,0 +1,43 @@
+{
+  "name": "Ember Island Production",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Create a token that's a copy of target creature you control, except it's not legendary and it's a 4/4 Hero in addition to its other types.",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "copy": "target",
+            "notLegendary": true,
+            "setPower": 4,
+            "setToughness": 4,
+            "addSubtypes": [
+              "Hero"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Create a token that's a copy of target creature an opponent controls, except it's not legendary and it's a 2/2 Coward in addition to its other types.",
+        "targets": [
+          "creature:opponent"
+        ],
+        "effects": [
+          {
+            "copy": "target",
+            "notLegendary": true,
+            "setPower": 2,
+            "setToughness": 2,
+            "addSubtypes": [
+              "Coward"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

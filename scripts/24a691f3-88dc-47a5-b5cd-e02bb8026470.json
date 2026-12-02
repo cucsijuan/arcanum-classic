@@ -1,0 +1,39 @@
+{
+  "name": "Cruel Administrator",
+  "entersWithCounters": 1,
+  "entersWithCountersIf": "raid",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Firebending"
+            ],
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "firebend": 1
+                  }
+                ],
+                "text": "Firebending 1 (Whenever this token attacks, add {R}. This mana lasts until end of combat.)"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks, create a 2/2 red Soldier creature token with firebending 1."
+    }
+  ]
+}

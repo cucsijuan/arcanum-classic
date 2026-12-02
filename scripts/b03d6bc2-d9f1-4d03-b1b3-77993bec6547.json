@@ -1,0 +1,62 @@
+{
+  "name": "The Borg Queen",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          2,
+          2
+        ],
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "text": "Artifact creatures you control get +2/+2."
+    },
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "creature"
+            ]
+          },
+          "from": "target",
+          "to": "exile"
+        },
+        {
+          "assimilate": "found"
+        }
+      ],
+      "text": "Whenever The Borg Queen enters or attacks, target opponent exiles cards from the top of their library until they exile a creature card. Assimilate that card. They put the rest on the bottom in a random order."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "creature"
+            ]
+          },
+          "from": "target",
+          "to": "exile"
+        },
+        {
+          "assimilate": "found"
+        }
+      ],
+      "text": "Whenever The Borg Queen enters or attacks, target opponent exiles cards from the top of their library until they exile a creature card. Assimilate that card. They put the rest on the bottom in a random order."
+    }
+  ]
+}

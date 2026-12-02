@@ -1,0 +1,26 @@
+{
+  "name": "Quark, Humble Proprietor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "subtype": "Treasure",
+        "filter": {
+          "token": true
+        },
+        "cantBeSacrificed": true
+      },
+      "text": "You can't sacrifice Treasure tokens."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "At the beginning of each upkeep, create a Treasure token."
+    }
+  ]
+}

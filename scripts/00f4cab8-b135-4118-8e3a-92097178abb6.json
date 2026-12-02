@@ -1,0 +1,41 @@
+{
+  "name": "Saurian Explorer",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, this creature gets +2/+2 until end of turn."
+    },
+    {
+      "cost": "{6}",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "New Planet",
+            "types": "Land — Planet",
+            "colors": [],
+            "tapForMana": "any",
+            "text": "{T}: Add one mana of any color."
+          },
+          "tapped": true
+        }
+      ],
+      "text": "{6}: Create a tapped Planet land token named New Planet with \"{T}: Add one mana of any color.\" Activate only as a sorcery."
+    }
+  ]
+}

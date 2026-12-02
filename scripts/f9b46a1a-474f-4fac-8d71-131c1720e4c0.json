@@ -1,0 +1,41 @@
+{
+  "name": "Borg Queen, Perfection Manifest",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          2,
+          0
+        ],
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "text": "Artifact creatures you control get +2/+0."
+    },
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "assimilate": "target"
+        }
+      ],
+      "text": "When Borg Queen enters, assimilate target creature card from an opponent's graveyard."
+    }
+  ]
+}

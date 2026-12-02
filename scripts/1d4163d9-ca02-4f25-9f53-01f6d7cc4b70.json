@@ -1,0 +1,38 @@
+{
+  "name": "Sickbay",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever a creature you control enters, you gain 1 life."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": {
+            "sum": [
+              1,
+              "lifeGained"
+            ]
+          },
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put X +1/+1 counters on target creature you control, where X is one plus the amount of life you gained this turn."
+    }
+  ]
+}

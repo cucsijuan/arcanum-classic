@@ -1,0 +1,47 @@
+{
+  "name": "The Earth King",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Bear",
+            "types": "Creature — Bear",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When The Earth King enters, create a 4/4 green Bear creature token."
+    },
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "minPower": 4
+      },
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic"
+          },
+          "count": "triggerAmount",
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever one or more creatures you control with power 4 or greater attack, search your library for up to that many basic land cards, put them onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

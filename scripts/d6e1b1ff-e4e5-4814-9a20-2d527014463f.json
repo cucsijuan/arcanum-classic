@@ -1,0 +1,46 @@
+{
+  "name": "Moku, Meandering Drummer",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "pump": [
+                2,
+                1
+              ],
+              "what": "self"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              },
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may pay {1}. If you do, Moku gets +2/+1 and creatures you control gain haste until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "name": "The Legend of Kyoshi // Avatar Kyoshi",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "draw": "greatestPower"
+        }
+      ],
+      "text": "I — Draw cards equal to the greatest power among creatures you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": "handSize"
+        },
+        {
+          "become": "target",
+          "addSubtypes": [
+            "Island"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "II — Earthbend X, where X is the number of cards in your hand. That land becomes an Island in addition to its other types."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "permanents:you",
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Trample",
+            "Hexproof"
+          ]
+        },
+        "text": "Lands you control have trample and hexproof."
+      },
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaOneColor": "greatestPower"
+          }
+        ],
+        "text": "{T}: Add X mana of any one color, where X is the greatest power among creatures you control."
+      }
+    ]
+  }
+}

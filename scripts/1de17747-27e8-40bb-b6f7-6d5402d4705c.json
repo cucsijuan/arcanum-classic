@@ -1,0 +1,44 @@
+{
+  "name": "Earth Rumble Wrestlers",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "not": {
+            "all": [
+              {
+                "not": {
+                  "control": {
+                    "allTypes": [
+                      "land",
+                      "creature"
+                    ]
+                  }
+                }
+              },
+              {
+                "not": {
+                  "enteredThisTurn": {
+                    "types": [
+                      "land"
+                    ],
+                    "controller": "you"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "pump": [
+          1,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "This creature gets +1/+0 and has trample as long as you control a land creature or a land entered the battlefield under your control this turn."
+    }
+  ]
+}

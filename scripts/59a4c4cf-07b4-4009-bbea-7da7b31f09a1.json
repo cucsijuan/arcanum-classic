@@ -1,0 +1,40 @@
+{
+  "name": "Support Mission",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "quest"
+        },
+        {
+          "if": {
+            "counters": 5,
+            "kind": "quest"
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "triggered"
+            }
+          ],
+          "else": [
+            {
+              "counters": 1,
+              "what": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control enters, put a quest counter on this enchantment. Put a +1/+1 counter on that creature. If this enchantment has five or more quest counters on it, instead put two +1/+1 counters on that creature."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Unagi's Spray",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          -4,
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "if": {
+          "control": {
+            "anyOf": [
+              {
+                "subtype": "Fish"
+              },
+              {
+                "subtype": "Octopus"
+              },
+              {
+                "subtype": "Otter"
+              },
+              {
+                "subtype": "Seal"
+              },
+              {
+                "subtype": "Serpent"
+              },
+              {
+                "subtype": "Whale"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -4/-0 until end of turn. If you control a Fish, Octopus, Otter, Seal, Serpent, or Whale, draw a card."
+  }
+}

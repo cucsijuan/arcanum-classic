@@ -1,0 +1,32 @@
+{
+  "name": "Dutiful Knowledge Seeker",
+  "abilities": [
+    {
+      "trigger": "cardsPutIntoLibrary",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more cards are put into a library from anywhere, put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "{3}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "bottom": true
+        }
+      ],
+      "text": "{3}: Put target card from a graveyard on the bottom of its owner's library."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Conquest Mission",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "token": false,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "quest"
+        },
+        {
+          "if": {
+            "counters": 6,
+            "kind": "quest"
+          },
+          "then": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Borg",
+                "types": "Artifact Creature — Borg",
+                "power": 1,
+                "toughness": 1,
+                "colors": []
+              }
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Borg",
+                "types": "Artifact Creature — Borg",
+                "power": 1,
+                "toughness": 1,
+                "colors": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken artifact you control enters, put a quest counter on this enchantment. Create a 1/1 colorless Borg artifact creature token. If this enchantment has six or more quest counters on it, create two of those tokens instead."
+    }
+  ]
+}

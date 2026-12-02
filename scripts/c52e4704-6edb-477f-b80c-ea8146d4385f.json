@@ -1,0 +1,36 @@
+{
+  "name": "Reconnaissance Partition",
+  "entersWithCounters": 2,
+  "entersWithCounterKind": "charge",
+  "abilities": [
+    {
+      "cost": "{T}, removeCounterFrom:self",
+      "text": "{T}, Remove a counter from this creature: Choose one —",
+      "modes": [
+        {
+          "text": "Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+          "effects": [
+            {
+              "search": {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              "to": "battlefield",
+              "tapped": true
+            }
+          ]
+        },
+        {
+          "text": "Draw a card.",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

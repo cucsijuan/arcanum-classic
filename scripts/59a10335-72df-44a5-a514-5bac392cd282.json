@@ -1,0 +1,37 @@
+{
+  "name": "Professor Zei, Anthropologist",
+  "abilities": [
+    {
+      "cost": "{T}, discard",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{T}, Discard a card: Draw a card."
+    },
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "activateIf": "yourTurn",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice Professor Zei: Return target instant or sorcery card from your graveyard to your hand. Activate only during your turn."
+    }
+  ]
+}

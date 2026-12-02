@@ -1,0 +1,48 @@
+{
+  "name": "Boiling Rock Rioter",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 1
+        }
+      ],
+      "text": "Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)"
+    },
+    {
+      "cost": "tapPermanents:1:creature",
+      "tapFilter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Ally"
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "Tap an untapped Ally you control: Exile target card from a graveyard."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "castExiledNow": "exiledWithThis",
+          "oneOf": {
+            "subtype": "Ally",
+            "ownedByYou": true
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks, you may cast an Ally spell from among cards you own exiled with this creature."
+    }
+  ]
+}

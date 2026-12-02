@@ -1,0 +1,72 @@
+{
+  "name": "Avatar Aang // Aang, Master of Elements",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 2
+        }
+      ],
+      "text": "Firebending 2 (Whenever Avatar Aang attacks, add {R}{R}. This mana lasts until end of combat.)"
+    },
+    {
+      "trigger": "youBend",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": "bentAllFour",
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you waterbend, earthbend, firebend, or airbend, draw a card. Then if you've done all four this turn, transform Avatar Aang."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "spellCost": {
+          "spells": {},
+          "amount": 1,
+          "colors": "{W}{U}{B}{R}{G}",
+          "reducesGeneric": true
+        },
+        "text": "Spells you cast cost {W}{U}{B}{R}{G} less to cast. (This can reduce generic costs.)"
+      },
+      {
+        "trigger": "eachUpkeep",
+        "effects": [
+          {
+            "may": "Transform Aang, Master of Elements?",
+            "effects": [
+              {
+                "transform": "self"
+              },
+              {
+                "gainLife": 4
+              },
+              {
+                "draw": 4
+              },
+              {
+                "counters": 4,
+                "what": "self"
+              },
+              {
+                "damage": 4,
+                "to": "opponents"
+              }
+            ]
+          }
+        ],
+        "text": "At the beginning of each upkeep, you may transform Aang, Master of Elements. If you do, you gain 4 life, draw four cards, put four +1/+1 counters on him, and he deals 4 damage to each opponent."
+      }
+    ]
+  }
+}

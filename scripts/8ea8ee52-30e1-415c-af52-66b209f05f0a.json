@@ -1,0 +1,123 @@
+{
+  "name": "K't'inga-Class Battle Cruiser",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Klingon"
+              },
+              {
+                "subtype": "Warrior"
+              }
+            ]
+          },
+          "text": "one or two target Klingons and/or Warriors you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Klingon"
+              },
+              {
+                "subtype": "Warrior"
+              }
+            ]
+          },
+          "text": "one or two target Klingons and/or Warriors you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever this Spacecraft enters or attacks, one or two target Klingons and/or Warriors you control gain flying until end of turn.",
+      "targetRule": "allDifferent"
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Klingon"
+              },
+              {
+                "subtype": "Warrior"
+              }
+            ]
+          },
+          "text": "one or two target Klingons and/or Warriors you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Klingon"
+              },
+              {
+                "subtype": "Warrior"
+              }
+            ]
+          },
+          "text": "one or two target Klingons and/or Warriors you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever this Spacecraft enters or attacks, one or two target Klingons and/or Warriors you control gain flying until end of turn.",
+      "targetRule": "allDifferent"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 4,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 5,
+        "setToughness": 5,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "4+ | Flying"
+    }
+  ]
+}

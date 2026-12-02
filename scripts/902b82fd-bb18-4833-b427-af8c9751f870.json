@@ -1,0 +1,25 @@
+{
+  "name": "Searing Blood",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 2,
+        "to": "target"
+      },
+      {
+        "whenDiesThisTurn": "target",
+        "effects": [
+          {
+            "damage": 3,
+            "to": "triggeredController"
+          }
+        ],
+        "text": "When that creature dies this turn, Searing Blood deals 3 damage to the creature's controller."
+      }
+    ],
+    "text": "Searing Blood deals 2 damage to target creature. When that creature dies this turn, Searing Blood deals 3 damage to the creature's controller."
+  }
+}

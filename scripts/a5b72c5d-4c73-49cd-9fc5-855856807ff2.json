@@ -1,0 +1,45 @@
+{
+  "name": "U.S.S. Stargazer, Here and There",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 6,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 3,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "6+ | Flying"
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spacecraft Illusion",
+            "types": "Artifact Creature — Spacecraft Illusion",
+            "power": 4,
+            "toughness": 3,
+            "colors": [],
+            "keywords": [
+              "Flying"
+            ]
+          },
+          "tapped": true,
+          "attacking": true,
+          "exileAtEndOfCombat": true
+        }
+      ],
+      "text": "Picard Maneuver — Whenever U.S.S. Stargazer attacks, create a tapped and attacking 4/3 colorless Spacecraft Illusion artifact creature token with flying. Exile that token at end of combat."
+    }
+  ]
+}

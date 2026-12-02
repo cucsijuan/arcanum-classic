@@ -1,0 +1,97 @@
+{
+  "name": "Borg Cube",
+  "costReduction": {
+    "amount": 1,
+    "perPermanent": {
+      "allTypes": [
+        "artifact",
+        "creature"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "assimilate": "exiledWithThis",
+          "chooseOne": true,
+          "ifCant": [
+            {
+              "exile": "target",
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Spacecraft enters or attacks, assimilate a creature card exiled with it. If you can't, exile up to one target creature."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "assimilate": "exiledWithThis",
+          "chooseOne": true,
+          "ifCant": [
+            {
+              "exile": "target",
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Spacecraft enters or attacks, assimilate a creature card exiled with it. If you can't, exile up to one target creature."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ],
+        "while": {
+          "counters": 12,
+          "kind": "charge"
+        }
+      },
+      "text": "12+ | Artifact creatures you control have flying."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 12,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 6,
+        "setToughness": 6
+      },
+      "text": "Station 12+"
+    }
+  ]
+}

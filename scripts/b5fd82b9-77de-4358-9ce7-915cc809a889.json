@@ -1,0 +1,58 @@
+{
+  "name": "Zuko, Conflicted",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "modesOncePerObject": true,
+      "text": "At the beginning of your first main phase, choose one that hasn't been chosen and you lose 2 life —",
+      "modes": [
+        {
+          "text": "Draw a card.",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "loseLife": 2
+            }
+          ]
+        },
+        {
+          "text": "Put a +1/+1 counter on Zuko.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            },
+            {
+              "loseLife": 2
+            }
+          ]
+        },
+        {
+          "text": "Add {R}.",
+          "effects": [
+            {
+              "addMana": "{R}"
+            },
+            {
+              "loseLife": 2
+            }
+          ]
+        },
+        {
+          "text": "Exile Zuko, then return him to the battlefield under an opponent's control.",
+          "effects": [
+            {
+              "blink": "self",
+              "underAnOpponentsControl": true
+            },
+            {
+              "loseLife": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

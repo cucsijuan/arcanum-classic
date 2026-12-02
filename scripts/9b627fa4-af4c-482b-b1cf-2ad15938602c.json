@@ -1,0 +1,48 @@
+{
+  "name": "Starship Enterprise",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 4,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, put four charge counters on Starship Enterprise."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 16,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 6,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "16+ | Flying"
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "draw": "triggerAmount"
+        }
+      ],
+      "text": "Whenever Starship Enterprise deals combat damage to a player, draw that many cards."
+    }
+  ]
+}

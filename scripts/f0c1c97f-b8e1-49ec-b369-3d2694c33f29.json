@@ -1,0 +1,31 @@
+{
+  "name": "Jake Sisko, War Correspondent",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "if": {
+            "resolvedThisTurn": 2,
+            "exactly": true
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Clue"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you gain 1 life. If this is the second time this ability has resolved this turn, investigate."
+    }
+  ]
+}

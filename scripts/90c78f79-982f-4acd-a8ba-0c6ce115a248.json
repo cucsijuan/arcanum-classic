@@ -1,0 +1,79 @@
+{
+  "name": "In the Pale Moonlight",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "opponents",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "token": false
+          }
+        }
+      ],
+      "text": "I — Each opponent sacrifices a nontoken creature of their choice."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "II — Investigate."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact or creature?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              ]
+            }
+          },
+          "effects": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Romulan",
+                "types": "Creature — Romulan",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "III — You may sacrifice an artifact or creature. If you do, create two 2/2 black Romulan creature tokens."
+    }
+  ]
+}

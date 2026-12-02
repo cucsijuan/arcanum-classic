@@ -1,0 +1,71 @@
+{
+  "name": "U.S.S. Reliant, From Hell's Heart",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 4
+          },
+          "text": "target creature card with mana value 4 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counters": 1,
+          "counterKind": "finality"
+        }
+      ],
+      "text": "Whenever U.S.S. Reliant enters or deals combat damage to a player, return target creature card with mana value 4 or less from your graveyard to the battlefield with a finality counter on it."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 4
+          },
+          "text": "target creature card with mana value 4 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counters": 1,
+          "counterKind": "finality"
+        }
+      ],
+      "text": "Whenever U.S.S. Reliant enters or deals combat damage to a player, return target creature card with mana value 4 or less from your graveyard to the battlefield with a finality counter on it."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 10,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 3,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "10+ | Flying"
+    }
+  ]
+}

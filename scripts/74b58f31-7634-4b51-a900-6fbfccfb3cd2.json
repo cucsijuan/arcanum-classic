@@ -1,0 +1,37 @@
+{
+  "name": "Constable Odo",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Tap target creature an opponent controls. Put two stun counters on it.",
+          "targets": [
+            "creature:opponent"
+          ],
+          "effects": [
+            {
+              "tap": "target"
+            },
+            {
+              "counters": 2,
+              "kind": "stun",
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "Investigate twice.",
+          "effects": [
+            {
+              "tokens": 2,
+              "token": "Clue"
+            }
+          ]
+        }
+      ],
+      "text": "When Constable Odo enters, choose one — • Tap target creature an opponent controls. Put two stun counters on it. • Investigate twice."
+    }
+  ]
+}

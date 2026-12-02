@@ -1,0 +1,35 @@
+{
+  "name": "Daniels, Temporal Agent",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When Daniels enters, return target creature card from your graveyard to your hand."
+    },
+    {
+      "cost": "{2}, bottomFromGraveyard",
+      "effects": [
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "{2}, Put this card from your graveyard on the bottom of your library: You gain 2 life."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Katara, Water Tribe's Hope",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When Katara enters, create a 1/1 white Ally creature token."
+    },
+    {
+      "cost": "{X}",
+      "waterbend": true,
+      "minX": 1,
+      "activateIf": "yourTurn",
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "powerFrom": "X",
+          "toughnessFrom": "X"
+        }
+      ],
+      "text": "Waterbend {X}: Creatures you control have base power and toughness X/X until end of turn. X can't be 0. Activate only during your turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)"
+    }
+  ]
+}

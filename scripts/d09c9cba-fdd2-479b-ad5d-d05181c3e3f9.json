@@ -1,0 +1,30 @@
+{
+  "name": "Fierce Guardianship",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": {
+      "control": {
+        "commander": true
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      }
+    ],
+    "text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell."
+  }
+}

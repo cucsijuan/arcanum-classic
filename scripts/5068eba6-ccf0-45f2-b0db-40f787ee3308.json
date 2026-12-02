@@ -1,0 +1,67 @@
+{
+  "name": "Rules of Acquisition",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Follow the 3rd Rule — Gain control of target nonland permanent an opponent controls. That opponent draws three cards.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "opponent",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent an opponent controls"
+          }
+        ],
+        "effects": [
+          {
+            "draw": 3,
+            "who": "targetController"
+          },
+          {
+            "gainControl": "target"
+          }
+        ]
+      },
+      {
+        "text": "Follow the 98th Rule — Target opponent gains control of target nonland permanent you control. If they do, you draw three cards.",
+        "targets": [
+          "opponent",
+          {
+            "kind": "permanent",
+            "controller": "you",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent you control"
+          }
+        ],
+        "effects": [
+          {
+            "gainControl": "target2",
+            "to": "target"
+          },
+          {
+            "if": {
+              "not": {
+                "targetControlledByYou": "target2"
+              }
+            },
+            "then": [
+              {
+                "draw": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Follow the 3rd Rule — Gain control of target nonland permanent an opponent controls. That opponent draws three cards. • Follow the 98th Rule — Target opponent gains control of target nonland permanent you control. If they do, you draw three cards."
+  }
+}

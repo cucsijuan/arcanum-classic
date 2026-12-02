@@ -1,0 +1,39 @@
+{
+  "name": "Queen's Diamond",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": {
+            "counters": "charge"
+          },
+          "onlyFor": {
+            "commander": true
+          }
+        }
+      ],
+      "text": "{T}: Choose a color. Add one mana of that color for each charge counter on Queen's Diamond. Spend this mana only to cast your commander."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 5,
+        "setToughness": 5,
+        "keywords": [
+          "Flying",
+          "Vigilance",
+          "Haste"
+        ]
+      },
+      "text": "8+ | Flying, vigilance, haste"
+    }
+  ]
+}

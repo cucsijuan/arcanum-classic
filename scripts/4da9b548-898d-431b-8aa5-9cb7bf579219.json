@@ -1,0 +1,43 @@
+{
+  "name": "Set Phasers to . . .",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Stun — Tap target creature and put a stun counter on it.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "tap": "target"
+          },
+          {
+            "counters": 1,
+            "kind": "stun",
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "text": "Kill — This spell deals 3 damage to target attacking creature.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "attacking": true
+            },
+            "text": "target attacking creature"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Stun — Tap target creature and put a stun counter on it. • Kill — This spell deals 3 damage to target attacking creature."
+  }
+}

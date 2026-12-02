@@ -1,0 +1,70 @@
+{
+  "name": "Romulan Bird-of-Prey",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Hexproof"
+        ],
+        "while": {
+          "not": {
+            "sourceIs": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        }
+      },
+      "text": "Cloaking Device — As long as this Spacecraft isn't a creature, it has hexproof."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "if": {
+        "not": {
+          "sourceIs": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      "effects": [
+        {
+          "counters": 2,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, if this Spacecraft isn't a creature, put two charge counters on it."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "8+ | Flying"
+    }
+  ]
+}

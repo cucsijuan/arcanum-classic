@@ -1,0 +1,72 @@
+{
+  "name": "Fire Nation Occupation",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Firebending"
+            ],
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "firebend": 1
+                  }
+                ],
+                "text": "Firebending 1 (Whenever this token attacks, add {R}. This mana lasts until end of combat.)"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 2/2 red Soldier creature token with firebending 1."
+    },
+    {
+      "trigger": "castSpell",
+      "when": {
+        "not": "yourTurn"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Firebending"
+            ],
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "firebend": 1
+                  }
+                ],
+                "text": "Firebending 1 (Whenever this token attacks, add {R}. This mana lasts until end of combat.)"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a spell during an opponent's turn, create a 2/2 red Soldier creature token with firebending 1."
+    }
+  ]
+}

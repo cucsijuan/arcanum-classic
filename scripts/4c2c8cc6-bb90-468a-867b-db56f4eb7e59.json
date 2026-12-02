@@ -1,0 +1,24 @@
+{
+  "name": "Planet Killer",
+  "attacksEachCombat": true,
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "triggeredPlayer"
+          },
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, put a +1/+1 counter on it for each land that player controls."
+    }
+  ]
+}

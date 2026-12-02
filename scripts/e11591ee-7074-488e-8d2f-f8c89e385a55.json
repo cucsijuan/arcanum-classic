@@ -1,0 +1,41 @@
+{
+  "name": "Hog-Monkey",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "hasCounterKind": "+1/+1"
+          },
+          "text": "target creature you control with a +1/+1 counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target creature you control with a +1/+1 counter on it gains menace until end of turn."
+    },
+    {
+      "cost": "{5}",
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — {5}: Put two +1/+1 counters on this creature. (Activate each exhaust ability only once.)"
+    }
+  ]
+}

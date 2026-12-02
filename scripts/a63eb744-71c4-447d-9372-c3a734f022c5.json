@@ -1,0 +1,33 @@
+{
+  "name": "Accumulate Wisdom",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "atLeast": {
+            "graveyard": {
+              "subtype": "Lesson"
+            }
+          },
+          "value": 3
+        },
+        "then": [
+          {
+            "lookAtTop": 3,
+            "take": 3,
+            "required": true
+          }
+        ],
+        "else": [
+          {
+            "lookAtTop": 3,
+            "take": 1,
+            "required": true,
+            "rest": "bottomAnyOrder"
+          }
+        ]
+      }
+    ],
+    "text": "Look at the top three cards of your library. Put one of those cards into your hand and the rest on the bottom of your library in any order. Put each of those cards into your hand instead if there are three or more Lesson cards in your graveyard."
+  }
+}

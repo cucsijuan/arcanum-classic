@@ -1,0 +1,63 @@
+{
+  "name": "Deep Space 9",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileTop": 4
+        },
+        {
+          "putOneExiledOntoBattlefield": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "all": true
+        }
+      ],
+      "text": "When Deep Space 9 enters and at the beginning of your upkeep, exile the top four cards of your library. Put all permanent cards exiled this way onto the battlefield."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "exileTop": 4
+        },
+        {
+          "putOneExiledOntoBattlefield": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "all": true
+        }
+      ],
+      "text": "When Deep Space 9 enters and at the beginning of your upkeep, exile the top four cards of your library. Put all permanent cards exiled this way onto the battlefield."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          3,
+          3
+        ],
+        "while": {
+          "counters": 9,
+          "kind": "charge"
+        }
+      },
+      "text": "9+ | Creatures you control get +3/+3."
+    }
+  ]
+}

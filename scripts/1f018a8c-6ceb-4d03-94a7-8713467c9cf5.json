@@ -1,0 +1,36 @@
+{
+  "name": "Fire Navy Trebuchet",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ballistic Boulder",
+            "types": "Artifact Creature — Construct",
+            "colors": [],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          },
+          "tapped": true,
+          "attacking": true
+        },
+        {
+          "atNextEndStepOf": "you",
+          "about": "created",
+          "effects": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ],
+          "text": "At the beginning of the next end step, sacrifice that token."
+        }
+      ],
+      "text": "Whenever you attack, create a 2/1 colorless Construct artifact creature token with flying named Ballistic Boulder that's tapped and attacking. Sacrifice that token at the beginning of the next end step."
+    }
+  ]
+}

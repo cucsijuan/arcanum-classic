@@ -1,0 +1,58 @@
+{
+  "name": "Wan Shi Tong, All-Knowing",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "position": 2,
+          "orBottom": true
+        }
+      ],
+      "text": "When Wan Shi Tong enters, target nonland permanent's owner puts it into their library second from the top or on the bottom."
+    },
+    {
+      "trigger": "cardsPutIntoLibrary",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "cantBlock": {
+                    "notSubtype": "Spirit"
+                  },
+                  "cantBeBlockedBy": {
+                    "notSubtype": "Spirit"
+                  }
+                },
+                "text": "This token can't block or be blocked by non-Spirit creatures."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever one or more cards are put into a library from anywhere, create two 1/1 colorless Spirit creature tokens with \"This token can't block or be blocked by non-Spirit creatures.\""
+    }
+  ]
+}

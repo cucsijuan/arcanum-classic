@@ -1,0 +1,63 @@
+{
+  "name": "Amok Time",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "fight": "target",
+          "with": "target2"
+        }
+      ],
+      "text": "I — Target creature you control fights up to one target creature an opponent controls.",
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature an opponent controls"
+        }
+      ]
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "II — You gain 3 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "III — Return target creature card from your graveyard to your hand.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ]
+    }
+  ]
+}

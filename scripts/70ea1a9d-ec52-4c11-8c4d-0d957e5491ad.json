@@ -1,0 +1,40 @@
+{
+  "name": "Suki, Courageous Rescuer",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          0
+        ],
+        "other": true
+      },
+      "text": "Other creatures you control get +1/+0."
+    },
+    {
+      "trigger": "permanentLeaves",
+      "filter": {
+        "controller": "you",
+        "other": true
+      },
+      "if": "yourTurn",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever another permanent you control leaves the battlefield during your turn, create a 1/1 white Ally creature token. This ability triggers only once each turn."
+    }
+  ]
+}

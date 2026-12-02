@@ -1,0 +1,25 @@
+{
+  "name": "Crystalline Entity",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "not": [
+                "artifact"
+              ],
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, if you cast it, destroy all nonartifact creatures."
+    }
+  ]
+}

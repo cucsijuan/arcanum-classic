@@ -1,0 +1,31 @@
+{
+  "name": "Highly Illogical",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "maxManaValue": 2
+        },
+        "text": "target spell with mana value 2 or less"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      }
+    ],
+    "whenKicked": {
+      "targets": [
+        "spell"
+      ],
+      "effects": [
+        {
+          "counter": "target"
+        }
+      ],
+      "text": "Counter target spell."
+    },
+    "text": "Counter target spell with mana value 2 or less. If this spell was kicked, instead counter target spell."
+  }
+}

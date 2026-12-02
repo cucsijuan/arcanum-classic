@@ -1,0 +1,72 @@
+{
+  "name": "Stray from History",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Rewrite the Past — Return one or two target creature and/or Spacecraft cards from your graveyard to your hand.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Spacecraft"
+                }
+              ]
+            },
+            "text": "one or two target creature and/or Spacecraft cards from your graveyard"
+          },
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "optional": true,
+            "filter": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Spacecraft"
+                }
+              ]
+            },
+            "text": "one or two target creature and/or Spacecraft cards from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "eachTarget"
+          }
+        ]
+      },
+      {
+        "text": "Repair the Timeline — Target opponent reveals their hand. You choose a nonland card from it. Exile that card.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "exileInstead": true
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Rewrite the Past — Return one or two target creature and/or Spacecraft cards from your graveyard to your hand. • Repair the Timeline — Target opponent reveals their hand. You choose a nonland card from it. Exile that card."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Waterbender Ascension",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "quest",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 4,
+            "kind": "quest"
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a player, put a quest counter on this enchantment. Then if it has four or more quest counters on it, draw a card."
+    },
+    {
+      "cost": "{4}",
+      "waterbend": true,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "Waterbend {4}: Target creature can't be blocked this turn."
+    }
+  ]
+}

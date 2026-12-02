@@ -1,0 +1,40 @@
+{
+  "name": "All Good Things...",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "exileFromHand": 1,
+          "linked": true
+        }
+      ],
+      "text": "I, II, III — Draw two cards, then exile a card from your hand."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        4
+      ],
+      "effects": [
+        {
+          "if": "cardsExiledWithThisShareType",
+          "then": [
+            {
+              "gainLife": 10
+            }
+          ]
+        }
+      ],
+      "text": "IV — If all cards exiled with this Saga share a card type, you gain 10 life."
+    }
+  ]
+}

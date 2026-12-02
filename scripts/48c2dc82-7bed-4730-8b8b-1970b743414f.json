@@ -1,0 +1,24 @@
+{
+  "name": "Tenacious Tosk",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't be blocked by more than one creature"
+        ]
+      },
+      "text": "This creature can't be blocked by more than one creature."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, put a +1/+1 counter on it."
+    }
+  ]
+}

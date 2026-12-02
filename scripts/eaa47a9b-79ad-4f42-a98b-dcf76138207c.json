@@ -1,0 +1,66 @@
+{
+  "name": "H.M.S. Bounty, Unlikely Timeship",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "subtype": "Whale"
+          },
+          "reveal": true,
+          "optional": true
+        }
+      ],
+      "text": "When H.M.S. Bounty enters, you may search your library for a Whale card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 3,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "draw": 1
+              },
+              {
+                "if": {
+                  "all": [
+                    {
+                      "control": {
+                        "subtype": "Whale"
+                      }
+                    },
+                    {
+                      "not": "begunExtraTurnThisGame"
+                    }
+                  ]
+                },
+                "then": [
+                  {
+                    "extraTurn": true
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever H.M.S. Bounty deals combat damage to a player, draw a card. If you control a Whale and haven't begun an extra turn this game, take an extra turn after this one."
+          }
+        ]
+      },
+      "text": "8+ | Flying. Whenever H.M.S. Bounty deals combat damage to a player, draw a card. If you control a Whale and haven't begun an extra turn this game, take an extra turn after this one."
+    }
+  ]
+}

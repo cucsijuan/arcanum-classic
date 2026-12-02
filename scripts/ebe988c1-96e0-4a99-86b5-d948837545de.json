@@ -1,0 +1,29 @@
+{
+  "name": "Lieutenant Commander Data",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a player casts a noncreature spell, put a +1/+1 counter on Lieutenant Commander Data."
+    },
+    {
+      "cost": "{1}, removeCountersFromAmong:3:creature",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}, Remove three counters from among creatures you control: Draw a card."
+    }
+  ]
+}

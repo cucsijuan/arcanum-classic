@@ -1,0 +1,34 @@
+{
+  "name": "Spirit Water Revival",
+  "optionalAdditionalCost": {
+    "waterbend": 6
+  },
+  "spell": {
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "shuffleIntoLibraries": "you",
+            "graveyard": true
+          },
+          {
+            "draw": 7
+          },
+          {
+            "noMaxHandSize": true
+          }
+        ],
+        "else": [
+          {
+            "draw": 2
+          }
+        ]
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Draw two cards. If this spell's additional cost was paid, instead shuffle your graveyard into your library, draw seven cards, and you have no maximum hand size for the rest of the game.\nExile Spirit Water Revival."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Peace in Our Time",
+  "abilities": [
+    {
+      "trigger": "eachBeginCombat",
+      "effects": [
+        {
+          "may": "Draw a card? (If you do, you can't attack this turn.)",
+          "who": "activePlayer",
+          "effects": [
+            {
+              "draw": 1,
+              "who": "activePlayer"
+            },
+            {
+              "playerCantAttackThisTurn": "activePlayer"
+            },
+            {
+              "counters": 1,
+              "kind": "peace",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on each player's turn, that player may draw a card. If they do, they can't attack this turn and you put a peace counter on this enchantment."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "counters": 12,
+        "kind": "peace"
+      },
+      "effects": [
+        {
+          "winGame": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this enchantment has twelve or more peace counters on it, you win the game."
+    }
+  ]
+}

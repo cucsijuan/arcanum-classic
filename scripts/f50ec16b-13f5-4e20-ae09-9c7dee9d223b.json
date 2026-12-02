@@ -1,0 +1,87 @@
+{
+  "name": "V'Ger, the Intruder",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Look at target opponent's hand, then draw a card.",
+          "targets": [
+            "opponent"
+          ],
+          "effects": [
+            {
+              "lookAtHand": "target"
+            },
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "text": "Creatures your opponents control get -1/-0 until your next turn.",
+          "effects": [
+            {
+              "pump": [
+                -1,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "opponent"
+                }
+              },
+              "untilYourNextTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever V'Ger enters or attacks, choose one — • Look at target opponent's hand, then draw a card. • Creatures your opponents control get -1/-0 until your next turn."
+    },
+    {
+      "trigger": "attacks",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Look at target opponent's hand, then draw a card.",
+          "targets": [
+            "opponent"
+          ],
+          "effects": [
+            {
+              "lookAtHand": "target"
+            },
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "text": "Creatures your opponents control get -1/-0 until your next turn.",
+          "effects": [
+            {
+              "pump": [
+                -1,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "opponent"
+                }
+              },
+              "untilYourNextTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever V'Ger enters or attacks, choose one — • Look at target opponent's hand, then draw a card. • Creatures your opponents control get -1/-0 until your next turn."
+    }
+  ]
+}

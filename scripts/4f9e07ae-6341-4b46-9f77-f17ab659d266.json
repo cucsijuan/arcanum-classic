@@ -1,0 +1,22 @@
+{
+  "name": "Guardian Project",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "you"
+      },
+      "if": "triggeredNameUnique",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a nontoken creature you control enters, if it doesn't have the same name as another creature you control or a creature card in your graveyard, draw a card."
+    }
+  ]
+}

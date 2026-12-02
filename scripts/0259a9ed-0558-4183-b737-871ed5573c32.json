@@ -1,0 +1,36 @@
+{
+  "name": "Gran-Gran",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "Whenever Gran-Gran becomes tapped, draw a card, then discard a card."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "not": [
+            "creature"
+          ]
+        },
+        "amount": 1,
+        "while": {
+          "atLeast": {
+            "graveyard": {
+              "subtype": "Lesson"
+            }
+          },
+          "value": 3
+        }
+      },
+      "text": "Noncreature spells you cast cost {1} less to cast as long as there are three or more Lesson cards in your graveyard."
+    }
+  ]
+}

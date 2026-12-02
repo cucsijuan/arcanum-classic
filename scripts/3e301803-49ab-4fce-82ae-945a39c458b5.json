@@ -1,0 +1,41 @@
+{
+  "name": "The Sword of Kahless",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "lookAtTop": 5,
+                "filter": {
+                  "types": [
+                    "creature"
+                  ],
+                  "anyOf": [
+                    {
+                      "subtype": "Klingon"
+                    },
+                    {
+                      "subtype": "Warrior"
+                    }
+                  ]
+                },
+                "take": 1,
+                "to": "battlefield"
+              }
+            ],
+            "text": "Whenever this creature attacks, look at the top five cards of your library. You may put a Klingon or Warrior creature card from among them onto the battlefield. Put the rest on the bottom of your library in a random order."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has \"Whenever this creature attacks, look at the top five cards of your library. You may put a Klingon or Warrior creature card from among them onto the battlefield. Put the rest on the bottom of your library in a random order.\""
+    }
+  ]
+}

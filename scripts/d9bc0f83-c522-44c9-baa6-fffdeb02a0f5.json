@@ -1,0 +1,32 @@
+{
+  "name": "Ensign Harry Kim, Operations",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "greaterPower": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature you control enters, if it has greater power than Ensign Kim, put a +1/+1 counter on Ensign Kim."
+    },
+    {
+      "cost": "{2}, removeCountersFromAmong:2:creature:+1/+1",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}, Remove two +1/+1 counters from among creatures you control: Draw a card."
+    }
+  ]
+}

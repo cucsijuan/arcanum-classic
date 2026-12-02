@@ -1,0 +1,48 @@
+{
+  "name": "Teo, Spirited Glider",
+  "abilities": [
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "keyword": "Flying",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "discarded": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "counters": 1,
+                "what": "target"
+              }
+            ],
+            "text": "When you discard a nonland card this way, put a +1/+1 counter on target creature you control."
+          }
+        }
+      ],
+      "text": "Whenever one or more creatures you control with flying attack, draw a card, then discard a card. When you discard a nonland card this way, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

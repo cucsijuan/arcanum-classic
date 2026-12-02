@@ -4,8 +4,11 @@ The steps that take a set from "not in the module" to "released". The engine sid
 goes in) is in the engine repository's `docs/engine-map.md`; the script vocabulary is its `docs/card-scripts.md`.
 
 ```sh
-CARDS=$(ls -t ~/.local/share/godot/app_userdata/Arcanum/card_data/arcanum-classic/cards.*.jsonl.gz | head -1)
 ENGINE=../g-mtg   # the engine repository's checkout
+WORK=<absolute work folder of the set>   # not the game's user data folder
+dotnet run --project "$ENGINE/tools/PrepareCardData" -- . "$WORK"   # writes $WORK/card-data.bin
+dotnet run --project "$ENGINE/tools/SupportDump" -- . "$WORK/card-data.bin" "$WORK/dump"   # writes $WORK/dump/cards.jsonl.gz
+CARDS="$WORK/dump/cards.jsonl.gz"
 ```
 
 ## 1. Choose the set
@@ -56,6 +59,20 @@ height. Without them the defaults are 0.07 and 0.06. A kind without its own pack
 A sheet that holds surge foil printings is marked `"surge": true`. Treatments with different official odds go in separate sheets,
 one per treatment, and the slot weights are those odds (the per-slot percentages as published).
 
+A sheet can take its printings from another set. `"set": "<code>"` on a sheet makes its `numbers` refer to that set's printings
+(the booster generator uses the sheet's set code in place of the set's own). Two cases use it:
+- A companion set's bonus sheet: a sheet of reprints from one set code, in a booster kind with its own slot (the starship set's
+  30-card sheet is in the Play Booster at 1 in 25 boosters: its slot weight is 4% of the slot). Its traditional foil printings
+  go on a separate sheet with `"foil": true` and the same `"set"`.
+- A companion commander set's printings in the main set's Collector Booster: each of its sheets carries `"set": "<commander code>"`,
+  so the commander printings are drawn from that set.
+The booster `description` states the bonus sheet's odds and how they were taken.
+
+Printings that the official collation article does not list are not excluded on the article's word alone. Research them online first
+(community reports, retailer pages, the set's checklist), and only then decide. When the reports give no odds, a bound from them is used
+(for example, fewer than one per case of 180 boosters, set at that bound). Say in the booster's `description` that the odds are unknown
+and which bound was used.
+
 When a set's official collation article gives the draft or set booster odds only as images, read the odds from the charts. Where a
 published slot odd is missing, derive it from the public collation dataset, and say in the booster's `description` how it was derived.
 
@@ -80,12 +97,12 @@ Pack check for every booster kind (the main booster and each kind under `booster
 pack of the wrong size, and it prints the unsupported cards it sees:
 
 ```sh
-ARCANUM_MODULE_PATH=$PWD ARCANUM_BOOSTER_SET=<code> \
+ARCANUM_MODULE_PATH=$PWD ARCANUM_BOOSTER_SET=<code> ARCANUM_CARD_FILE="$CARDS" \
   dotnet test "$ENGINE/tests/Arcanum.Data.Tests" --filter ModuleBoostersOpenWhenProvided --logger "console;verbosity=detailed"
 ```
 
-`ARCANUM_MODULE_PATH` must be absolute. The tests in this section and in section 9 find the card data by themselves: the game's
-card data for this module version (the game must have been started once with that version). `ARCANUM_CARD_FILE` overrides it; when the manifest version is bumped before the game has cached that version's card data, point it at the previous version's cards file.
+`ARCANUM_MODULE_PATH` must be absolute. The tests in this section and in section 9 read the card data from `ARCANUM_CARD_FILE`, which is
+`$CARDS` from the top of this page. They do not use the game's user data folder.
 
 ## 5. Scenes
 
@@ -136,6 +153,12 @@ For a set that can be drafted, run `tools/draft_ratings.py <code> [format]` (for
 game and draft datasets into `~/.cache/arcanum/17lands` and writes `ratings/<code>.json`, which ships with the module. A set without
 public datasets fails the download and gets no file; the computer drafters then use the engine's own ratings. Commit the file with the set.
 
+A set with no public 17Lands dataset (the download fails and no `ratings/<code>.json` is written) gets its archetype ratings from
+Draftsim's pick order page for that set instead. Open the page in a browser and read its text. Parse each pick line (rank, card name,
+rating out of 5) into a JSON object of card name to rating, one entry per card. That file is an input to the deck builder only (section 6,
+`--ratings`), so it is not kept in `ratings/`. The theme file `tools/themes/<code>.json` is written from the set's two-color signpost
+uncommons: for each archetype, a note, a card text regex and the creature types it favors.
+
 ## 8. Career
 
 Add the set to `career/career.json`: `sets` and `featured` (booster shelf), and commander precons to `precons` with a price and to
@@ -164,7 +187,7 @@ When the scripts use new vocabulary, the manifest's `apiVersion` must match the 
 ## 9. Soak
 
 ```sh
-ARCANUM_MODULE_PATH=$PWD ARCANUM_SMOKE_SET=<code> ARCANUM_SMOKE_GAMES=500 \
+ARCANUM_MODULE_PATH=$PWD ARCANUM_SMOKE_SET=<code> ARCANUM_SMOKE_GAMES=500 ARCANUM_CARD_FILE="$CARDS" \
   dotnet test "$ENGINE/tests/Arcanum.Data.Tests" --filter SetGamesPlayWithoutErrorsWhenProvided --logger "console;verbosity=detailed"
 ```
 

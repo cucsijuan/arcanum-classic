@@ -1,0 +1,35 @@
+{
+  "name": "Replicator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this artifact enters, create a Food token."
+    },
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "token": true
+          },
+          "text": "target token you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "tapped": true
+        }
+      ],
+      "text": "{2}, {T}: Create a tapped token that's a copy of target token you control."
+    }
+  ]
+}

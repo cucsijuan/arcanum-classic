@@ -1,0 +1,60 @@
+{
+  "name": "Chakra Meditation",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "up to one target instant or sorcery card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this enchantment enters, return up to one target instant or sorcery card from your graveyard to your hand."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": {
+              "atLeast": {
+                "graveyard": {
+                  "subtype": "Lesson"
+                }
+              },
+              "value": 3
+            }
+          },
+          "then": [
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, draw a card. Then discard a card unless there are three or more Lesson cards in your graveyard."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Maturation Chamber",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{4}, {T}",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": {
+            "counters": "charge"
+          },
+          "token": {
+            "name": "Borg",
+            "types": "Artifact Creature — Borg",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "{4}, {T}: Create a 1/1 colorless Borg artifact creature token for each charge counter on this artifact. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Hologram Stalker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature",
+              "artifact",
+              "enchantment",
+              "planeswalker",
+              "land",
+              "battle"
+            ]
+          },
+          "text": "target permanent card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, return target permanent card from your graveyard to your hand."
+    },
+    {
+      "trigger": "leavesGraveyard",
+      "filter": {
+        "controller": "you"
+      },
+      "batched": true,
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Illusion",
+            "types": "Artifact Creature — Illusion",
+            "power": 3,
+            "toughness": 3,
+            "colors": []
+          }
+        }
+      ],
+      "text": "Whenever a card leaves your graveyard, create a 3/3 colorless Illusion artifact creature token. This ability triggers only once each turn."
+    }
+  ]
+}

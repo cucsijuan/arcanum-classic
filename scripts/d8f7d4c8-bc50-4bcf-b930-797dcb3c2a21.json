@@ -1,0 +1,46 @@
+{
+  "name": "Unlucky Cabbage Merchant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this creature enters, create a Food token."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Food"
+      },
+      "effects": [
+        {
+          "may": "Search your library for a basic land card?",
+          "effects": [
+            {
+              "search": {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              "to": "battlefield",
+              "tapped": true
+            },
+            {
+              "toLibrary": "self",
+              "bottom": true
+            },
+            {
+              "shuffle": "you"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice a Food, you may search your library for a basic land card and put it onto the battlefield tapped. If you search your library this way, put this creature on the bottom of its owner's library, then shuffle."
+    }
+  ]
+}

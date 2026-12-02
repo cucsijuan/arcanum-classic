@@ -1,0 +1,57 @@
+{
+  "name": "Hei Bai, Forest Guardian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "revealUntil": {
+            "subtype": "Shrine"
+          },
+          "to": "battlefield",
+          "anyNumber": true,
+          "rest": "shuffle"
+        }
+      ],
+      "text": "When Hei Bai enters, reveal cards from the top of your library until you reveal a Shrine card. You may put that card onto the battlefield. Then shuffle."
+    },
+    {
+      "cost": "{W}{U}{B}{R}{G}, {T}",
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "types": [
+                "enchantment"
+              ],
+              "supertype": "legendary",
+              "controller": "you"
+            }
+          },
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "cantBlock": {
+                    "notSubtype": "Spirit"
+                  },
+                  "cantBeBlockedBy": {
+                    "notSubtype": "Spirit"
+                  }
+                },
+                "text": "This token can't block or be blocked by non-Spirit creatures."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "{W}{U}{B}{R}{G}, {T}: For each legendary enchantment you control, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\""
+    }
+  ]
+}

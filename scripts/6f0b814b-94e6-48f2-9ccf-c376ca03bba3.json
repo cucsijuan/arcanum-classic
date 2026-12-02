@@ -1,0 +1,40 @@
+{
+  "name": "Antagonist Incorporator",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "mayPay": "Pay {1} to create a Borg token?",
+                "mana": "{1}",
+                "effects": [
+                  {
+                    "tokens": 1,
+                    "token": {
+                      "name": "Borg",
+                      "types": "Artifact Creature — Borg",
+                      "power": 1,
+                      "toughness": 1,
+                      "colors": []
+                    }
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, you may pay {1}. If you do, create a 1/1 colorless Borg artifact creature token."
+          }
+        ]
+      },
+      "text": "Artifact creatures you control have \"Whenever this creature deals combat damage to a player, you may pay {1}. If you do, create a 1/1 colorless Borg artifact creature token.\""
+    }
+  ]
+}

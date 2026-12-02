@@ -1,0 +1,40 @@
+{
+  "name": "Sandbenders' Storm",
+  "spell": {
+    "modes": [
+      {
+        "text": "Destroy target creature with power 4 or greater.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "minPower": 4
+            },
+            "text": "target creature with power 4 or greater"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Earthbend 3. (Target land you control becomes a 0/0 creature with haste that's still a land. Put 3 +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+        "targets": [
+          {
+            "kind": "land",
+            "controller": "you",
+            "text": "target land you control"
+          }
+        ],
+        "effects": [
+          {
+            "earthbend": 3
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

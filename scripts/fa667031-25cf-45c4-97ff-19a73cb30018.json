@@ -1,0 +1,41 @@
+{
+  "name": "U.S.S. Enterprise-E, Sovereign",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "tapped": true
+            }
+          }
+        }
+      ],
+      "text": "When U.S.S. Enterprise-E enters, destroy all tapped creatures."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 7,
+        "setToughness": 7,
+        "keywords": [
+          "Flying",
+          "Vigilance"
+        ]
+      },
+      "text": "8+ | Flying, vigilance"
+    }
+  ]
+}

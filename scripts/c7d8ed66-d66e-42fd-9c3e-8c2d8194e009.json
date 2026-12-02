@@ -1,0 +1,31 @@
+{
+  "name": "Infinite Diversity",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "text": "target instant or sorcery card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "castCopy": "exiled",
+        "times": "creatureTypesAmongNonBorg"
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Federation — Exile target instant or sorcery card from your graveyard. Copy that card X times, where X is the number of creature types among non-Borg creatures you control. You may cast the copies without paying their mana costs. Exile Infinite Diversity."
+  }
+}

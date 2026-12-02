@@ -1,0 +1,51 @@
+{
+  "name": "Appa, Steadfast Guardian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "anyNumber": true,
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "any number of other target nonland permanents you control"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "airbend": true
+        }
+      ],
+      "text": "When Appa enters, airbend any number of other target nonland permanents you control. (Exile them. While each one is exiled, its owner may cast it for {2} rather than its mana cost.)"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "fromExile": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a spell from exile, create a 1/1 white Ally creature token."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Grand Nagus Zek",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "subtype": "Treasure",
+              "controller": "you"
+            }
+          },
+          {
+            "count": {
+              "subtype": "Treasure",
+              "controller": "you"
+            }
+          }
+        ]
+      },
+      "text": "Grand Nagus Zek gets +1/+1 for each Treasure you control."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever another creature dies, create a Treasure token. This ability triggers only once each turn."
+    }
+  ]
+}

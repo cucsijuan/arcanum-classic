@@ -1,0 +1,49 @@
+{
+  "name": "Q Continuum",
+  "entersTappedUnless": {
+    "control": {
+      "types": [
+        "land"
+      ],
+      "other": true
+    },
+    "count": 2
+  },
+  "tapForMana": "{G}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "untapped",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Target creature gets +1/+1 and gains vigilance until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                1,
+                1
+              ],
+              "what": "target",
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Surveil 1.",
+          "effects": [
+            {
+              "surveil": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this land enters untapped, choose one — • Target creature gets +1/+1 and gains vigilance until end of turn. • Surveil 1."
+    }
+  ]
+}

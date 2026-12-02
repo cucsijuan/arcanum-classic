@@ -1,0 +1,46 @@
+{
+  "name": "Aang's Iceberg",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true,
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one other target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this enchantment enters, exile up to one other target nonland permanent until this enchantment leaves the battlefield."
+    },
+    {
+      "cost": "{3}",
+      "waterbend": true,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "scry": 2
+            }
+          ]
+        }
+      ],
+      "text": "Waterbend {3}: Sacrifice this enchantment. If you do, scry 2."
+    }
+  ]
+}

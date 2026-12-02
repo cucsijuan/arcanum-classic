@@ -1,0 +1,58 @@
+{
+  "name": "Kor, Cause of Vengeance",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "may": "Sacrifice another creature?",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "other": true
+              }
+            },
+            {
+              "if": {
+                "atLeast": "sacrificedThisWay",
+                "value": 1
+              },
+              "then": [
+                {
+                  "draw": 1
+                },
+                {
+                  "pump": [
+                    2,
+                    2
+                  ],
+                  "what": {
+                    "each": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you",
+                      "anyOf": [
+                        {
+                          "subtype": "Klingon"
+                        },
+                        {
+                          "subtype": "Warrior"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may sacrifice another creature. If you do, draw a card, then Klingons and Warriors you control get +2/+2 until end of turn."
+    }
+  ]
+}

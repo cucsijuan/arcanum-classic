@@ -1,0 +1,33 @@
+{
+  "name": "Sold Out",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "damagedThisTurn": true
+          }
+        },
+        "then": [
+          {
+            "exile": "target"
+          },
+          {
+            "tokens": 1,
+            "token": "Clue"
+          }
+        ],
+        "else": [
+          {
+            "exile": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target creature. If it was dealt damage this turn, create a Clue token."
+  }
+}

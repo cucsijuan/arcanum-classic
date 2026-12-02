@@ -1,0 +1,50 @@
+{
+  "name": "The Promise of Kahless",
+  "spell": {
+    "effects": [
+      {
+        "may": "Sacrifice a Klingon or Warrior?",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "anyOf": [
+                {
+                  "subtype": "Klingon"
+                },
+                {
+                  "subtype": "Warrior"
+                }
+              ]
+            }
+          },
+          {
+            "if": {
+              "atLeast": "sacrificedThisWay",
+              "value": 1
+            },
+            "then": [
+              {
+                "reanimateAll": {
+                  "types": [
+                    "creature"
+                  ],
+                  "anyOf": [
+                    {
+                      "subtype": "Klingon"
+                    },
+                    {
+                      "subtype": "Warrior"
+                    }
+                  ]
+                },
+                "exceptSacrificed": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "You may sacrifice a Klingon or Warrior. If you do, return all other Klingon and Warrior creature cards from your graveyard to the battlefield."
+  }
+}

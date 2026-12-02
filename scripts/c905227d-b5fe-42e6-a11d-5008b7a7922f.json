@@ -1,0 +1,45 @@
+{
+  "name": "B'Elanna Torres, Scrapper",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "surveil": 2
+        },
+        {
+          "may": "Reveal the top card of your library?",
+          "effects": [
+            {
+              "revealTop": {
+                "types": [
+                  "artifact"
+                ]
+              },
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "if": {
+            "not": {
+              "atLeast": "drawnThisWay",
+              "value": 1
+            }
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Surveil 2, then you may reveal the top card of your library. If an artifact card is revealed this way, draw a card. If you don't draw a card this way, put two +1/+1 counters on B'Elanna Torres."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Ertai Resurrected",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseUpTo": 1,
+      "text": "When Ertai Resurrected enters, choose up to one —",
+      "modes": [
+        {
+          "text": "Counter target spell, activated ability, or triggered ability. Its controller draws a card.",
+          "targets": [
+            {
+              "kind": "spellOrAbility",
+              "text": "target spell, activated ability, or triggered ability"
+            }
+          ],
+          "effects": [
+            {
+              "counter": "target"
+            },
+            {
+              "draw": 1,
+              "who": "targetController"
+            }
+          ]
+        },
+        {
+          "text": "Destroy another target creature or planeswalker. Its controller draws a card.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "types": [
+                  "creature",
+                  "planeswalker"
+                ],
+                "other": true
+              },
+              "text": "another target creature or planeswalker"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            },
+            {
+              "draw": 1,
+              "who": "targetController"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

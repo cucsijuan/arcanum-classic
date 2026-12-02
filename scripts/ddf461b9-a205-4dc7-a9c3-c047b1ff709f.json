@@ -1,0 +1,45 @@
+{
+  "name": "Aang's Journey",
+  "spell": {
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic"
+            },
+            "reveal": true,
+            "to": "hand"
+          },
+          {
+            "search": {
+              "subtype": "Shrine"
+            },
+            "reveal": true,
+            "to": "hand"
+          }
+        ],
+        "else": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic"
+            },
+            "reveal": true,
+            "to": "hand"
+          }
+        ]
+      },
+      {
+        "gainLife": 2
+      }
+    ],
+    "text": "Search your library for a basic land card. If this spell was kicked, instead search your library for a basic land card and a Shrine card. Reveal those cards, put them into your hand, then shuffle.\nYou gain 2 life."
+  }
+}

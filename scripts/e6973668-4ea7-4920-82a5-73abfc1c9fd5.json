@@ -1,0 +1,52 @@
+{
+  "name": "Subcommander T'Pol",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Counter target activated or triggered ability.",
+          "targets": [
+            {
+              "kind": "ability",
+              "controller": "any"
+            }
+          ],
+          "effects": [
+            {
+              "counter": "target"
+            }
+          ]
+        },
+        {
+          "text": "Tap up to one target artifact or creature. Put a stun counter on it.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "optional": true,
+              "filter": {
+                "types": [
+                  "artifact",
+                  "creature"
+                ]
+              },
+              "text": "up to one target artifact or creature"
+            }
+          ],
+          "effects": [
+            {
+              "tap": "target"
+            },
+            {
+              "counters": 1,
+              "kind": "stun",
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Subcommander T'Pol enters, choose one — • Counter target activated or triggered ability. • Tap up to one target artifact or creature. Put a stun counter on it."
+    }
+  ]
+}

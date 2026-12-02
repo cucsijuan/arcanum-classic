@@ -1,0 +1,54 @@
+{
+  "name": "Jean-Luc Picard, Luminary",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "controller": "you",
+        "other": true,
+        "historic": true,
+        "minManaValue": 3
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever another historic permanent you control with mana value 3 or greater enters, draw a card."
+    },
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        },
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "subtype": "Spacecraft"
+          },
+          "text": "up to one target Spacecraft"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "counters": 2,
+          "kind": "charge",
+          "what": "target2"
+        }
+      ],
+      "text": "Seek out — Whenever you draw your second card each turn, put a +1/+1 counter on up to one other target creature and two charge counters on up to one target Spacecraft."
+    }
+  ]
+}

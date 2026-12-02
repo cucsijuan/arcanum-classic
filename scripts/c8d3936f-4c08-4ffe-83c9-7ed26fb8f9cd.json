@@ -1,0 +1,33 @@
+{
+  "name": "Crashing Wave",
+  "additionalCost": {
+    "waterbend": "X"
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "upTo": "X",
+        "text": "up to X target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "distributeCountersAmong": {
+          "types": [
+            "creature"
+          ],
+          "controller": "opponent",
+          "tapped": true
+        },
+        "count": 3,
+        "kind": "stun"
+      }
+    ],
+    "text": "Tap up to X target creatures, then distribute three stun counters among any number of tapped creatures your opponents control."
+  }
+}

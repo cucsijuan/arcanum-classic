@@ -1,0 +1,82 @@
+{
+  "name": "Hei Bai, Spirit of Balance",
+  "abilities": [
+    {
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature or artifact?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "counters": 2,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "trigger": "enters",
+      "text": "Whenever Hei Bai enters or attacks, you may sacrifice another creature or artifact. If you do, put two +1/+1 counters on Hei Bai."
+    },
+    {
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature or artifact?",
+          "cost": {
+            "sacrifice": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "counters": 2,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "trigger": "attacks",
+      "text": "Whenever Hei Bai enters or attacks, you may sacrifice another creature or artifact. If you do, put two +1/+1 counters on Hei Bai."
+    },
+    {
+      "trigger": "leaves",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "takeCountersOfTriggered": true,
+          "onto": "target"
+        }
+      ],
+      "text": "When Hei Bai leaves the battlefield, put its counters on target creature you control."
+    }
+  ]
+}

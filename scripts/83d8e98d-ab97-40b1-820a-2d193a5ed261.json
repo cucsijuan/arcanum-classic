@@ -1,0 +1,34 @@
+{
+  "name": "Hemmer, Fixing What Is Broken",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Spacecraft"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Hexproof"
+        ],
+        "while": "yourTurn"
+      },
+      "text": "During your turn, Spacecraft you control have hexproof."
+    },
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "Whenever Hemmer becomes tapped, draw a card, then discard a card."
+    }
+  ]
+}

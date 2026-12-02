@@ -1,0 +1,38 @@
+{
+  "name": "Jett Reno, Problem Solver",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "minPower": 4
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ],
+          "else": [
+            {
+              "surveil": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Jett Reno becomes tapped, surveil 1. If her power is 4 or greater, instead draw a card."
+    },
+    {
+      "trigger": "youFaceDilemma",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you face a dilemma, put a +1/+1 counter on Jett Reno."
+    }
+  ]
+}

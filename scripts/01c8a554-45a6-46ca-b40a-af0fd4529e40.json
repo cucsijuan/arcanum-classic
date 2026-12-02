@@ -1,0 +1,56 @@
+{
+  "name": "Sword of Light and Shadow",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Protection from white",
+          "Protection from black"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has protection from white and from black."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "up to one target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "may": "Return the target creature card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, you gain 3 life and you may return up to one target creature card from your graveyard to your hand."
+    }
+  ]
+}

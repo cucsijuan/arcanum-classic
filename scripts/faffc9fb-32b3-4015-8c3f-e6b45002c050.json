@@ -1,0 +1,66 @@
+{
+  "name": "Chong and Lily, Nomads",
+  "abilities": [
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Bard",
+        "controller": "you"
+      },
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Put a lore counter on each of any number of target Sagas you control.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "you",
+              "anyNumber": true,
+              "optional": true,
+              "filter": {
+                "subtype": "Saga"
+              },
+              "text": "any number of target Sagas you control"
+            }
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "what": "eachTarget",
+              "kind": "lore"
+            }
+          ]
+        },
+        {
+          "text": "Creatures you control get +1/+0 until end of turn for each lore counter among Sagas you control.",
+          "effects": [
+            {
+              "pump": [
+                {
+                  "countersAmong": {
+                    "subtype": "Saga",
+                    "controller": "you"
+                  },
+                  "kind": "lore"
+                },
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more Bards you control attack, choose one —"
+    }
+  ]
+}

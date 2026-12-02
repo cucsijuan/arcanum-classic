@@ -1,0 +1,38 @@
+{
+  "name": "Emergency Holographic Crew",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Return target Spacecraft card from your graveyard to your hand.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "subtype": "Spacecraft"
+              },
+              "text": "target Spacecraft card from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Surveil 2.",
+          "effects": [
+            {
+              "surveil": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one — • Return target Spacecraft card from your graveyard to your hand. • Surveil 2."
+    }
+  ]
+}

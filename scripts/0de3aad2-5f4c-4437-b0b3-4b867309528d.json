@@ -1,0 +1,78 @@
+{
+  "name": "The Inner Light",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "I — Return target green or white creature card from your graveyard to the battlefield.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "anyOf": [
+              {
+                "colors": [
+                  "G"
+                ]
+              },
+              {
+                "colors": [
+                  "W"
+                ]
+              }
+            ]
+          },
+          "text": "target green or white creature card from your graveyard"
+        }
+      ]
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "whenDealsCombatDamageThisTurn": "target",
+          "effects": [
+            {
+              "draw": "triggerAmount"
+            }
+          ],
+          "text": "Whenever it deals combat damage to a player this turn, you draw that many cards."
+        }
+      ],
+      "text": "II — Choose target creature. Whenever it deals combat damage to a player this turn, you draw that many cards.",
+      "targets": [
+        "creature"
+      ]
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "gainLife": "greatestPower"
+        },
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "III — You gain life equal to the greatest power among creatures you control. Create a Treasure token."
+    }
+  ]
+}

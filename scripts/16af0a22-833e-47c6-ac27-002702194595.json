@@ -1,0 +1,36 @@
+{
+  "name": "Foggy Swamp Visions",
+  "additionalCost": {
+    "waterbend": "X"
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "countOf": "X",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "X target creature cards from graveyards"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "eachTarget"
+      },
+      {
+        "copy": "exiled",
+        "each": true,
+        "atNextEndStep": [
+          {
+            "sacrificeIt": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Exile X target creature cards from graveyards. For each creature card exiled this way, create a token that's a copy of it. At the beginning of your next end step, sacrifice those tokens."
+  }
+}

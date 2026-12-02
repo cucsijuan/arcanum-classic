@@ -1,0 +1,33 @@
+{
+  "name": "Tale of Katara and Toph",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "becomesTapped",
+            "when": {
+              "all": [
+                "yourTurn",
+                "firstTappedThisTurn"
+              ]
+            },
+            "effects": [
+              {
+                "counters": 1,
+                "what": "self"
+              }
+            ],
+            "text": "Whenever this creature becomes tapped for the first time during each of your turns, put a +1/+1 counter on it."
+          }
+        ]
+      },
+      "text": "Creatures you control have \"Whenever this creature becomes tapped for the first time during each of your turns, put a +1/+1 counter on it.\""
+    }
+  ]
+}

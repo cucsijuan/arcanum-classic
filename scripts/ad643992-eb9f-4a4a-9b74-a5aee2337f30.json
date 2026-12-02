@@ -1,0 +1,44 @@
+{
+  "name": "Lo and Li, Twin Tutors",
+  "yourSpellsHaveLifelink": {
+    "subtype": "Lesson"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "subtype": "Lesson"
+              },
+              {
+                "subtype": "Noble"
+              }
+            ]
+          },
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When Lo and Li enter, search your library for a Lesson or Noble card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Noble"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      "text": "Noble creatures you control and Lesson spells you control have lifelink."
+    }
+  ]
+}

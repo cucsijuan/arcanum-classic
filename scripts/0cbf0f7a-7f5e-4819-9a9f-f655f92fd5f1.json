@@ -1,0 +1,45 @@
+{
+  "name": "Sela, Tal Shiar Paradox",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "Whenever Sela attacks, exile up to one target card from a graveyard."
+    },
+    {
+      "trigger": "leavesGraveyard",
+      "batched": true,
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Romulan",
+            "types": "Creature — Romulan",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          },
+          "tapped": true
+        }
+      ],
+      "text": "Whenever one or more cards leave your graveyard, create a tapped 2/2 black Romulan creature token."
+    }
+  ]
+}

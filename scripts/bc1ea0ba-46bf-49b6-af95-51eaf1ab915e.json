@@ -1,0 +1,62 @@
+{
+  "name": "Desperate Plea",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Return target creature card from your graveyard to the battlefield if its power is less than or equal to the sacrificed creature's power.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "if": {
+              "not": {
+                "lessThan": [
+                  "sacrificedPower",
+                  {
+                    "power": "target"
+                  }
+                ]
+              }
+            },
+            "then": [
+              {
+                "reanimate": "target"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Destroy target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

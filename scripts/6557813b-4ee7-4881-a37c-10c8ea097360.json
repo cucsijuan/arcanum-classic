@@ -1,0 +1,33 @@
+{
+  "name": "Wartime Protestors",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Ally",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "triggered",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "Whenever another Ally you control enters, put a +1/+1 counter on that creature and it gains haste until end of turn."
+    }
+  ]
+}

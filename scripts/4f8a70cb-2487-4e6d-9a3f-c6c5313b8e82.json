@@ -1,0 +1,43 @@
+{
+  "name": "Commander Raffi Musiker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Exile up to one target card from a graveyard. You gain 2 life.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "any",
+              "optional": true,
+              "text": "up to one target card from a graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        },
+        {
+          "text": "Investigate. You lose 2 life.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Clue"
+            },
+            {
+              "loseLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "When Commander Musiker enters, choose one — • Exile up to one target card from a graveyard. You gain 2 life. • Investigate. You lose 2 life."
+    }
+  ]
+}

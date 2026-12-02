@@ -1,0 +1,37 @@
+{
+  "name": "Worf, Defiant Commander",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Klingon Warrior",
+            "types": "Creature — Klingon Warrior",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "When Worf enters, create a 2/1 red Klingon Warrior creature token with haste."
+    },
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "exileTopPlayable": "opponentsAttackedThisTurn",
+          "chooseOne": false,
+          "untilNextTurn": true
+        }
+      ],
+      "text": "Battlefront — Whenever you attack, exile the top X cards of your library, where X is the number of opponents you attacked this turn. Until the end of your next turn, you may play those cards."
+    }
+  ]
+}

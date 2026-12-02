@@ -1,0 +1,38 @@
+{
+  "name": "Avatar Kyoshi, Earthbender",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": "yourTurn",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Hexproof"
+        ]
+      },
+      "text": "During your turn, Avatar Kyoshi has hexproof."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": 8
+        },
+        {
+          "untap": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, earthbend 8, then untap that land."
+    }
+  ]
+}

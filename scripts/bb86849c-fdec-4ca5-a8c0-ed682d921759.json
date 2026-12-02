@@ -1,0 +1,52 @@
+{
+  "name": "Genesis Device",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              {
+                "subtype": "Planet"
+              }
+            ]
+          },
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "When Genesis Device enters, search your library for a basic land card or Planet card, put it onto the battlefield tapped, then shuffle."
+    },
+    {
+      "cost": "{3}{G}{G}, {T}, sacrifice",
+      "sorcery": true,
+      "effects": [
+        {
+          "sacrificeAnyNumber": {
+            "types": [
+              "land"
+            ]
+          }
+        },
+        {
+          "search": {
+            "types": [
+              "land"
+            ]
+          },
+          "count": "sacrificedThisWay",
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "{3}{G}{G}, {T}, Sacrifice Genesis Device: Sacrifice any number of lands you control, then search your library for up to that many land cards, put them onto the battlefield tapped, then shuffle. Activate only as a sorcery."
+    }
+  ]
+}

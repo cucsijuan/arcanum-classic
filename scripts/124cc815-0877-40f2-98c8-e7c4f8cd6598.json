@@ -1,0 +1,45 @@
+{
+  "name": "Katara, Seeking Revenge",
+  "optionalAdditionalCost": {
+    "waterbend": 2
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": "additionalCostPaid"
+          },
+          "then": [
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "When Katara enters, draw a card, then discard a card unless her additional cost was paid."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "graveyard": {
+              "subtype": "Lesson"
+            }
+          },
+          {
+            "graveyard": {
+              "subtype": "Lesson"
+            }
+          }
+        ]
+      },
+      "text": "Katara gets +1/+1 for each Lesson card in your graveyard."
+    }
+  ]
+}

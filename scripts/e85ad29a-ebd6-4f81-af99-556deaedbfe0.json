@@ -1,0 +1,38 @@
+{
+  "name": "Kirk, Commanding Officer",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "totalPower": 8
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "Whenever you attack while creatures you control have total power 8 or greater, exile the top card of your library. You may play that card this turn."
+    },
+    {
+      "cost": "{2}, sacrifice",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{2}, Sacrifice Kirk: Destroy target artifact or enchantment."
+    }
+  ]
+}

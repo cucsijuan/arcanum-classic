@@ -1,0 +1,87 @@
+{
+  "name": "Sandbender Scavengers",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "types": [
+              "enchantment"
+            ]
+          },
+          {
+            "types": [
+              "land"
+            ]
+          },
+          {
+            "types": [
+              "planeswalker"
+            ]
+          },
+          {
+            "types": [
+              "battle"
+            ]
+          }
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you sacrifice another permanent, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "may": "Exile this card?",
+          "effects": [
+            {
+              "exile": "self"
+            },
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "types": [
+                        "creature"
+                      ],
+                      "maxManaValueSourcePower": true
+                    },
+                    "text": "target creature card with mana value less than or equal to this creature's power from your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "reanimate": "target"
+                  }
+                ],
+                "text": "When you do, return target creature card with mana value less than or equal to this creature's power from your graveyard to the battlefield."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may exile it. When you do, return target creature card with mana value less than or equal to this creature's power from your graveyard to the battlefield."
+    }
+  ]
+}

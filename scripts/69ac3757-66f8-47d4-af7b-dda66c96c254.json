@@ -1,0 +1,39 @@
+{
+  "name": "Lost in Memories",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "targets": [
+              {
+                "kind": "graveyardCard",
+                "controller": "you",
+                "filter": {
+                  "types": [
+                    "instant",
+                    "sorcery"
+                  ]
+                },
+                "text": "target instant or sorcery card in your graveyard"
+              }
+            ],
+            "effects": [
+              {
+                "grantFlashback": "target"
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost."
+          }
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 and has \"Whenever this creature deals combat damage to a player, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.\""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Force of Negation",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": {
+      "not": "yourTurn"
+    },
+    "extra": {
+      "exileFromHand": {
+        "colors": [
+          "U"
+        ]
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target",
+        "exileIfCountered": true
+      }
+    ],
+    "text": "If it's not your turn, you may exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard."
+  }
+}

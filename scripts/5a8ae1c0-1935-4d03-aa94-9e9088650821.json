@@ -1,0 +1,68 @@
+{
+  "name": "Nog, Ambitious Cadet",
+  "abilities": [
+    {
+      "cost": "{1}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Rogue"
+            }
+          },
+          "then": [
+            {
+              "become": "self",
+              "permanent": true,
+              "setSubtypes": [
+                "Ferengi",
+                "Scout"
+              ],
+              "power": 3,
+              "toughness": 4,
+              "abilities": [
+                {
+                  "trigger": "becomesTapped",
+                  "effects": [
+                    {
+                      "surveil": 2
+                    }
+                  ],
+                  "text": "Whenever Nog becomes tapped, surveil 2."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{1}: If Nog is a Rogue, he becomes a Ferengi Scout with base power and toughness 3/4 and gains \"Whenever Nog becomes tapped, surveil 2.\""
+    },
+    {
+      "cost": "{3}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Scout"
+            }
+          },
+          "then": [
+            {
+              "become": "self",
+              "permanent": true,
+              "setSubtypes": [
+                "Ferengi",
+                "Officer"
+              ],
+              "grantsReplaces": [
+                "LandsFromGraveyard",
+                "AdditionalLandPlay"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{3}: If Nog is a Scout, he becomes a Ferengi Officer and gains \"You may play lands from your graveyard\" and \"You may play an additional land on each of your turns.\""
+    }
+  ]
+}

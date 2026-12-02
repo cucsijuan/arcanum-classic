@@ -1,0 +1,43 @@
+{
+  "name": "Secret Tunnel",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "This land can't be blocked."
+    },
+    {
+      "cost": "{4}, {T}",
+      "targetRule": "shareCreatureType",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "two target creatures you control that share a creature type"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "two target creatures you control that share a creature type"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{4}, {T}: Two target creatures you control that share a creature type can't be blocked this turn."
+    }
+  ]
+}

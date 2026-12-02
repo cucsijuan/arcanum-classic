@@ -1,0 +1,69 @@
+{
+  "name": "Founding of Omashu",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create two 1/1 white Ally creature tokens."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "may": "Discard a card? (If you do, draw a card.)",
+          "effects": [
+            {
+              "discard": 1
+            },
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "II — You may discard a card. If you do, draw a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "III — Creatures you control get +1/+0 until end of turn."
+    }
+  ]
+}

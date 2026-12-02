@@ -1,0 +1,38 @@
+{
+  "name": "Right of Vengeance",
+  "spell": {
+    "effects": [
+      {
+        "wheneverCreatureDealsCombatDamageThisTurn": [
+          {
+            "destroy": "triggered"
+          },
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Klingon Warrior",
+              "types": "Creature — Klingon Warrior",
+              "power": 2,
+              "toughness": 1,
+              "colors": [
+                "R"
+              ],
+              "keywords": [
+                "Haste"
+              ]
+            }
+          }
+        ],
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "any"
+        },
+        "to": "you",
+        "text": "Whenever a creature deals combat damage to you this turn, destroy that creature and create a 2/1 red Klingon Warrior creature token with haste."
+      }
+    ],
+    "text": "Until end of turn, whenever a creature deals combat damage to you, destroy that creature and create a 2/1 red Klingon Warrior creature token with haste."
+  }
+}

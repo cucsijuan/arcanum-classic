@@ -1,0 +1,61 @@
+{
+  "name": "Iroh, Tea Master",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When Iroh enters, create a Food token."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "opponent",
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "text": "target permanent you control"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have target opponent gain control of target permanent you control?",
+          "effects": [
+            {
+              "gainControl": "target2",
+              "to": "target"
+            },
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "tokens": 1,
+                    "token": {
+                      "name": "Ally",
+                      "types": "Creature — Ally",
+                      "power": 1,
+                      "toughness": 1,
+                      "colors": [
+                        "W"
+                      ]
+                    }
+                  },
+                  {
+                    "counters": "yourPermanentsOpponentsControl",
+                    "what": "created"
+                  }
+                ],
+                "text": "When you do, create a 1/1 white Ally creature token. Put a +1/+1 counter on that token for each permanent you own that your opponents control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may have target opponent gain control of target permanent you control. When you do, create a 1/1 white Ally creature token. Put a +1/+1 counter on that token for each permanent you own that your opponents control."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Zuko, Seeking Honor",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "First strike"
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, Zuko gains first strike until end of turn."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever Zuko deals combat damage to a player, put a +1/+1 counter on him."
+    }
+  ]
+}

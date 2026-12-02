@@ -1,0 +1,43 @@
+{
+  "name": "Deliver from Chaos",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ]
+        },
+        "text": "target artifact or creature"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "tokens": {
+          "manaValue": "exiled"
+        },
+        "token": {
+          "name": "Borg",
+          "types": "Artifact Creature — Borg",
+          "power": 1,
+          "toughness": 1,
+          "colors": []
+        }
+      }
+    ],
+    "text": "Exile target artifact or creature. Create X 1/1 colorless Borg artifact creature tokens, where X is that permanent's mana value."
+  }
+}

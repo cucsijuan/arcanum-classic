@@ -1,0 +1,38 @@
+{
+  "name": "Brazen Bluff",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "opponent",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "may": "Exile your spell?",
+        "who": "targetController",
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ],
+        "else": [
+          {
+            "castFromHandFree": {
+              "not": [
+                "creature"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Choose target noncreature spell an opponent controls. That player may exile it. If they don't, you may cast a noncreature spell from your hand without paying its mana cost."
+  }
+}

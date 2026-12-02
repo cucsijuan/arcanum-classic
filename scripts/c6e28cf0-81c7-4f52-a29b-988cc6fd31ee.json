@@ -1,0 +1,99 @@
+{
+  "name": "Appa, Loyal Sky Bison",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Target creature you control gains flying until end of turn.",
+          "targets": [
+            "creature:you"
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Flying"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Airbend another target nonland permanent you control. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "you",
+              "filter": {
+                "not": [
+                  "land"
+                ],
+                "other": true
+              },
+              "text": "another target nonland permanent you control"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target",
+              "airbend": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Appa enters or attacks, choose one —"
+    },
+    {
+      "trigger": "attacks",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Target creature you control gains flying until end of turn.",
+          "targets": [
+            "creature:you"
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Flying"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Airbend another target nonland permanent you control. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "you",
+              "filter": {
+                "not": [
+                  "land"
+                ],
+                "other": true
+              },
+              "text": "another target nonland permanent you control"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target",
+              "airbend": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Appa enters or attacks, choose one —"
+    }
+  ]
+}

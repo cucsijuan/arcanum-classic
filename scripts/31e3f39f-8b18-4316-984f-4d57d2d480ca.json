@@ -1,0 +1,47 @@
+{
+  "name": "Miles O'Brien, Transporter Ops",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "artifact"
+                ]
+              }
+            ],
+            "other": true
+          },
+          "text": "up to one other target creature or artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When Miles O'Brien enters, return up to one other target creature or artifact you control to its owner's hand."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": "permanentReturnedToYourHandThisTurn",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "At the beginning of each end step, if a permanent was returned to your hand from the battlefield this turn, draw a card."
+    }
+  ]
+}

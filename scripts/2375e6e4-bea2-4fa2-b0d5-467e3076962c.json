@@ -1,0 +1,38 @@
+{
+  "name": "Cantankerous Captain",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "if": {
+            "totalPower": 8
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Menace"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target creature you control gets +1/+0 until end of turn. Then that creature gains menace until end of turn if creatures you control have total power 8 or greater."
+    }
+  ]
+}

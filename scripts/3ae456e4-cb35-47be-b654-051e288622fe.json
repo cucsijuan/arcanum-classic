@@ -1,0 +1,44 @@
+{
+  "name": "Release to Memory",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "exileGraveyard": "target"
+      },
+      {
+        "tokens": {
+          "exiled": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "token": {
+          "name": "Spirit",
+          "types": "Creature — Spirit",
+          "power": 1,
+          "toughness": 1,
+          "colors": [],
+          "abilities": [
+            {
+              "static": {
+                "affects": "self",
+                "cantBlock": {
+                  "notSubtype": "Spirit"
+                },
+                "cantBeBlockedBy": {
+                  "notSubtype": "Spirit"
+                }
+              },
+              "text": "This token can't block or be blocked by non-Spirit creatures."
+            }
+          ]
+        }
+      }
+    ],
+    "text": "Exile target opponent's graveyard. For each creature card exiled this way, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\""
+  }
+}

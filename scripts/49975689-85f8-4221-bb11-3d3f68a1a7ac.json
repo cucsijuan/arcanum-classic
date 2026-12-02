@@ -1,0 +1,50 @@
+{
+  "name": "Resistance Is Futile",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target nonartifact creature.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "not": [
+                "artifact"
+              ]
+            },
+            "text": "target nonartifact creature"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target artifact creature card with mana value 3 or less from your graveyard to the battlefield.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "allTypes": [
+                "artifact",
+                "creature"
+              ],
+              "maxManaValue": 3
+            },
+            "text": "target artifact creature card with mana value 3 or less from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Destroy target nonartifact creature. • Return target artifact creature card with mana value 3 or less from your graveyard to the battlefield."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Class-4 Tactical Cube",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Borg",
+            "types": "Artifact Creature — Borg",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "When this Spacecraft enters, create two 1/1 colorless Borg artifact creature tokens."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 7,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "7+ | Flying"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Artifact creatures you control get +1/+1."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Scarring Memories",
+  "flashIf": {
+    "control": {
+      "types": [
+        "creature"
+      ],
+      "supertype": "legendary",
+      "attacking": true
+    }
+  },
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "sacrifice": 1,
+        "who": "target",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "discard": 1,
+        "who": "target"
+      },
+      {
+        "loseLife": 3,
+        "who": "target"
+      }
+    ],
+    "text": "You may cast this spell as though it had flash if you control an attacking legendary creature.\nTarget opponent sacrifices a creature of their choice, discards a card, and loses 3 life."
+  }
+}

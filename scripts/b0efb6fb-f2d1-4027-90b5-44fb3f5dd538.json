@@ -1,0 +1,68 @@
+{
+  "name": "Unification",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "draw": 2,
+          "who": "targetOwner"
+        },
+        {
+          "shuffleIntoLibrary": "target"
+        }
+      ],
+      "text": "I — The owner of up to one target creature draws two cards, then shuffles that creature into their library."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "putFromHand": {
+            "subtype": "Spacecraft"
+          },
+          "one": true,
+          "orGraveyard": true
+        }
+      ],
+      "text": "II — You may put a Spacecraft card from your hand or graveyard onto the battlefield."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "draw": 2
+            },
+            {
+              "draw": 2,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "III — You and target opponent each draw two cards."
+    }
+  ]
+}

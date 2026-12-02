@@ -1,0 +1,27 @@
+{
+  "name": "Brought Back",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "upTo": 2,
+        "filter": {
+          "not": [
+            "instant",
+            "sorcery"
+          ],
+          "fromBattlefieldThisTurn": true
+        },
+        "text": "up to two target permanent cards in your graveyard that were put there from the battlefield this turn"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "eachTarget",
+        "tapped": true
+      }
+    ],
+    "text": "Choose up to two target permanent cards in your graveyard that were put there from the battlefield this turn. Return them to the battlefield tapped."
+  }
+}

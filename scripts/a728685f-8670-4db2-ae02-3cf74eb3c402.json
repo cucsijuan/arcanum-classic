@@ -1,0 +1,65 @@
+{
+  "name": "Ran and Shaw",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 2
+        }
+      ],
+      "text": "Firebending 2 (Whenever Ran and Shaw attacks, add {R}{R}. This mana lasts until end of combat.)"
+    },
+    {
+      "trigger": "enters",
+      "if": {
+        "all": [
+          "wasCast",
+          {
+            "atLeast": {
+              "graveyard": {
+                "anyOf": [
+                  {
+                    "subtype": "Dragon"
+                  },
+                  {
+                    "subtype": "Lesson"
+                  }
+                ]
+              }
+            },
+            "value": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "copy": "self",
+          "notLegendary": true
+        }
+      ],
+      "text": "When Ran and Shaw enter, if you cast them and there are three or more Dragon and/or Lesson cards in your graveyard, create a token that's a copy of Ran and Shaw, except it's not legendary."
+    },
+    {
+      "cost": "{3}{R}",
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Dragon",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{3}{R}: Dragons you control get +2/+0 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Reg Barclay, Fidgety Fantasist",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "notLegendary": true,
+          "addTypes": [
+            "artifact"
+          ],
+          "addSubtypes": [
+            "Illusion"
+          ],
+          "addKeywords": [
+            "Haste"
+          ],
+          "atNextEndStep": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Seek out — Whenever you draw your second card each turn, create a token that's a copy of another target creature you control, except it isn't legendary, it's an Illusion artifact in addition to its other types, and it has haste. Exile that token at the beginning of the next end step."
+    }
+  ]
+}

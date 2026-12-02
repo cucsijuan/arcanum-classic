@@ -1,0 +1,65 @@
+{
+  "name": "Combadge",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "copySpell": "self"
+        }
+      ],
+      "text": "When you cast this spell, copy it. (The copy becomes a token.)"
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "if": {
+              "control": {
+                "types": [
+                  "creature"
+                ],
+                "other": true,
+                "hasAttachedSubtype": "Communicator"
+              }
+            },
+            "effects": [
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "self",
+                "keywords": [
+                  "Can't be blocked"
+                ]
+              }
+            ],
+            "text": "Whenever this creature attacks while you control another creature with a Communicator attached to it, this creature can't be blocked this turn."
+          }
+        ]
+      },
+      "text": "Equipped creature has \"Whenever this creature attacks while you control another creature with a Communicator attached to it, this creature can't be blocked this turn.\""
+    },
+    {
+      "cost": "{2}",
+      "sorcery": true,
+      "equip": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip {2}"
+    }
+  ]
+}

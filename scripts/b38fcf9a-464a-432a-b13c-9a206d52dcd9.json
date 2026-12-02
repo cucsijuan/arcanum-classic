@@ -1,0 +1,52 @@
+{
+  "name": "The Unicomplex",
+  "entersTappedUnless": {
+    "control": {
+      "types": [
+        "land"
+      ],
+      "other": true
+    },
+    "count": 2
+  },
+  "tapForMana": "{B}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "untapped",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Put target creature card from your graveyard on top of your library.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "text": "target creature card from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "toLibrary": "target",
+              "top": true
+            }
+          ]
+        },
+        {
+          "text": "Surveil 1.",
+          "effects": [
+            {
+              "surveil": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this land enters untapped, choose one — • Put target creature card from your graveyard on top of your library. • Surveil 1."
+    }
+  ]
+}

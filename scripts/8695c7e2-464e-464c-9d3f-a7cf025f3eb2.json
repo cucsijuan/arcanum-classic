@@ -1,0 +1,43 @@
+{
+  "name": "Elephant-Mandrill",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food",
+          "for": "everyone"
+        }
+      ],
+      "text": "When this creature enters, each player creates a Food token."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "artifact"
+                ],
+                "controller": "opponent"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "artifact"
+                ],
+                "controller": "opponent"
+              }
+            }
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, this creature gets +1/+1 until end of turn for each artifact your opponents control."
+    }
+  ]
+}

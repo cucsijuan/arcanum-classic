@@ -1,0 +1,52 @@
+{
+  "name": "Marooned",
+  "aura": {
+    "kind": "permanent",
+    "filter": {
+      "anyOf": [
+        {
+          "types": [
+            "artifact"
+          ]
+        },
+        {
+          "types": [
+            "creature"
+          ]
+        }
+      ]
+    },
+    "text": "artifact or creature"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {3} to tap enchanted permanent?",
+          "mana": "{3}",
+          "effects": [
+            {
+              "tap": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "When this Aura enters, you may pay {3}. If you do, tap enchanted permanent."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Doesn't untap",
+          "Can't be beamed up"
+        ]
+      },
+      "text": "Enchanted permanent doesn't untap during its controller's untap step and can't be beamed up."
+    }
+  ]
+}

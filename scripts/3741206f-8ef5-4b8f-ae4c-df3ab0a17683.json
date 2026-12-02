@@ -1,0 +1,35 @@
+{
+  "name": "Toph, Greatest Earthbender",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "earthbend": "manaSpent"
+        }
+      ],
+      "text": "When Toph enters, earthbend X, where X is the amount of mana spent to cast her."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "keywords": [
+          "Double strike"
+        ]
+      },
+      "text": "Land creatures you control have double strike."
+    }
+  ]
+}

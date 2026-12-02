@@ -1,0 +1,23 @@
+{
+  "name": "Standstill",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "draw": 3,
+              "who": "triggeredPlayerOpponents"
+            }
+          ]
+        }
+      ],
+      "text": "When a player casts a spell, sacrifice this enchantment. If you do, each of that player's opponents draws three cards."
+    }
+  ]
+}

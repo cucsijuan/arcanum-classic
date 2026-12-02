@@ -1,0 +1,43 @@
+{
+  "name": "Bosco, Just a Bear",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "supertype": "legendary",
+              "controller": "you"
+            }
+          },
+          "token": "Food"
+        }
+      ],
+      "text": "When Bosco enters, create a Food token for each legendary creature you control."
+    },
+    {
+      "cost": "{2}{G}, sacrifice:Food",
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{2}{G}, Sacrifice a Food: Put two +1/+1 counters on Bosco. He gains trample until end of turn."
+    }
+  ]
+}

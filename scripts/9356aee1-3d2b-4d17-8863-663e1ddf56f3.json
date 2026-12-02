@@ -1,0 +1,41 @@
+{
+  "name": "70,000 Light-Years from Home",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Spacecraft"
+            }
+          ]
+        },
+        "text": "target creature or Spacecraft"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "search": {
+          "types": [
+            "land"
+          ],
+          "supertype": "basic"
+        },
+        "to": "hand",
+        "reveal": true,
+        "who": "targetController",
+        "optional": true
+      }
+    ],
+    "text": "Exile target creature or Spacecraft. Its controller may search their library for a basic land card, reveal it, put it into their hand, then shuffle."
+  }
+}

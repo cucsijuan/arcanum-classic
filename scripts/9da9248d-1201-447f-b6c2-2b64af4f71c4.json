@@ -1,0 +1,42 @@
+{
+  "name": "Earth King's Lieutenant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Ally",
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on each other Ally creature you control."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Ally",
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Ally you control enters, put a +1/+1 counter on this creature."
+    }
+  ]
+}

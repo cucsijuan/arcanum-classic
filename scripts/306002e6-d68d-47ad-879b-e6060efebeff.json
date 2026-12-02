@@ -1,0 +1,42 @@
+{
+  "name": "Temporal Conqueror",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "if": {
+            "atLeast": {
+              "graveyard": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "returnFromGraveyard": {
+                "types": [
+                  "land"
+                ],
+                "controller": "you"
+              }
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, mill three cards. Then return a land card from your graveyard to your hand. If you can't, create a Treasure token."
+    }
+  ]
+}

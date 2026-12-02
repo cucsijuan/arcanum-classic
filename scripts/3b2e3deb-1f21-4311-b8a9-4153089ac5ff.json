@@ -1,0 +1,73 @@
+{
+  "name": "U.S.S. Farragut, Bold Explorer",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ]
+          },
+          "one": true
+        },
+        {
+          "become": "enteredThisWay",
+          "keywords": [
+            "Haste"
+          ],
+          "permanent": true
+        },
+        {
+          "atNextEndStepAbout": "enteredThisWay",
+          "effects": [
+            {
+              "toLibrary": "triggered",
+              "bottom": true
+            },
+            {
+              "whenYouDo": {
+                "if": {
+                  "atLeast": "putIntoLibraryThisWay",
+                  "value": 1
+                },
+                "effects": [
+                  {
+                    "draw": 1
+                  }
+                ],
+                "text": "When you do, draw a card."
+              }
+            }
+          ],
+          "text": "At the beginning of the next end step, put it on the bottom of your library. When you do, draw a card."
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may put a creature card from your hand onto the battlefield. That creature gains haste. At the beginning of the next end step, put it on the bottom of your library. When you do, draw a card."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 7,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "7+ | Flying"
+    }
+  ]
+}

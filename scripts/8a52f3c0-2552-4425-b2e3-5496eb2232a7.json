@@ -1,0 +1,30 @@
+{
+  "name": "Mystic Remora",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "playerMayPay": 4,
+          "who": "triggeredPlayer",
+          "ifNot": [
+            {
+              "may": "Draw a card?",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}."
+    }
+  ]
+}

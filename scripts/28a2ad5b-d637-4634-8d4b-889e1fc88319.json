@@ -1,0 +1,46 @@
+{
+  "name": "Northern Air Temple",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "loseLife": {
+            "count": {
+              "subtype": "Shrine",
+              "controller": "you"
+            }
+          },
+          "who": "opponents"
+        },
+        {
+          "gainLife": {
+            "count": {
+              "subtype": "Shrine",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When Northern Air Temple enters, each opponent loses X life and you gain X life, where X is the number of Shrines you control."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Shrine",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever another Shrine you control enters, each opponent loses 1 life and you gain 1 life."
+    }
+  ]
+}

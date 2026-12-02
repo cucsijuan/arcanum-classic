@@ -1,0 +1,58 @@
+{
+  "name": "Captain Kirk, Boldly Going",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Spacecraft",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Spacecraft creatures you control get +3/+3."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "searchLibraryOrGraveyard": {
+            "anyOf": [
+              {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              {
+                "name": "Starship Enterprise"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Captain Kirk enters or attacks, search your library and/or graveyard for a basic land card or a card named Starship Enterprise, reveal it, and put it into your hand. If you search your library this way, shuffle."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "searchLibraryOrGraveyard": {
+            "anyOf": [
+              {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              {
+                "name": "Starship Enterprise"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Captain Kirk enters or attacks, search your library and/or graveyard for a basic land card or a card named Starship Enterprise, reveal it, and put it into your hand. If you search your library this way, shuffle."
+    }
+  ]
+}

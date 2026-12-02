@@ -1,0 +1,43 @@
+{
+  "name": "Aang, A Lot to Learn",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "atLeast": {
+            "graveyard": {
+              "subtype": "Lesson"
+            }
+          },
+          "value": 1
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Aang has vigilance as long as there's a Lesson card in your graveyard."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature you control dies, put a +1/+1 counter on Aang."
+    }
+  ]
+}

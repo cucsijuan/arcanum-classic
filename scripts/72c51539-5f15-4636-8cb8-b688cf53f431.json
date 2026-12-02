@@ -1,0 +1,36 @@
+{
+  "name": "Sarek, Federation Ambassador",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "draw": {
+            "divide": "creatureTypesAmongNonBorg",
+            "by": 5
+          }
+        },
+        {
+          "if": {
+            "atLeast": "drawnThisWay",
+            "value": 3
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Federation — At the beginning of combat on your turn, draw a card for every five creature types among non-Borg creatures you control. If you draw three or more cards this way, put two +1/+1 counters on each creature you control."
+    }
+  ]
+}

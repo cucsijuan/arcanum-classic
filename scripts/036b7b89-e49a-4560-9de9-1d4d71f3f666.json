@@ -1,0 +1,38 @@
+{
+  "name": "Sparring Dummy",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "mill": 1,
+          "who": "you"
+        },
+        {
+          "takeMilled": {
+            "types": [
+              "land"
+            ]
+          },
+          "count": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "subtype": "Lesson"
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Mill a card. You may put a land card milled this way into your hand. You gain 2 life if a Lesson card is milled this way."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Common Goal",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      },
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "another target creature you control"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "bite": "target2",
+        "to": "target"
+      },
+      {
+        "bite": "target3",
+        "to": "target"
+      }
+    ],
+    "text": "One or two target creatures you control each deal damage equal to their power to target creature an opponent controls."
+  }
+}

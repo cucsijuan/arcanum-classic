@@ -1,0 +1,38 @@
+{
+  "name": "Oberth-Class Starship",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "subtype": "Plains"
+          },
+          "count": 1,
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "When this Spacecraft enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 6,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 2,
+        "setToughness": 2,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "6+ | Flying"
+    }
+  ]
+}

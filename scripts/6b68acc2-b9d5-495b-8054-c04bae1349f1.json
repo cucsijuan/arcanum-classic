@@ -1,0 +1,46 @@
+{
+  "name": "Sokka, Tenacious Tactician",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "subtype": "Ally"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Menace",
+          "Prowess"
+        ]
+      },
+      "text": "Other Allies you control have menace and prowess."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ally",
+            "types": "Creature — Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, create a 1/1 white Ally creature token."
+    }
+  ]
+}

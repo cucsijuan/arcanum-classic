@@ -1,0 +1,34 @@
+{
+  "name": "Extraction Integrant",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "keywords": [
+          "Menace"
+        ],
+        "grants": [
+          {
+            "trigger": "blockedByCreature",
+            "effects": [
+              {
+                "pump": [
+                  -1,
+                  -1
+                ],
+                "what": "triggered"
+              }
+            ],
+            "text": "Whenever a creature blocks this creature, that creature gets -1/-1 until end of turn."
+          }
+        ]
+      },
+      "text": "Artifact creatures you control have menace and \"Whenever a creature blocks this creature, that creature gets -1/-1 until end of turn.\""
+    }
+  ]
+}

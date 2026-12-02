@@ -1,0 +1,30 @@
+{
+  "name": "Secret of Bloodbending",
+  "optionalAdditionalCost": {
+    "waterbend": 10
+  },
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "controlPlayerNextTurn": "target"
+          }
+        ],
+        "else": [
+          {
+            "controlPlayerNextCombat": "target"
+          }
+        ]
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "You control target opponent during their next combat phase. If this spell's additional cost was paid, you control that player during their next turn instead.\nExile Secret of Bloodbending."
+  }
+}

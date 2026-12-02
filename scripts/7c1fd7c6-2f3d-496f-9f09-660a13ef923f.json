@@ -1,0 +1,29 @@
+{
+  "name": "Will Riker, First in the Field",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "land"
+            ]
+          },
+          "count": 2,
+          "to": "battlefield"
+        },
+        {
+          "atNextEndStepAbout": "enteredThisWay",
+          "effects": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ],
+          "text": "Sacrifice those lands at the beginning of your next end step."
+        }
+      ],
+      "text": "At the beginning of combat on your turn, reveal cards from the top of your library until you reveal two land cards. Put those land cards onto the battlefield and the rest on the bottom of your library in a random order. Sacrifice those lands at the beginning of your next end step."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Boomerang Basics",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "if": {
+          "targetControlledByYou": "target"
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent to its owner's hand. If you controlled that permanent, draw a card."
+  }
+}

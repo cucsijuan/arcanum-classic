@@ -1,0 +1,43 @@
+{
+  "name": "Azula, Cunning Usurper",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "firebend": 2
+        }
+      ],
+      "text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)"
+    },
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "playerExilesLinked": {
+            "types": [
+              "creature"
+            ],
+            "token": false
+          },
+          "who": "target",
+          "castYourTurnFlashAnyMana": true
+        },
+        {
+          "playerExilesLinked": {
+            "not": [
+              "land"
+            ]
+          },
+          "who": "target",
+          "fromGraveyard": true,
+          "castYourTurnFlashAnyMana": true
+        }
+      ],
+      "text": "When Azula enters, target opponent exiles a nontoken creature they control, then they exile a nonland card from their graveyard. During your turn, you may cast cards exiled with Azula and you may cast them as though they had flash. Mana of any type can be spent to cast those spells."
+    }
+  ]
+}

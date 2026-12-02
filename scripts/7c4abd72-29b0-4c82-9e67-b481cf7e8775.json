@@ -1,0 +1,82 @@
+{
+  "name": "Leaves from the Vine",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "I — Mill three cards, then create a Food token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to two target creatures you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to two target creatures you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "eachTarget"
+        }
+      ],
+      "text": "II — Put a +1/+1 counter on each of up to two target creatures you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "if": {
+            "atLeast": {
+              "graveyard": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  {
+                    "subtype": "Lesson"
+                  }
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "III — Draw a card if there's a creature or Lesson card in your graveyard."
+    }
+  ]
+}

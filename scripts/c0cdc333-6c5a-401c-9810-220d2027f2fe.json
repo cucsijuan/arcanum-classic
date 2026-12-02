@@ -1,0 +1,48 @@
+{
+  "name": "Kyoshi Island Plaza",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "types": [
+              "land"
+            ]
+          },
+          "count": {
+            "count": {
+              "subtype": "Shrine",
+              "controller": "you"
+            }
+          },
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "When Kyoshi Island Plaza enters, search your library for up to X basic land cards, where X is the number of Shrines you control. Put those cards onto the battlefield tapped, then shuffle."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Shrine",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic"
+          },
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever another Shrine you control enters, search your library for a basic land card, put it onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

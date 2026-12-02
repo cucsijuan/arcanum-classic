@@ -1,0 +1,45 @@
+{
+  "name": "Kang, Suspicious Captain",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "goad": "self",
+          "whileYouControlSource": true
+        },
+        {
+          "goad": "target",
+          "whileYouControlSource": true
+        }
+      ],
+      "text": "When Kang enters, choose target creature an opponent controls. Kang and that creature are goaded for as long as you control Kang. (They attack each combat if able and attack a player other than you if able.)"
+    },
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "goaded": true
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever one or more goaded creatures attack, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

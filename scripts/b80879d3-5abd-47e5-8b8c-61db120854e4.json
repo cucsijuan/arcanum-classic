@@ -1,0 +1,64 @@
+{
+  "name": "Cleveland Booker, Empath",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Worm",
+            "types": "Creature — Worm",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R",
+              "G"
+            ],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "keywords": [
+                    "Can't block"
+                  ]
+                },
+                "text": "This token can't block."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, create a 2/2 red and green Worm creature token with \"This token can't block.\""
+    },
+    {
+      "cost": "{8}",
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{8}: Creatures you control get +2/+0 until end of turn."
+    }
+  ]
+}

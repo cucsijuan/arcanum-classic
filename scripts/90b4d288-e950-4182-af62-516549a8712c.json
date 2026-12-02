@@ -1,0 +1,40 @@
+{
+  "name": "Sokka, Swordmaster",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Equipment"
+        },
+        "amount": {
+          "count": {
+            "subtype": "Ally",
+            "controller": "you"
+          }
+        }
+      },
+      "text": "Equipment spells you cast cost {1} less to cast for each Ally you control."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "up to one target Equipment you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target",
+          "to": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, attach up to one target Equipment you control to Sokka."
+    }
+  ]
+}

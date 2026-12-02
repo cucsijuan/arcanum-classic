@@ -1,0 +1,64 @@
+{
+  "name": "D-7 Battle Cruiser",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "charge"
+        },
+        "grants": [
+          {
+            "trigger": "beginCombat",
+            "effects": [
+              {
+                "tokens": 1,
+                "token": {
+                  "name": "Klingon Warrior",
+                  "types": "Creature — Klingon Warrior",
+                  "power": 2,
+                  "toughness": 1,
+                  "colors": [
+                    "R"
+                  ],
+                  "keywords": [
+                    "Haste"
+                  ]
+                }
+              },
+              {
+                "atNextEndStepAbout": "created",
+                "effects": [
+                  {
+                    "sacrificeIt": "triggered"
+                  }
+                ]
+              }
+            ],
+            "text": "At the beginning of combat on your turn, create a 2/1 red Klingon Warrior creature token with haste. Sacrifice it at the beginning of the next end step."
+          }
+        ]
+      },
+      "text": "3+ | At the beginning of combat on your turn, create a 2/1 red Klingon Warrior creature token with haste. Sacrifice it at the beginning of the next end step."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 3,
+        "setToughness": 3,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "8+ | Flying"
+    }
+  ]
+}

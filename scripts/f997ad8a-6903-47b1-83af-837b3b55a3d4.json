@@ -1,0 +1,41 @@
+{
+  "name": "Captain Benjamin Sisko",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": "dilemmasThisTurn",
+          "token": {
+            "name": "Officer",
+            "types": "Creature — Officer",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, create a 1/1 red Officer creature token for each dilemma you've faced this turn."
+    },
+    {
+      "cost": "{2}{W}{U}{B}{R}{G}, {T}",
+      "effects": [
+        {
+          "exileTop": 5
+        },
+        {
+          "castExiledFreeAnyNumber": true,
+          "maxManaValue": {
+            "count": {
+              "subtype": "Officer",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{2}{W}{U}{B}{R}{G}, {T}: Exile the top five cards of your library. You may cast any number of spells with mana value less than or equal to the number of Officers you control from among those cards without paying their mana costs."
+    }
+  ]
+}

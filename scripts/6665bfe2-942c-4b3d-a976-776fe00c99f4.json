@@ -1,0 +1,48 @@
+{
+  "name": "Fang, Roku's Companion",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "supertype": "legendary",
+            "other": true
+          },
+          "text": "another target legendary creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "self"
+            },
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever Fang attacks, another target legendary creature you control gets +X/+0 until end of turn, where X is Fang's power."
+    },
+    {
+      "trigger": "dies",
+      "if": {
+        "not": {
+          "sourceWas": "Spirit"
+        }
+      },
+      "effects": [
+        {
+          "reanimate": "self",
+          "addSubtypes": [
+            "Spirit"
+          ]
+        }
+      ],
+      "text": "When Fang dies, if he wasn't a Spirit, return this card to the battlefield under your control. He's a Spirit in addition to his other types."
+    }
+  ]
+}

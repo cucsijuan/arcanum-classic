@@ -1,0 +1,48 @@
+{
+  "name": "Shields Up!",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature you control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Hexproof",
+          "Indestructible"
+        ]
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "then": [
+          {
+            "counters": 1,
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target artifact or creature you control gains hexproof and indestructible until end of turn. If it's a creature, put a +1/+1 counter on it."
+  }
+}

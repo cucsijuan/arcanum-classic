@@ -1,0 +1,40 @@
+{
+  "name": "Exploratory Mission",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "quest"
+        },
+        {
+          "revealUntil": {
+            "not": [
+              "land"
+            ]
+          },
+          "castThisTurn": true
+        },
+        {
+          "if": {
+            "counters": 5,
+            "kind": "quest"
+          },
+          "then": [
+            {
+              "addMana": "{R}{R}"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, put a quest counter on this enchantment. Then exile cards from the top of your library until you exile a nonland card. You may play that card this turn. If this enchantment has five or more quest counters on it, add {R}{R}."
+    }
+  ]
+}

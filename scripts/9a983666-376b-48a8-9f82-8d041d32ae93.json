@@ -1,0 +1,36 @@
+{
+  "name": "Fire Nation Engineer",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "raid",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "other": true,
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "text": "another target creature or Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Raid — At the beginning of your end step, if you attacked this turn, put a +1/+1 counter on another target creature or Vehicle you control."
+    }
+  ]
+}

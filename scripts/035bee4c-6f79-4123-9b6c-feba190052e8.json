@@ -1,0 +1,45 @@
+{
+  "name": "Curzon Dax, Bound by Blood",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "anyOf": [
+          {
+            "subtype": "Klingon"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever another Klingon or Warrior you control dies, Curzon Dax deals 1 damage to each opponent."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "one": true
+        }
+      ],
+      "text": "When Curzon Dax dies, you may put a creature card with mana value 3 or less from your hand onto the battlefield."
+    }
+  ]
+}

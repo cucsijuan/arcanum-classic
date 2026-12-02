@@ -1,0 +1,33 @@
+{
+  "name": "The Spirit Oasis",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "subtype": "Shrine",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When The Spirit Oasis enters, draw a card for each Shrine you control."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Shrine",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever another Shrine you control enters, draw a card."
+    }
+  ]
+}

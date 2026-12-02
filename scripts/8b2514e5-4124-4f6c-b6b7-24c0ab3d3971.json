@@ -1,0 +1,43 @@
+{
+  "name": "Erica Ortegas, Plucky Pilot",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        },
+        {
+          "if": {
+            "enteredThisWay": {}
+          },
+          "then": [
+            {
+              "atNextEndStepAbout": "enteredThisWay",
+              "effects": [
+                {
+                  "choose": {
+                    "types": [
+                      "land"
+                    ],
+                    "controller": "you"
+                  }
+                },
+                {
+                  "bounce": "chosen"
+                }
+              ],
+              "text": "At the beginning of the next end step, return a land you control to its owner's hand."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Erica Ortegas becomes tapped, you may put a land card from your hand onto the battlefield. If you do, return a land you control to its owner's hand at the beginning of the next end step."
+    }
+  ]
+}

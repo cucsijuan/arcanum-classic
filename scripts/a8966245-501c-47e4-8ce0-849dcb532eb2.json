@@ -1,0 +1,34 @@
+{
+  "name": "Flopsie, Bumi's Buddy",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When Flopsie enters, put a +1/+1 counter on each creature you control."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "minPower": 4
+        },
+        "keywords": [
+          "Can't be blocked by more than one creature"
+        ]
+      },
+      "text": "Each creature you control with power 4 or greater can't be blocked by more than one creature."
+    }
+  ]
+}

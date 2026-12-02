@@ -1,0 +1,69 @@
+{
+  "name": "Cityscape Leveler",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Powerstone",
+            "types": "Artifact — Powerstone",
+            "colors": []
+          },
+          "for": "targetController",
+          "tapped": true
+        }
+      ],
+      "text": "When you cast this spell, destroy up to one target nonland permanent. Its controller creates a tapped Powerstone token."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Powerstone",
+            "types": "Artifact — Powerstone",
+            "colors": []
+          },
+          "for": "targetController",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever this creature attacks, destroy up to one target nonland permanent. Its controller creates a tapped Powerstone token."
+    }
+  ]
+}

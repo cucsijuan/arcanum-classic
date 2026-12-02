@@ -1,0 +1,43 @@
+{
+  "name": "U.S.S. Defiant, Mirror Migrant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "phaseOut": "self"
+        },
+        {
+          "phaseOut": "target"
+        }
+      ],
+      "text": "When U.S.S. Defiant enters, it and up to one target creature you control phase out."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "charge"
+        },
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 5,
+        "setToughness": 5,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "8+ | Flying"
+    }
+  ]
+}

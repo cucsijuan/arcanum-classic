@@ -1,0 +1,64 @@
+{
+  "name": "Nightmares and Daydreams",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "untilYourNextTurnWhenever": {
+            "trigger": "castSpell",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "targets": [
+              "player"
+            ],
+            "effects": [
+              {
+                "mill": "triggeredManaValue",
+                "who": "target"
+              }
+            ],
+            "text": "Whenever you cast an instant or sorcery spell, target player mills cards equal to that spell's mana value."
+          }
+        }
+      ],
+      "text": "I, II, III — Until your next turn, whenever you cast an instant or sorcery spell, target player mills cards equal to that spell's mana value."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        4
+      ],
+      "effects": [
+        {
+          "if": {
+            "atLeast": {
+              "graveyardsWith": 20
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "draw": 3
+            }
+          ],
+          "else": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "IV — Draw a card. If a graveyard has twenty or more cards in it, draw three cards instead."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "The Legend of Kuruk // Avatar Kuruk",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "effects": [
+        {
+          "scry": 2
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "I, II — Scry 2, then draw a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "castSpell",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [],
+              "abilities": [
+                {
+                  "static": {
+                    "affects": "self",
+                    "cantBlock": {
+                      "notSubtype": "Spirit"
+                    },
+                    "cantBeBlockedBy": {
+                      "notSubtype": "Spirit"
+                    }
+                  },
+                  "text": "This token can't block or be blocked by non-Spirit creatures."
+                }
+              ]
+            }
+          }
+        ],
+        "text": "Whenever you cast a spell, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\""
+      },
+      {
+        "cost": "{20}",
+        "waterbend": true,
+        "effects": [
+          {
+            "extraTurn": true
+          }
+        ],
+        "text": "Exhaust — Waterbend {20}: Take an extra turn after this one. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}. Activate each exhaust ability only once.)"
+      }
+    ]
+  }
+}

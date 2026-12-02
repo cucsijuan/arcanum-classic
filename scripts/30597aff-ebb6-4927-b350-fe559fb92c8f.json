@@ -1,0 +1,30 @@
+{
+  "name": "Dominion Infiltration",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "countOf": "X",
+        "text": "X target creatures your opponents control"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "copy": "eachTarget",
+        "each": true,
+        "addKeywords": [
+          "Changeling"
+        ],
+        "gainsHaste": true,
+        "atNextEndStep": [
+          {
+            "exile": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Choose X target creatures your opponents control. For each of them, create a token that's a copy of that creature, except it has changeling. Those tokens gain haste. Exile those tokens at the beginning of the next end step."
+  }
+}

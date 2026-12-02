@@ -1,0 +1,28 @@
+{
+  "name": "Assimilation Assessor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileGraveyard": "target",
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, exile target opponent's graveyard."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "assimilate": "exiledWithThis",
+          "chooseOne": true
+        }
+      ],
+      "text": "Whenever this creature attacks, assimilate a creature card exiled with it."
+    }
+  ]
+}

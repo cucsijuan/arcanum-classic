@@ -1,0 +1,33 @@
+{
+  "name": "The Immortal Sun",
+  "noPlaneswalkerLoyaltyAbilities": true,
+  "abilities": [
+    {
+      "trigger": "eachDrawStep",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "At the beginning of your draw step, draw an additional card."
+    },
+    {
+      "spellCost": {
+        "spells": {},
+        "amount": 1
+      },
+      "text": "Spells you cast cost {1} less to cast."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control get +1/+1."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Baboon Spirit",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Spirit",
+        "token": false,
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "cantBlock": {
+                    "notSubtype": "Spirit"
+                  },
+                  "cantBeBlockedBy": {
+                    "notSubtype": "Spirit"
+                  }
+                },
+                "text": "This token can't block or be blocked by non-Spirit creatures."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever another nontoken Spirit you control enters, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\""
+    },
+    {
+      "cost": "{3}{U}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "flicker": "target"
+        }
+      ],
+      "text": "{3}{U}: Exile another target creature you control. Return it to the battlefield under its owner's control at the beginning of the next end step."
+    }
+  ]
+}

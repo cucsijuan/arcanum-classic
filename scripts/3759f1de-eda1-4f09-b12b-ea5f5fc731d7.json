@@ -1,0 +1,51 @@
+{
+  "name": "Federation Field Medic",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on target creature. It gains vigilance until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "what": "target"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Draw a card if you control a permanent with a counter on it.",
+          "effects": [
+            {
+              "if": {
+                "control": {
+                  "hasCounters": true
+                }
+              },
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one — • Put a +1/+1 counter on target creature. It gains vigilance until end of turn. • Draw a card if you control a permanent with a counter on it."
+    }
+  ]
+}

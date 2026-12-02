@@ -1,0 +1,33 @@
+{
+  "name": "Jurati, Cordial Queen",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "batchedPerPlayer": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "token": true
+          },
+          "text": "target artifact token you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target"
+        }
+      ],
+      "text": "Whenever one or more artifact creatures you control deal combat damage to a player, create a token that's a copy of target artifact token you control."
+    }
+  ]
+}

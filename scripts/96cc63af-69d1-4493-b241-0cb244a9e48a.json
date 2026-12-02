@@ -1,0 +1,64 @@
+{
+  "name": "Firebender Ascension",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Firebending"
+            ],
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "firebend": 1
+                  }
+                ],
+                "text": "Firebending 1 (Whenever this token attacks, add {R}. This mana lasts until end of combat.)"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 2/2 red Soldier creature token with firebending 1."
+    },
+    {
+      "trigger": "yourCreatureAttackingTriggersItsAbility",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "quest"
+        },
+        {
+          "if": {
+            "counters": 4,
+            "kind": "quest"
+          },
+          "then": [
+            {
+              "may": "Copy that ability?",
+              "effects": [
+                {
+                  "copyCausedAbility": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control attacking causes a triggered ability of that creature to trigger, put a quest counter on this enchantment. Then if it has four or more quest counters on it, you may copy that ability. You may choose new targets for the copy."
+    }
+  ]
+}

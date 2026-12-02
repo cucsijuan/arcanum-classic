@@ -1,0 +1,45 @@
+{
+  "name": "Make It So",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Untap target permanent you control. Target player draws two cards.",
+        "targets": [
+          "permanent:you",
+          "player"
+        ],
+        "effects": [
+          {
+            "untap": "target"
+          },
+          {
+            "draw": 2,
+            "who": "target2"
+          }
+        ]
+      },
+      {
+        "text": "Create a 1/1 red Officer creature token and draw two cards.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Officer",
+              "types": "Creature — Officer",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "R"
+              ]
+            }
+          },
+          {
+            "draw": 2
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Untap target permanent you control. Target player draws two cards. • Create a 1/1 red Officer creature token and draw two cards."
+  }
+}

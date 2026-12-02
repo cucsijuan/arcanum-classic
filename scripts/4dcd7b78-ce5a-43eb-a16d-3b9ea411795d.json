@@ -1,0 +1,62 @@
+{
+  "name": "Guru Pathik",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 5,
+          "take": 1,
+          "reveal": true,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Lesson"
+              },
+              {
+                "subtype": "Saga"
+              },
+              {
+                "subtype": "Shrine"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When Guru Pathik enters, look at the top five cards of your library. You may reveal a Lesson, Saga, or Shrine card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Lesson"
+          },
+          {
+            "subtype": "Saga"
+          },
+          {
+            "subtype": "Shrine"
+          }
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you cast a Lesson, Saga, or Shrine spell, put a +1/+1 counter on another target creature you control."
+    }
+  ]
+}

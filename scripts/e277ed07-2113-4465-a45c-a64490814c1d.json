@@ -1,0 +1,45 @@
+{
+  "name": "Impossible Choice",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Surgical Separation — Destroy target creature. Its controller creates two 1/1 red Officer creature tokens.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          },
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Officer",
+              "types": "Creature — Officer",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "R"
+              ]
+            },
+            "for": "targetController"
+          }
+        ]
+      },
+      {
+        "text": "Remain Fused — You draw two cards and each player loses 2 life.",
+        "effects": [
+          {
+            "draw": 2
+          },
+          {
+            "loseLife": 2,
+            "who": "everyone"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one — • Surgical Separation — Destroy target creature. Its controller creates two 1/1 red Officer creature tokens. • Remain Fused — You draw two cards and each player loses 2 life."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Heartless Act",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target creature with no counters on it.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "hasCounters": false
+            },
+            "text": "target creature with no counters on it"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Remove up to three counters from target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "removeUpToCounters": 3,
+            "from": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

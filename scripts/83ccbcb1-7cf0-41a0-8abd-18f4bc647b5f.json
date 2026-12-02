@@ -1,0 +1,43 @@
+{
+  "name": "Katara's Reversal",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spellOrAbility",
+        "upTo": 4,
+        "optional": true,
+        "text": "up to four target spells and/or abilities"
+      },
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "upTo": 4,
+        "optional": true,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ]
+        },
+        "text": "up to four target artifacts and/or creatures"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "eachTarget1"
+      },
+      {
+        "untap": "eachTarget2"
+      }
+    ],
+    "text": "Counter up to four target spells and/or abilities.\nUntap up to four target artifacts and/or creatures."
+  }
+}

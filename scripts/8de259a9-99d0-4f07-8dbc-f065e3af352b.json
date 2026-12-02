@@ -1,0 +1,54 @@
+{
+  "name": "Dathon, His Heart Open",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "enchantment"
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "triggered": {
+              "subtype": "Saga"
+            }
+          },
+          "then": [
+            {
+              "damage": 2,
+              "to": "opponents"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an enchantment spell, draw a card. If it's a Saga spell, Dathon deals 2 damage to each opponent."
+    },
+    {
+      "cost": "{2}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "enchantment"
+            ]
+          },
+          "text": "target enchantment you control"
+        }
+      ],
+      "effects": [
+        {
+          "addCounterOfChosenKind": "target"
+        }
+      ],
+      "text": "{2}: Choose a counter on target enchantment you control. Put another counter of that kind on it. Activate only as a sorcery."
+    }
+  ]
+}

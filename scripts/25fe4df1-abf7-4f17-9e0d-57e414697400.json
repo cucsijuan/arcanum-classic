@@ -1,0 +1,39 @@
+{
+  "name": "Spot, Felis catus",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "supertype": "legendary",
+            "token": false
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "Whenever Spot or another nontoken legendary permanent you control enters, create a Food token."
+    },
+    {
+      "cost": "{4}, sacrificeAny:Food",
+      "targets": [
+        "artifact"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{4}, Sacrifice a Food: Destroy target artifact."
+    }
+  ]
+}

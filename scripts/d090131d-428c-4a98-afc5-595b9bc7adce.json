@@ -1,0 +1,27 @@
+{
+  "name": "Sulu, Space Swashbuckler",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "if": {
+        "enteredThisTurn": {
+          "anyOf": [
+            {
+              "subtype": "Equipment"
+            },
+            {
+              "subtype": "Spacecraft"
+            }
+          ]
+        },
+        "count": 1
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever Sulu becomes tapped, if an Equipment or Spacecraft entered the battlefield under your control this turn, draw a card."
+    }
+  ]
+}

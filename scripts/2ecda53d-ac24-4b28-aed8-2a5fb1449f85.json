@@ -1,0 +1,42 @@
+{
+  "name": "Worf, Honor-Bound Warrior",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "totalPower": 8
+      },
+      "effects": [
+        {
+          "doublePower": "self"
+        }
+      ],
+      "text": "Whenever you attack while creatures you control have total power 8 or greater, double Worf's power until end of turn."
+    },
+    {
+      "cost": "tapPermanents:2:artifact",
+      "tapFilter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ]
+          },
+          {
+            "types": [
+              "creature"
+            ]
+          }
+        ]
+      },
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Tap two untapped artifacts and/or creatures you control: Put a +1/+1 counter on Worf. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Azula, Ruthless Firebender",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "may": "Discard a card?",
+          "effects": [
+            {
+              "discard": 1
+            }
+          ]
+        },
+        {
+          "getExperienceCounters": "playersWhoDiscardedThisTurn"
+        }
+      ],
+      "text": "Whenever Azula attacks, you may discard a card. Then you get an experience counter for each player who discarded a card this turn."
+    },
+    {
+      "cost": "{2}{B}",
+      "effects": [
+        {
+          "pump": [
+            "experience",
+            "experience"
+          ],
+          "what": "self",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "{2}{B}: Until end of turn, Azula gets +1/+1 for each experience counter you have and gains menace."
+    }
+  ]
+}

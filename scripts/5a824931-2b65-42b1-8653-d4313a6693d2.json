@@ -1,0 +1,46 @@
+{
+  "name": "Warp Speed",
+  "replaces": [
+    "YourLandsEnterUntapped"
+  ],
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "types": [
+                  "land"
+                ],
+                "supertype": "basic"
+              },
+              {
+                "subtype": "Planet"
+              }
+            ]
+          },
+          "reveal": true
+        }
+      ],
+      "text": "When this enchantment enters, search your library for a basic land card or Planet card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{7}{U}{U}, sacrifice",
+      "costReductionFrom": {
+        "differentlyNamed": {
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "draw": 2
+        }
+      ],
+      "text": "Strange new worlds — {7}{U}{U}, Sacrifice this enchantment: Draw two cards. This ability costs {X} less to activate, where X is the number of differently named lands you control."
+    }
+  ]
+}

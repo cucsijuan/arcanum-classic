@@ -1,0 +1,34 @@
+{
+  "name": "Beckett Mariner, Impetuous Ensign",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "promotion",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 3,
+            "kind": "promotion"
+          },
+          "then": [
+            {
+              "removeCounters": {
+                "counters": "promotion"
+              },
+              "kind": "promotion"
+            },
+            {
+              "damage": 2,
+              "to": "opponents"
+            }
+          ]
+        }
+      ],
+      "text": "Reckless Behavior — Whenever Beckett Mariner becomes tapped, put a promotion counter on her. Then if there are three or more promotion counters on her, remove those counters and she deals 2 damage to each opponent."
+    }
+  ]
+}

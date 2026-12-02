@@ -1,0 +1,29 @@
+{
+  "name": "Hama, the Bloodbender",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "mill": 3,
+          "who": "target"
+        },
+        {
+          "exileOneFromEachGraveyard": {
+            "not": [
+              "creature",
+              "land"
+            ]
+          },
+          "whose": "target",
+          "upTo": true,
+          "waterbendCast": true
+        }
+      ],
+      "text": "When Hama enters, target opponent mills three cards. Exile up to one noncreature, nonland card from that player's graveyard. For as long as you control Hama, you may cast the exiled card during your turn by waterbending {X} rather than paying its mana cost, where X is its mana value."
+    }
+  ]
+}

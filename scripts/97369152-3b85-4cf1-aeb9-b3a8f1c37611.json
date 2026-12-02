@@ -1,0 +1,47 @@
+{
+  "name": "Invasion Submersible",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true,
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one other target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this Vehicle enters, return up to one other target nonland permanent to its owner's hand."
+    },
+    {
+      "cost": "{3}",
+      "waterbend": true,
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "permanent": true
+        },
+        {
+          "counters": 3,
+          "what": "self"
+        }
+      ],
+      "text": "Exhaust — Waterbend {3}: This Vehicle becomes an artifact creature. Put three +1/+1 counters on it."
+    }
+  ]
+}
