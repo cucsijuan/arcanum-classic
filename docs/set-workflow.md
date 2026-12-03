@@ -208,3 +208,5 @@ first day the market is open. It only needs to be set once, to a date no later t
 Bump the module version (and the engine API version when the module needs new engine features), then follow the release workflow.
 The workflow makes `card-data.bin` with `tools/PrepareCardData` from the game repository's `main` branch, so that branch must
 have the tool before the tag is pushed.
+
+After the module's tag is pushed, publish the version to the career service from the game repository. Build the card data file with `dotnet run --project tools/PrepareCardData -- <module dir> <work dir>` (writes `<work dir>/card-data.bin`) and `dotnet run --project tools/SupportDump -- <module dir> <work dir>/card-data.bin <dump dir>` (writes `<dump dir>/cards.jsonl.gz`). Then run `server/Arcanum.CareerService/deploy/publish-content.sh <module dir> ubuntu@arcanum-career.duckdns.org <dump dir>/cards.jsonl.gz`. Every new module version must be published: until it is, the service answers `Unsupported` to syncs of careers that use that version. The game release does not do it; the release workflow deploys only the service.
