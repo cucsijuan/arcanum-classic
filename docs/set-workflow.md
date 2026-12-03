@@ -144,8 +144,8 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   with collector numbers, foil flags and the basic land printings, can be taken from the deck files a public card database publishes (they list each card's set, number and finish).
 - Other official decks: 60-card theme decks as `decks/<code>-theme-<name>.txt` and 40-card Welcome Decks as
   `decks/<code>-welcome-<color>.txt`, with the "official decklist" header line, taken from the same public deck files as the commander
-  precons. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so they are shipped as
-  decks only and are not listed in `career/career.json`.
+  precons. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so they are not
+  sold: they are listed in `career/career.json` as `giftDecks` (see *Career*).
 
 ## 7. Draft ratings
 
@@ -165,7 +165,8 @@ Add the set to `career/career.json`: `sets` and `featured` (booster shelf), and 
 the commander night's `decks`. The archetype decks go to the regulars' `decks` (`opponents`) and to the `decks` of the constructed
 events that take all archetype decks (the Saturday tournament and the monthly championship). The starter decks and the store's
 60-card decks are the ten official Foundations Starter Decks (`fdn-starter-*`), so a new set's archetype decks go to neither
-`starter` nor `precons`; a set's official 60-card products (theme decks, starter kits) do go to `precons`.
+`starter` nor `precons`; a set's official 60-card products (theme decks, starter kits) do go to `precons`. A new set's welcome
+decks go to `giftDecks`, the free decks a prize with `giftDeck` gives (the Saturday tournament's first prize; a season can add it to other events) (see the game's `docs/career-mode.md`, *Store and economy*).
 
 ### Career texts
 
