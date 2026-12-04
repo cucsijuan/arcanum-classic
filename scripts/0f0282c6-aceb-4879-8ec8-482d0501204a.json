@@ -1,0 +1,64 @@
+{
+  "name": "The Clone Saga",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "surveil": 3
+        }
+      ],
+      "text": "I — Surveil 3."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "whenYouNextCastThisTurn": {
+            "spells": {
+              "types": [
+                "creature"
+              ]
+            },
+            "effects": [
+              {
+                "copySpell": "triggered",
+                "notLegendary": true
+              }
+            ],
+            "text": "Copy that creature spell, except the copy isn't legendary."
+          }
+        }
+      ],
+      "text": "II — When you next cast a creature spell this turn, copy it, except the copy isn't legendary."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "chooseCardName": true
+        },
+        {
+          "whenYourCreatureDealsCombatDamageThisTurn": "self",
+          "creatureWithChosenName": true,
+          "effects": [
+            {
+              "draw": 1
+            }
+          ],
+          "text": "Whenever a creature with the chosen name deals combat damage to a player this turn, draw a card."
+        }
+      ],
+      "text": "III — Choose a card name. Whenever a creature with the chosen name deals combat damage to a player this turn, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Ten Rings",
+  "yourMaximumHandSize": 10,
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "lessThan": [
+          "handSize",
+          10
+        ]
+      },
+      "effects": [
+        {
+          "draw": {
+            "diff": [
+              10,
+              "handSize"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, if you have fewer than ten cards in hand, draw cards equal to the difference."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Criminal Enterprise",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Villain",
+            "types": "Creature — Villain",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 2/1 black Villain creature token with menace."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever a Villain you control dies, this enchantment deals 1 damage to each opponent and you gain 1 life."
+    }
+  ]
+}

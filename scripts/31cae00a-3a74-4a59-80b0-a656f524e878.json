@@ -1,0 +1,34 @@
+{
+  "name": "Heroic Feast",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this enchantment enters, create a Food token."
+    },
+    {
+      "trigger": "gainLife",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "upTo": "triggerAmount",
+          "text": "up to that many target creatures you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "eachTarget"
+        }
+      ],
+      "text": "Whenever you gain life, choose up to that many target creatures you control. Put a +1/+1 counter on each of them."
+    }
+  ]
+}

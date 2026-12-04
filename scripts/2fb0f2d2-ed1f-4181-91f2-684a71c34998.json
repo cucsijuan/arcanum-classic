@@ -1,0 +1,51 @@
+{
+  "name": "Speed, Young Avenger",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "controller": "any",
+                    "filter": {
+                      "keyword": "Haste"
+                    },
+                    "text": "target creature with haste"
+                  }
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "target",
+                    "cantBeBlockedBy": {
+                      "without": [
+                        "Haste"
+                      ]
+                    }
+                  }
+                ],
+                "text": "Target creature with haste can't be blocked this turn except by creatures with haste."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may pay {1}. When you do, target creature with haste can't be blocked this turn except by creatures with haste."
+    }
+  ]
+}

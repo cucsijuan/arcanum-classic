@@ -1,0 +1,45 @@
+{
+  "name": "Matt Murdock, Justice Seeker",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "target"
+                  }
+                ],
+                "text": "Put a +1/+1 counter on target creature you control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {1}. When you do, put a +1/+1 counter on target creature you control."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounters": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grantsWard": "{1}"
+      },
+      "text": "Each creature you control with a counter on it has ward {1}."
+    }
+  ]
+}

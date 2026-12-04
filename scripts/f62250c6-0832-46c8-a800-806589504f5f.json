@@ -1,0 +1,65 @@
+{
+  "name": "Titan of Littjara",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "addChosenType": true
+      },
+      "text": "This creature is the chosen type in addition to its other types."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Draw a card for each other creature you control that shares a creature type with it, then discard a card?",
+          "effects": [
+            {
+              "draw": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "other": true,
+                  "sharesCreatureTypeWithSource": true
+                }
+              }
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, you may draw a card for each other creature you control that shares a creature type with it. If you do, discard a card."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "may": "Draw a card for each other creature you control that shares a creature type with it, then discard a card?",
+          "effects": [
+            {
+              "draw": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "other": true,
+                  "sharesCreatureTypeWithSource": true
+                }
+              }
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, you may draw a card for each other creature you control that shares a creature type with it. If you do, discard a card."
+    }
+  ]
+}

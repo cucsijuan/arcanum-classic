@@ -1,0 +1,40 @@
+{
+  "name": "King Solomon's Frogs",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "wasCast",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "perPlayer": true,
+          "optional": true,
+          "filter": {
+            "minManaValue": 3
+          },
+          "text": "up to one target permanent that player controls with mana value 3 or greater"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        },
+        {
+          "draw": 1,
+          "who": "controllersOfExiled"
+        }
+      ],
+      "text": "When King Solomon's Frogs enters, if you cast it, for each opponent, exile up to one target permanent that player controls with mana value 3 or greater. For each permanent exiled this way, its controller draws a card."
+    },
+    {
+      "cost": "{3}, {T}, exile",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "{3}, {T}, Exile King Solomon's Frogs: You become the monarch."
+    }
+  ]
+}

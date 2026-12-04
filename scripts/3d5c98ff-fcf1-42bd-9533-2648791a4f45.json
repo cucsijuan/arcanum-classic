@@ -1,0 +1,44 @@
+{
+  "name": "Power Pack",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "atRandom": true,
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from your graveyard chosen at random"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "atNextUpkeep": {
+            "effects": [
+              {
+                "castFromGraveyard": {},
+                "card": "triggered",
+                "free": true,
+                "fromExile": true,
+                "exileInstead": true
+              }
+            ],
+            "text": "You may cast that card without paying its mana cost. If that spell would be put into your graveyard, exile it instead."
+          },
+          "yours": true,
+          "about": "exiled"
+        }
+      ],
+      "text": "Whenever Power Pack deals combat damage to a player, exile target instant or sorcery card from your graveyard chosen at random. At the beginning of your next upkeep, you may cast that card without paying its mana cost. If that spell would be put into your graveyard, exile it instead."
+    }
+  ]
+}

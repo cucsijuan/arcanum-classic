@@ -1,0 +1,26 @@
+{
+  "name": "Wolverine, Best There Is",
+  "doublesOwnDamage": true,
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": "dealtDamageToAnotherCreatureThisTurn",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of each end step, if Wolverine dealt damage to another creature this turn, put a +1/+1 counter on him."
+    },
+    {
+      "cost": "{1}{G}",
+      "effects": [
+        {
+          "regenerate": "self"
+        }
+      ],
+      "text": "{1}{G}: Regenerate Wolverine."
+    }
+  ]
+}

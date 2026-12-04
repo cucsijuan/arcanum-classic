@@ -1,0 +1,45 @@
+{
+  "name": "King T'Challa // Black Panther, Hope Enduring",
+  "abilities": [
+    {
+      "trigger": "anyPlayerDraws",
+      "nth": 2,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a player draws their second card each turn, you draw a card."
+    },
+    {
+      "cost": "{4}{W}{U}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{4}{W}{U}: Transform King T'Challa. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "preventDamage": "all"
+        },
+        "text": "Prevent all damage that would be dealt to Black Panther."
+      },
+      {
+        "trigger": "combatDamageToPlayer",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Whenever Black Panther deals combat damage to a player, draw a card."
+      }
+    ]
+  }
+}

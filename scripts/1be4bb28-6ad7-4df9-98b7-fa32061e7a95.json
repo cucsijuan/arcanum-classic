@@ -1,0 +1,29 @@
+{
+  "name": "Asgardian Inspiration",
+  "spell": {
+    "effects": [
+      {
+        "exileTopPlayable": 1
+      }
+    ],
+    "text": "Exile the top card of your library. You may play it this turn."
+  },
+  "abilities": [
+    {
+      "trigger": "noncombatDamageToOpponent",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "mayPay": "Pay {2} to return Asgardian Inspiration to your hand?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a source you control deals noncombat damage to an opponent, you may pay {2}. If you do, return this card from your graveyard to your hand."
+    }
+  ]
+}

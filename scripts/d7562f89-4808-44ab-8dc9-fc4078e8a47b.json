@@ -1,0 +1,43 @@
+{
+  "name": "Evil's Thrall",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "controlGreaterManaValueThanTarget": {
+            "subtype": "Villain"
+          }
+        },
+        "then": [
+          {
+            "gainControl": "target",
+            "untilEndOfYourNextTurn": true
+          }
+        ],
+        "else": [
+          {
+            "gainControl": "target",
+            "untilEndOfTurn": true
+          }
+        ]
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      }
+    ],
+    "text": "Gain control of target creature until end of turn. If you control a Villain with greater mana value than that creature, gain control of that creature until the end of your next turn instead. Untap that creature. It gains haste until end of turn."
+  }
+}

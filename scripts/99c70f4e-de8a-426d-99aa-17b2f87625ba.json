@@ -1,0 +1,62 @@
+{
+  "name": "Training Compound",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "not": {
+          "all": [
+            {
+              "not": "sourceEnteredThisTurn"
+            },
+            {
+              "not": {
+                "control": {
+                  "types": [
+                    "land"
+                  ],
+                  "supertype": "basic"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "addMana": "{R}"
+        }
+      ],
+      "text": "{T}: Add {R} or {G}. Activate only if this land entered this turn or if you control a basic land."
+    },
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "not": {
+          "all": [
+            {
+              "not": "sourceEnteredThisTurn"
+            },
+            {
+              "not": {
+                "control": {
+                  "types": [
+                    "land"
+                  ],
+                  "supertype": "basic"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "addMana": "{G}"
+        }
+      ],
+      "text": "{T}: Add {R} or {G}. Activate only if this land entered this turn or if you control a basic land."
+    }
+  ]
+}

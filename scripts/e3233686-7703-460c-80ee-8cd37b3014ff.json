@@ -1,0 +1,66 @@
+{
+  "name": "Bast, Panther Goddess",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "control": {
+              "types": [
+                "creature"
+              ]
+            },
+            "count": 3
+          }
+        }
+      },
+      "text": "Bast can't attack or block unless you control three or more creatures."
+    },
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you attack, target attacking creature gets +X/+X until end of turn, where X is the number of creatures you control."
+    }
+  ]
+}

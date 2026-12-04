@@ -1,0 +1,39 @@
+{
+  "name": "Iron Man, Master of Machines",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "types": [
+                "artifact"
+              ],
+              "other": true
+            }
+          },
+          0
+        ]
+      },
+      "text": "Iron Man gets +1/+0 for each other artifact you control."
+    },
+    {
+      "trigger": "attacks",
+      "if": {
+        "enteredThisTurn": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "count": 1
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever Iron Man attacks, if an artifact entered the battlefield under your control this turn, draw a card."
+    }
+  ]
+}

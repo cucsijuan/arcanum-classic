@@ -1,0 +1,34 @@
+{
+  "name": "Hawkeye, Avenging Archer",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent",
+        "damagedBySource": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature an opponent controls dies, if Hawkeye dealt damage to it this turn, draw a card."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "{T}: Hawkeye deals 1 damage to any target."
+    }
+  ]
+}

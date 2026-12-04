@@ -1,0 +1,38 @@
+{
+  "name": "Hulkling, Young Avenger",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "exceptName": "Hulkling, Young Avenger",
+          "setPower": 4,
+          "setToughness": 4,
+          "keywords": [
+            "Flying"
+          ],
+          "keepThisAbility": true
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, Hulkling becomes a copy of up to one other target creature until end of turn, except his name is Hulkling, he's 4/4, and he has flying and this ability."
+    }
+  ]
+}

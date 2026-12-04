@@ -1,0 +1,89 @@
+{
+  "name": "Avengers Quinjet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "text": "Whenever this Vehicle enters or attacks, choose one —",
+      "modes": [
+        {
+          "text": "You may put a Hero creature card from your hand onto the battlefield.",
+          "effects": [
+            {
+              "putFromHand": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Hero"
+              },
+              "one": true
+            }
+          ]
+        },
+        {
+          "text": "Return target Hero creature card from your graveyard to your hand.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Hero"
+              },
+              "text": "target Hero creature card from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trigger": "attacks",
+      "chooseCount": 1,
+      "text": "Whenever this Vehicle enters or attacks, choose one —",
+      "modes": [
+        {
+          "text": "You may put a Hero creature card from your hand onto the battlefield.",
+          "effects": [
+            {
+              "putFromHand": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Hero"
+              },
+              "one": true
+            }
+          ]
+        },
+        {
+          "text": "Return target Hero creature card from your graveyard to your hand.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "subtype": "Hero"
+              },
+              "text": "target Hero creature card from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

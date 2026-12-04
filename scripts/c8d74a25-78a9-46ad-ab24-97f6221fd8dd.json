@@ -1,0 +1,37 @@
+{
+  "name": "She-Hulk, Wallbreaker",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Hero",
+        "other": true,
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Other Heroes you control have trample."
+    },
+    {
+      "trigger": "creatureBecomesBlocked",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Hero",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": "blockersOfTriggered",
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Hero you control becomes blocked, put a +1/+1 counter on that Hero for each creature blocking it."
+    }
+  ]
+}

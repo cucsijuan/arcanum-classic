@@ -1,0 +1,56 @@
+{
+  "name": "Terrific Team-Up",
+  "costReduction": {
+    "amount": 2,
+    "if": {
+      "control": {
+        "minManaValue": 4
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "text": "one or two target creatures you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "one or two target creatures you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": "target2"
+      },
+      {
+        "bite": "target",
+        "to": "target3"
+      },
+      {
+        "bite": "target2",
+        "to": "target3"
+      }
+    ],
+    "text": "One or two target creatures you control each get +1/+0 until end of turn. They each deal damage equal to their power to target creature an opponent controls."
+  }
+}

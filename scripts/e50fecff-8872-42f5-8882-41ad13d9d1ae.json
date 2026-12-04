@@ -1,0 +1,44 @@
+{
+  "name": "Too Evil to Stay Dead",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "maxManaValue": 4
+        },
+        "text": "target creature card in your graveyard with mana value 4 or less"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      }
+    ],
+    "text": "Choose target creature card in your graveyard with mana value 4 or less. If this spell was cast using teamwork, instead choose target creature card in your graveyard. Return the chosen card to the battlefield.",
+    "whenAdditionalCostPaid": {
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Return target creature card in your graveyard to the battlefield."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Wolverine, Claws Out",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "May assign combat damage as though it weren't blocked"
+        ]
+      },
+      "text": "You may have Wolverine assign his combat damage as though he weren't blocked."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Mutant",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "doublePower": "triggered"
+        }
+      ],
+      "text": "Whenever a Mutant you control attacks, double its power until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Origin of the Hulk",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Citizen",
+            "types": "Creature — Citizen",
+            "colors": [
+              "G",
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "I — Create a 1/1 green and white Citizen creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "II — Put two +1/+1 counters on target creature you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            3,
+            3
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "III — Target creature you control gets +3/+3 and gains trample until end of turn."
+    }
+  ]
+}

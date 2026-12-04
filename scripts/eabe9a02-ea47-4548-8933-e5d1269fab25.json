@@ -1,0 +1,36 @@
+{
+  "name": "Iron Man, Futurist Paragon",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "power": 5,
+          "toughness": 5,
+          "keywords": [
+            "Flying"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target artifact or creature becomes an artifact creature with base power and toughness 5/5 and gains flying."
+    }
+  ]
+}

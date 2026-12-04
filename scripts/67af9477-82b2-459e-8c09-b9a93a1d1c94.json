@@ -1,0 +1,49 @@
+{
+  "name": "Fantastic Elasticity",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Return target nonland permanent to its owner's hand.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target instant or sorcery card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "text": "target instant or sorcery card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

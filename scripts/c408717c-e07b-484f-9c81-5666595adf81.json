@@ -1,0 +1,40 @@
+{
+  "name": "Archnemesis",
+  "abilities": [
+    {
+      "trigger": "enchantedPlayerAttacked",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "enchantedPlayer"
+        },
+        {
+          "draw": 1
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever you attack enchanted player, that player loses 2 life. You draw a card and gain 2 life."
+    },
+    {
+      "trigger": "playerAttacks",
+      "when": {
+        "atLeast": "triggeredPlayerAttackersAtYou",
+        "value": 1
+      },
+      "effects": [
+        {
+          "may": "Attach Archnemesis to that player?",
+          "effects": [
+            {
+              "attachSelfToPlayer": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a player attacks you, you may attach this Aura to that player."
+    }
+  ]
+}

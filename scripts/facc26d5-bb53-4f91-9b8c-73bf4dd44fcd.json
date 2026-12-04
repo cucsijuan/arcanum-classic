@@ -1,0 +1,30 @@
+{
+  "name": "Repulsor Bots",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "upTo": 2,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "other": true
+          },
+          "text": "up to two other target artifacts and/or creatures"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, return up to two other target artifacts and/or creatures to their owners' hands."
+    }
+  ]
+}

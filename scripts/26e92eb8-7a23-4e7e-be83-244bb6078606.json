@@ -1,0 +1,43 @@
+{
+  "name": "Captain America, Liberator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "subtype": "Equipment",
+            "maxManaValue": 3
+          },
+          "to": "battlefield",
+          "optional": true
+        }
+      ],
+      "text": "When Captain America enters, you may search your library for an Equipment card with mana value 3 or less, put it onto the battlefield, then shuffle."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "subtype": "Equipment",
+              "attachedToSource": true,
+              "controller": "any"
+            }
+          },
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Captain America attacks, for each Equipment attached to him, create a 1/1 white Soldier creature token."
+    }
+  ]
+}

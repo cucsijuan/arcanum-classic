@@ -1,0 +1,47 @@
+{
+  "name": "Spider-Man, To the Rescue",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Tap Spider-Man?",
+          "effects": [
+            {
+              "tap": "self"
+            },
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "controller": "you",
+                    "filter": {
+                      "other": true,
+                      "attacking": false
+                    },
+                    "text": "another target nonattacking creature you control"
+                  }
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "target",
+                    "keywords": [
+                      "Indestructible"
+                    ]
+                  }
+                ],
+                "text": "Another target nonattacking creature you control gains indestructible until end of turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "No One Dies! — When Spider-Man enters, you may tap him. When you do, another target nonattacking creature you control gains indestructible until end of turn."
+    }
+  ]
+}

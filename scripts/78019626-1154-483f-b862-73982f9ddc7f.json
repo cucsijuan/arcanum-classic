@@ -1,0 +1,27 @@
+{
+  "name": "Doom's Time Platform",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exileSuspended": "target",
+          "timeCounters": 2
+        }
+      ],
+      "text": "Whenever you attack, exile target nonland card from your graveyard with two time counters on it. If it doesn't have suspend, it gains suspend."
+    }
+  ]
+}

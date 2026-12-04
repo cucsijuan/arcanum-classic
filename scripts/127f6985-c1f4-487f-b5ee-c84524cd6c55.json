@@ -1,0 +1,40 @@
+{
+  "name": "Shuri's Fabricator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": "Vibranium",
+          "tapped": true
+        }
+      ],
+      "text": "When this artifact enters, create two tapped Vibranium tokens."
+    },
+    {
+      "cost": "{6}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counters": 1,
+          "counterKind": "finality"
+        }
+      ],
+      "text": "{6}, {T}: Return target artifact card from your graveyard to the battlefield with a finality counter on it. Activate only as a sorcery."
+    }
+  ]
+}

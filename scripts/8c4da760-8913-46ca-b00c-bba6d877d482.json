@@ -1,0 +1,66 @@
+{
+  "name": "World War Hulk",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "nextSpellFree": {
+            "types": [
+              "creature"
+            ],
+            "colors": [
+              "R",
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "I — The next red or green creature spell you cast this turn can be cast without paying its mana cost."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 3,
+          "what": "target"
+        }
+      ],
+      "text": "II — Put three +1/+1 counters on target creature you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "doublePowerAndToughness": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "III — Choose target creature you control. Until end of turn, double its power and toughness and it gains trample."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Hawkeye, Master Marksman",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "mayPayX": "Pay {1} up to three times?",
+          "eachTime": "{1}",
+          "max": 3,
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "X",
+                "chooseUpTo": "triggerAmount",
+                "text": "Choose up to that many —",
+                "modes": [
+                  {
+                    "text": "Net — Target creature can't block this turn.",
+                    "targets": [
+                      "creature"
+                    ],
+                    "effects": [
+                      {
+                        "pump": [
+                          0,
+                          0
+                        ],
+                        "what": "target",
+                        "keywords": [
+                          "Can't block"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Explosive — Hawkeye deals 2 damage to target player.",
+                    "targets": [
+                      "player"
+                    ],
+                    "effects": [
+                      {
+                        "damage": 2,
+                        "to": "target"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Boomerang — Discard a card, then draw a card.",
+                    "effects": [
+                      {
+                        "discard": 1
+                      },
+                      {
+                        "draw": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Trick Arrows — Whenever Hawkeye becomes tapped, you may pay {1} up to three times. When you do, choose up to that many —"
+    }
+  ]
+}

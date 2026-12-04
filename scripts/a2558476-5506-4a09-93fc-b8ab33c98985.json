@@ -1,0 +1,36 @@
+{
+  "name": "HYDRA Assault Robot",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "batched": true,
+      "filter": {
+        "controller": "you",
+        "other": true,
+        "anyOf": [
+          {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Villain"
+          },
+          {
+            "types": [
+              "artifact"
+            ]
+          }
+        ]
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever another Villain and/or artifact you control enters, this creature deals 1 damage to target opponent."
+    }
+  ]
+}

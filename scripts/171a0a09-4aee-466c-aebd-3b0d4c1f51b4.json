@@ -1,0 +1,51 @@
+{
+  "name": "Namor, Atlantean King",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Merfolk",
+            "types": "Creature — Merfolk",
+            "colors": [
+              "U"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, create a 1/1 blue Merfolk creature token."
+    },
+    {
+      "trigger": "attacks",
+      "when": "defenderHasMoreLifeThanYou",
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true,
+              "attackingTriggeredDefender": true
+            }
+          }
+        }
+      ],
+      "text": "Whenever Namor attacks a player who has more life than you, other creatures you control attacking that player get +2/+0 until end of turn."
+    }
+  ]
+}

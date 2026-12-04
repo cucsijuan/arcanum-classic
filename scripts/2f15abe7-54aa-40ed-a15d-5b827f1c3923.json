@@ -1,0 +1,55 @@
+{
+  "name": "Swordsman, Sharp Scoundrel",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "other": true,
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "up to one target Equipment you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target",
+          "to": "target2"
+        }
+      ],
+      "text": "Whenever another Villain you control enters, attach up to one target Equipment you control to target creature you control."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "equipped": true
+      },
+      "effects": [
+        {
+          "connive": "triggered"
+        }
+      ],
+      "text": "Whenever an equipped creature you control attacks, it connives."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Hawkeye, Trick Shot",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Hero",
+        "controller": "you"
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Hero",
+              "controller": "you"
+            }
+          },
+          "to": "target",
+          "from": "triggered"
+        }
+      ],
+      "text": "Whenever Hawkeye or another Hero you control enters, it deals damage equal to the number of Heroes you control to any target."
+    }
+  ]
+}

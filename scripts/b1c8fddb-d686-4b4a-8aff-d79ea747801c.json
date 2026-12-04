@@ -1,0 +1,37 @@
+{
+  "name": "Doctor Jane Foster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target creature card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": "gainedLife",
+          "then": [
+            {
+              "reanimate": "target"
+            }
+          ],
+          "else": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Doctor Jane Foster enters, return target creature card with mana value 3 or less from your graveyard to your hand. If you gained life this turn, return that card to the battlefield instead."
+    }
+  ]
+}

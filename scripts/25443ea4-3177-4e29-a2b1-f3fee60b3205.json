@@ -1,0 +1,41 @@
+{
+  "name": "Secret Invasion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "filter": {
+            "notAttachedToSource": true
+          },
+          "text": "up to one target creature other than enchanted creature"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        },
+        {
+          "becomeCopy": "attached",
+          "target": "exiled",
+          "ofExiledCard": true,
+          "untilSourceLeaves": true
+        }
+      ],
+      "text": "When this Aura enters, exile up to one target creature other than enchanted creature until this Aura leaves the battlefield. Enchanted creature becomes a copy of that creature until this Aura leaves the battlefield."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grantsWard": "{2}"
+      },
+      "text": "Enchanted creature has ward {2}."
+    }
+  ]
+}

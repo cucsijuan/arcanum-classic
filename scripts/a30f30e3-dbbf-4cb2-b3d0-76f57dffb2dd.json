@@ -1,0 +1,44 @@
+{
+  "name": "Black Bolt, Inhuman King",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, Black Bolt gets +2/+2 until end of turn."
+    },
+    {
+      "trigger": "becomesTarget",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controlledByTriggeredPlayer": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Lethal Voice — Whenever Black Bolt becomes the target of a spell or ability an opponent controls, destroy target nonland permanent that player controls."
+    }
+  ]
+}

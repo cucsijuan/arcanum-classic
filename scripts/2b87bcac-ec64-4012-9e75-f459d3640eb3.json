@@ -1,0 +1,39 @@
+{
+  "name": "Earth's Mightiest Heroes",
+  "spell": {
+    "effects": [
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "lookAtTop": 8,
+            "reveal": true,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "take": 8,
+            "to": "battlefield",
+            "rest": "graveyard"
+          }
+        ],
+        "else": [
+          {
+            "lookAtTop": 8,
+            "reveal": true,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "take": 1,
+            "to": "battlefield",
+            "rest": "graveyard"
+          }
+        ]
+      }
+    ],
+    "text": "Reveal the top eight cards of your library. You may put a creature card from among them onto the battlefield. If this spell was cast using teamwork, put any number of creature cards from among them onto the battlefield instead. Put the rest into your graveyard."
+  }
+}

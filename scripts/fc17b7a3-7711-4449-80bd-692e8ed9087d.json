@@ -1,0 +1,33 @@
+{
+  "name": "Wiccan, Rising Magician",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "token": false,
+            "other": true
+          },
+          "text": "another target nonland, nontoken permanent"
+        }
+      ],
+      "effects": [
+        {
+          "flicker": "target"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, exile another target nonland, nontoken permanent. Return that card to the battlefield under its owner's control at the beginning of the next end step."
+    }
+  ]
+}

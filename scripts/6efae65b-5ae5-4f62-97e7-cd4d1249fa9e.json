@@ -1,0 +1,51 @@
+{
+  "name": "Lady Loki, Agent of Chaos",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          {
+            "subtype": "Villain"
+          }
+        ]
+      },
+      "nth": 1,
+      "effects": [
+        {
+          "exileSpell": "triggered"
+        },
+        {
+          "revealUntil": {
+            "not": [
+              "land"
+            ]
+          },
+          "foundOnly": true
+        },
+        {
+          "damage": {
+            "absDiff": [
+              "triggeredManaValue",
+              "foundManaValue"
+            ]
+          },
+          "to": "opponents"
+        },
+        {
+          "castFromGraveyard": {},
+          "card": "found",
+          "free": true,
+          "fromExile": true
+        }
+      ],
+      "text": "Whenever you cast your first instant, sorcery, or Villain spell each turn, exile it, then exile cards from the top of your library until you exile a nonland card. Lady Loki deals damage to each opponent equal to the difference between that spell's mana value and that nonland card's mana value. You may cast that card without paying its mana cost."
+    }
+  ]
+}

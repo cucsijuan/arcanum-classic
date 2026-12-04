@@ -1,0 +1,73 @@
+{
+  "name": "Endless Ranks of HYDRA",
+  "spell": {
+    "effects": [
+      {
+        "tokens": "opponentCount",
+        "token": {
+          "name": "Villain",
+          "types": "Creature — Villain",
+          "colors": [
+            "B"
+          ],
+          "power": 2,
+          "toughness": 1,
+          "keywords": [
+            "Menace"
+          ]
+        }
+      }
+    ],
+    "text": "For each opponent, you create a 2/1 black Villain creature token with menace."
+  },
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "fromGraveyard": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "commander": true,
+        "ownedByYou": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}{B} to return this card to your hand?",
+          "mana": "{1}{B}",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever your commander enters or attacks, you may pay {1}{B}. If you do, return this card from your graveyard to your hand."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "fromGraveyard": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "commander": true,
+        "ownedByYou": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}{B} to return this card to your hand?",
+          "mana": "{1}{B}",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever your commander enters or attacks, you may pay {1}{B}. If you do, return this card from your graveyard to your hand."
+    }
+  ]
+}

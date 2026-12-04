@@ -1,0 +1,43 @@
+{
+  "name": "The Mighty Thor, Jane Foster",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "token": false
+          },
+          "text": "up to one target nontoken artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "blink": "target",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever The Mighty Thor attacks, exile up to one target nontoken artifact or creature, then return that card to the battlefield tapped under its owner's control."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Equipment",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an Equipment you control enters, draw a card."
+    }
+  ]
+}

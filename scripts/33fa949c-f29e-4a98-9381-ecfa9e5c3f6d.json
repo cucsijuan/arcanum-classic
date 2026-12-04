@@ -1,0 +1,35 @@
+{
+  "name": "Council of Reeds",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "noLegendRuleForYourCreatures": true
+      },
+      "text": "The \"legend rule\" doesn't apply to creatures you control."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "copy": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, create a token that's a copy of Council of Reeds."
+    }
+  ]
+}

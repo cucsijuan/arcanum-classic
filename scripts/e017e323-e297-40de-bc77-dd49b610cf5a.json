@@ -1,0 +1,39 @@
+{
+  "name": "Everett K. Ross, Hapless Attaché",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "commander": true
+        },
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      "text": "Commander creatures you control get +1/+1 and have lifelink."
+    },
+    {
+      "trigger": "playerAttacks",
+      "when": {
+        "all": [
+          "triggeredPlayerIsOpponent",
+          {
+            "atLeast": "triggeredPlayerAttackersAtYou",
+            "value": 2
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an opponent attacks you with two or more creatures, draw a card."
+    }
+  ]
+}

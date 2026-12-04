@@ -1,0 +1,53 @@
+{
+  "name": "Love on the Battlefield",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "attackersExactly": 2
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "attacking": true
+            }
+          },
+          "keywords": [
+            "First strike"
+          ]
+        },
+        {
+          "draw": 1
+        },
+        {
+          "whenDealsCombatDamageThisCombat": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "attacking": true
+            }
+          },
+          "effects": [
+            {
+              "counters": 1,
+              "what": "triggered"
+            }
+          ],
+          "text": "Whenever either of those creatures deals combat damage to a player this combat, put a +1/+1 counter on it."
+        }
+      ],
+      "text": "Whenever you attack with exactly two creatures, those creatures gain first strike until end of turn, then draw a card. Whenever either of those creatures deals combat damage to a player this combat, put a +1/+1 counter on it."
+    }
+  ]
+}

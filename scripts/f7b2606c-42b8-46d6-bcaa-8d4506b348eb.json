@@ -1,0 +1,35 @@
+{
+  "name": "Restorative Technique",
+  "spell": {
+    "targets": [
+      "player",
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one target creature"
+      }
+    ],
+    "effects": [
+      {
+        "gainLife": 2,
+        "who": "target"
+      },
+      {
+        "search": {
+          "types": [
+            "land"
+          ],
+          "supertype": "basic"
+        },
+        "to": "battlefield",
+        "tapped": true,
+        "who": "target"
+      },
+      {
+        "counters": 1,
+        "what": "target2"
+      }
+    ],
+    "text": "Target player gains 2 life, then searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles. Put a +1/+1 counter on up to one target creature."
+  }
+}

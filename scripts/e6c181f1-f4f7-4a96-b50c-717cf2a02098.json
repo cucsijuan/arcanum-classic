@@ -1,0 +1,31 @@
+{
+  "name": "Black Widow, Double Agent",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "triggered",
+          "keywords": [
+            "First strike",
+            "Menace"
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, it gains first strike and menace until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "The Spot's Portal",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "toLibrary": "target",
+        "bottom": true
+      },
+      {
+        "if": {
+          "not": {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Villain"
+            }
+          }
+        },
+        "then": [
+          {
+            "loseLife": 2
+          }
+        ]
+      }
+    ],
+    "text": "Put target creature on the bottom of its owner's library. You lose 2 life unless you control a Villain."
+  }
+}

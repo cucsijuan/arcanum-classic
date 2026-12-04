@@ -1,0 +1,35 @@
+{
+  "name": "Namor, Scourge of the Seas",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Merfolk",
+        "filter": {
+          "hasCounterKind": "+1/+1"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Each other Merfolk you control with a +1/+1 counter on it has flying."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "connive": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target creature you control connives."
+    }
+  ]
+}

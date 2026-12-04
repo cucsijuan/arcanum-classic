@@ -1,0 +1,43 @@
+{
+  "name": "Winter Soldier, Reborn Avenger",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValueSourcePower": true
+          },
+          "text": "target creature card with mana value less than or equal to Winter Soldier's power from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Hero"
+            }
+          },
+          "then": [
+            {
+              "reanimate": "target",
+              "counters": 1
+            }
+          ],
+          "else": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Winter Soldier attacks, return target creature card with mana value less than or equal to Winter Soldier's power from your graveyard to the battlefield. If a Hero enters this way, it enters with an additional +1/+1 counter on it."
+    }
+  ]
+}

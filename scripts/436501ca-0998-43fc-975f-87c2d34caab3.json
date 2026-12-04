@@ -1,0 +1,41 @@
+{
+  "name": "Ultron, Unlimited",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "connive": "self"
+        }
+      ],
+      "text": "Whenever Ultron attacks, he connives."
+    },
+    {
+      "trigger": "creatureConnives",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Robot Villain",
+                "types": "Artifact Creature — Robot Villain",
+                "power": 2,
+                "toughness": 2
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control connives, you may pay {1}. If you do, create a 2/2 colorless Robot Villain artifact creature token."
+    }
+  ]
+}

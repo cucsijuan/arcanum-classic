@@ -1,0 +1,29 @@
+{
+  "name": "Cloak and Dagger, Entwined",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent",
+        {
+          "kind": "creature",
+          "optional": true,
+          "controlledByPlayerTarget": "target",
+          "text": "up to one target creature they control"
+        }
+      ],
+      "effects": [
+        {
+          "exileFromRevealedHandOrCreatureUntilLeaves": "target",
+          "creature": "target2",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          }
+        }
+      ],
+      "text": "When Cloak and Dagger enter, choose target opponent and up to one target creature they control. They reveal their hand. You may exile a nonland card from their hand or the chosen creature until Cloak and Dagger leave the battlefield."
+    }
+  ]
+}

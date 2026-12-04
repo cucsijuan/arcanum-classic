@@ -1,0 +1,39 @@
+{
+  "name": "T'Chaka, Venerable King",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3,
+          "who": "you"
+        },
+        {
+          "takeMilled": {
+            "types": [
+              "artifact",
+              "land"
+            ]
+          },
+          "count": 1
+        }
+      ],
+      "text": "When T'Chaka enters, mill three cards, then you may put an artifact or land card from among the milled cards into your hand."
+    },
+    {
+      "cost": "{3}, exileFromGraveyard",
+      "activateIf": {
+        "control": {
+          "commander": true,
+          "ownedByYou": true
+        }
+      },
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "{3}, Exile this card from your graveyard: You become the monarch. Activate only if you control your commander."
+    }
+  ]
+}

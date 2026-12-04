@@ -1,0 +1,42 @@
+{
+  "name": "Monica Rambeau // Photon, Living Light",
+  "abilities": [
+    {
+      "cost": "{2}{R}{W}{W}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{2}{R}{W}{W}: Transform Monica Rambeau. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "effects": [
+          {
+            "counters": 1,
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "other": true
+              }
+            }
+          }
+        ],
+        "text": "Whenever you cast a noncreature spell, put a +1/+1 counter on each other creature you control."
+      }
+    ]
+  }
+}

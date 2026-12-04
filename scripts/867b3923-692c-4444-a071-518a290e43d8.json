@@ -1,0 +1,46 @@
+{
+  "name": "Typhoid Mary, Fractured",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "randomMode": true,
+      "randomModeUnless": {
+        "atLeast": "discardedThisTurn",
+        "value": 1
+      },
+      "chooseCount": 1,
+      "text": "Whenever Typhoid Mary attacks, choose one at random. If you discarded a card this turn, you choose one instead.",
+      "modes": [
+        {
+          "text": "Mary — Create a Treasure token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        },
+        {
+          "text": "Typhoid Mary — Draw a card.",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "text": "Bloody Mary — Each opponent loses 2 life and you gain 2 life.",
+          "effects": [
+            {
+              "loseLife": 2,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

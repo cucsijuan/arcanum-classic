@@ -1,0 +1,35 @@
+{
+  "name": "Infernal Rebirth",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "another target creature card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "eachTarget"
+      }
+    ],
+    "text": "Return one or two target creature cards from your graveyard to your hand."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Tony Stark // The Invincible Iron Man",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "take": 1,
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "reveal": true
+        }
+      ],
+      "text": "{1}, {T}: Look at the top four cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "cost": "{4}{U}{R}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{4}{U}{R}: Transform Tony Stark. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "beginCombat",
+        "effects": [
+          {
+            "putFromHand": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "one": true
+          },
+          {
+            "attach": "enteredThisWay",
+            "to": "self"
+          }
+        ],
+        "text": "At the beginning of combat on your turn, you may put an artifact card from your hand onto the battlefield. If it's an Equipment, attach it to The Invincible Iron Man."
+      }
+    ]
+  }
+}

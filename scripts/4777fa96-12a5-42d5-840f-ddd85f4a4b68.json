@@ -1,0 +1,55 @@
+{
+  "name": "Villainous Syndication",
+  "abilities": [
+    {
+      "cost": "tapCreatures:1:Villain",
+      "sorcery": true,
+      "effects": [
+        {
+          "mill": 1,
+          "who": "you"
+        },
+        {
+          "counters": 1,
+          "kind": "plan",
+          "what": "self"
+        }
+      ],
+      "text": "Tap an untapped Villain you control: Mill a card. Put a plan counter on this enchantment. Activate only as a sorcery."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "plan",
+      "reachesCount": 4,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              {
+                "kind": "graveyardCard",
+                "controller": "you",
+                "filter": {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                "text": "target creature card from your graveyard"
+              }
+            ],
+            "effects": [
+              {
+                "reanimate": "target"
+              }
+            ],
+            "text": "Return target creature card from your graveyard to the battlefield."
+          }
+        }
+      ],
+      "text": "When the fourth plan counter is put on this enchantment, sacrifice it. When you do, return target creature card from your graveyard to the battlefield."
+    }
+  ]
+}

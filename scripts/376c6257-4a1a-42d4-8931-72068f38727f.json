@@ -1,0 +1,46 @@
+{
+  "name": "Puppet Master, String Puller",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "goad": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "Whenever you attack, goad target creature an opponent controls. It can't block this turn."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "goaded": true
+      },
+      "when": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever one or more goaded creatures deal combat damage to one of your opponents, create a Treasure token."
+    }
+  ]
+}

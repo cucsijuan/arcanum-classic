@@ -1,0 +1,34 @@
+{
+  "name": "Folk Hero",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "commander": true,
+          "ownedByYou": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "castSpell",
+            "filter": {
+              "sharesCreatureTypeWithSource": true
+            },
+            "oncePerTurn": true,
+            "effects": [
+              {
+                "draw": 1
+              }
+            ],
+            "text": "Whenever you cast a spell that shares a creature type with this creature, draw a card. This ability triggers only once each turn."
+          }
+        ]
+      },
+      "text": "Commander creatures you own have \"Whenever you cast a spell that shares a creature type with this creature, draw a card. This ability triggers only once each turn.\""
+    }
+  ]
+}

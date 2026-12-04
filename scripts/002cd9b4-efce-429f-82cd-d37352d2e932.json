@@ -1,0 +1,41 @@
+{
+  "name": "Wasp, Shrinking Savior",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -3,
+            0
+          ],
+          "what": "target",
+          "untilYourNextTurn": true
+        },
+        {
+          "draw": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "maxPower": -1
+            }
+          }
+        }
+      ],
+      "text": "Whenever Wasp attacks, up to one other target creature gets -3/-0 until your next turn. Then draw a card for each creature with power less than 0 on the battlefield."
+    }
+  ]
+}

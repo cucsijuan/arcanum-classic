@@ -1,0 +1,32 @@
+{
+  "name": "Wisecrack",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": {
+          "power": "target"
+        },
+        "to": "target",
+        "from": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "attacking": true
+          }
+        },
+        "then": [
+          {
+            "damage": 2,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature deals damage equal to its power to itself. If that creature is attacking, Wisecrack deals 2 damage to that creature's controller."
+  }
+}

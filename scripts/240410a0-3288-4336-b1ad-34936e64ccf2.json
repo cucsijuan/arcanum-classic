@@ -1,0 +1,36 @@
+{
+  "name": "Vision Quest",
+  "spell": {
+    "effects": [
+      {
+        "searchLibraryOrGraveyard": {
+          "allTypes": [
+            "artifact",
+            "creature"
+          ],
+          "maxManaValueX": true
+        },
+        "to": "battlefield",
+        "counters": "X"
+      },
+      {
+        "if": {
+          "xAtLeast": 4
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "enteredThisWay",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Search your library and/or graveyard for an artifact creature card with mana value X or less and put it onto the battlefield with X additional +1/+1 counters on it. If X is 4 or greater, it gains haste until end of turn. If you search your library this way, shuffle."
+  }
+}

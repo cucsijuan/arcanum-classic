@@ -1,0 +1,47 @@
+{
+  "name": "Scout the City",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Look Around — Mill three cards. You may put a permanent card from among them into your hand. You gain 3 life.",
+        "effects": [
+          {
+            "mill": 3,
+            "who": "you"
+          },
+          {
+            "takeMilled": {
+              "not": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "count": 1
+          },
+          {
+            "gainLife": 3
+          }
+        ]
+      },
+      {
+        "text": "Bring Down — Destroy target creature with flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

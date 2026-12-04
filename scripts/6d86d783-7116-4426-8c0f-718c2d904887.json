@@ -1,0 +1,34 @@
+{
+  "name": "Captain Marvel, Apex Avenger",
+  "abilities": [
+    {
+      "trigger": "countersPlaced",
+      "placedByYou": true,
+      "counterKind": "any",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "other": true
+      },
+      "if": {
+        "triggered": {
+          "notSubtype": "Kree"
+        }
+      },
+      "effects": [
+        {
+          "may": "Put the same number and kind of counters on Captain Marvel?",
+          "effects": [
+            {
+              "countersOfTriggeredKinds": "self",
+              "sameNumber": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you put one or more counters on another creature, if it's not a Kree, you may put the same number and kind of counters on Captain Marvel."
+    }
+  ]
+}

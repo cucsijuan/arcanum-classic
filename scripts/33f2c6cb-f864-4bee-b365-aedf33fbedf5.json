@@ -1,0 +1,51 @@
+{
+  "name": "Ultron the Annihilator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Robot Villain",
+            "types": "Artifact Creature — Robot Villain",
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "Whenever Ultron enters or attacks, create a 2/2 colorless Robot Villain artifact creature token."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Robot Villain",
+            "types": "Artifact Creature — Robot Villain",
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "Whenever Ultron enters or attacks, create a 2/2 colorless Robot Villain artifact creature token."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever another artifact is put into your graveyard from the battlefield or an artifact card is put into your graveyard from anywhere other than the battlefield, each opponent loses 1 life."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Rewrite History",
+  "abilities": [
+    {
+      "trigger": "permanentBecomesTapped",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        },
+        {
+          "counters": 1,
+          "kind": "plan",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more creatures you control become tapped, draw a card, then discard a card and put a plan counter on this enchantment."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "plan",
+      "reachesCount": 4,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              {
+                "kind": "graveyardCard",
+                "controller": "you",
+                "optional": true,
+                "upTo": 2,
+                "filter": {
+                  "types": [
+                    "instant",
+                    "sorcery"
+                  ]
+                },
+                "text": "up to two target instant and/or sorcery cards from your graveyard"
+              }
+            ],
+            "effects": [
+              {
+                "bounce": "eachTarget"
+              }
+            ],
+            "text": "Return up to two target instant and/or sorcery cards from your graveyard to your hand."
+          }
+        }
+      ],
+      "text": "When the fourth plan counter is put on this enchantment, sacrifice it. When you do, return up to two target instant and/or sorcery cards from your graveyard to your hand."
+    }
+  ]
+}

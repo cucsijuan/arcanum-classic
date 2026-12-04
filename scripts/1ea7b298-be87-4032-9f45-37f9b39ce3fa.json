@@ -1,0 +1,52 @@
+{
+  "name": "Shuri, the Black Panther",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "count": 3
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "if": {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "count": 6
+          },
+          "then": [
+            {
+              "pump": [
+                2,
+                2
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Shuri attacks, draw a card if you control three or more artifacts. Then if you control six or more artifacts, creatures you control get +2/+2 until end of turn."
+    }
+  ]
+}

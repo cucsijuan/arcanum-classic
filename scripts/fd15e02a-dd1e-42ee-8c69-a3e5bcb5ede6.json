@@ -1,0 +1,23 @@
+{
+  "name": "Living Laser",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "copy": "self",
+          "count": "discardedThisTurn",
+          "notLegendary": true,
+          "tapped": true,
+          "attacking": true,
+          "atNextEndStep": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Living Laser attacks, for each card you've discarded this turn, create a token that's a copy of Living Laser, except the token isn't legendary. The tokens enter tapped and attacking. Exile the tokens at the beginning of the next end step."
+    }
+  ]
+}

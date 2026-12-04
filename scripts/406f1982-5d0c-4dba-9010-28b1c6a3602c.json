@@ -1,0 +1,40 @@
+{
+  "name": "Dora Milaje Elite",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "opponentHasMore": "lands"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Vibranium",
+          "tapped": true
+        }
+      ],
+      "text": "When this creature enters, if an opponent controls more lands than you, create a tapped Vibranium token."
+    },
+    {
+      "cost": "sacrifice",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "supertype": "legendary",
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "Sacrifice this creature: Legendary permanents you control gain indestructible until end of turn."
+    }
+  ]
+}

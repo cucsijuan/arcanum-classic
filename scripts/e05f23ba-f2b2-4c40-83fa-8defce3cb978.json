@@ -1,0 +1,82 @@
+{
+  "name": "The Coming of Galactus",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "I — Destroy up to one target nonland permanent."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        }
+      ],
+      "text": "II, III — Each opponent loses 2 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        4
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Galactus",
+            "types": "Legendary Creature — Elder Alien",
+            "colors": [
+              "B"
+            ],
+            "power": 16,
+            "toughness": 16,
+            "keywords": [
+              "Flying",
+              "Trample"
+            ],
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "targets": [
+                  "land"
+                ],
+                "effects": [
+                  {
+                    "destroy": "target"
+                  }
+                ],
+                "text": "Whenever Galactus attacks, destroy target land."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "IV — Create Galactus, a legendary 16/16 black Elder Alien creature token with flying, trample, and \"Whenever Galactus attacks, destroy target land.\""
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Bullseye, Death Dealer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact or discard a nonland card?",
+          "options": [
+            {
+              "cost": {
+                "sacrifice": {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              }
+            },
+            {
+              "cost": {
+                "discard": 1,
+                "discardFilter": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              }
+            }
+          ],
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": 2,
+                    "to": "target"
+                  }
+                ],
+                "text": "Bullseye deals 2 damage to any target."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Bullseye enters, you may sacrifice an artifact or discard a nonland card. When you do, Bullseye deals 2 damage to any target."
+    },
+    {
+      "cost": "{3}, {T}, sacrifice:artifact",
+      "costOptions": [
+        {
+          "cost": "{3}, {T}, sacrifice:artifact",
+          "label": "Sacrifice an artifact"
+        },
+        {
+          "cost": "{3}, {T}, discard:artifact|creature|enchantment|instant|sorcery|planeswalker|battle",
+          "label": "Discard a nonland card"
+        }
+      ],
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": "target"
+        }
+      ],
+      "text": "{3}, {T}, Sacrifice an artifact or discard a nonland card: Bullseye deals 2 damage to any target."
+    }
+  ]
+}

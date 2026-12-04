@@ -1,0 +1,32 @@
+{
+  "name": "Rocket-Powered Goblin Glider",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "castFromGraveyard",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, if it was cast from your graveyard, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Flying",
+          "Haste"
+        ]
+      },
+      "text": "Equipped creature gets +2/+0 and has flying and haste."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Moon-Boy, Dino Rider",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Dinosaur"
+        },
+        "amount": 1
+      },
+      "text": "Dinosaur spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "attacks",
+      "when": {
+        "control": {
+          "subtype": "Dinosaur"
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever Moon-Boy attacks while you control a Dinosaur, Moon-Boy gets +1/+1 until end of turn."
+    }
+  ]
+}

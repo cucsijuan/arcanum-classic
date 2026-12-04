@@ -1,0 +1,61 @@
+{
+  "name": "Kang Dynasty",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "perPlayer": true,
+          "optional": true,
+          "text": "up to one target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "eachTarget"
+        },
+        {
+          "goad": "eachTarget"
+        },
+        {
+          "whenDealsCombatDamageUntilYourNextTurn": "eachTarget",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ],
+          "text": "Whenever any of those creatures deals combat damage to a player, draw a card."
+        }
+      ],
+      "text": "I, II — For each opponent, tap up to one target creature that player controls. Goad those creatures. Until your next turn, whenever any of those creatures deals combat damage to a player, draw a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            "handSize",
+            "handSize"
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "III — Target creature you control gets +1/+1 until end of turn for each card in your hand and can't be blocked this turn."
+    }
+  ]
+}

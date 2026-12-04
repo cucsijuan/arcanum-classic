@@ -1,0 +1,38 @@
+{
+  "name": "Alien Invasion",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Alien",
+            "types": "Creature — Alien",
+            "colors": [
+              "R"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Haste",
+              "Attacks each combat if able"
+            ]
+          }
+        },
+        {
+          "counters": {
+            "counters": "invasion"
+          },
+          "what": "created"
+        },
+        {
+          "counters": 1,
+          "kind": "invasion",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, create a 1/1 red Alien creature token with haste and \"This token attacks each combat if able.\" Put a +1/+1 counter on it for each invasion counter on this enchantment, then put an invasion counter on this enchantment."
+    }
+  ]
+}

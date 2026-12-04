@@ -1,0 +1,50 @@
+{
+  "name": "Avengers Assemble!",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Hero",
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Heroes you control get +2/+2."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "not": {
+          "all": [
+            {
+              "not": {
+                "attackedWith": 1,
+                "filter": {
+                  "subtype": "Hero"
+                }
+              }
+            },
+            {
+              "not": {
+                "enteredThisTurn": {
+                  "types": [
+                    "creature"
+                  ],
+                  "subtype": "Hero"
+                },
+                "count": 1
+              }
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "At the beginning of each end step, if you attacked with a Hero this turn or a Hero entered the battlefield under your control this turn, draw a card."
+    }
+  ]
+}

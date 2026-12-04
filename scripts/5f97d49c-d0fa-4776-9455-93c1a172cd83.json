@@ -1,0 +1,85 @@
+{
+  "name": "HULK SMASH!",
+  "spell": {
+    "text": "Choose one. If this spell was cast using teamwork, choose both instead.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target noncreature artifact.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact"
+              ],
+              "not": [
+                "creature"
+              ]
+            },
+            "text": "target noncreature artifact"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target creature you control deals damage equal to its power to target creature an opponent controls.",
+        "targets": [
+          "creature:you",
+          "creature:opponent"
+        ],
+        "effects": [
+          {
+            "bite": "target",
+            "to": "target2"
+          }
+        ]
+      }
+    ],
+    "whenAdditionalCostPaid": {
+      "text": "Choose both —",
+      "chooseCount": 2,
+      "modes": [
+        {
+          "text": "Destroy target noncreature artifact.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "filter": {
+                "types": [
+                  "artifact"
+                ],
+                "not": [
+                  "creature"
+                ]
+              },
+              "text": "target noncreature artifact"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target creature you control deals damage equal to its power to target creature an opponent controls.",
+          "targets": [
+            "creature:you",
+            "creature:opponent"
+          ],
+          "effects": [
+            {
+              "bite": "target",
+              "to": "target2"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

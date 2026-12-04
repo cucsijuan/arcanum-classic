@@ -1,0 +1,44 @@
+{
+  "name": "Super-Soldier Serum",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "First strike",
+          "Vigilance"
+        ],
+        "addSubtypes": [
+          "Soldier"
+        ],
+        "addLegendary": true
+      },
+      "text": "Enchanted creature gets +2/+2, has first strike and vigilance, and is a legendary Soldier in addition to its other types."
+    },
+    {
+      "trigger": "enchantedAttacksOrBlocks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "anyNumber": true,
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "any number of target Equipment you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "eachTarget",
+          "to": "attached"
+        }
+      ],
+      "text": "Whenever enchanted creature attacks or blocks, attach any number of target Equipment you control to it."
+    }
+  ]
+}

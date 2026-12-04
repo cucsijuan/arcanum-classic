@@ -1,0 +1,34 @@
+{
+  "name": "Cruel Alliance",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "maxManaValue": 3
+        },
+        "text": "target creature with mana value 3 or less"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      }
+    ],
+    "text": "Exile target creature with mana value 3 or less. If this spell was cast using teamwork, instead exile target creature and you gain 3 life.",
+    "whenAdditionalCostPaid": {
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "Exile target creature and you gain 3 life."
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": "The Fantastic Four",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modesOncePerTurn": true,
+      "modes": [
+        {
+          "text": "Create a 0/4 colorless Wall creature token with defender.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Wall",
+                "types": "Creature — Wall",
+                "colors": [],
+                "power": 0,
+                "toughness": 4,
+                "keywords": [
+                  "Defender"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "The Fantastic Four deal 3 damage to each opponent.",
+          "effects": [
+            {
+              "damage": 3,
+              "to": "opponents"
+            }
+          ]
+        },
+        {
+          "text": "Put two +1/+1 counters on target creature.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "counters": 2,
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "Draw a card.",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When The Fantastic Four enter and whenever you cast a spell with power, toughness, or mana value 4, choose one that hasn't been chosen this turn."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "minPower": 4,
+            "maxPower": 4
+          },
+          {
+            "minToughness": 4,
+            "maxToughness": 4
+          },
+          {
+            "minManaValue": 4,
+            "maxManaValue": 4
+          }
+        ]
+      },
+      "chooseCount": 1,
+      "modesOncePerTurn": true,
+      "modes": [
+        {
+          "text": "Create a 0/4 colorless Wall creature token with defender.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Wall",
+                "types": "Creature — Wall",
+                "colors": [],
+                "power": 0,
+                "toughness": 4,
+                "keywords": [
+                  "Defender"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "The Fantastic Four deal 3 damage to each opponent.",
+          "effects": [
+            {
+              "damage": 3,
+              "to": "opponents"
+            }
+          ]
+        },
+        {
+          "text": "Put two +1/+1 counters on target creature.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "counters": 2,
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "Draw a card.",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When The Fantastic Four enter and whenever you cast a spell with power, toughness, or mana value 4, choose one that hasn't been chosen this turn."
+    }
+  ]
+}

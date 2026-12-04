@@ -1,0 +1,89 @@
+{
+  "name": "Return of the Mole Man",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "may": "Mill two cards?",
+          "effects": [
+            {
+              "mill": 2
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may mill two cards."
+    },
+    {
+      "cost": "{5}{G}, sacrifice",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": {
+            "graveyard": {
+              "anyOf": [
+                {
+                  "types": [
+                    "artifact"
+                  ]
+                },
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "enchantment"
+                  ]
+                },
+                {
+                  "types": [
+                    "land"
+                  ]
+                },
+                {
+                  "types": [
+                    "planeswalker"
+                  ]
+                },
+                {
+                  "types": [
+                    "battle"
+                  ]
+                }
+              ]
+            }
+          },
+          "token": {
+            "name": "Moloid",
+            "types": "Creature — Minion",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "may": "Mill a card?",
+                    "effects": [
+                      {
+                        "mill": 1
+                      }
+                    ]
+                  }
+                ],
+                "text": "Whenever this token attacks, you may mill a card."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "{5}{G}, Sacrifice this enchantment: Create X 1/1 green Minion creature tokens named Moloid, where X is the number of permanent cards in your graveyard. The tokens have \"Whenever this token attacks, you may mill a card.\" Activate only as a sorcery."
+    }
+  ]
+}

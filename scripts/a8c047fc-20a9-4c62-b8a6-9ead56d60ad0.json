@@ -1,0 +1,41 @@
+{
+  "name": "Shuri, Wakandan Inventor",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Artifact spells you cast cost {1} less to cast."
+    },
+    {
+      "cost": "{1}, {T}",
+      "sorcery": true,
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "text": "target artifact you control"
+        },
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "text": "a second target artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "target",
+          "target": "target2",
+          "notLegendary": true
+        }
+      ],
+      "text": "{1}, {T}: Target artifact you control becomes a copy of a second target artifact you control until end of turn, except it isn't legendary. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Scourglass",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice",
+      "activateIf": {
+        "all": [
+          "yourTurn",
+          {
+            "step": "Upkeep"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "controller": "any",
+              "not": [
+                "artifact",
+                "land"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Destroy all permanents except for artifacts and lands. Activate only during your upkeep."
+    }
+  ]
+}

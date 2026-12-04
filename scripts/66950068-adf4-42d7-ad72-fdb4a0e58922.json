@@ -1,0 +1,46 @@
+{
+  "name": "W'Kabi, Shield of the Nation",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "types": [
+              "creature"
+            ],
+            "commander": true,
+            "ownedByYou": true
+          }
+        },
+        "value": 1
+      },
+      "if": {
+        "control": {
+          "types": [
+            "artifact"
+          ],
+          "minManaValue": 4
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Rhino",
+            "types": "Creature — Rhino",
+            "colors": [
+              "G"
+            ],
+            "power": 4,
+            "toughness": 4,
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you attack with your commander, if you control an artifact with mana value 4 or greater, create a 4/4 green Rhino creature token with trample."
+    }
+  ]
+}

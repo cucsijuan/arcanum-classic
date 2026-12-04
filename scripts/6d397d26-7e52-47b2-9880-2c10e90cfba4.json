@@ -1,0 +1,40 @@
+{
+  "name": "Okoye, Dora Milaje Leader",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When Okoye enters, create two 1/1 white Soldier creature tokens."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true,
+          "attacking": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "Attacking creature tokens you control have first strike."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Bob, Reluctant HYDRA Agent",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        },
+        {
+          "if": {
+            "atLeast": "returned",
+            "value": 1
+          },
+          "then": [
+            {
+              "loseLife": 2,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Bob attacks alone, return him to his owner's hand. If you do, each opponent loses 2 life and you gain 2 life."
+    }
+  ]
+}

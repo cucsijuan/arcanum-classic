@@ -1,0 +1,74 @@
+{
+  "name": "Armor Wars",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "may": "Draw a card for each artifact you control? If you do, each opponent draws a card.",
+          "effects": [
+            {
+              "draw": {
+                "count": {
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              }
+            },
+            {
+              "draw": 1,
+              "who": "opponents"
+            }
+          ]
+        }
+      ],
+      "text": "I — You may draw a card for each artifact you control. If you do, each opponent draws a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "spellsCostLessThisTurn": {
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "amount": 1
+          }
+        }
+      ],
+      "text": "II — Artifact spells you cast this turn cost {1} less to cast."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "greatestManaValue": {
+              "types": [
+                "artifact"
+              ],
+              "controller": "you"
+            }
+          },
+          "to": "target"
+        }
+      ],
+      "text": "III — This Saga deals X damage to target opponent, where X is the greatest mana value among artifacts you control."
+    }
+  ]
+}

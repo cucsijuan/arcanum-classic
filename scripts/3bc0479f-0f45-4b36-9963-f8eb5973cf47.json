@@ -1,0 +1,73 @@
+{
+  "name": "Origin of Black Widow",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "opponents",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "I — Each opponent sacrifices a creature of their choice."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "II — Creatures you control gain deathtouch until end of turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "loseLife": {
+                "graveyard": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "who": "you"
+            }
+          ],
+          "who": "opponents"
+        }
+      ],
+      "text": "III — Each opponent loses 1 life for each creature card in their graveyard."
+    }
+  ]
+}

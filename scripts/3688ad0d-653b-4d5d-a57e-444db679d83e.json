@@ -1,0 +1,32 @@
+{
+  "name": "The Serpent Society",
+  "wardCost": {
+    "poison": 5
+  },
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "keyword": "Deathtouch"
+      },
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "opponents",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "token": false
+          }
+        }
+      ],
+      "text": "Whenever another creature you control with deathtouch dies, each opponent sacrifices a nontoken creature of their choice."
+    }
+  ]
+}

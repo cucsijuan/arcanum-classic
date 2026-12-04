@@ -1,0 +1,30 @@
+{
+  "name": "Vision, Synthezoid Avenger",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "if": "notTriggeredPlayersTurn",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on Vision.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        },
+        {
+          "text": "Vision phases out.",
+          "effects": [
+            {
+              "phaseOut": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a player casts a spell, if it isn't that player's turn, choose one —"
+    }
+  ]
+}

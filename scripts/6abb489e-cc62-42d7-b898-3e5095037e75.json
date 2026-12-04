@@ -1,0 +1,61 @@
+{
+  "name": "Origin of Iron Man",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "become": "target",
+          "keywords": [
+            "Doesn't untap"
+          ],
+          "whileSource": true
+        }
+      ],
+      "text": "I — Tap up to one target creature. It doesn't untap during its controller's untap step for as long as this Saga remains on the battlefield."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "draw": 2
+        }
+      ],
+      "text": "II — Draw two cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "artifact"
+            ],
+            "maxManaValue": 5
+          },
+          "one": true
+        }
+      ],
+      "text": "III — You may put an artifact card with mana value 5 or less from your hand onto the battlefield."
+    }
+  ]
+}

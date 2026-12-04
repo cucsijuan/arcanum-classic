@@ -1,0 +1,41 @@
+{
+  "name": "Namor the Sub-Mariner",
+  "powerFrom": {
+    "count": {
+      "types": [
+        "creature"
+      ],
+      "subtype": "Merfolk",
+      "controller": "you"
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "when": {
+        "atLeast": "triggeredBlueSymbols",
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": "triggeredBlueSymbols",
+          "token": {
+            "name": "Merfolk",
+            "types": "Creature — Merfolk",
+            "colors": [
+              "U"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell with one or more blue mana symbols in its mana cost, create that many 1/1 blue Merfolk creature tokens."
+    }
+  ]
+}

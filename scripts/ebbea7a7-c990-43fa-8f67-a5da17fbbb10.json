@@ -1,0 +1,27 @@
+{
+  "name": "Batroc the Leaper",
+  "multikicker": "{2}",
+  "entersWithCounters": "timesKicked",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "any",
+          "optional": true,
+          "upTo": "timesKicked",
+          "text": "each of up to X targets"
+        }
+      ],
+      "effects": [
+        {
+          "damage": {
+            "power": "self"
+          },
+          "to": "eachTarget"
+        }
+      ],
+      "text": "When Batroc enters, he deals damage equal to his power to each of up to X targets, where X is the number of times he was kicked."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Death to Our Enemies",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure",
+          "tapped": true
+        },
+        {
+          "counters": 1,
+          "kind": "plan",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, create a tapped Treasure token and put a plan counter on this enchantment."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "plan",
+      "reachesCount": 4,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "whenYouDo": {
+            "targetRule": "allDifferent",
+            "targets": [
+              "any",
+              {
+                "kind": "any",
+                "optional": true
+              }
+            ],
+            "effects": [
+              {
+                "divideDamage": 7
+              }
+            ],
+            "text": "It deals 7 damage divided as you choose among one or two targets."
+          }
+        }
+      ],
+      "text": "When the fourth plan counter is put on this enchantment, sacrifice it. When you do, it deals 7 damage divided as you choose among one or two targets."
+    }
+  ]
+}

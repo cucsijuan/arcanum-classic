@@ -1,0 +1,40 @@
+{
+  "name": "Loki, God of Lies",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "spellTargets": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "spellTargetsOnlyOne": true,
+      "effects": [
+        {
+          "gainControl": "batch",
+          "untilEndOfTurn": true
+        },
+        {
+          "if": "yourTurn",
+          "then": [
+            {
+              "untap": "batch"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "batch",
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell that targets only a single creature, gain control of that creature until end of turn. If it's your turn, untap that creature and it gains haste until end of turn."
+    }
+  ]
+}

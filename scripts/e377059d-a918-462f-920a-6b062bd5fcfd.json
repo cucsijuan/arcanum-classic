@@ -1,0 +1,58 @@
+{
+  "name": "Hulk's Thunderclap",
+  "optionalAdditionalCost": {
+    "behold": {
+      "types": [
+        "creature"
+      ],
+      "subtype": "Gamma"
+    }
+  },
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "text": "another target creature"
+      },
+      {
+        "kind": "permanent",
+        "onlyIfAdditionalCostPaid": true,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            }
+          ],
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature artifact or noncreature enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "bite": "target",
+        "to": "target2"
+      },
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "destroy": "target3"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature you control deals damage equal to its power to another target creature. If this spell's additional cost was paid, destroy target noncreature artifact or noncreature enchantment."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Savage Beating",
+  "castOnlyIf": {
+    "all": [
+      "duringCombat",
+      "yourTurn"
+    ]
+  },
+  "entwine": "{1}{R}",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Creatures you control gain double strike until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Double strike"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Untap all creatures you control. After this phase, there is an additional combat phase.",
+        "effects": [
+          {
+            "untap": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          },
+          {
+            "additionalCombat": true
+          }
+        ]
+      }
+    ]
+  }
+}

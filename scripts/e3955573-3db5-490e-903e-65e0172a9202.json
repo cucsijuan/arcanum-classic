@@ -1,0 +1,59 @@
+{
+  "name": "Hammer of Nazahn",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "may": "Attach Hammer of Nazahn to that creature?",
+          "effects": [
+            {
+              "attach": "self",
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Hammer of Nazahn or another Equipment you control enters, you may attach that Equipment to target creature you control."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Equipment",
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "may": "Attach that Equipment to that creature?",
+          "effects": [
+            {
+              "attach": "triggered",
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Hammer of Nazahn or another Equipment you control enters, you may attach that Equipment to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      "text": "Equipped creature gets +2/+0 and has indestructible."
+    }
+  ]
+}

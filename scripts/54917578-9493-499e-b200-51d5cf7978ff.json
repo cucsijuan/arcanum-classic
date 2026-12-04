@@ -1,0 +1,50 @@
+{
+  "name": "Rescue, Pepper Potts",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "other": true
+          },
+          "text": "up to one other target artifact or creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "then": [
+            {
+              "bounce": "target"
+            },
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ],
+          "else": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Rescue enters, return up to one other target artifact or creature you control to its owner's hand. If it was an artifact, put a +1/+1 counter on Rescue."
+    }
+  ]
+}

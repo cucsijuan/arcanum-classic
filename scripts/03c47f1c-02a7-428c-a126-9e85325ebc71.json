@@ -1,0 +1,35 @@
+{
+  "name": "Heroic Sacrifice",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "redirectYourDamageToThisTurn": "target"
+      },
+      {
+        "whenDiesThisTurn": "target",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "optional": true,
+            "text": "up to one target creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "takeCountersOfTriggered": true,
+            "onto": "target"
+          },
+          {
+            "draw": 1
+          }
+        ],
+        "text": "When that creature dies this turn, put its counters on up to one target creature you control and draw a card."
+      }
+    ],
+    "text": "Choose target creature you control. Until end of turn, all damage that would be dealt to you and creatures you control is dealt to the chosen creature instead (if it's still on the battlefield). When that creature dies this turn, put its counters on up to one target creature you control and draw a card."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Murdock's Crusade",
+  "spell": {
+    "text": "Choose one. If this spell was cast using teamwork, choose both instead.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Street Justice — Exile target creature with toughness 4 or greater.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "minToughness": 4
+            },
+            "text": "target creature with toughness 4 or greater"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Legal Justice — Exile target enchantment with mana value 4 or greater.",
+        "targets": [
+          {
+            "kind": "enchantment",
+            "filter": {
+              "minManaValue": 4
+            },
+            "text": "target enchantment with mana value 4 or greater"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      }
+    ],
+    "whenAdditionalCostPaid": {
+      "text": "Choose both —",
+      "chooseCount": 2,
+      "modes": [
+        {
+          "text": "Street Justice — Exile target creature with toughness 4 or greater.",
+          "targets": [
+            {
+              "kind": "creature",
+              "filter": {
+                "minToughness": 4
+              },
+              "text": "target creature with toughness 4 or greater"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target"
+            }
+          ]
+        },
+        {
+          "text": "Legal Justice — Exile target enchantment with mana value 4 or greater.",
+          "targets": [
+            {
+              "kind": "enchantment",
+              "filter": {
+                "minManaValue": 4
+              },
+              "text": "target enchantment with mana value 4 or greater"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Doctor Doom, King of Latveria",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "batched": true,
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever you discard one or more land cards, each opponent loses 2 life."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Villain"
+          },
+          "text": "target Villain you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        },
+        {
+          "connive": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target Villain you control gains menace until end of turn. It connives."
+    }
+  ]
+}

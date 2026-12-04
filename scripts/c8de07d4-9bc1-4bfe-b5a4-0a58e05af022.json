@@ -1,0 +1,55 @@
+{
+  "name": "The Thing",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "counters": 4,
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, put four +1/+1 counters on The Thing."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {R}{G}{W}{U}?",
+          "mana": "{R}{G}{W}{U}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "you",
+                    "anyNumber": true,
+                    "text": "any number of target permanents you control"
+                  }
+                ],
+                "effects": [
+                  {
+                    "doubleCounters": "eachTarget"
+                  }
+                ],
+                "text": "When you do, double the number of each kind of counter on any number of target permanents you control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever The Thing attacks, you may pay {R}{G}{W}{U}. When you do, double the number of each kind of counter on any number of target permanents you control."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Fin Fang Foom",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "spellTargets": {
+        "types": [
+          "artifact",
+          "land"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "copySpell": "triggered"
+        },
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell that targets an artifact or land, copy that spell. You may choose new targets for the copy. Put two +1/+1 counters on Fin Fang Foom."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Doctor Doom",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Doombot",
+            "types": "Artifact Creature — Robot Villain",
+            "power": 3,
+            "toughness": 3
+          }
+        }
+      ],
+      "text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Indestructible"
+        ],
+        "while": {
+          "control": {
+            "anyOf": [
+              {
+                "allTypes": [
+                  "artifact",
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Plan"
+              }
+            ]
+          }
+        }
+      },
+      "text": "As long as you control an artifact creature or a Plan, Doctor Doom has indestructible."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "At the beginning of your end step, you draw a card and lose 1 life."
+    }
+  ]
+}

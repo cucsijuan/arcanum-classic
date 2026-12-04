@@ -1,0 +1,31 @@
+{
+  "name": "Valeria Richards, Precocious",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "not": [
+            "creature"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Noncreature spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "nth": 1,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you cast your first noncreature spell each turn, draw a card."
+    }
+  ]
+}

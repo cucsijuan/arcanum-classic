@@ -1,0 +1,67 @@
+{
+  "name": "The Ruinous Wrecking Crew",
+  "entersWithCounters": "X",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseUpTo": "X",
+      "text": "When The Ruinous Wrecking Crew enters, choose up to X —",
+      "modes": [
+        {
+          "text": "Discard a card, then draw a card.",
+          "effects": [
+            {
+              "discard": 1
+            },
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "text": "Target opponent loses 2 life.",
+          "targets": [
+            "opponent"
+          ],
+          "effects": [
+            {
+              "loseLife": 2,
+              "who": "target"
+            }
+          ]
+        },
+        {
+          "text": "Destroy target token.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "filter": {
+                "token": true
+              },
+              "text": "target token"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "Each player sacrifices a creature of their choice.",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "who": "everyone",
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

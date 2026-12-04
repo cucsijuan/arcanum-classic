@@ -1,0 +1,53 @@
+{
+  "name": "Stilt-Man, Towering Terror",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controlledByTriggeredPlayer": true,
+          "filter": {
+            "not": [
+              "creature",
+              "land"
+            ]
+          },
+          "text": "target noncreature, nonland permanent that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfYourNextTurn": true
+        },
+        {
+          "become": "target",
+          "untilEndOfYourNextTurn": true,
+          "abilities": [
+            {
+              "static": {
+                "affects": "self",
+                "pump": [
+                  0,
+                  0
+                ],
+                "cantBeSacrificed": true
+              },
+              "text": "This permanent can't be sacrificed."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more Villains you control deal combat damage to a player, gain control of target noncreature, nonland permanent that player controls until the end of your next turn. It gains \"This permanent can't be sacrificed\" until the end of your next turn."
+    }
+  ]
+}

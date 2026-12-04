@@ -1,0 +1,38 @@
+{
+  "name": "Ms. Marvel, Elastic Ally",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "When Ms. Marvel enters, target creature gets +2/+0 until end of turn."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "powerAboveBase": true
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature you control with power greater than its base power deals combat damage to a player, draw a card. This ability triggers only once each turn."
+    }
+  ]
+}

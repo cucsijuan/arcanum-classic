@@ -1,0 +1,39 @@
+{
+  "name": "The Mind Stone",
+  "tapForMana": "{W}",
+  "abilities": [
+    {
+      "cost": "{5}{W}, {T}",
+      "effects": [
+        {
+          "harness": "self"
+        }
+      ],
+      "text": "{5}{W}, {T}: Harness The Mind Stone."
+    },
+    {
+      "trigger": "endStep",
+      "when": "harnessed",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true,
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one other target nonland permanent you control"
+        }
+      ],
+      "effects": [
+        {
+          "blink": "target"
+        }
+      ],
+      "text": "∞ — At the beginning of your end step, exile up to one other target nonland permanent you control, then return that card to the battlefield under its owner's control."
+    }
+  ]
+}

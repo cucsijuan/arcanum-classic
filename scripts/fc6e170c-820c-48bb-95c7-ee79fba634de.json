@@ -1,0 +1,26 @@
+{
+  "name": "Iron Man, Bleeding Edge",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Copy that artifact spell (the copy isn't legendary)?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "copySpell": "triggered",
+              "notLegendary": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, you may copy it, except the copy isn't legendary. Do this only once each turn."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Doomfall",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target opponent exiles a creature they control.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "exileYouControl": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target opponent reveals their hand. You choose a nonland card from it. Exile that card.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "exileInstead": true
+          }
+        ]
+      }
+    ]
+  }
+}

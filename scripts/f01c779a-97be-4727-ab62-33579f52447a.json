@@ -1,0 +1,48 @@
+{
+  "name": "Iceman and Firestar",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever you cast a blue spell, tap up to one target creature."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "R"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Discard a card to draw a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a red spell, you may discard a card. If you do, draw a card."
+    }
+  ]
+}

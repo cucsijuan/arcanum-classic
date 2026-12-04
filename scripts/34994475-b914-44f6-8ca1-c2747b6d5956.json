@@ -1,0 +1,42 @@
+{
+  "name": "Mole Man, Moloid Master",
+  "replaces": [
+    "LandsFromGraveyard"
+  ],
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Moloid",
+            "types": "Creature — Minion",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "may": "Mill a card?",
+                    "effects": [
+                      {
+                        "mill": 1
+                      }
+                    ]
+                  }
+                ],
+                "text": "Whenever this token attacks, you may mill a card."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, create a 1/1 green Minion creature token named Moloid with \"Whenever this token attacks, you may mill a card.\""
+    }
+  ]
+}

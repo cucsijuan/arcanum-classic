@@ -1,0 +1,33 @@
+{
+  "name": "Hyperion's Atomic Vision",
+  "optionalAdditionalCost": {
+    "behold": {
+      "subtype": "Hero"
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "tapped": true
+        },
+        "text": "target tapped creature"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "scry": 2
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target tapped creature. If a Hero was beheld, scry 2."
+  }
+}

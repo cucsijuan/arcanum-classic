@@ -1,0 +1,64 @@
+{
+  "name": "Origin of Thor",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mayPay": "Discard a card to draw two cards?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "I — You may discard a card. If you do, draw two cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "wheneverYouCastThisTurn": {
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "counters": 1,
+                "what": "target"
+              }
+            ],
+            "text": "Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control."
+          }
+        }
+      ],
+      "text": "II — Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "bite": "target",
+          "to": "opponents"
+        }
+      ],
+      "text": "III — Target creature you control deals damage equal to its power to each opponent."
+    }
+  ]
+}

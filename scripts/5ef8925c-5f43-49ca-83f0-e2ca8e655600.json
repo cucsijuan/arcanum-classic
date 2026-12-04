@@ -1,0 +1,24 @@
+{
+  "name": "Flying Octobot",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "other": true,
+        "controller": "you"
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Villain you control enters, put a +1/+1 counter on this creature. This ability triggers only once each turn."
+    }
+  ]
+}

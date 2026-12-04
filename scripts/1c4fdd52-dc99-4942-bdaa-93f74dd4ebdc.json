@@ -1,0 +1,44 @@
+{
+  "name": "Iconic Shield",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          2
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "any",
+                "filter": {
+                  "attacking": true,
+                  "other": true
+                },
+                "text": "another target attacking creature"
+              }
+            ],
+            "effects": [
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "target",
+                "keywords": [
+                  "Indestructible"
+                ]
+              }
+            ],
+            "text": "Whenever this creature attacks, another target attacking creature gains indestructible until end of turn."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+2 and has \"Whenever this creature attacks, another target attacking creature gains indestructible until end of turn.\""
+    }
+  ]
+}

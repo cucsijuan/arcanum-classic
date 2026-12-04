@@ -1,0 +1,37 @@
+{
+  "name": "Hatut Zeraze Strike Force",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "copySpell": "triggered",
+          "count": "commanderCasts"
+        }
+      ],
+      "text": "When you cast this spell, copy it for each time you've cast your commander from the command zone this game."
+    },
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "up to one target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, destroy up to one target artifact or enchantment."
+    }
+  ]
+}

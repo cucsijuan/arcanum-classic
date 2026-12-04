@@ -1,0 +1,37 @@
+{
+  "name": "Baron Strucker, HYDRA Overlord",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Villain"
+        },
+        "amount": 1
+      },
+      "text": "Villain spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Have it connive?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "connive": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another Villain you control enters, you may have it connive. Do this only once each turn."
+    }
+  ]
+}

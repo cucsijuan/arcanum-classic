@@ -1,0 +1,28 @@
+{
+  "name": "Night Nurse, Healer of Heroes",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "instant",
+              "sorcery"
+            ],
+            "putIntoZoneThisTurn": true
+          },
+          "text": "target permanent card in your graveyard that was put there from anywhere this turn"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When Night Nurse enters, choose target permanent card in your graveyard that was put there from anywhere this turn. Return it to your hand."
+    }
+  ]
+}

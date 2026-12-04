@@ -1,0 +1,74 @@
+{
+  "name": "Invisible Woman",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wall",
+            "types": "Creature — Wall",
+            "power": 0,
+            "toughness": 3,
+            "colors": [],
+            "keywords": [
+              "Defender",
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, create a 0/3 colorless Wall creature token with defender and reach."
+    },
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "mayPay": "Pay {R}{G}{W}{U}?",
+          "mana": "{R}{G}{W}{U}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature"
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      {
+                        "count": {
+                          "types": [
+                            "creature"
+                          ],
+                          "controller": "you"
+                        }
+                      },
+                      0
+                    ],
+                    "what": "target",
+                    "keywords": [
+                      "Can't be blocked"
+                    ]
+                  }
+                ],
+                "text": "When you do, target creature gets +1/+0 until end of turn for each creature you control and can't be blocked this turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may pay {R}{G}{W}{U}. When you do, target creature gets +1/+0 until end of turn for each creature you control and can't be blocked this turn."
+    }
+  ]
+}

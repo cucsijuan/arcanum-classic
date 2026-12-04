@@ -1,0 +1,26 @@
+{
+  "name": "Lady Spider, Maybelle Reilly",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Spider"
+          },
+          "text": "target Spider you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you discard a card, put a +1/+1 counter on target Spider you control."
+    }
+  ]
+}

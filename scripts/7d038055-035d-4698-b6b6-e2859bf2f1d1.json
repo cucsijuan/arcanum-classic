@@ -1,0 +1,47 @@
+{
+  "name": "Captain America, First Avenger",
+  "abilities": [
+    {
+      "cost": "{3}, unattachEquipment",
+      "targetRule": "allDifferent",
+      "targets": [
+        "any",
+        {
+          "kind": "any",
+          "optional": true
+        },
+        {
+          "kind": "any",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "divideDamage": "unattachedManaValue"
+        }
+      ],
+      "text": "Throw ... — {3}, Unattach an Equipment from Captain America: He deals damage equal to that Equipment's mana value divided as you choose among one, two, or three targets."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "up to one target Equipment you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target",
+          "to": "self"
+        }
+      ],
+      "text": "... Catch — At the beginning of combat on your turn, attach up to one target Equipment you control to Captain America."
+    }
+  ]
+}

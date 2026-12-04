@@ -1,0 +1,35 @@
+{
+  "name": "Whirlwind, Killer Cyclone",
+  "abilities": [
+    {
+      "trigger": "yourCreaturesAttackPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "enteredThisTurn": true
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "Whenever one or more creatures you control that entered this turn attack a player, target creature that player controls can't block this turn."
+    }
+  ]
+}

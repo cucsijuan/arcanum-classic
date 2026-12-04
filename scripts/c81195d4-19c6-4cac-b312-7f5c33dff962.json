@@ -1,0 +1,44 @@
+{
+  "name": "Iron Man, Armored Avenger",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you draw a card, put a +1/+1 counter on target creature."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "attacking": true,
+              "other": true,
+              "modified": true
+            }
+          },
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever Iron Man attacks, other attacking modified creatures gain flying until end of turn."
+    }
+  ]
+}

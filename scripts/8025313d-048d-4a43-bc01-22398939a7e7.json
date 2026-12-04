@@ -1,0 +1,32 @@
+{
+  "name": "Heroic Teamwork",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      "creature",
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "another target creature"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          1
+        ],
+        "what": "eachTarget"
+      },
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "One or two target creatures each get +2/+1 until end of turn. If this spell was cast using teamwork, draw a card."
+  }
+}

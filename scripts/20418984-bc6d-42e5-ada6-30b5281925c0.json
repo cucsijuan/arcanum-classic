@@ -1,0 +1,37 @@
+{
+  "name": "Heart-Shaped Herb",
+  "preventDamageToYou": {
+    "sources": {
+      "controller": "opponent"
+    },
+    "amount": 1
+  },
+  "abilities": [
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "reanimate": "sacrificed",
+              "ownerControl": true,
+              "counters": 3
+            },
+            {
+              "becomeMonarch": "you"
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice this artifact: You may sacrifice a creature. If you do, return that card to the battlefield under its owner's control with three +1/+1 counters on it and you become the monarch."
+    }
+  ]
+}

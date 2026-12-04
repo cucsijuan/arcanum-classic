@@ -1,0 +1,26 @@
+{
+  "name": "Vulture, Feathered Fiend",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "keyword": "Flying"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "batch"
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more creatures you control with flying deal combat damage to a player, put a +1/+1 counter on each of those creatures and draw a card."
+    }
+  ]
+}

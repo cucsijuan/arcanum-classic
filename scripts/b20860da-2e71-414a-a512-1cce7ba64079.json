@@ -1,0 +1,44 @@
+{
+  "name": "Nick Fury, Spymaster",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "one": true,
+          "tapped": true,
+          "attacking": true
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "enteredThisWay",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, draw a card. Then you may put a creature card with mana value 3 or less from your hand onto the battlefield. It enters tapped and attacking and gains indestructible until end of turn."
+    }
+  ]
+}

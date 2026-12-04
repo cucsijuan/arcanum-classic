@@ -1,0 +1,41 @@
+{
+  "name": "Swordsman's Steel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "subtype": "Equipment",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When this Equipment enters, draw a card for each Equipment you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "count": {
+              "subtype": "Equipment",
+              "controller": "you"
+            },
+            "times": 2
+          },
+          {
+            "count": {
+              "subtype": "Equipment",
+              "controller": "you"
+            },
+            "times": 2
+          }
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 for each Equipment you control."
+    }
+  ]
+}

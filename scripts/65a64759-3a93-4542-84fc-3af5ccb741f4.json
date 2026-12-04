@@ -1,0 +1,23 @@
+{
+  "name": "Avenge",
+  "costReduction": {
+    "amount": 2,
+    "if": "playerAttackedYouDuringTheirLastTurn"
+  },
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      {
+        "gainLife": "destroyedThisWay"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Vibranium Strike Gauntlets",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "draw": 1
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, draw a card."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +3/+0 and has trample and \"Whenever this creature deals combat damage to a player, draw a card.\""
+    }
+  ]
+}

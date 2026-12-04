@@ -1,0 +1,75 @@
+{
+  "name": "Avengers: Under Siege",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Villain",
+            "types": "Creature — Villain",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create two 2/1 black Villain creature tokens with menace."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "notSubtype": "Villain"
+            }
+          }
+        },
+        {
+          "damage": 2,
+          "to": "opponents"
+        }
+      ],
+      "text": "II — This Saga deals 2 damage to each non-Villain creature and each opponent."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Villain",
+              "controller": "you"
+            }
+          },
+          "token": "Treasure"
+        }
+      ],
+      "text": "III — Create a Treasure token for each Villain you control."
+    }
+  ]
+}

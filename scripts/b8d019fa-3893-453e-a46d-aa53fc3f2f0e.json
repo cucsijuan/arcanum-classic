@@ -1,0 +1,39 @@
+{
+  "name": "Strategic Intervention",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "controlledByDefendingPlayer": true,
+          "text": "up to one target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "triggered"
+        },
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, it gets +1/+1 until end of turn. Tap up to one target creature defending player controls."
+    }
+  ]
+}

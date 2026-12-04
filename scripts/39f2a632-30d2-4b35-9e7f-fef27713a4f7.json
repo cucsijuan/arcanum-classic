@@ -1,0 +1,81 @@
+{
+  "name": "Widow's Bite",
+  "spell": {
+    "text": "Choose one. If this spell was cast using teamwork, choose both instead.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target creature gains deathtouch until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Deathtouch"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Target creature gets -2/-2 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              -2,
+              -2
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "whenAdditionalCostPaid": {
+      "text": "Choose both —",
+      "chooseCount": 2,
+      "modes": [
+        {
+          "text": "Target creature gains deathtouch until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Deathtouch"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Target creature gets -2/-2 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                -2,
+                -2
+              ],
+              "what": "target"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

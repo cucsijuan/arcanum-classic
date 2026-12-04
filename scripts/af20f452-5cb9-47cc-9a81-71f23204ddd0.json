@@ -1,0 +1,24 @@
+{
+  "name": "Franklin Richards, Ascendant",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "discover": 6
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, discover 6."
+    }
+  ]
+}

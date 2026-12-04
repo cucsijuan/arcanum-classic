@@ -1,0 +1,87 @@
+{
+  "name": "Rhino, Terrible Trampler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "land"
+            ]
+          },
+          "text": "target artifact or land"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to three other target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          }
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          }
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "distributeCounters": 3,
+          "leadingTargets": 1
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target2",
+          "keywords": [
+            "Trample"
+          ]
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target3",
+          "keywords": [
+            "Trample"
+          ]
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target4",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "When Rhino enters, destroy target artifact or land. Distribute three +1/+1 counters among up to three other target creatures. They gain trample until end of turn."
+    }
+  ]
+}

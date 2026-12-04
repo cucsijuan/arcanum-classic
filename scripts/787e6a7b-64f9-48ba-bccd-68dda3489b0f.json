@@ -1,0 +1,52 @@
+{
+  "name": "Jocasta, Automaton Avenger",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "commander": true,
+        "ownedByYou": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever your commander deals combat damage to a player, put a +1/+1 counter on Jocasta."
+    },
+    {
+      "trigger": "youAttack",
+      "fromGraveyard": true,
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "types": [
+              "creature"
+            ],
+            "commander": true,
+            "ownedByYou": true
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "may": "Return Jocasta to the battlefield tapped and attacking?",
+          "effects": [
+            {
+              "reanimate": "self",
+              "tapped": true,
+              "attacking": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack with your commander, if this card is in your graveyard, you may return it to the battlefield tapped and attacking."
+    }
+  ]
+}

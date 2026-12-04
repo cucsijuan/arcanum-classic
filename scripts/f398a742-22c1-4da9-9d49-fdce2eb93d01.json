@@ -1,0 +1,60 @@
+{
+  "name": "Doom Reigns Supreme",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        },
+        {
+          "counters": 1,
+          "kind": "plan",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a Villain you control enters, each opponent loses 1 life and you gain 1 life. Put a plan counter on this enchantment."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "plan",
+      "reachesCount": 5,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              "opponent"
+            ],
+            "effects": [
+              {
+                "exileTop": 5,
+                "who": "target"
+              },
+              {
+                "castExiledFreeAnyNumber": true,
+                "max": 2
+              }
+            ],
+            "text": "Target opponent exiles the top five cards of their library. You may cast up to two spells from among the exiled cards without paying their mana costs."
+          }
+        }
+      ],
+      "text": "When the fifth plan counter is put on this enchantment, sacrifice it. When you do, target opponent exiles the top five cards of their library. You may cast up to two spells from among the exiled cards without paying their mana costs."
+    }
+  ]
+}

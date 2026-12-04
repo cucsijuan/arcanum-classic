@@ -1,0 +1,41 @@
+{
+  "name": "Jack of Hearts, Volatile Hero",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "damage": {
+            "power": "self"
+          },
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "When Jack of Hearts dies, he deals damage equal to his power to each creature."
+    },
+    {
+      "cost": "{4}{R}{R}",
+      "powerUp": true,
+      "effects": [
+        {
+          "discardHand": "you"
+        },
+        {
+          "draw": 3
+        },
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Power-up — {4}{R}{R}: Discard your hand, then draw three cards. Put two +1/+1 counters on Jack of Hearts."
+    }
+  ]
+}

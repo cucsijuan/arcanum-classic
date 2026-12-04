@@ -1,0 +1,68 @@
+{
+  "name": "Captain Marvel, Shooting Star",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "text": "Whenever Captain Marvel enters or attacks, exile up to one target creature. That creature's controller gains life equal to its power.",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "gainLife": {
+            "power": "target"
+          },
+          "who": "targetController"
+        },
+        {
+          "exile": "target"
+        }
+      ]
+    },
+    {
+      "trigger": "attacks",
+      "text": "Whenever Captain Marvel enters or attacks, exile up to one target creature. That creature's controller gains life equal to its power.",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "gainLife": {
+            "power": "target"
+          },
+          "who": "targetController"
+        },
+        {
+          "exile": "target"
+        }
+      ]
+    },
+    {
+      "trigger": "permanentLeaves",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "when": "triggeredInExile",
+      "effects": [
+        {
+          "gainLife": "triggeredPower"
+        }
+      ],
+      "text": "Whenever a creature other than Captain Marvel is exiled from the battlefield, you gain life equal to its power."
+    }
+  ]
+}

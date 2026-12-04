@@ -1,0 +1,38 @@
+{
+  "name": "Mister Hyde, Monster Within",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "chooseCount": 1,
+      "text": "At the beginning of your upkeep, choose one —",
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on Mister Hyde.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        },
+        {
+          "text": "Remove a counter from a creature you control. If you do, draw a card.",
+          "effects": [
+            {
+              "mayPay": "Remove a counter from a creature you control?",
+              "cost": {
+                "removeCountersFromCreatures": 1
+              },
+              "must": true,
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

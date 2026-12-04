@@ -1,0 +1,35 @@
+{
+  "name": "Wakandan Royal Guard",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Hero",
+              "other": true
+            }
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "target"
+            }
+          ],
+          "else": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on target creature. If that creature is another Hero, put two +1/+1 counters on it instead."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Crimson Cowl, Master of Evil",
+  "abilities": [
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "token": false,
+        "controller": "you",
+        "attackingYourOpponent": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Villain",
+            "types": "Creature — Villain",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever one or more nontoken Villains you control attack a player, you create a 2/1 black Villain creature token with menace."
+    }
+  ]
+}

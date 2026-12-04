@@ -1,0 +1,43 @@
+{
+  "name": "Iron Man, Titan of Innovation",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        },
+        {
+          "mayPay": "Sacrifice a noncreature artifact?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "artifact"
+              ],
+              "not": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "search": {
+                "types": [
+                  "artifact"
+                ]
+              },
+              "manaValueIs": {
+                "quantity": "sacrificedManaValue",
+                "offset": 1
+              },
+              "to": "battlefield",
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "Genius Industrialist — Whenever Iron Man attacks, create a Treasure token, then you may sacrifice a noncreature artifact. If you do, search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put it onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

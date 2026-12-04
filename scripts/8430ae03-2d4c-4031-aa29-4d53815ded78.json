@@ -1,0 +1,66 @@
+{
+  "name": "Negative Zone Portal",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "target card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Exile target card from an opponent's graveyard. If it's a creature card, draw a card."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "atLeast": {
+          "cardsExiledWithSource": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "value": 4
+      },
+      "effects": [
+        {
+          "flipCoin": true,
+          "lost": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "putRandomExiledWithThis": {
+                "toHand": true
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if there are four or more creature cards exiled with this artifact, flip a coin. If you lose the flip, sacrifice this artifact and return a card exiled with it at random to its owner's hand."
+    }
+  ]
+}

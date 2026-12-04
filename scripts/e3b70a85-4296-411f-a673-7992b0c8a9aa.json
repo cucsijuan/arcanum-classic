@@ -1,0 +1,34 @@
+{
+  "name": "Attuma, Atlantean Warlord",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Merfolk",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Merfolk you control get +1/+1."
+    },
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Merfolk",
+        "controller": "you",
+        "attackingYourOpponent": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more Merfolk you control attack a player, draw a card."
+    }
+  ]
+}

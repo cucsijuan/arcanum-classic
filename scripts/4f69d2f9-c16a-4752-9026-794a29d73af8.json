@@ -1,0 +1,49 @@
+{
+  "name": "Robot Domination",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        },
+        {
+          "counters": 1,
+          "kind": "plan",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more creature cards are put into your graveyard from anywhere, you draw a card, lose 1 life, and put a plan counter on this enchantment."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "plan",
+      "reachesCount": 3,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Robot Villain",
+            "types": "Artifact Creature — Robot Villain",
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "When the third plan counter is put on this enchantment, sacrifice it and create three 2/2 colorless Robot Villain artifact creature tokens."
+    }
+  ]
+}

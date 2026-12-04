@@ -1,0 +1,38 @@
+{
+  "name": "Infinity Formula",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          2
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "gainLife": 2
+              }
+            ],
+            "text": "Whenever this creature attacks, you gain 2 life."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+2 and has \"Whenever this creature attacks, you gain 2 life.\""
+    }
+  ]
+}

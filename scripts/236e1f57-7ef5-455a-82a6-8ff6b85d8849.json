@@ -1,0 +1,27 @@
+{
+  "name": "Nine Lives",
+  "preventDamageToYouAddCounter": "incarnation",
+  "abilities": [
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "incarnation",
+      "reachesCount": 9,
+      "effects": [
+        {
+          "exile": "self"
+        }
+      ],
+      "text": "When there are nine or more incarnation counters on this enchantment, exile it."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "loseGame": true
+        }
+      ],
+      "text": "When this enchantment leaves the battlefield, you lose the game."
+    }
+  ]
+}

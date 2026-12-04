@@ -1,0 +1,37 @@
+{
+  "name": "Red Hulk",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              {
+                "kind": "any",
+                "filter": {
+                  "other": true
+                },
+                "text": "any other target"
+              }
+            ],
+            "effects": [
+              {
+                "damage": {
+                  "counters": "+1/+1"
+                },
+                "to": "target"
+              }
+            ],
+            "text": "Red Hulk deals damage equal to the number of +1/+1 counters on him to any other target."
+          }
+        }
+      ],
+      "text": "Enrage — Whenever Red Hulk is dealt damage, put a +1/+1 counter on him. When you do, he deals damage equal to the number of +1/+1 counters on him to any other target."
+    }
+  ]
+}

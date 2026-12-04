@@ -1,0 +1,30 @@
+{
+  "name": "Training Regimen",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "hasCounterKind": "+1/+1"
+        },
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Creatures you control with +1/+1 counters on them have trample."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

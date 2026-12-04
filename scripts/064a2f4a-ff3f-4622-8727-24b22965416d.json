@@ -1,0 +1,34 @@
+{
+  "name": "H.E.R.B.I.E., Lovable Robot",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, surveil 1."
+    },
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{1}, {T}: Add one mana of any color."
+    }
+  ]
+}

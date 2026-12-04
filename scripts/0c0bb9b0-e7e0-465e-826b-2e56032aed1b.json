@@ -1,0 +1,34 @@
+{
+  "name": "Stunning Shot",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to one target creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to one target creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "counters": 2,
+        "what": "target"
+      },
+      {
+        "tap": "target2"
+      },
+      {
+        "counters": 1,
+        "kind": "stun",
+        "what": "target2"
+      }
+    ],
+    "text": "Put two +1/+1 counters on up to one target creature you control. Tap up to one target creature an opponent controls and put a stun counter on it."
+  }
+}

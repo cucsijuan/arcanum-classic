@@ -1,0 +1,36 @@
+{
+  "name": "The Thanos-Copter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "subtype": "Vehicle",
+              "controller": "you"
+            }
+          },
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "When The Thanos-Copter enters, Vehicles you control become artifact creatures until end of turn."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "subtype": "Vehicle",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a Vehicle you control deals combat damage to a player, draw a card."
+    }
+  ]
+}

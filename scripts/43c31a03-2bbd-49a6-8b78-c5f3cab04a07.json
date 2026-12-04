@@ -1,0 +1,34 @@
+{
+  "name": "Doctor Strange, Surgeon",
+  "replaces": [
+    "DoubleLifeGain"
+  ],
+  "abilities": [
+    {
+      "trigger": "eachBeginCombat",
+      "if": {
+        "lifeAboveStarting": 10
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "At the beginning of each combat, if you have at least 10 life more than your starting life total, creatures you control get +2/+2 and gain vigilance until end of turn."
+    }
+  ]
+}

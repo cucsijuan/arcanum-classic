@@ -1,0 +1,63 @@
+{
+  "name": "Black Panther, Wakandan King",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Survey the Realm — Whenever Black Panther or another creature you control enters, put a +1/+1 counter on target land you control."
+    },
+    {
+      "cost": "{3}",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "text": "target land you control"
+        },
+        "creature"
+      ],
+      "effects": [
+        {
+          "moveAllCounters": {
+            "from": "target",
+            "to": "target2",
+            "kind": "+1/+1"
+          }
+        },
+        {
+          "if": {
+            "atLeast": "countersRemovedThisWay",
+            "value": 1
+          },
+          "then": [
+            {
+              "gainLife": "countersRemovedThisWay"
+            },
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Mine Vibranium — {3}: Move all +1/+1 counters from target land you control onto target creature. If one or more +1/+1 counters are moved this way, you gain that much life and draw a card."
+    }
+  ]
+}

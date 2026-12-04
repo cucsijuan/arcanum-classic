@@ -1,0 +1,39 @@
+{
+  "name": "Helicarrier Strike",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "inCombat": true
+        },
+        "text": "target attacking or blocking creature"
+      }
+    ],
+    "effects": [
+      {
+        "damage": 2,
+        "to": "target"
+      }
+    ],
+    "text": "Helicarrier Strike deals 2 damage to target attacking or blocking creature. If this spell was cast using teamwork, it deals 4 damage to that creature instead.",
+    "whenAdditionalCostPaid": {
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "inCombat": true
+          },
+          "text": "target attacking or blocking creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 4,
+          "to": "target"
+        }
+      ],
+      "text": "Helicarrier Strike deals 4 damage to target attacking or blocking creature."
+    }
+  }
+}

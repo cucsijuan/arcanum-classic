@@ -1,0 +1,41 @@
+{
+  "name": "Whiplash, Vengeful Engineer",
+  "entersTapped": true,
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "atLeast": {
+          "count": {
+            "subtype": "Equipment",
+            "attachedToSource": true,
+            "controller": "any"
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "loseLife": {
+            "count": {
+              "subtype": "Equipment",
+              "attachedToSource": true,
+              "controller": "any"
+            }
+          },
+          "who": "opponents"
+        },
+        {
+          "gainLife": {
+            "count": {
+              "subtype": "Equipment",
+              "attachedToSource": true,
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "Whenever Whiplash attacks, if he's equipped, each opponent loses X life and you gain X life, where X is the number of Equipment attached to him."
+    }
+  ]
+}

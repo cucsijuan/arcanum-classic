@@ -1,0 +1,84 @@
+{
+  "name": "The Super Hero Civil War",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targetsTotalManaValueAtMost": 6,
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures with total mana value 6 or less"
+        },
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures with total mana value 6 or less"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "whileSource": true
+        },
+        {
+          "gainControl": "target2",
+          "whileSource": true
+        }
+      ],
+      "text": "I — Gain control of up to two target creatures with total mana value 6 or less for as long as this Saga remains on the battlefield."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "II — Creatures you control get +1/+1 and gain vigilance until end of turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targetRule": "allDifferent",
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "target",
+          "with": "target2"
+        }
+      ],
+      "text": "III — Target creature you control fights up to one other target creature."
+    }
+  ]
+}

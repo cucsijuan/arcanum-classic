@@ -1,0 +1,30 @@
+{
+  "name": "S.H.I.E.L.D. Spy Kit",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "untap": "attached"
+        },
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever equipped creature attacks alone, untap it and scry 1."
+    }
+  ]
+}

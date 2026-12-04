@@ -1,0 +1,40 @@
+{
+  "name": "Costume Closet",
+  "entersWithCounters": 2,
+  "abilities": [
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "moveCounter": {
+            "kind": "+1/+1",
+            "from": "self",
+            "to": "target"
+          }
+        }
+      ],
+      "text": "{T}: Move a +1/+1 counter from this artifact onto target creature you control. Activate only as a sorcery."
+    },
+    {
+      "trigger": "permanentLeaves",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "modified": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a modified creature you control leaves the battlefield, put a +1/+1 counter on this artifact."
+    }
+  ]
+}

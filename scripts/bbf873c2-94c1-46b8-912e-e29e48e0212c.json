@@ -1,0 +1,43 @@
+{
+  "name": "Iron Fist, Living Weapon",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "spellTargets": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "become": "self",
+          "abilities": [
+            {
+              "cost": "{T}",
+              "targets": [
+                {
+                  "kind": "any",
+                  "filter": {
+                    "other": true
+                  },
+                  "text": "any other target"
+                }
+              ],
+              "effects": [
+                {
+                  "damage": {
+                    "power": "self"
+                  },
+                  "to": "target"
+                }
+              ],
+              "text": "{T}: Iron Fist deals damage equal to his power to any other target."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell that targets a creature you control, Iron Fist gains \"{T}: Iron Fist deals damage equal to his power to any other target\" until end of turn."
+    }
+  ]
+}

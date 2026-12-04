@@ -1,0 +1,123 @@
+{
+  "name": "Atlantis Attacks",
+  "spell": {
+    "text": "Choose one. If this spell was cast using teamwork, choose both instead.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target player creates a 6/5 blue Leviathan creature token with hexproof.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "tokens": 1,
+            "for": "target",
+            "token": {
+              "name": "Leviathan",
+              "types": "Creature — Leviathan",
+              "colors": [
+                "U"
+              ],
+              "power": 6,
+              "toughness": 5,
+              "keywords": [
+                "Hexproof"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "Return one or two target nonland permanents to their owners' hands.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent"
+          },
+          {
+            "kind": "permanent",
+            "optional": true,
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "another target nonland permanent"
+          }
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "bounce": "eachTarget"
+          }
+        ]
+      }
+    ],
+    "whenAdditionalCostPaid": {
+      "text": "Choose both —",
+      "chooseCount": 2,
+      "modes": [
+        {
+          "text": "Target player creates a 6/5 blue Leviathan creature token with hexproof.",
+          "targets": [
+            "player"
+          ],
+          "effects": [
+            {
+              "tokens": 1,
+              "for": "target",
+              "token": {
+                "name": "Leviathan",
+                "types": "Creature — Leviathan",
+                "colors": [
+                  "U"
+                ],
+                "power": 6,
+                "toughness": 5,
+                "keywords": [
+                  "Hexproof"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "Return one or two target nonland permanents to their owners' hands.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "filter": {
+                "not": [
+                  "land"
+                ]
+              },
+              "text": "target nonland permanent"
+            },
+            {
+              "kind": "permanent",
+              "optional": true,
+              "filter": {
+                "not": [
+                  "land"
+                ]
+              },
+              "text": "another target nonland permanent"
+            }
+          ],
+          "targetRule": "allDifferent",
+          "effects": [
+            {
+              "bounce": "eachTarget"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

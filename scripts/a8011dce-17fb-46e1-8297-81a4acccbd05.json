@@ -1,0 +1,42 @@
+{
+  "name": "Mister Fantastic",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, draw a card."
+    },
+    {
+      "cost": "{R}{G}{W}{U}, {T}",
+      "targets": [
+        {
+          "kind": "ability",
+          "controller": "you",
+          "triggeredOnly": true,
+          "text": "target triggered ability you control"
+        }
+      ],
+      "effects": [
+        {
+          "copyAbility": "target",
+          "count": 2
+        }
+      ],
+      "text": "{R}{G}{W}{U}, {T}: Copy target triggered ability you control twice. You may choose new targets for the copies."
+    }
+  ]
+}

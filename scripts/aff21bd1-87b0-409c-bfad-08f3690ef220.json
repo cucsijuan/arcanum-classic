@@ -1,0 +1,45 @@
+{
+  "name": "Killmonger, Ruthless Usurper",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "artifact"
+                ],
+                "controller": "any",
+                "controlledByDefender": true
+              }
+            },
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever Killmonger attacks, he gets +1/+0 until end of turn for each artifact defending player controls."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "triggeredPlayer",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever Killmonger deals combat damage to a player, that player sacrifices an artifact of their choice and you create a Treasure token."
+    }
+  ]
+}

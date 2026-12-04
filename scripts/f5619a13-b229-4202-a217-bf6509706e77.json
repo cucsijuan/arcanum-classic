@@ -1,0 +1,25 @@
+{
+  "name": "Queen Mother Ramonda",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When Queen Mother Ramonda enters, you become the monarch."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "maxPower": 2
+        },
+        "cantAttackYou": true,
+        "while": "monarch"
+      },
+      "text": "As long as you're the monarch, creatures with power 2 or less can't attack you."
+    }
+  ]
+}

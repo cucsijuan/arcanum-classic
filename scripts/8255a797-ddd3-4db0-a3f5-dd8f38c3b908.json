@@ -1,0 +1,35 @@
+{
+  "name": "Captain America's Shield",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          8
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Equipped creature gets +0/+8 and has vigilance."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever equipped creature attacks, tap target creature defending player controls."
+    }
+  ]
+}

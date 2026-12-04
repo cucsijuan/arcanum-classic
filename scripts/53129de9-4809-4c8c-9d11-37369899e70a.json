@@ -1,0 +1,38 @@
+{
+  "name": "Fight for the Throne",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "counters": 1,
+        "what": "target"
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      },
+      {
+        "whenDiesThisTurn": "target2",
+        "effects": [
+          {
+            "if": "youControlYourCommander",
+            "then": [
+              {
+                "becomeMonarch": "you"
+              }
+            ]
+          }
+        ],
+        "text": "When the creature an opponent controls dies this turn, if you control your commander, you become the monarch."
+      }
+    ],
+    "text": "Put a +1/+1 counter on target creature you control. Then it fights target creature an opponent controls. When the creature an opponent controls dies this turn, if you control your commander, you become the monarch."
+  }
+}

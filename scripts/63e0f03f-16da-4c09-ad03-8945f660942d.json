@@ -1,0 +1,50 @@
+{
+  "name": "Daughter of the Deep",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Merfolk",
+            "types": "Creature — Merfolk",
+            "colors": [
+              "U"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, create a 1/1 blue Merfolk creature token."
+    },
+    {
+      "cost": "{U}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Merfolk"
+          },
+          "text": "target Merfolk"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{U}, {T}: Target Merfolk can't be blocked this turn."
+    }
+  ]
+}

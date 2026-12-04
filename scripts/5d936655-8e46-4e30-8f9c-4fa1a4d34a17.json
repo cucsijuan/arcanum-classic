@@ -1,0 +1,41 @@
+{
+  "name": "Storm, Shaker of Skies",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ],
+                "keyword": "Flying"
+              }
+            ]
+          },
+          "text": "up to one target artifact, enchantment, or creature with flying"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When Storm enters, destroy up to one target artifact, enchantment, or creature with flying."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Lucky the Pizza Dog",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Cat"
+          },
+          {
+            "subtype": "Dog"
+          },
+          {
+            "subtype": "Hero"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "Whenever you cast a Cat, Dog, or Hero spell, create a Food token."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": "gainedLife",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of each end step, if you gained life this turn, put a +1/+1 counter on Lucky."
+    }
+  ]
+}

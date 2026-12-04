@@ -1,0 +1,50 @@
+{
+  "name": "Black Panther, Most Dangerous",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "targets": [
+        {
+          "kind": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "any other target"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever Black Panther is dealt damage, he deals that much damage to any other target."
+    },
+    {
+      "cost": "{5}{W}{W}",
+      "powerUp": true,
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        },
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "Power-up — {5}{W}{W}: Put two +1/+1 counters on Black Panther. Other creatures you control get +2/+2 until end of turn."
+    }
+  ]
+}

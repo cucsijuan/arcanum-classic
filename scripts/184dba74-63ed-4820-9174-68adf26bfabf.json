@@ -1,0 +1,46 @@
+{
+  "name": "Justice, Vance Astrovik",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "token": false
+          },
+          "text": "up to one target nonland, nontoken permanent"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When Justice enters, return up to one target nonland, nontoken permanent to its owner's hand."
+    },
+    {
+      "trigger": "permanentLeaves",
+      "filter": {
+        "not": [
+          "land"
+        ],
+        "other": true,
+        "controller": "you"
+      },
+      "when": "triggeredInHand",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another nonland permanent you control is returned to its owner's hand, put a +1/+1 counter on Justice."
+    }
+  ]
+}

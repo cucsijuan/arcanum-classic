@@ -1,0 +1,42 @@
+{
+  "name": "Winter Soldier, Icy Assassin",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "subtype": "Equipment",
+              "attachedToSource": true,
+              "controller": "any"
+            },
+            "times": 2
+          },
+          0
+        ]
+      },
+      "text": "Winter Soldier gets +2/+0 for each Equipment attached to him."
+    },
+    {
+      "cost": "{3}{W}{B}, fromGraveyard",
+      "effects": [
+        {
+          "reanimate": "self",
+          "counters": 1,
+          "counterKind": "finality"
+        },
+        {
+          "attach": {
+            "choose": {
+              "subtype": "Equipment",
+              "controller": "you"
+            }
+          },
+          "to": "self"
+        }
+      ],
+      "text": "{3}{W}{B}: Return this card from your graveyard to the battlefield with a finality counter on him. Then you may attach an Equipment you control to him."
+    }
+  ]
+}

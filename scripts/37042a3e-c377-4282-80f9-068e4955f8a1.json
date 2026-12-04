@@ -1,0 +1,55 @@
+{
+  "name": "Doombot Harbinger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Mill four cards?",
+          "effects": [
+            {
+              "mill": 4
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may mill four cards."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "may": "Exile this card?",
+          "effects": [
+            {
+              "exile": "self"
+            },
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "types": [
+                        "creature"
+                      ]
+                    },
+                    "text": "target creature card from your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "bounce": "target"
+                  }
+                ],
+                "text": "Return target creature card from your graveyard to your hand."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may exile this card. When you do, return target creature card from your graveyard to your hand."
+    }
+  ]
+}

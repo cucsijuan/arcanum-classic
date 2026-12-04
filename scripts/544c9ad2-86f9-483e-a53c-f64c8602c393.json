@@ -1,0 +1,43 @@
+{
+  "name": "Damocles Base, Sword of Kang",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "villainousChoice": "triggeredPlayer",
+          "options": [
+            {
+              "text": "Sacrifice a nontoken creature",
+              "effects": [
+                {
+                  "sacrifice": 1,
+                  "who": "triggeredPlayer",
+                  "filter": {
+                    "types": [
+                      "creature"
+                    ],
+                    "token": false
+                  }
+                }
+              ]
+            },
+            {
+              "text": "Lose 2 life and the attacking player draws two cards",
+              "effects": [
+                {
+                  "loseLife": 2,
+                  "who": "triggeredPlayer"
+                },
+                {
+                  "draw": 2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Damocles Base deals combat damage to a player, that player faces a villainous choice — They sacrifice a nontoken creature of their choice, or they lose 2 life and you draw two cards."
+    }
+  ]
+}

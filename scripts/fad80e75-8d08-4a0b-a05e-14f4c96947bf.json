@@ -1,0 +1,58 @@
+{
+  "name": "Doctor Spectrum",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "text": "When Doctor Spectrum enters, choose one —",
+      "modes": [
+        {
+          "text": "Create a 0/4 colorless Wall creature token with defender.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Wall",
+                "types": "Creature — Wall",
+                "power": 0,
+                "toughness": 4,
+                "keywords": [
+                  "Defender"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "Put a +1/+1 counter on each other Hero you control.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Hero",
+                  "other": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "Destroy target enchantment.",
+          "targets": [
+            "enchantment"
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

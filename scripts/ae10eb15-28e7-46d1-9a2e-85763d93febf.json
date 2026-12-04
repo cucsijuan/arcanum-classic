@@ -1,0 +1,43 @@
+{
+  "name": "T'Challa, the Black Panther",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Vibranium",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever T'Challa enters or attacks, create a tapped Vibranium token."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Vibranium",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever T'Challa enters or attacks, create a tapped Vibranium token."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "minManaValue": 4
+      },
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast an artifact spell with mana value 4 or greater, put two +1/+1 counters on T'Challa."
+    }
+  ]
+}

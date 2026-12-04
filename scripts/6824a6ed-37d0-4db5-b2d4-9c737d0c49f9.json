@@ -1,0 +1,78 @@
+{
+  "name": "Viper, Cruel Conspirator",
+  "abilities": [
+    {
+      "cost": "{B}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attackingAlone": true
+          },
+          "text": "target creature that's attacking alone"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{B}: Target creature that's attacking alone gets +1/+1 until end of turn."
+    },
+    {
+      "cost": "{B}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attackingAlone": true
+          },
+          "text": "target creature that's attacking alone"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Deathtouch",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Deathtouch"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Lifelink",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Lifelink"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{B}: Target creature that's attacking alone gains your choice of deathtouch or lifelink until end of turn."
+    }
+  ]
+}

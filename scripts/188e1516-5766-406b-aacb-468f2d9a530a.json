@@ -1,0 +1,41 @@
+{
+  "name": "Iron Man, Tony Stark",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          0
+        ],
+        "filter": {
+          "attacking": true
+        }
+      },
+      "text": "Attacking creatures you control get +1/+0."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "R"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Robot Hero",
+            "types": "Artifact Creature — Robot Hero",
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a red spell, create a 2/1 colorless Robot Hero artifact creature token with flying."
+    }
+  ]
+}

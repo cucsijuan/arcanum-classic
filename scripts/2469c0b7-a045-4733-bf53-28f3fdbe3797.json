@@ -1,0 +1,34 @@
+{
+  "name": "Cosmic Crucible",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "addManaCombination": 4
+        }
+      ],
+      "text": "At the beginning of your first main phase, add four mana in any combination of colors."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Copy that spell?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "copySpell": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may copy it. You may choose new targets for the copy. Do this only once each turn."
+    }
+  ]
+}

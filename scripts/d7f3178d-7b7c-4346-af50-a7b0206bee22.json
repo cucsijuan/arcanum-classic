@@ -1,0 +1,69 @@
+{
+  "name": "Origin of the Avengers",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "I — Scry 2."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Hero",
+            "maxManaValue": 3
+          },
+          "one": true
+        },
+        {
+          "if": {
+            "not": {
+              "atLeast": "enteredThisWay",
+              "value": 1
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "II — You may put a Hero creature card with mana value 3 or less from your hand onto the battlefield. If you don't, draw a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "III — Put a +1/+1 counter on each creature you control."
+    }
+  ]
+}

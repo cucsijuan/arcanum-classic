@@ -1,0 +1,30 @@
+{
+  "name": "Nico Minoru, Runaway",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "notCastFromHand": true
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever you cast a spell from anywhere other than your hand, Nico Minoru deals 2 damage to each opponent."
+    },
+    {
+      "cost": "{2}{R}, {T}, discard",
+      "effects": [
+        {
+          "discover": 99,
+          "anyNonland": true,
+          "restStaysExiled": true,
+          "notCastStaysExiled": true
+        }
+      ],
+      "text": "{2}{R}, {T}, Discard a card: Exile cards from the top of your library until you exile a nonland card. You may cast that card without paying its mana cost."
+    }
+  ]
+}

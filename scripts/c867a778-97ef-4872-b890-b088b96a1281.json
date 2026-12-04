@@ -1,0 +1,46 @@
+{
+  "name": "Jennifer Walters // The Sensational She-Hulk",
+  "opponentsCantCastDuringYourTurn": true,
+  "abilities": [
+    {
+      "cost": "{3}{G}{W}{W}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{3}{G}{W}{W}: Transform Jennifer Walters. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "opponentsCantCastDuringYourTurn": true,
+    "abilities": [
+      {
+        "trigger": "creatureDealtDamage",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you"
+        },
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "may": "Have The Sensational She-Hulk deal that much damage to any target?",
+            "oncePerTurn": true,
+            "effects": [
+              {
+                "damage": "triggerAmount",
+                "to": "target"
+              }
+            ]
+          }
+        ],
+        "text": "Whenever a creature you control is dealt damage, you may have The Sensational She-Hulk deal that much damage to any target. Do this only once each turn."
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Ultron, Artificial Malevolence",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "token": false,
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2} to create a token copy of it?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "if": {
+                "triggered": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "copy": "triggered"
+                }
+              ],
+              "else": [
+                {
+                  "copy": "triggered",
+                  "addTypes": [
+                    "creature"
+                  ],
+                  "setPower": 2,
+                  "setToughness": 2,
+                  "addSubtypes": [
+                    "Robot",
+                    "Villain"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken artifact you control enters, you may pay {2}. If you do, create a token that's a copy of it. If the token isn't a creature, it becomes a 2/2 Robot Villain creature in addition to its other types."
+    }
+  ]
+}

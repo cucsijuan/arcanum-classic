@@ -1,0 +1,97 @@
+{
+  "name": "Sauron, Dino Devotee",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Cure Cancer — You gain 3 life.",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        },
+        {
+          "text": "Turn People into Dinosaurs — Put a saurian counter on another target creature. It's a green Dinosaur with base power and toughness 5/5 for as long as it has a saurian counter on it.",
+          "targets": [
+            {
+              "kind": "creature",
+              "filter": {
+                "other": true
+              },
+              "text": "another target creature"
+            }
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "saurian",
+              "what": "target"
+            },
+            {
+              "become": "target",
+              "setColors": [
+                "G"
+              ],
+              "setSubtypes": [
+                "Dinosaur"
+              ],
+              "power": 5,
+              "toughness": 5,
+              "whileCounter": "saurian"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Sauron enters or attacks, choose one —"
+    },
+    {
+      "trigger": "attacks",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Cure Cancer — You gain 3 life.",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        },
+        {
+          "text": "Turn People into Dinosaurs — Put a saurian counter on another target creature. It's a green Dinosaur with base power and toughness 5/5 for as long as it has a saurian counter on it.",
+          "targets": [
+            {
+              "kind": "creature",
+              "filter": {
+                "other": true
+              },
+              "text": "another target creature"
+            }
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "saurian",
+              "what": "target"
+            },
+            {
+              "become": "target",
+              "setColors": [
+                "G"
+              ],
+              "setSubtypes": [
+                "Dinosaur"
+              ],
+              "power": 5,
+              "toughness": 5,
+              "whileCounter": "saurian"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Sauron enters or attacks, choose one —"
+    }
+  ]
+}

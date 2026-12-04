@@ -1,0 +1,28 @@
+{
+  "name": "Bionic Blow",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one other target creature"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          "X",
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "bite": "target",
+        "to": "target2"
+      }
+    ],
+    "text": "Target creature you control gets +X/+0 until end of turn. Then it deals damage equal to its power to up to one other target creature."
+  }
+}

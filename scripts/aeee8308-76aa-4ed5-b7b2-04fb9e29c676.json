@@ -1,0 +1,29 @@
+{
+  "name": "Voracious Brood",
+  "entersWithCounters": {
+    "graveyard": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "batched": true,
+      "sumAmounts": true,
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": "triggerAmount",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more creature cards are put into your graveyard from anywhere, put that many +1/+1 counters on this creature."
+    }
+  ]
+}

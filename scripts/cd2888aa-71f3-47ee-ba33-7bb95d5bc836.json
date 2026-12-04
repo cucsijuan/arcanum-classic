@@ -1,0 +1,35 @@
+{
+  "name": "Villainous Hideout",
+  "tapForMana": "{C}",
+  "extraMana": [
+    {
+      "types": "any",
+      "onlyFor": {
+        "subtype": "Villain"
+      },
+      "abilitiesToo": true
+    }
+  ],
+  "abilities": [
+    {
+      "cost": "{3}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Villain"
+          },
+          "text": "target Villain you control"
+        }
+      ],
+      "effects": [
+        {
+          "connive": "target"
+        }
+      ],
+      "text": "{3}, {T}: Target Villain you control connives. Activate only as a sorcery."
+    }
+  ]
+}

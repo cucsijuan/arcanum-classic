@@ -1,0 +1,30 @@
+{
+  "name": "Pick Up the Pace",
+  "castExiledWithThis": {
+    "filter": {},
+    "play": true,
+    "while": {
+      "atLeast": "creaturesAttackedThisTurn",
+      "value": 1
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "enteredThisTurn": true
+      },
+      "effects": [
+        {
+          "exileTop": 1,
+          "linked": true
+        }
+      ],
+      "text": "Whenever a creature you control that entered this turn attacks, exile the top card of your library."
+    }
+  ]
+}

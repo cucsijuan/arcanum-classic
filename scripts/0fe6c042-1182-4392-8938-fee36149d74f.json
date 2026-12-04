@@ -1,0 +1,33 @@
+{
+  "name": "Baron Helmut Zemo",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "B"
+        ],
+        "castFromHand": true
+      },
+      "effects": [
+        {
+          "connive": "self"
+        }
+      ],
+      "text": "Whenever you cast a black spell from your hand, Baron Helmut Zemo connives."
+    },
+    {
+      "cost": "",
+      "exileBlackSymbols": 15,
+      "activateIf": "attackedThisTurn",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "castCopiesOfExiledFree": "exiledForCost",
+          "max": 3
+        }
+      ],
+      "text": "Boast — Exile any number of black cards from your graveyard with fifteen or more black mana symbols among their mana costs: Copy those exiled cards. You may cast up to three of the copies without paying their mana costs. (Activate only if this creature attacked this turn and only once each turn.)"
+    }
+  ]
+}

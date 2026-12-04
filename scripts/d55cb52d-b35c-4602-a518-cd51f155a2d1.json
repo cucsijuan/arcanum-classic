@@ -1,0 +1,60 @@
+{
+  "name": "Human Torch",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying",
+            "Double strike",
+            "Haste"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, Human Torch gains flying, double strike, and haste until end of turn."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {R}{G}{W}{U}?",
+          "mana": "{R}{G}{W}{U}",
+          "effects": [
+            {
+              "whenDealsCombatDamageThisTurn": "self",
+              "effects": [
+                {
+                  "if": "triggeredPlayerIsOpponent",
+                  "then": [
+                    {
+                      "damage": "triggerAmount",
+                      "to": "otherOpponents"
+                    }
+                  ]
+                }
+              ],
+              "text": "Whenever he deals combat damage to an opponent, he deals that much damage to each other opponent."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Human Torch attacks, you may pay {R}{G}{W}{U}. If you do, until end of turn, whenever he deals combat damage to an opponent, he deals that much damage to each other opponent."
+    }
+  ]
+}

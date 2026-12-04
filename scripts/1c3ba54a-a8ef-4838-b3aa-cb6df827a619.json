@@ -1,0 +1,64 @@
+{
+  "name": "Killmonger, Scourge of Wakanda",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "opponent",
+                    "filter": {
+                      "not": [
+                        "land"
+                      ]
+                    },
+                    "text": "target nonland permanent an opponent controls"
+                  }
+                ],
+                "effects": [
+                  {
+                    "destroy": "target"
+                  }
+                ],
+                "text": "Destroy target nonland permanent an opponent controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Killmonger enters, you may sacrifice another creature. When you do, destroy target nonland permanent an opponent controls."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "graveyard": 2,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "As long as there are two or more creature cards in your graveyard, Killmonger gets +2/+1."
+    }
+  ]
+}

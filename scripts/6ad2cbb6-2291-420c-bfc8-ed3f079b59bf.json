@@ -1,0 +1,33 @@
+{
+  "name": "Tombstone, Career Criminal",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Villain"
+          },
+          "text": "target Villain card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When Tombstone enters, return target Villain card from your graveyard to your hand."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Villain"
+        },
+        "amount": 1
+      },
+      "text": "Villain spells you cast cost {1} less to cast."
+    }
+  ]
+}

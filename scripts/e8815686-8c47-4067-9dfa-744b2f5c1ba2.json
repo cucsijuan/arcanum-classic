@@ -1,0 +1,31 @@
+{
+  "name": "Black Widow, Daring Operative",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3,
+          "who": "you"
+        }
+      ],
+      "text": "When Black Widow enters, mill three cards."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "loseLife": {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever Black Widow deals combat damage to a player, each opponent loses life equal to the number of creature cards in your graveyard."
+    }
+  ]
+}

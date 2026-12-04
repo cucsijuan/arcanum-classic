@@ -1,0 +1,49 @@
+{
+  "name": "Loki, the Deceiver",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Villain",
+            "other": true
+          },
+          "text": "another target Villain you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "tapped": true,
+          "attacking": true,
+          "notLegendary": true,
+          "addSubtypes": [
+            "Illusion"
+          ],
+          "sacrificeAtEndStep": true
+        }
+      ],
+      "text": "Whenever Loki attacks, create a tapped and attacking token that's a copy of another target Villain you control, except it isn't legendary and it's an Illusion in addition to its other types. Sacrifice that token at the beginning of the next end step."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Villain",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more Villains you control deal combat damage to a player, draw a card."
+    }
+  ]
+}

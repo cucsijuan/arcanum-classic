@@ -1,0 +1,56 @@
+{
+  "name": "Ant-Man, Reformed Rogue",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "G"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "Whenever you cast a green spell, Ant-Man gets +1/+0 and gains trample until end of turn."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            -1,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "Whenever you cast a blue spell, Ant-Man gets -1/-0 until end of turn and can't be blocked this turn."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever Ant-Man deals combat damage to a player, draw a card."
+    }
+  ]
+}

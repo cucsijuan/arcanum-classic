@@ -1,0 +1,55 @@
+{
+  "name": "Heroes' Hangout",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Date Night — Exile the top two cards of your library. Choose one of them. Until the end of your next turn, you may play that card.",
+        "effects": [
+          {
+            "exileTopPlayable": 2,
+            "untilNextTurn": true,
+            "chooseOne": true
+          }
+        ]
+      },
+      {
+        "text": "Patrol Night — One or two target creatures each get +1/+0 and gain first strike until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "text": "one or two target creatures"
+          },
+          {
+            "kind": "creature",
+            "optional": true,
+            "text": "one or two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "First strike"
+            ]
+          },
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": "target2",
+            "keywords": [
+              "First strike"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

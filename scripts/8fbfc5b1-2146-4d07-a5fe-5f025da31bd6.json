@@ -1,0 +1,45 @@
+{
+  "name": "Okoye, Mighty and Adored",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When Okoye enters, you become the monarch."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "whenAttacksThisTurn": "target",
+          "when": "defenderIsMonarch",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "triggered",
+              "keywords": [
+                "Double strike",
+                "Trample"
+              ]
+            }
+          ],
+          "text": "Whenever that creature attacks the monarch this turn, it gains double strike and trample until end of turn."
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put a +1/+1 counter on target creature. Whenever that creature attacks the monarch this turn, it gains double strike and trample until end of turn."
+    }
+  ]
+}

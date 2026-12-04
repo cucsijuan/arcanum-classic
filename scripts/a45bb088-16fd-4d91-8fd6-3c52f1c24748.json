@@ -1,0 +1,40 @@
+{
+  "name": "Ancestral Communion",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": "youControlYourCommander",
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "When you cast this spell while you control your commander, copy this spell. You may choose a new target for the copy."
+    }
+  ],
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "text": "target permanent card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      }
+    ],
+    "text": "Return target permanent card from your graveyard to your hand."
+  }
+}

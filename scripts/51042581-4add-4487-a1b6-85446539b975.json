@@ -1,0 +1,88 @@
+{
+  "name": "Age of Ultron",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "perPlayer": true,
+          "optional": true,
+          "filter": {
+            "not": [
+              "artifact"
+            ]
+          },
+          "text": "up to one target nonartifact creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "eachTarget"
+        }
+      ],
+      "text": "I — For each opponent, destroy up to one target nonartifact creature that player controls."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": "opponentCount",
+          "token": {
+            "name": "Robot Villain",
+            "types": "Artifact Creature — Robot Villain",
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "II — For each opponent, you create a 2/2 colorless Robot Villain artifact creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "allTypes": [
+                "artifact",
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Deathtouch"
+          ]
+        },
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "allTypes": [
+                "artifact",
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "III — Artifact creatures you control gain deathtouch until end of turn. Put a +1/+1 counter on each of them."
+    }
+  ]
+}

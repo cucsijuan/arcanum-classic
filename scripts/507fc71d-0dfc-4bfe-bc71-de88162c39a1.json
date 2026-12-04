@@ -1,0 +1,39 @@
+{
+  "name": "Iron Man, Modern Marvel",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other artifact creatures you control get +1/+1."
+    },
+    {
+      "trigger": "attacks",
+      "if": {
+        "control": {
+          "allTypes": [
+            "artifact",
+            "creature"
+          ],
+          "other": true
+        }
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever Iron Man attacks, if you control another artifact creature, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Absorbing Man",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ],
+                "notSubtype": "Aura"
+              },
+              {
+                "types": [
+                  "land"
+                ]
+              }
+            ]
+          },
+          "text": "up to one target artifact, non-Aura enchantment, or land"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "exceptName": "Absorbing Man",
+          "addLegendary": true,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Human",
+            "Villain"
+          ],
+          "setPower": 4,
+          "setToughness": 4,
+          "keywords": [
+            "Vigilance"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "At the beginning of your first main phase, until your next turn, Absorbing Man becomes a copy of up to one target artifact, non-Aura enchantment, or land, except his name is Absorbing Man, he's a legendary 4/4 Human Villain creature in addition to his other types, and he has vigilance."
+    }
+  ]
+}

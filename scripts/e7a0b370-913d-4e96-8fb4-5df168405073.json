@@ -1,0 +1,51 @@
+{
+  "name": "The Spear of Bashenga",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "noMonarch",
+      "effects": [
+        {
+          "becomeMonarch": "you"
+        }
+      ],
+      "text": "When The Spear of Bashenga enters, if there is no monarch, you become the monarch."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has vigilance."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "when": "defenderIsMonarch",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controlledByTriggeredPlayer": true,
+          "filter": {
+            "tapped": true,
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target tapped nonland permanent that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Whenever equipped creature attacks the monarch, destroy target tapped nonland permanent that player controls."
+    }
+  ]
+}

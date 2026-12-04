@@ -1,0 +1,31 @@
+{
+  "name": "Lorthos, the Tidemaker",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "upTo": 8,
+          "text": "up to eight target permanents"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {8} to tap the targets?",
+          "mana": "{8}",
+          "effects": [
+            {
+              "tap": "eachTarget"
+            },
+            {
+              "skipNextUntap": "eachTarget"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Lorthos attacks, you may pay {8}. If you do, tap up to eight target permanents. Those permanents don't untap during their controllers' next untap steps."
+    }
+  ]
+}

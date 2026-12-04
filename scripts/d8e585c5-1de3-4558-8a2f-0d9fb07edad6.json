@@ -1,0 +1,54 @@
+{
+  "name": "Storm, Queen of Wakanda",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "self"
+            },
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever Storm attacks, until end of turn, another target attacking creature gains flying and gets +X/+0, where X is Storm's power."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "keyword": "Flying",
+        "attackingYouDirectly": true
+      },
+      "effects": [
+        {
+          "damage": {
+            "power": "self"
+          },
+          "to": "triggered"
+        }
+      ],
+      "text": "Whenever a creature with flying attacks you, Storm deals damage equal to her power to that creature."
+    }
+  ]
+}

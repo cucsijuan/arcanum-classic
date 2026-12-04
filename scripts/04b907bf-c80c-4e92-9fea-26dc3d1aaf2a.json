@@ -1,0 +1,28 @@
+{
+  "name": "Director Nick Fury",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Hero"
+        },
+        "amount": 1
+      },
+      "text": "Hero spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "take": 1,
+          "filter": {
+            "subtype": "Hero"
+          },
+          "reveal": true
+        }
+      ],
+      "text": "Whenever you attack, look at the top four cards of your library. You may reveal a Hero card from among them and put that card into your hand. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

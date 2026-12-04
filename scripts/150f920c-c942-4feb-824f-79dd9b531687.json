@@ -1,0 +1,24 @@
+{
+  "name": "Repulsor Blast",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 5,
+        "to": "target"
+      },
+      {
+        "if": "additionalCostPaid",
+        "then": [
+          {
+            "damage": 2,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Repulsor Blast deals 5 damage to target creature. If this spell was cast using teamwork, it also deals 2 damage to that creature's controller."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Minotaur, Roxxon CEO",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Villain",
+            "types": "Creature — Villain",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Minotaur or another nontoken creature dies, you create a 2/1 black Villain creature token with menace."
+    }
+  ]
+}

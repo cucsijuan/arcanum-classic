@@ -1,0 +1,41 @@
+{
+  "name": "Willie Lumpkin, Postman",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "Willie Lumpkin can't be blocked."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "when": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "may": "Draw a card? If you do, you can't attack that player or permanents they control during your next turn.",
+          "who": "triggeredPlayer",
+          "effects": [
+            {
+              "draw": 1,
+              "who": "triggeredPlayer"
+            },
+            {
+              "cantAttackYouDuringTheirNextTurn": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Willie Lumpkin deals combat damage to an opponent, you draw a card and that player may draw a card. If they do, that player can't attack you or permanents you control during their next turn."
+    }
+  ]
+}

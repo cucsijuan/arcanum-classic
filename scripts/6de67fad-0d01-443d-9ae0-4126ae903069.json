@@ -1,0 +1,44 @@
+{
+  "name": "HYDRA Troopers",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": {
+            "graveyard": 2,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Villain",
+                "types": "Creature — Villain",
+                "colors": [
+                  "B"
+                ],
+                "power": 2,
+                "toughness": 1,
+                "keywords": [
+                  "Menace"
+                ]
+              },
+              "tapped": true
+            }
+          ],
+          "else": [
+            {
+              "mill": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, create a tapped 2/1 black Villain creature token with menace if there are two or more creature cards in your graveyard. Otherwise, mill two cards."
+    }
+  ]
+}

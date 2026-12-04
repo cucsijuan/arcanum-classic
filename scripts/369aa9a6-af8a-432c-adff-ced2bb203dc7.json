@@ -1,0 +1,62 @@
+{
+  "name": "Construct a Cosmic Cube",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Villain",
+            "types": "Creature — Villain",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Menace"
+            ]
+          }
+        },
+        {
+          "counters": 1,
+          "kind": "plan",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, create a 2/1 black Villain creature token with menace and put a plan counter on this enchantment."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "plan",
+      "reachesCount": 7,
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "opponent"
+                ],
+                "effects": [
+                  {
+                    "controlPlayerNextTurn": "target"
+                  }
+                ],
+                "text": "When you do, you control target opponent during their next turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When the seventh plan counter is put on this enchantment, sacrifice it. When you do, you control target opponent during their next turn."
+    }
+  ]
+}

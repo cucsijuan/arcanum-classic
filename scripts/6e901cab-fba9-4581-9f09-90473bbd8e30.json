@@ -1,0 +1,20 @@
+{
+  "name": "Radioactive Man",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "loseLife": "affectedHalfLife",
+              "who": "you"
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever Radioactive Man deals combat damage to a player, that player loses half their life, rounded up."
+    }
+  ]
+}

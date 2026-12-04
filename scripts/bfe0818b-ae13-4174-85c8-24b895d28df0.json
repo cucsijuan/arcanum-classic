@@ -1,0 +1,36 @@
+{
+  "name": "Moon Girl and Devil Dinosaur",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "effects": [
+        {
+          "become": "self",
+          "power": 6,
+          "toughness": 6,
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, until end of turn, Moon Girl and Devil Dinosaur's base power and toughness become 6/6 and they gain trample."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you"
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an artifact you control enters, draw a card. This ability triggers only once each turn."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Taskmaster, Mercenary Mimic",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "targets": [
+        {
+          "kind": "creatureOrGraveyardCreatureCard",
+          "optional": true,
+          "text": "up to one target creature on the battlefield or creature card in a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "untilYourNextTurn": true,
+          "ofGraveyardCard": true,
+          "exceptName": "Taskmaster, Mercenary Mimic",
+          "addLegendary": true,
+          "setTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Human",
+            "Mercenary",
+            "Villain"
+          ]
+        }
+      ],
+      "text": "Photographic Reflexes — At the beginning of your first main phase, until your next turn, Taskmaster becomes a copy of up to one target creature on the battlefield or creature card in a graveyard, except his name is Taskmaster, Mercenary Mimic and he's a legendary Human Mercenary Villain creature."
+    }
+  ]
+}

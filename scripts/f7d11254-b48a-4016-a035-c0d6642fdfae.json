@@ -1,0 +1,34 @@
+{
+  "name": "Thwip!",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target",
+        "keywords": [
+          "Flying"
+        ]
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Spider"
+          }
+        },
+        "then": [
+          {
+            "gainLife": 2
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets +2/+2 and gains flying until end of turn. If it's a Spider, you gain 2 life."
+  }
+}

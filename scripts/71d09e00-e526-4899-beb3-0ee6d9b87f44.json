@@ -1,0 +1,34 @@
+{
+  "name": "Fantastic Bounce",
+  "costReduction": {
+    "amount": 2,
+    "ifTargets": {
+      "types": [
+        "creature"
+      ],
+      "tapped": true
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "This spell costs {2} less to cast if it targets a tapped creature.\nReturn target nonland permanent to its owner's hand.\nDraw a card."
+  }
+}

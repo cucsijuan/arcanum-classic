@@ -1,0 +1,28 @@
+{
+  "name": "Scientist Supreme of A.I.M.",
+  "abilities": [
+    {
+      "cost": "life:2",
+      "activateIf": "yourTurn",
+      "oncePerTurn": true,
+      "targets": [
+        {
+          "kind": "ability",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target activated or triggered ability you control from an artifact source"
+        }
+      ],
+      "effects": [
+        {
+          "copyAbility": "target"
+        }
+      ],
+      "text": "Pay 2 life: Copy target activated or triggered ability you control from an artifact source. You may choose new targets for the copy. Activate only during your turn and only once each turn."
+    }
+  ]
+}

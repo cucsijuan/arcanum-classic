@@ -1,0 +1,38 @@
+{
+  "name": "Alicia Masters, Skilled Sculptor",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, create a Treasure token."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "ownersGainControl": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "Sense the Good — At the beginning of your end step, each player gains control of all creatures they own."
+    }
+  ]
+}
