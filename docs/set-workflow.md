@@ -56,6 +56,14 @@ A booster kind (under `boosters`, e.g. `collector`) may give its own `"pack": {"
 pack, when its picture differs. Measure the seals on that picture: the crimped top and bottom ends, as fractions of the picture
 height. Without them the defaults are 0.07 and 0.06. A kind without its own pack uses the set's.
 
+A booster kind may give `"variants"` instead of `"slots"`: a list of `{"weight": n, "slots": [...]}`, one of which each booster
+opened rolls by weight (`weight` defaults to 1). A themed booster (the `jumpstart` kind) has one variant per theme, and each
+theme's 20 cards are fixed: one slot per printing, `{"count": n, "wildcard": true, "sheets": {"<set>_<number>": 1}}`, with one
+sheet per printing (`{"set": "<code>", "numbers": ["<number>"]}`). Cards from another set (the commander set, a bonus set) use that
+set's code on their sheet. The lists come from the public card database's deck files (type "Jumpstart", with each theme's full-art
+basic), checked against the publisher's article for names and counts. A theme's weight is 1 when its odds are not published, and
+the booster's `description` says so. Such a booster has its own pack picture, like any kind with its own `pack`.
+
 A sheet that holds surge foil printings is marked `"surge": true`. Treatments with different official odds go in separate sheets,
 one per treatment, and the slot weights are those odds (the per-slot percentages as published).
 
@@ -142,10 +150,13 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   Refresh them when the format changes.
 - Commander precons: the official decklists as `decks/<code>-<name>.txt`, with the "official decklist" header line. The exact list,
   with collector numbers, foil flags and the basic land printings, can be taken from the deck files a public card database publishes (they list each card's set, number and finish).
-- Other official decks: 60-card theme decks as `decks/<code>-theme-<name>.txt` and 40-card Welcome Decks as
-  `decks/<code>-welcome-<color>.txt`, with the "official decklist" header line, taken from the same public deck files as the commander
-  precons. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so they are not
-  sold: they are listed in `career/career.json` as `giftDecks` (see *Career*).
+- Other official decks: 60-card theme decks as `decks/<code>-theme-<name>.txt` and Welcome Decks, with the "official decklist" header
+  line, taken from the same public deck files as the commander precons (type "Welcome Deck" for the Welcome Decks). A Welcome Deck
+  sold as one 40-card deck is `decks/<code>-welcome-<color>.txt`. A Welcome Deck sold as two 30-card half-decks (the box's color
+  plus one of the other four colors) is one 60-card file per pair, `decks/<code>-welcome-<color1>-<color2>.txt`, with the colors in
+  white, blue, black, red, green order. Every pair is equally likely, which matches the box: its color is uniform and the other half
+  is uniform among the four. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so
+  they are not sold: they are listed in `career/career.json` as `giftDecks` (see *Career*), one entry per file.
 
 ## 7. Draft ratings
 
@@ -167,6 +178,10 @@ events that take all archetype decks (the Saturday tournament and the monthly ch
 60-card decks are the ten official Foundations Starter Decks (`fdn-starter-*`), so a new set's archetype decks go to neither
 `starter` nor `precons`; a set's official 60-card products (theme decks, starter kits) do go to `precons`. A new set's welcome
 decks go to `giftDecks`, the free decks a prize with `giftDeck` gives (the Saturday tournament's first prize; a season can add it to other events) (see the game's `docs/career-mode.md`, *Store and economy*).
+
+The store sells a booster kind only when `boosterPrices` has a price for it (`set` and `collector` are the usual kinds). A new kind
+needs its entry there, or it is not sold. The `jumpstart` kind is priced at 450, like a Play Booster, since the real product has the
+same retail price.
 
 ### Career texts
 
