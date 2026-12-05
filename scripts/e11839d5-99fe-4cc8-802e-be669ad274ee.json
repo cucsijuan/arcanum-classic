@@ -1,0 +1,27 @@
+{
+  "name": "Cheering Crowd",
+  "abilities": [
+    {
+      "trigger": "eachPrecombatMain",
+      "effects": [
+        {
+          "may": "Put a +1/+1 counter on Cheering Crowd? If you do, you add {C} for each counter on it.",
+          "who": "triggeredPlayer",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self",
+              "by": "triggeredPlayer"
+            },
+            {
+              "addMana": "{C}",
+              "times": "countersOnSelf",
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each player's first main phase, that player may put a +1/+1 counter on this creature. If they do, they add {C} for each counter on it."
+    }
+  ]
+}

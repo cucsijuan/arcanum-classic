@@ -1,0 +1,46 @@
+{
+  "name": "Biorganic Carapace",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "draw": {
+                  "count": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "you",
+                    "modified": true
+                  }
+                }
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, draw a card for each modified creature you control."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has \"Whenever this creature deals combat damage to a player, draw a card for each modified creature you control.\""
+    }
+  ]
+}

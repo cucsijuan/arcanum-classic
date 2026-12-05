@@ -1,0 +1,59 @@
+{
+  "name": "Damage Control Crew",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Repair — Return target card with mana value 4 or greater from your graveyard to your hand.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "minManaValue": 4
+              },
+              "text": "target card with mana value 4 or greater from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Impound — Exile target artifact or enchantment.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "artifact"
+                    ]
+                  },
+                  {
+                    "types": [
+                      "enchantment"
+                    ]
+                  }
+                ]
+              },
+              "text": "target artifact or enchantment"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Strength of Will",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "trigger": "dealtDamage",
+            "effects": [
+              {
+                "counters": "triggerAmount",
+                "what": "self"
+              }
+            ],
+            "text": "Whenever this creature is dealt damage, put that many +1/+1 counters on it."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature you control gains indestructible and \"Whenever this creature is dealt damage, put that many +1/+1 counters on it.\""
+  }
+}

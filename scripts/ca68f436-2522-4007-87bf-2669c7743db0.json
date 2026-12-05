@@ -1,0 +1,41 @@
+{
+  "name": "Spider-Slayer, Hatred Honed",
+  "abilities": [
+    {
+      "trigger": "dealsDamageTo",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Spider",
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "destroy": "triggered"
+        }
+      ],
+      "text": "Whenever Spider-Slayer deals damage to a Spider, destroy that creature."
+    },
+    {
+      "cost": "{6}, exileFromGraveyard",
+      "effects": [
+        {
+          "tokens": 2,
+          "tapped": true,
+          "token": {
+            "name": "Robot",
+            "types": "Artifact Creature — Robot",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{6}, Exile this card from your graveyard: Create two tapped 1/1 colorless Robot artifact creature tokens with flying."
+    }
+  ]
+}

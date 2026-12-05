@@ -1,0 +1,32 @@
+{
+  "name": "Villainous Wrath",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "loseLife": {
+          "count": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "controlledBy": "target"
+        },
+        "who": "target"
+      },
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "Target opponent loses life equal to the number of creatures they control. Then destroy all creatures."
+  }
+}

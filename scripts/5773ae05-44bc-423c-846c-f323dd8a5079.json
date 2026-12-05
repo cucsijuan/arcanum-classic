@@ -1,0 +1,55 @@
+{
+  "name": "Shriek, Treblemaker",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "mayPay": "Discard a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature"
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "target",
+                    "keywords": [
+                      "Can't block"
+                    ]
+                  }
+                ],
+                "text": "When you do, target creature can't block this turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, you may discard a card. When you do, target creature can't block this turn."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Sonic Blast — Whenever a creature an opponent controls dies, Shriek deals 1 damage to that player."
+    }
+  ]
+}

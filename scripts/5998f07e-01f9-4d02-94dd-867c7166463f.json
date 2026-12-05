@@ -1,0 +1,25 @@
+{
+  "name": "Jackal, Genius Geneticist",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "manaValueIsSourcePower": true
+      },
+      "effects": [
+        {
+          "copySpell": "triggered",
+          "notLegendary": true
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a creature spell with mana value equal to Jackal's power, copy that spell, except the copy isn't legendary. Then put a +1/+1 counter on Jackal."
+    }
+  ]
+}

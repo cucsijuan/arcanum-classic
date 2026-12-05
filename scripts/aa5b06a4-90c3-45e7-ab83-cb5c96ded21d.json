@@ -1,0 +1,61 @@
+{
+  "name": "Norman Osborn // Green Goblin",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "Norman Osborn can't be blocked."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "connive": "self"
+        }
+      ],
+      "text": "Whenever Norman Osborn deals combat damage to a player, he connives."
+    },
+    {
+      "cost": "{1}{U}{B}{R}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{1}{U}{B}{R}: Transform Norman Osborn. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "graveyardNonlandHaveMayhem": true,
+    "abilities": [
+      {
+        "spellCost": {
+          "spells": {
+            "fromGraveyard": true
+          },
+          "amount": 2
+        },
+        "text": "Spells you cast from your graveyard cost {2} less to cast."
+      },
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            0,
+            0
+          ]
+        },
+        "text": "Goblin Formula — Each nonland card in your graveyard has mayhem. The mayhem cost is equal to its mana cost."
+      }
+    ]
+  }
+}

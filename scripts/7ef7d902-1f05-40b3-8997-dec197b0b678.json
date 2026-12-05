@@ -1,0 +1,37 @@
+{
+  "name": "Spider-Verse",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "noLegendRuleFor": {
+          "subtype": "Spider"
+        }
+      },
+      "text": "The \"legend rule\" doesn't apply to Spiders you control."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "castNotFromHand": true
+      },
+      "effects": [
+        {
+          "may": "Copy that spell?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "copySpell": "triggered",
+              "gainsHaste": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a spell from anywhere other than your hand, you may copy it. If you do, you may choose new targets for the copy. If the copy is a permanent spell, it gains haste. Do this only once each turn."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Angry Rabble",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "minManaValue": 4
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever you cast a spell with mana value 4 or greater, this creature deals 1 damage to each opponent."
+    },
+    {
+      "cost": "{5}{R}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "{5}{R}: Put two +1/+1 counters on this creature. Activate only as a sorcery."
+    }
+  ]
+}

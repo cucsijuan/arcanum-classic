@@ -94,6 +94,10 @@ a card that the article places in the land slot (a dual land) shows up in the co
 that the odds are derived, and give the number of packs. When the article's slot odds add up to less than 100% "due to rounding",
 scale them up in proportion and say so in the `description`.
 
+A set without a public draft dataset (the download fails, so there is no draft file) takes the Play Booster odds that the article does
+not publish from the public collation dataset's booster sheets instead. The booster's `description` says which odds were derived that
+way (`sets/spm.json` is an example).
+
 A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. Other special foils (such as facet or double rainbow) are shown as traditional foils.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that
@@ -166,7 +170,8 @@ public datasets fails the download and gets no file; the computer drafters then 
 
 A set with no public 17Lands dataset (the download fails and no `ratings/<code>.json` is written) gets its archetype ratings from
 Draftsim's pick order page for that set instead. Open the page in a browser and read its text. Parse each pick line (rank, card name,
-rating out of 5) into a JSON object of card name to rating, one entry per card. That file is an input to the deck builder only (section 6,
+rating out of 5 when the page shows one) into a JSON object of card name to rating, one entry per card. If the page shows only the
+pick order, use a rank-based rating instead, where the higher the number, the better the pick. That file is an input to the deck builder only (section 6,
 `--ratings`), so it is not kept in `ratings/`. The theme file `tools/themes/<code>.json` is written from the set's two-color signpost
 uncommons: for each archetype, a note, a card text regex and the creature types it favors.
 

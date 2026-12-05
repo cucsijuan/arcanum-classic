@@ -1,0 +1,49 @@
+{
+  "name": "Electro, Assaulting Battery",
+  "replaces": [
+    "KeepRedMana"
+  ],
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "addMana": "{R}"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, add {R}."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "mayPayX": "Pay {X}? When you do, Electro deals X damage to target player.",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "player"
+                ],
+                "amount": "X",
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, he deals X damage to target player."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Electro leaves the battlefield, you may pay {X}. When you do, he deals X damage to target player."
+    }
+  ]
+}

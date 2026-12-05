@@ -1,0 +1,28 @@
+{
+  "name": "Lethal Protection",
+  "spell": {
+    "targets": [
+      "creature",
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "up to one target creature card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "bounce": "target2"
+      }
+    ],
+    "text": "Destroy target creature. Return up to one target creature card from your graveyard to your hand."
+  }
+}

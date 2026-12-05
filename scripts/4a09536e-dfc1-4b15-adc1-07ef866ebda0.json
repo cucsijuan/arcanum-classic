@@ -1,0 +1,47 @@
+{
+  "name": "Wall Crawl",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spider",
+            "types": "Creature — Spider",
+            "colors": [
+              "G"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Reach"
+            ]
+          }
+        },
+        {
+          "gainLife": {
+            "count": {
+              "subtype": "Spider"
+            }
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 2/1 green Spider creature token with reach, then you gain 1 life for each Spider you control."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Spider",
+        "pump": [
+          1,
+          1
+        ],
+        "cantBeBlockedBy": {
+          "keyword": "Defender"
+        }
+      },
+      "text": "Spiders you control get +1/+1 and can't be blocked by creatures with defender."
+    }
+  ]
+}

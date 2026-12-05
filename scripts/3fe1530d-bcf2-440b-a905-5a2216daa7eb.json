@@ -1,0 +1,39 @@
+{
+  "name": "Rent Is Due",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Tap two untapped creatures and/or Treasures you control? (Otherwise sacrifice this enchantment.)",
+          "cost": {
+            "tap": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Treasure"
+                }
+              ]
+            },
+            "tapCount": 2
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may tap two untapped creatures and/or Treasures you control. If you do, draw a card. Otherwise, sacrifice this enchantment."
+    }
+  ]
+}

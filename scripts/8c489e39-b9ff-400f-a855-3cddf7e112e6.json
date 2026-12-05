@@ -1,0 +1,40 @@
+{
+  "name": "Sensational Spider-Man",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "stun",
+          "what": "target"
+        },
+        {
+          "removeUpToCounters": 3,
+          "from": {
+            "each": {
+              "controller": "any"
+            }
+          },
+          "kind": "stun",
+          "among": true
+        },
+        {
+          "draw": "countersRemovedThisWay"
+        }
+      ],
+      "text": "Whenever Sensational Spider-Man attacks, tap target creature defending player controls and put a stun counter on it. Then you may remove up to three stun counters from among all permanents. Draw cards equal to the number of stun counters removed this way."
+    }
+  ]
+}

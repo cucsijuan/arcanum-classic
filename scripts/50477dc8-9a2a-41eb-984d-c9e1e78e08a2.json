@@ -1,0 +1,52 @@
+{
+  "name": "Silk, Web Weaver",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Citizen",
+            "types": "Creature — Human Citizen",
+            "colors": [
+              "G",
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever you cast a creature spell, create a 1/1 green and white Human Citizen creature token."
+    },
+    {
+      "cost": "{3}{G}{W}",
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "{3}{G}{W}: Creatures you control get +2/+2 and gain vigilance until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Amazing Alliance",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control get +1/+1."
+    },
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "types": [
+              "creature"
+            ],
+            "supertype": "legendary",
+            "controller": "you"
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "gainLife": {
+            "attacking": {
+              "types": [
+                "creature"
+              ],
+              "supertype": "legendary",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever you attack with one or more legendary creatures, you gain that much life."
+    }
+  ]
+}

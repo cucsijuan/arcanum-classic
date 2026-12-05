@@ -1,0 +1,36 @@
+{
+  "name": "Sun-Spider, Nimble Webber",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Flying"
+        ],
+        "while": "yourTurn"
+      },
+      "text": "During your turn, Sun-Spider has flying."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "count": 1,
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "When Sun-Spider enters, search your library for an Aura or Equipment card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

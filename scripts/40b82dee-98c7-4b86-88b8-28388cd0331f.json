@@ -1,0 +1,48 @@
+{
+  "name": "Silver Sable, Mercenary Leader",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "other": true,
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "When Silver Sable enters, put a +1/+1 counter on another target creature."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "modified": true
+          },
+          "text": "target modified creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "Whenever Silver Sable attacks, target modified creature you control gains lifelink until end of turn."
+    }
+  ]
+}

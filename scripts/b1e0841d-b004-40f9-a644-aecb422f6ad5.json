@@ -1,0 +1,35 @@
+{
+  "name": "Madame Web, Clairvoyant",
+  "replaces": [
+    "LookAtLibraryTop"
+  ],
+  "castFromLibraryTop": {
+    "anyOf": [
+      {
+        "subtype": "Spider"
+      },
+      {
+        "not": [
+          "creature"
+        ]
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "may": "Mill a card?",
+          "effects": [
+            {
+              "mill": 1,
+              "who": "you"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may mill a card."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Passenger Ferry",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {U}?",
+          "mana": "{U}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "filter": {
+                      "other": true,
+                      "attacking": true
+                    },
+                    "text": "another target attacking creature"
+                  }
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "target",
+                    "keywords": [
+                      "Can't be blocked"
+                    ]
+                  }
+                ],
+                "text": "When you do, another target attacking creature can't be blocked this turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, you may pay {U}. When you do, another target attacking creature can't be blocked this turn."
+    }
+  ]
+}

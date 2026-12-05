@@ -1,0 +1,60 @@
+{
+  "name": "Venom, Deadly Devourer",
+  "abilities": [
+    {
+      "cost": "{3}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            "amount": {
+              "toughness": "target"
+            },
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "any",
+                "filter": {
+                  "subtype": "Symbiote"
+                },
+                "text": "target Symbiote"
+              }
+            ],
+            "effects": [
+              {
+                "counters": "triggerAmount",
+                "what": "target"
+              }
+            ],
+            "text": "When you do, put X +1/+1 counters on target Symbiote, where X is the exiled card's toughness."
+          }
+        }
+      ],
+      "text": "{3}: Exile target creature card from a graveyard. When you do, put X +1/+1 counters on target Symbiote, where X is the exiled card's toughness."
+    }
+  ]
+}

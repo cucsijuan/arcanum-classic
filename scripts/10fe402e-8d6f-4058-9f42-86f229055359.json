@@ -1,0 +1,63 @@
+{
+  "name": "Friendly Neighborhood",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Human Citizen",
+            "types": "Creature — Human Citizen",
+            "colors": [
+              "G",
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When this Aura enters, create three 1/1 green and white Human Citizen creature tokens."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "grants": [
+          {
+            "cost": "{1}, {T}",
+            "sorcery": true,
+            "targets": [
+              "creature"
+            ],
+            "effects": [
+              {
+                "pump": [
+                  {
+                    "count": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you"
+                    }
+                  },
+                  {
+                    "count": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you"
+                    }
+                  }
+                ],
+                "what": "target"
+              }
+            ],
+            "text": "{1}, {T}: Target creature gets +1/+1 until end of turn for each creature you control. Activate only as a sorcery."
+          }
+        ]
+      },
+      "text": "Enchanted land has \"{1}, {T}: Target creature gets +1/+1 until end of turn for each creature you control. Activate only as a sorcery.\""
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Peter Parker // Amazing Spider-Man",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spider",
+            "types": "Creature — Spider",
+            "colors": [
+              "G"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "When Peter Parker enters, create a 2/1 green Spider creature token with reach."
+    },
+    {
+      "cost": "{1}{G}{W}{U}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{1}{G}{W}{U}: Transform Peter Parker. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "grantsWebSlinging": {
+      "filter": {
+        "supertype": "legendary",
+        "colorless": false
+      },
+      "cost": "{G}{W}{U}"
+    },
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            0,
+            0
+          ]
+        },
+        "text": "Each legendary spell you cast that's one or more colors has web-slinging {G}{W}{U}."
+      }
+    ]
+  }
+}

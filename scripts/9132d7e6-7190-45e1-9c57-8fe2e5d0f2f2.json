@@ -1,0 +1,34 @@
+{
+  "name": "Venom, Eddie Brock",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "if": {
+            "triggered": {
+              "subtype": "Villain"
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature dies, put a +1/+1 counter on Venom. If that creature was a Villain, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Doctor Octopus, Master Planner",
+  "yourMaximumHandSize": 8,
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Villain",
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Other Villains you control get +2/+2."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "lessThan": [
+          "handSize",
+          8
+        ]
+      },
+      "effects": [
+        {
+          "draw": {
+            "quantity": "handSize",
+            "times": -1,
+            "offset": 8
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, if you have fewer than eight cards in hand, draw cards equal to the difference."
+    }
+  ]
+}

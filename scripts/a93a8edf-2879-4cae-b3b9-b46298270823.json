@@ -1,0 +1,47 @@
+{
+  "name": "Hydro-Man, Fluid Felon",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "if": {
+        "sourceIs": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a blue spell, if Hydro-Man is a creature, he gets +1/+1 until end of turn."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "untap": "self"
+        },
+        {
+          "become": "self",
+          "setTypes": [
+            "land"
+          ],
+          "grantsMana": "{U}",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "At the beginning of your end step, untap Hydro-Man. Until your next turn, he becomes a land and gains \"{T}: Add {U}.\""
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Doc Ock, Evil Inventor",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "permanent": true,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Robot",
+            "Villain"
+          ],
+          "power": 8,
+          "toughness": 8
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target noncreature artifact you control becomes an 8/8 Robot Villain artifact creature in addition to its other types."
+    }
+  ]
+}

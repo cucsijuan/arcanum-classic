@@ -1,0 +1,61 @@
+{
+  "name": "The Spot, Living Portal",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "up to one target nonland permanent card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "linked": true
+        }
+      ],
+      "text": "When The Spot enters, exile up to one target nonland permanent and up to one target nonland permanent card from a graveyard."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "if": "triggeredInGraveyard",
+          "then": [
+            {
+              "returnExiledWithThis": true
+            },
+            {
+              "toLibrary": "self",
+              "bottom": true
+            }
+          ]
+        }
+      ],
+      "text": "When The Spot dies, put him on the bottom of his owner's library. If you do, return the exiled cards to their owners' hands."
+    }
+  ]
+}

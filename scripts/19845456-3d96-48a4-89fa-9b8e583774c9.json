@@ -1,0 +1,26 @@
+{
+  "name": "Spider-Man 2099",
+  "castOnlyIf": {
+    "not": {
+      "yourTurnNumberAtMost": 3
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "playedOrCastNotFromHandThisTurn",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "power": "self"
+          },
+          "to": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, if you've played a land or cast a spell this turn from anywhere other than your hand, Spider-Man 2099 deals damage equal to his power to any target."
+    }
+  ]
+}

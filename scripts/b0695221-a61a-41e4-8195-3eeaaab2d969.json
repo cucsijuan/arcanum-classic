@@ -1,0 +1,32 @@
+{
+  "name": "Pumpkin Bombs",
+  "abilities": [
+    {
+      "cost": "{T}, discard:2",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "draw": 3
+        },
+        {
+          "counters": 1,
+          "kind": "fuse",
+          "what": "self"
+        },
+        {
+          "damage": {
+            "counters": "fuse"
+          },
+          "to": "target"
+        },
+        {
+          "gainControl": "self",
+          "to": "target"
+        }
+      ],
+      "text": "{T}, Discard two cards: Draw three cards, then put a fuse counter on this artifact. It deals damage equal to the number of fuse counters on it to target opponent. They gain control of this artifact."
+    }
+  ]
+}

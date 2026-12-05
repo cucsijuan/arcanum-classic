@@ -1,0 +1,48 @@
+{
+  "name": "Green Goblin, Nemesis",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "not": [
+          "land"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Goblin"
+          },
+          "text": "target Goblin you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you discard a nonland card, put a +1/+1 counter on target Goblin you control."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure",
+          "tapped": true
+        }
+      ],
+      "text": "Whenever you discard a land card, create a tapped Treasure token."
+    }
+  ]
+}

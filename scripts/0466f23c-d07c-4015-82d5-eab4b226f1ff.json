@@ -1,0 +1,38 @@
+{
+  "name": "Amazing Acrobatics",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Counter target spell.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Tap one or two target creatures.",
+        "targetRule": "allDifferent",
+        "targets": [
+          "creature",
+          {
+            "kind": "creature",
+            "optional": true,
+            "text": "another target creature"
+          }
+        ],
+        "effects": [
+          {
+            "tap": "eachTarget"
+          }
+        ]
+      }
+    ]
+  }
+}

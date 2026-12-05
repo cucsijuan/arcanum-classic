@@ -1,0 +1,25 @@
+{
+  "name": "Spider-Man Noir",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "attackingAlone": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        },
+        {
+          "surveil": "triggeredCounterCount"
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, put a +1/+1 counter on it. Then surveil X, where X is the number of counters on it."
+    }
+  ]
+}

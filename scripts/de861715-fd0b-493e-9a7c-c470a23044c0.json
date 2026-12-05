@@ -1,0 +1,39 @@
+{
+  "name": "J. Jonah Jameson",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "suspect": "target"
+        }
+      ],
+      "text": "When J. Jonah Jameson enters, suspect up to one target creature."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "keyword": "Menace"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever a creature you control with menace attacks, create a Treasure token."
+    }
+  ]
+}

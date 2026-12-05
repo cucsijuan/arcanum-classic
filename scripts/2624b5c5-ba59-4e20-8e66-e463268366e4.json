@@ -1,0 +1,65 @@
+{
+  "name": "The Death of Gwen Stacy",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "I — Destroy target creature."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "mayPay": "Discard a card? (If you don't, you lose 3 life.)",
+              "cost": {
+                "discard": 1
+              },
+              "effects": [],
+              "else": [
+                {
+                  "loseLife": 3
+                }
+              ]
+            }
+          ],
+          "who": "everyone"
+        }
+      ],
+      "text": "II — Each player may discard a card. Each player who doesn't loses 3 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "player",
+          "anyNumber": true,
+          "text": "any number of target players"
+        }
+      ],
+      "effects": [
+        {
+          "exileGraveyard": "eachTarget"
+        }
+      ],
+      "text": "III — Exile any number of target players' graveyards."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Doc Ock's Tentacles",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "minManaValue": 5
+      },
+      "effects": [
+        {
+          "may": "Attach Doc Ock's Tentacles to it?",
+          "effects": [
+            {
+              "attach": "self",
+              "to": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control with mana value 5 or greater enters, you may attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          4,
+          4
+        ]
+      },
+      "text": "Equipped creature gets +4/+4."
+    }
+  ]
+}

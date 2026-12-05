@@ -1,0 +1,64 @@
+{
+  "name": "Gwen Stacy // Ghost-Spider",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "whileYouControlSource": true
+        }
+      ],
+      "text": "When Gwen Stacy enters, exile the top card of your library. You may play that card for as long as you control this creature."
+    },
+    {
+      "cost": "{2}{U}{R}{W}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{2}{U}{R}{W}: Transform Gwen Stacy. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "youPlayLand",
+        "filter": {
+          "fromExile": true
+        },
+        "effects": [
+          {
+            "counters": 1,
+            "what": "self"
+          }
+        ],
+        "text": "Whenever you play a land from exile or cast a spell from exile, put a +1/+1 counter on Ghost-Spider."
+      },
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "fromExile": true
+        },
+        "effects": [
+          {
+            "counters": 1,
+            "what": "self"
+          }
+        ],
+        "text": "Whenever you play a land from exile or cast a spell from exile, put a +1/+1 counter on Ghost-Spider."
+      },
+      {
+        "cost": "removeCounterFrom:self:2",
+        "effects": [
+          {
+            "exileTopPlayable": 1
+          }
+        ],
+        "text": "Remove two counters from Ghost-Spider: Exile the top card of your library. You may play that card this turn."
+      }
+    ]
+  }
+}

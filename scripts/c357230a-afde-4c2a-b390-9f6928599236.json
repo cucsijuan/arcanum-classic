@@ -1,0 +1,24 @@
+{
+  "name": "Scorpion, Seething Striker",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "creatureDied": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "connive": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, if a creature died this turn, target creature you control connives."
+    }
+  ]
+}

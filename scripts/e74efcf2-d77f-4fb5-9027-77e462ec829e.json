@@ -1,0 +1,80 @@
+{
+  "name": "Kraven's Last Hunt",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mill": 5
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              "creature"
+            ],
+            "effects": [
+              {
+                "damage": {
+                  "greatestPowerInGraveyard": {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                },
+                "to": "target"
+              }
+            ],
+            "text": "When you do, this Saga deals damage equal to the greatest power among creature cards in your graveyard to target creature."
+          }
+        }
+      ],
+      "text": "I — Mill five cards. When you do, this Saga deals damage equal to the greatest power among creature cards in your graveyard to target creature."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "II — Target creature you control gets +2/+2 until end of turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "III — Return target creature card from your graveyard to your hand."
+    }
+  ]
+}

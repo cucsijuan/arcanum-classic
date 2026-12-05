@@ -1,0 +1,42 @@
+{
+  "name": "Daily Bugle Building",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{1}, {T}: Add one mana of any color."
+    },
+    {
+      "cost": "{1}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "supertype": "legendary"
+          },
+          "text": "target legendary creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "Smear Campaign — {1}, {T}: Target legendary creature gains menace until end of turn. Activate only as a sorcery."
+    }
+  ]
+}

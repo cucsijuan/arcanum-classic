@@ -1,0 +1,78 @@
+{
+  "name": "Origin of Spider-Man",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spider",
+            "types": "Creature — Spider",
+            "colors": [
+              "G"
+            ],
+            "power": 2,
+            "toughness": 1,
+            "keywords": [
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 2/1 green Spider creature token with reach."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "become": "target",
+          "permanent": true,
+          "addSubtypes": [
+            "Spider",
+            "Hero"
+          ],
+          "addSupertypes": [
+            "legendary"
+          ]
+        }
+      ],
+      "text": "II — Put a +1/+1 counter on target creature you control. It becomes a legendary Spider Hero in addition to its other types."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Double strike"
+          ]
+        }
+      ],
+      "text": "III — Target creature you control gains double strike until end of turn."
+    }
+  ]
+}

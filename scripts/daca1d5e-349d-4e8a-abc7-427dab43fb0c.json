@@ -1,0 +1,38 @@
+{
+  "name": "Spinneret and Spiderling",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "subtype": "Spider",
+            "controller": "you"
+          }
+        },
+        "value": 2
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you attack with two or more Spiders, put a +1/+1 counter on Spinneret and Spiderling."
+    },
+    {
+      "trigger": "dealsDamage",
+      "when": {
+        "atLeast": "triggerAmount",
+        "value": 4
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "untilNextTurn": true
+        }
+      ],
+      "text": "Whenever Spinneret and Spiderling deals 4 or more damage, exile the top card of your library. Until the end of your next turn, you may play that card."
+    }
+  ]
+}
