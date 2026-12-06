@@ -1,0 +1,46 @@
+{
+  "name": "Fall of the Thran",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "land"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "I — Destroy all lands."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "returnFromGraveyard": {
+                "types": [
+                  "land"
+                ]
+              },
+              "count": 2,
+              "to": "battlefield"
+            }
+          ]
+        }
+      ],
+      "text": "II, III — Each player returns two land cards from their graveyard to the battlefield."
+    }
+  ]
+}

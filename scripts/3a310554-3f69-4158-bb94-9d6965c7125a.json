@@ -1,0 +1,146 @@
+{
+  "name": "Minsc & Boo, Timeless Heroes",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Create Boo, a legendary 1/1 red Hamster creature token with trample and haste?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Boo",
+                "types": "Legendary Creature — Hamster",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "R"
+                ],
+                "keywords": [
+                  "Trample",
+                  "Haste"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Minsc & Boo enters and at the beginning of your upkeep, you may create Boo, a legendary 1/1 red Hamster creature token with trample and haste."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Create Boo, a legendary 1/1 red Hamster creature token with trample and haste?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Boo",
+                "types": "Legendary Creature — Hamster",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "R"
+                ],
+                "keywords": [
+                  "Trample",
+                  "Haste"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When Minsc & Boo enters and at the beginning of your upkeep, you may create Boo, a legendary 1/1 red Hamster creature token with trample and haste."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "filter": {
+            "anyOf": [
+              {
+                "keyword": "Trample"
+              },
+              {
+                "keyword": "Haste"
+              }
+            ]
+          },
+          "text": "up to one target creature with trample or haste"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 3,
+          "what": "target"
+        }
+      ],
+      "text": "+1: Put three +1/+1 counters on up to one target creature with trample or haste."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        {
+          "if": {
+            "sacrificed": {
+              "subtype": "Hamster"
+            }
+          },
+          "then": [
+            {
+              "whenYouDo": {
+                "if": "youSacrificed",
+                "amount": "sacrificedPower",
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": "target"
+                  },
+                  {
+                    "draw": "triggerAmount"
+                  }
+                ],
+                "text": "When you do, Minsc & Boo deals X damage to any target, where X is that creature's power. If the sacrificed creature was a Hamster, draw X cards."
+              }
+            }
+          ],
+          "else": [
+            {
+              "whenYouDo": {
+                "if": "youSacrificed",
+                "amount": "sacrificedPower",
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, Minsc & Boo deals X damage to any target, where X is that creature's power. If the sacrificed creature was a Hamster, draw X cards."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "−2: Sacrifice a creature. When you do, Minsc & Boo deals X damage to any target, where X is that creature's power. If the sacrificed creature was a Hamster, draw X cards."
+    }
+  ]
+}

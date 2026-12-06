@@ -1,0 +1,70 @@
+{
+  "name": "Rayne, Academy Chancellor",
+  "abilities": [
+    {
+      "trigger": "youBecomeTargetOfOpponent",
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "if": {
+            "sourceIs": {
+              "enchanted": true
+            }
+          },
+          "then": [
+            {
+              "may": "Draw an additional card?",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you or a permanent you control becomes the target of a spell or ability an opponent controls, you may draw a card. You may draw an additional card if Rayne is enchanted."
+    },
+    {
+      "trigger": "permanentBecomesTarget",
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "if": {
+            "sourceIs": {
+              "enchanted": true
+            }
+          },
+          "then": [
+            {
+              "may": "Draw an additional card?",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you or a permanent you control becomes the target of a spell or ability an opponent controls, you may draw a card. You may draw an additional card if Rayne is enchanted."
+    }
+  ]
+}

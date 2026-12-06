@@ -1,0 +1,30 @@
+{
+  "name": "Evil Eye of Urborg",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "notSubtype": "Eye"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack"
+        ]
+      },
+      "text": "Non-Eye creatures you control can't attack."
+    },
+    {
+      "trigger": "blockedByCreature",
+      "effects": [
+        {
+          "destroy": "triggered"
+        }
+      ],
+      "text": "Whenever this creature becomes blocked by a creature, destroy that creature."
+    }
+  ]
+}

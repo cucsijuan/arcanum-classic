@@ -1,0 +1,55 @@
+{
+  "name": "Sensei Golden-Tail",
+  "abilities": [
+    {
+      "cost": "{1}{W}, {T}",
+      "sorcery": true,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "training"
+        },
+        {
+          "become": "target",
+          "permanent": true,
+          "addSubtypes": [
+            "Samurai"
+          ],
+          "abilities": [
+            {
+              "trigger": "blocks",
+              "effects": [
+                {
+                  "pump": [
+                    1,
+                    1
+                  ],
+                  "what": "self"
+                }
+              ],
+              "text": "Bushido 1 (Whenever this creature blocks or becomes blocked, it gets +1/+1 until end of turn.)"
+            },
+            {
+              "trigger": "becomesBlocked",
+              "effects": [
+                {
+                  "pump": [
+                    1,
+                    1
+                  ],
+                  "what": "self"
+                }
+              ],
+              "text": "Bushido 1 (Whenever this creature blocks or becomes blocked, it gets +1/+1 until end of turn.)"
+            }
+          ]
+        }
+      ],
+      "text": "{1}{W}, {T}: Put a training counter on target creature. That creature gains bushido 1 and becomes a Samurai in addition to its other creature types. Activate only as a sorcery."
+    }
+  ]
+}

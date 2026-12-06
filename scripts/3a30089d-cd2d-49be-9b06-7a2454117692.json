@@ -1,0 +1,47 @@
+{
+  "name": "Aminatou, the Fateshifter",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "handToTop": 1
+        }
+      ],
+      "text": "+1: Draw a card, then put a card from your hand on top of your library."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "ownedByYou": true,
+            "other": true
+          },
+          "text": "another target permanent you own"
+        }
+      ],
+      "effects": [
+        {
+          "blink": "target",
+          "underYourControl": true
+        }
+      ],
+      "text": "−1: Exile another target permanent you own, then return it to the battlefield under your control."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "rotateNonlandControl": true
+        }
+      ],
+      "text": "−6: Choose left or right. Each player gains control of all nonland permanents other than Aminatou controlled by the next player in the chosen direction."
+    }
+  ]
+}

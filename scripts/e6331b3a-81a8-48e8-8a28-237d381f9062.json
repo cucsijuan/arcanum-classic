@@ -1,0 +1,25 @@
+{
+  "name": "Recalibrate",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "if": {
+          "atLeast": "discardedThisTurn",
+          "value": 1
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand. If you've discarded a card this turn, draw a card."
+  }
+}

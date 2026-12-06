@@ -1,0 +1,37 @@
+{
+  "name": "Borborygmos Enraged",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "lookAtTop": 3,
+          "revealAll": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "take": -1,
+          "required": true,
+          "to": "hand",
+          "rest": "graveyard"
+        }
+      ],
+      "text": "Whenever Borborygmos Enraged deals combat damage to a player, reveal the top three cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard."
+    },
+    {
+      "cost": "discard:land",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "Discard a land card: Borborygmos Enraged deals 3 damage to any target."
+    }
+  ]
+}

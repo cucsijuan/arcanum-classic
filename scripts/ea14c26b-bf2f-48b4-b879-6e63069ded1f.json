@@ -1,0 +1,28 @@
+{
+  "name": "Chain of Smog",
+  "spell": {
+    "targets": [
+      {
+        "kind": "player",
+        "text": "target player"
+      }
+    ],
+    "effects": [
+      {
+        "discard": 2,
+        "who": "target"
+      },
+      {
+        "may": "Copy Chain of Smog (you may choose a new target for the copy)?",
+        "who": "target",
+        "effects": [
+          {
+            "copySpell": "self",
+            "by": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player discards two cards. That player may copy this spell and may choose a new target for that copy."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Lightning Crafter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "champion": {
+            "anyOf": [
+              {
+                "subtype": "Goblin"
+              },
+              {
+                "subtype": "Shaman"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Champion a Goblin or Shaman (When this enters, sacrifice it unless you exile another Goblin or Shaman you control. When this leaves the battlefield, that card returns to the battlefield.)"
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        }
+      ],
+      "text": "When this leaves the battlefield, the championed card returns to the battlefield."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "{T}: This creature deals 3 damage to any target."
+    }
+  ]
+}

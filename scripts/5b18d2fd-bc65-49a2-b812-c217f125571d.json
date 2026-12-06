@@ -1,0 +1,55 @@
+{
+  "name": "Initiate of Blood // Goka the Unjust",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "damagedThisTurn": true
+          },
+          "text": "target creature that was dealt damage this turn"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        },
+        {
+          "whenDiesThisTurn": "target",
+          "effects": [
+            {
+              "flip": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: This creature deals 1 damage to target creature that was dealt damage this turn. When that creature dies this turn, flip this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "damagedThisTurn": true
+            },
+            "text": "target creature that was dealt damage this turn"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ],
+        "text": "{T}: Goka deals 4 damage to target creature that was dealt damage this turn."
+      }
+    ]
+  }
+}

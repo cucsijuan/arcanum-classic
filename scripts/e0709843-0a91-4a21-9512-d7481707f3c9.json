@@ -1,0 +1,44 @@
+{
+  "name": "Carth the Lion",
+  "loyaltyAbilitiesCostExtra": 1,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 7,
+          "take": 1,
+          "reveal": true,
+          "filter": {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Carth enters or a planeswalker you control dies, look at the top seven cards of your library. You may reveal a planeswalker card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "planeswalker"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "lookAtTop": 7,
+          "take": 1,
+          "reveal": true,
+          "filter": {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Carth enters or a planeswalker you control dies, look at the top seven cards of your library. You may reveal a planeswalker card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

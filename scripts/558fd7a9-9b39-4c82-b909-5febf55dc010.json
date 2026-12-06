@@ -1,0 +1,76 @@
+{
+  "name": "Enkira, Hostile Scavenger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Walker",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "When Enkira, Hostile Scavenger enters, create two Walker tokens. (They're 2/2 black Zombie creatures.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Must be blocked"
+        ],
+        "while": {
+          "atLeast": {
+            "count": {
+              "subtype": "Equipment",
+              "attachedToSource": true,
+              "controller": "any"
+            }
+          },
+          "value": 1
+        }
+      },
+      "text": "As long as Enkira is equipped, it must be blocked if able."
+    },
+    {
+      "trigger": "attacks",
+      "when": {
+        "atLeast": {
+          "count": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Zombie",
+            "attacking": true,
+            "other": true,
+            "controller": "you"
+          }
+        },
+        "value": 2
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "Whenever Enkira and at least two Zombies attack, Enkira gains indestructible until end of turn."
+    }
+  ]
+}

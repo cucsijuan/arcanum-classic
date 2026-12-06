@@ -1,0 +1,65 @@
+{
+  "name": "Hungry Lynx",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Cat",
+        "protectionFromSubtypes": [
+          "Rat"
+        ]
+      },
+      "text": "Cats you control have protection from Rats."
+    },
+    {
+      "trigger": "endStep",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Rat",
+            "types": "Creature — Rat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Deathtouch"
+            ]
+          },
+          "for": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, target opponent creates a 1/1 black Rat creature token with deathtouch."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "subtype": "Rat"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Cat"
+            }
+          }
+        }
+      ],
+      "text": "Whenever a Rat dies, put a +1/+1 counter on each Cat you control."
+    }
+  ]
+}

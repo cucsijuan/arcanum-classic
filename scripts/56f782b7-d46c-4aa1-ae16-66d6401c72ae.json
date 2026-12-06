@@ -1,0 +1,26 @@
+{
+  "name": "Throat Slitter",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByDefendingPlayer": true,
+          "filter": {
+            "notColors": [
+              "B"
+            ]
+          },
+          "text": "target nonblack creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, destroy target nonblack creature that player controls."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Forebear's Blade",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          0
+        ],
+        "keywords": [
+          "Vigilance",
+          "Trample"
+        ]
+      },
+      "text": "Equipped creature gets +3/+0 and has vigilance and trample."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "self",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever equipped creature dies, attach this Equipment to target creature you control."
+    }
+  ]
+}

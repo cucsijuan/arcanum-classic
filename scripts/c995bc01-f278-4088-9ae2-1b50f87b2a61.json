@@ -1,0 +1,34 @@
+{
+  "name": "Obsidian Charmaw",
+  "costReduction": {
+    "amount": 1,
+    "perPermanent": {
+      "types": [
+        "land"
+      ],
+      "controller": "opponent",
+      "couldProduceColorless": true
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "opponent",
+          "filter": {
+            "notSupertype": "basic"
+          },
+          "text": "target nonbasic land an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, destroy target nonbasic land an opponent controls."
+    }
+  ]
+}

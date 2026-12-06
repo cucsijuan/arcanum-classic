@@ -1,0 +1,105 @@
+{
+  "name": "Urza's Saga",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "become": "self",
+          "permanent": true,
+          "abilities": [
+            {
+              "cost": "{T}",
+              "effects": [
+                {
+                  "addMana": "{C}"
+                }
+              ],
+              "text": "{T}: Add {C}."
+            }
+          ]
+        }
+      ],
+      "text": "I — This Saga gains \"{T}: Add {C}.\""
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "become": "self",
+          "permanent": true,
+          "abilities": [
+            {
+              "cost": "{2}, {T}",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Construct",
+                    "types": "Artifact Creature — Construct",
+                    "power": 0,
+                    "toughness": 0,
+                    "abilities": [
+                      {
+                        "static": {
+                          "affects": "self",
+                          "pump": [
+                            {
+                              "count": {
+                                "types": [
+                                  "artifact"
+                                ]
+                              }
+                            },
+                            {
+                              "count": {
+                                "types": [
+                                  "artifact"
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "text": "This token gets +1/+1 for each artifact you control."
+                      }
+                    ]
+                  }
+                }
+              ],
+              "text": "{2}, {T}: Create a 0/0 colorless Construct artifact creature token with \"This token gets +1/+1 for each artifact you control.\""
+            }
+          ]
+        }
+      ],
+      "text": "II — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'\""
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "artifact"
+            ],
+            "manaCostIs": [
+              "{0}",
+              "{1}"
+            ]
+          },
+          "count": 1,
+          "to": "battlefield"
+        }
+      ],
+      "text": "III — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle."
+    }
+  ]
+}

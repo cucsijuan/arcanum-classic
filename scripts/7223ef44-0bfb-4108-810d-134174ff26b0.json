@@ -1,0 +1,47 @@
+{
+  "name": "Drey Keeper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Squirrel",
+            "types": "Creature — Squirrel",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 green Squirrel creature tokens."
+    },
+    {
+      "cost": "{3}{B}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Squirrel",
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "{3}{B}: Squirrels you control get +1/+0 and gain menace until end of turn."
+    }
+  ]
+}

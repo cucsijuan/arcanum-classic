@@ -1,0 +1,31 @@
+{
+  "name": "Prototype Portal",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromHand": 1,
+          "upTo": true,
+          "linked": true,
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          }
+        }
+      ],
+      "text": "Imprint — When this artifact enters, you may exile an artifact card from your hand."
+    },
+    {
+      "cost": "{X}, {T}",
+      "xIs": "manaValueExiledWithSource",
+      "effects": [
+        {
+          "copy": "exiledWithThis"
+        }
+      ],
+      "text": "{X}, {T}: Create a token that's a copy of the exiled card. X is the mana value of that card."
+    }
+  ]
+}

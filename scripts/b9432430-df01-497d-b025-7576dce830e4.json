@@ -1,0 +1,41 @@
+{
+  "name": "Far Traveler",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "commander": true,
+          "ownedByYou": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "endStep",
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "you",
+                "optional": true,
+                "filter": {
+                  "tapped": true
+                },
+                "text": "up to one target tapped creature you control"
+              }
+            ],
+            "effects": [
+              {
+                "flicker": "target"
+              }
+            ],
+            "text": "At the beginning of your end step, exile up to one target tapped creature you control, then return it to the battlefield under its owner's control."
+          }
+        ]
+      },
+      "text": "Commander creatures you own have \"At the beginning of your end step, exile up to one target tapped creature you control, then return it to the battlefield under its owner's control.\""
+    }
+  ]
+}

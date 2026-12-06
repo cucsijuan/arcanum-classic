@@ -1,0 +1,32 @@
+{
+  "name": "Chrome Courier",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 2,
+          "take": 1,
+          "required": true,
+          "revealAll": true,
+          "rest": "graveyard"
+        },
+        {
+          "if": {
+            "foundHas": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "then": [
+            {
+              "gainLife": 3
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, reveal the top two cards of your library. Put one of them into your hand and the other into your graveyard. If you put an artifact card into your hand this way, you gain 3 life."
+    }
+  ]
+}

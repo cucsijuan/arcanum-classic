@@ -1,0 +1,30 @@
+{
+  "name": "Barrow Ghoul",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "exileGraveyard": 1,
+              "exileGraveyardFilter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "exileTopmost": true
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice this creature unless you exile the top creature card of your graveyard."
+    }
+  ]
+}

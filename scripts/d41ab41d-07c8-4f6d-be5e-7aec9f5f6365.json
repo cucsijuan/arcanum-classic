@@ -1,0 +1,28 @@
+{
+  "name": "Solitary Confinement",
+  "skipYourDrawStep": true,
+  "givesShroud": true,
+  "preventDamageToYou": {
+    "amount": "all"
+  },
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Discard a card to keep this enchantment?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice this enchantment unless you discard a card."
+    }
+  ]
+}

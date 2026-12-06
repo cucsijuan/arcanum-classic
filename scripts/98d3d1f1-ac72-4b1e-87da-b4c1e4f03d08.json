@@ -1,0 +1,41 @@
+{
+  "name": "Battlewand Oak",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "subtype": "Forest",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a Forest you control enters, this creature gets +2/+2 until end of turn."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "subtype": "Treefolk"
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a Treefolk spell, this creature gets +2/+2 until end of turn."
+    }
+  ]
+}

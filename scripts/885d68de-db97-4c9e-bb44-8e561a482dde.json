@@ -1,0 +1,47 @@
+{
+  "name": "Fae Offering",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "all": [
+          {
+            "atLeast": {
+              "spellsCast": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          {
+            "atLeast": {
+              "spellsCast": {
+                "not": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        },
+        {
+          "tokens": 1,
+          "token": "Food"
+        },
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "At the beginning of each end step, if you've cast both a creature spell and a noncreature spell this turn, create a Clue token, a Food token, and a Treasure token."
+    }
+  ]
+}

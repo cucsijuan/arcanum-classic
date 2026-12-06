@@ -1,0 +1,32 @@
+{
+  "name": "Deep Gnome Terramancer",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "batched": true,
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "opponent",
+        "played": false
+      },
+      "effects": [
+        {
+          "may": "Search your library for a Plains card and put it onto the battlefield tapped?",
+          "oncePerTurn": true,
+          "effects": [
+            {
+              "search": {
+                "subtype": "Plains"
+              },
+              "to": "battlefield",
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "Mold Earth — Whenever one or more lands enter under an opponent's control without being played, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle. Do this only once each turn."
+    }
+  ]
+}

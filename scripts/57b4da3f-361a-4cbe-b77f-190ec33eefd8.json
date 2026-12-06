@@ -1,0 +1,32 @@
+{
+  "name": "Thran Quarry",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "not": {
+          "control": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, if you control no creatures, sacrifice this land."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Uro, Titan of Nature's Wrath",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "not": "escaped"
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "When Uro enters, sacrifice it unless it escaped."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "draw": 1
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "Whenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "draw": 1
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "Whenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Graceful Antelope",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        "land"
+      ],
+      "effects": [
+        {
+          "may": "Have target land become a Plains?",
+          "effects": [
+            {
+              "become": "target",
+              "loseLandTypes": true,
+              "loseAbilities": true,
+              "addSubtypes": [
+                "Plains"
+              ],
+              "grantsMana": "{W}",
+              "whileSource": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may have target land become a Plains until this creature leaves the battlefield."
+    }
+  ]
+}

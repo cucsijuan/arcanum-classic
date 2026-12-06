@@ -1,0 +1,29 @@
+{
+  "name": "Contamination",
+  "landsTappedProduceBlackInstead": true,
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice this enchantment unless you sacrifice a creature."
+    }
+  ]
+}

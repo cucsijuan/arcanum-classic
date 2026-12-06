@@ -1,0 +1,42 @@
+{
+  "name": "Skirk Fire Marshal",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from red"
+        ]
+      },
+      "text": "Protection from red"
+    },
+    {
+      "cost": "tapPermanents:5:creature",
+      "tapFilter": {
+        "subtype": "Goblin"
+      },
+      "effects": [
+        {
+          "damage": 10,
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            }
+          }
+        },
+        {
+          "damage": 10,
+          "to": "everyone"
+        }
+      ],
+      "text": "Tap five untapped Goblins you control: This creature deals 10 damage to each creature and each player."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Goblin Engineer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "to": "graveyard",
+          "optional": true
+        }
+      ],
+      "text": "When this creature enters, you may search your library for an artifact card, put it into your graveyard, then shuffle."
+    },
+    {
+      "cost": "{R}, {T}, sacrificeAny:artifact",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target artifact card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "{R}, {T}, Sacrifice an artifact: Return target artifact card with mana value 3 or less from your graveyard to the battlefield."
+    }
+  ]
+}

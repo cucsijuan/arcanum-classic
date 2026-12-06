@@ -1,0 +1,39 @@
+{
+  "name": "Catastrophe",
+  "spell": {
+    "text": "Destroy all lands or all creatures. Creatures destroyed this way can't be regenerated.",
+    "modes": [
+      {
+        "text": "Destroy all lands.",
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "land"
+                ],
+                "controller": "any"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Destroy all creatures. They can't be regenerated.",
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              }
+            },
+            "noRegeneration": true
+          }
+        ]
+      }
+    ]
+  }
+}

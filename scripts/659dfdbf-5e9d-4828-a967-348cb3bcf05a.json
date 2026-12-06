@@ -1,0 +1,73 @@
+{
+  "name": "Freyalise, Llanowar's Fury",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elf Druid",
+            "types": "Creature — Elf Druid",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ],
+            "abilities": [
+              {
+                "cost": "{T}",
+                "effects": [
+                  {
+                    "addMana": "{G}"
+                  }
+                ],
+                "text": "{T}: Add {G}."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "+2: Create a 1/1 green Elf Druid creature token with \"{T}: Add {G}.\""
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−2: Destroy target artifact or enchantment."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "colors": [
+                "G"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "−6: Draw a card for each green creature you control."
+    }
+  ]
+}

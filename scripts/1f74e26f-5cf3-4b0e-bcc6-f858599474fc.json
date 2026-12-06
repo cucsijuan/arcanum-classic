@@ -1,0 +1,40 @@
+{
+  "name": "Asmoranomardicadaistinaculdacar",
+  "alternativeCost": {
+    "cost": "{B/R}",
+    "if": {
+      "atLeast": "discardedThisTurn",
+      "value": 1
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "name": "The Underworld Cookbook"
+          },
+          "to": "hand",
+          "reveal": true,
+          "optional": true
+        }
+      ],
+      "text": "When Asmoranomardicadaistinaculdacar enters, you may search your library for a card named The Underworld Cookbook, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "sacrifice:Food*2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": 6,
+          "from": "target",
+          "to": "target"
+        }
+      ],
+      "text": "Sacrifice two Foods: Target creature deals 6 damage to itself."
+    }
+  ]
+}

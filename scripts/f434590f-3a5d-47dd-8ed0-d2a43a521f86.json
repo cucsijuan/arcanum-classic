@@ -1,0 +1,36 @@
+{
+  "name": "Mount Velus Manticore",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "may": "Discard a card?",
+          "effects": [
+            {
+              "discard": 1,
+              "who": "you"
+            },
+            {
+              "whenYouDo": {
+                "if": "youDiscarded",
+                "amount": "cardTypesAmongDiscarded",
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, this creature deals X damage to any target, where X is the number of card types the discarded card has."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may discard a card. When you do, this creature deals X damage to any target, where X is the number of card types the discarded card has."
+    }
+  ]
+}

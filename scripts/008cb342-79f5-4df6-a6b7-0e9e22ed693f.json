@@ -1,0 +1,42 @@
+{
+  "name": "Coalition Relic",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{T}: Put a charge counter on this artifact."
+    },
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "removeCounters": {
+            "counters": "charge"
+          },
+          "what": "self",
+          "kind": "charge"
+        },
+        {
+          "addManaAnyColor": "countersRemovedThisWay",
+          "eachSeparately": true
+        }
+      ],
+      "text": "At the beginning of your first main phase, remove all charge counters from this artifact. Add one mana of any color for each charge counter removed this way."
+    }
+  ]
+}

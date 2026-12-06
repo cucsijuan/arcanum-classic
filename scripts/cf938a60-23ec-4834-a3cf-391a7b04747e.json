@@ -1,0 +1,28 @@
+{
+  "name": "Phyrexian Etchings",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "draw": {
+            "counters": "age"
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, draw a card for each age counter on this enchantment."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "loseLife": {
+            "counters": "age",
+            "times": 2
+          }
+        }
+      ],
+      "text": "When this enchantment is put into a graveyard from the battlefield, you lose 2 life for each age counter on it."
+    }
+  ]
+}

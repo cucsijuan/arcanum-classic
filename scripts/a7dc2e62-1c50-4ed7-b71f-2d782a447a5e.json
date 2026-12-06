@@ -1,0 +1,30 @@
+{
+  "name": "Cauldron Familiar",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "When this creature enters, each opponent loses 1 life and you gain 1 life."
+    },
+    {
+      "cost": "sacrificeAny:Food, fromGraveyard",
+      "sacrificeFilter": {
+        "subtype": "Food"
+      },
+      "effects": [
+        {
+          "reanimate": "self"
+        }
+      ],
+      "text": "Sacrifice a Food: Return this card from your graveyard to the battlefield."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Malik, Grim Manipulator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "bothSecretlyChooseCreatureToSacrifice": "target"
+        }
+      ],
+      "text": "When Malik, Grim Manipulator enters, you and target opponent each secretly choose a creature that player controls. Then those choices are revealed, and that player sacrifices those creatures."
+    },
+    {
+      "trigger": "opponentSacrifices",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever an opponent sacrifices a creature, you create a Treasure token."
+    }
+  ]
+}

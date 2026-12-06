@@ -1,0 +1,37 @@
+{
+  "name": "Sunscape Battlemage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "kickedWith": 1
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "keyword": "Flying"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, if it was kicked with its {1}{G} kicker, destroy target creature with flying."
+    },
+    {
+      "trigger": "enters",
+      "if": {
+        "kickedWith": 2
+      },
+      "effects": [
+        {
+          "draw": 2
+        }
+      ],
+      "text": "When this creature enters, if it was kicked with its {2}{U} kicker, draw two cards."
+    }
+  ]
+}

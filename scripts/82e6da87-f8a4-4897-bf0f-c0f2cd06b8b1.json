@@ -1,0 +1,30 @@
+{
+  "name": "Heartwood Storyteller",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "may": "Draw a card?",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ],
+          "who": "triggeredPlayerOpponents"
+        }
+      ],
+      "text": "Whenever a player casts a noncreature spell, each of that player's opponents may draw a card."
+    }
+  ]
+}

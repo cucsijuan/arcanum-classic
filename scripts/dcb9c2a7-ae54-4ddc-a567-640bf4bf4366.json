@@ -1,0 +1,31 @@
+{
+  "name": "Solitude",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "gainLife": {
+            "power": "target"
+          },
+          "who": "targetController"
+        }
+      ],
+      "text": "When this creature enters, exile up to one other target creature. That creature's controller gains life equal to its power."
+    }
+  ]
+}

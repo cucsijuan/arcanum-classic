@@ -1,0 +1,54 @@
+{
+  "name": "Specimen Collector",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Squirrel",
+            "types": "Creature — Squirrel",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Crab",
+            "types": "Creature — Crab",
+            "colors": [
+              "U"
+            ],
+            "power": 0,
+            "toughness": 3
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 1/1 green Squirrel creature token and a 0/3 blue Crab creature token."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "token": true
+          },
+          "text": "target token you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target"
+        }
+      ],
+      "text": "When this creature dies, create a token that's a copy of target token you control."
+    }
+  ]
+}

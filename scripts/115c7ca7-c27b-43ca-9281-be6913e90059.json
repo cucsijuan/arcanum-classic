@@ -1,0 +1,29 @@
+{
+  "name": "Sabertooth Cobra",
+  "abilities": [
+    {
+      "trigger": "dealsDamageToPlayer",
+      "effects": [
+        {
+          "poison": 1,
+          "who": "triggeredPlayer"
+        },
+        {
+          "atNextUpkeep": {
+            "effects": [
+              {
+                "poison": 1,
+                "who": "triggeredPlayer"
+              }
+            ],
+            "text": "At the beginning of your upkeep, you get a poison counter."
+          },
+          "player": "triggeredPlayer",
+          "theirs": true,
+          "unlessPaid": "{2}"
+        }
+      ],
+      "text": "Whenever this creature deals damage to a player, that player gets a poison counter. The player gets another poison counter at the beginning of their next upkeep unless they pay {2} before that step."
+    }
+  ]
+}

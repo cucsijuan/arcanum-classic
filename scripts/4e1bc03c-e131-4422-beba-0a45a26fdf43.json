@@ -1,0 +1,42 @@
+{
+  "name": "Nut Collector",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Create a 1/1 green Squirrel token?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Squirrel",
+                "types": "Creature — Squirrel",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may create a 1/1 green Squirrel creature token."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "subtype": "Squirrel"
+        },
+        "while": "threshold",
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Threshold — All Squirrels get +2/+2 as long as there are seven or more cards in your graveyard."
+    }
+  ]
+}

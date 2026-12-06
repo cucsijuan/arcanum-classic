@@ -1,0 +1,32 @@
+{
+  "name": "Sword of War and Peace",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Protection from red",
+          "Protection from white"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has protection from red and from white."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "damage": "triggeredPlayerHandSize",
+          "to": "triggeredPlayer"
+        },
+        {
+          "gainLife": "handSize"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, this Equipment deals damage to that player equal to the number of cards in their hand and you gain 1 life for each card in your hand."
+    }
+  ]
+}

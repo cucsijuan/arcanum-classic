@@ -64,8 +64,18 @@ set's code on their sheet. The lists come from the public card database's deck f
 basic), checked against the publisher's article for names and counts. A theme's weight is 1 when its odds are not published, and
 the booster's `description` says so. Such a booster has its own pack picture, like any kind with its own `pack`.
 
+Variants may differ in card count. In the mh2 set booster, the variant with the List slot has 13 game cards and the others have 12.
+
 A sheet that holds surge foil printings is marked `"surge": true`. Treatments with different official odds go in separate sheets,
 one per treatment, and the slot weights are those odds (the per-slot percentages as published).
+
+A sheet that holds foil-etched printings is marked `"etched": true`. It implies foil. The sheet takes only the printings made etched, so
+an etched sheet needs no other flag. Give etched printings their own sheet, as with surge.
+
+A sheet's printings of one card share one chance: the generator picks the card first, then one of its printings on that sheet at
+random. So a sheet holds one printing of each card, and a card's other printings on the same booster sheet go on extra sheets with
+their own weights (mh2's generator splits each collation sheet this way: a card's showcase and borderless printings, or two basic
+land arts, each get a full chance).
 
 A sheet can take its printings from another set. `"set": "<code>"` on a sheet makes its `numbers` refer to that set's printings
 (the booster generator uses the sheet's set code in place of the set's own). Two cases use it:
@@ -172,7 +182,7 @@ A set with no public 17Lands dataset (the download fails and no `ratings/<code>.
 Draftsim's pick order page for that set instead. Open the page in a browser and read its text. Parse each pick line (rank, card name,
 rating out of 5 when the page shows one) into a JSON object of card name to rating, one entry per card. If the page shows only the
 pick order, use a rank-based rating instead, where the higher the number, the better the pick. That file is an input to the deck builder only (section 6,
-`--ratings`), so it is not kept in `ratings/`. The theme file `tools/themes/<code>.json` is written from the set's two-color signpost
+`--ratings`), so it is not kept in `ratings/`. The set mh2 used Draftsim's pick order this way (no 17Lands data), as spm did. The theme file `tools/themes/<code>.json` is written from the set's two-color signpost
 uncommons: for each archetype, a note, a card text regex and the creature types it favors.
 
 ## 8. Career
@@ -214,6 +224,9 @@ ARCANUM_MODULE_PATH=$PWD ARCANUM_SMOKE_SET=<code> ARCANUM_SMOKE_GAMES=500 ARCANU
 
 `ARCANUM_MODULE_PATH` must be absolute. Fix every error it reports; its list of cards never cast shows what the decks never reach.
 A game still running after 30 s is reported with its turn, its event count and its last 12 events, which shows where it stalls.
+
+To soak a reprint list's cards instead of a set's, write the card names to a file, one per line, and set `ARCANUM_SMOKE_CARDS` to its
+absolute path in place of `ARCANUM_SMOKE_SET`. The games then use those cards; a name the card data doesn't have is skipped.
 
 ## 10. Release
 

@@ -1,0 +1,34 @@
+{
+  "name": "Smokestack",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Put a soot counter on Smokestack?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "soot"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may put a soot counter on this artifact."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "sacrifice": {
+            "counters": "soot"
+          },
+          "filter": {},
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player sacrifices a permanent of their choice for each soot counter on this artifact."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Stormscape Battlemage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "kickedWith": 1
+      },
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "When this creature enters, if it was kicked with its {W} kicker, you gain 3 life."
+    },
+    {
+      "trigger": "enters",
+      "if": {
+        "kickedWith": 2
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "notColors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target",
+          "noRegeneration": true
+        }
+      ],
+      "text": "When this creature enters, if it was kicked with its {2}{B} kicker, destroy target nonblack creature. That creature can't be regenerated."
+    }
+  ]
+}

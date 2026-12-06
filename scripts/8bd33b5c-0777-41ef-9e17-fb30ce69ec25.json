@@ -1,0 +1,31 @@
+{
+  "name": "Chance Encounter",
+  "abilities": [
+    {
+      "trigger": "youWinCoinFlip",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "luck",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you win a coin flip, put a luck counter on this enchantment."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "atLeast": {
+          "counters": "luck"
+        },
+        "value": 10
+      },
+      "effects": [
+        {
+          "winGame": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this enchantment has ten or more luck counters on it, you win the game."
+    }
+  ]
+}

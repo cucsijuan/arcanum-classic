@@ -1,0 +1,51 @@
+{
+  "name": "Firemane Angel",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if Firemane Angel is in your graveyard or on the battlefield, you may gain 1 life."
+    },
+    {
+      "trigger": "upkeep",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if Firemane Angel is in your graveyard or on the battlefield, you may gain 1 life."
+    },
+    {
+      "cost": "{6}{R}{R}{W}{W}, fromGraveyard",
+      "activateIf": {
+        "all": [
+          "yourTurn",
+          {
+            "step": "Upkeep"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "reanimate": "self"
+        }
+      ],
+      "text": "{6}{R}{R}{W}{W}: Return this card from your graveyard to the battlefield. Activate only during your upkeep."
+    }
+  ]
+}

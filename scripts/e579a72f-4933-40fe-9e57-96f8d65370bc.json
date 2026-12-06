@@ -1,0 +1,42 @@
+{
+  "name": "Ghave, Guru of Spores",
+  "entersWithCounters": 5,
+  "abilities": [
+    {
+      "cost": "{1}, removePlusOneCounterFrom:creature",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Saproling",
+            "types": "Creature — Saproling",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "{1}, Remove a +1/+1 counter from a creature you control: Create a 1/1 green Saproling creature token."
+    },
+    {
+      "cost": "{1}, sacrificeAny:creature",
+      "sacrificeFilter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "{1}, Sacrifice a creature: Put a +1/+1 counter on target creature."
+    }
+  ]
+}

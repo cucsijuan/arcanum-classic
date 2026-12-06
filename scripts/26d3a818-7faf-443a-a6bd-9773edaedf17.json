@@ -1,0 +1,23 @@
+{
+  "name": "Orim's Chant",
+  "kicker": "{W}",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "cantCastSpellsThisTurn": "target"
+      },
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "playerCantAttackThisTurn": "everyone"
+          }
+        ]
+      }
+    ],
+    "text": "Target player can't cast spells this turn. If this spell was kicked, creatures can't attack this turn."
+  }
+}

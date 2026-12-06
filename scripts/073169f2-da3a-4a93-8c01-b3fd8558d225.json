@@ -1,0 +1,34 @@
+{
+  "name": "Interplanar Beacon",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "planeswalker"
+        ]
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever you cast a planeswalker spell, you gain 1 life."
+    },
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "addManaAnyColor": 2,
+          "differentColors": true,
+          "onlyFor": {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        }
+      ],
+      "text": "{1}, {T}: Add two mana of different colors. Spend this mana only to cast planeswalker spells."
+    }
+  ]
+}

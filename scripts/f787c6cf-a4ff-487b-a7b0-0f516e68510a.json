@@ -1,0 +1,33 @@
+{
+  "name": "Mizzix of the Izmagnus",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "manaValueGreaterThan": "experience"
+      },
+      "effects": [
+        {
+          "getExperienceCounter": true
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell with mana value greater than the number of experience counters you have, you get an experience counter."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": "experience"
+      },
+      "text": "Instant and sorcery spells you cast cost {1} less to cast for each experience counter you have."
+    }
+  ]
+}

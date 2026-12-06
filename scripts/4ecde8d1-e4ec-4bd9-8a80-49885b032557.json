@@ -1,0 +1,60 @@
+{
+  "name": "The Royal Scions",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "+1: Draw a card, then discard a card."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "First strike",
+            "Trample"
+          ]
+        }
+      ],
+      "text": "+1: Target creature gets +2/+0 and gains first strike and trample until end of turn."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "draw": 4
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              "any"
+            ],
+            "effects": [
+              {
+                "damage": "handSize",
+                "to": "target"
+              }
+            ],
+            "text": "When you do, The Royal Scions deals damage to any target equal to the number of cards in your hand."
+          }
+        }
+      ],
+      "text": "−8: Draw four cards. When you do, The Royal Scions deals damage to any target equal to the number of cards in your hand."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Verdurous Gearhulk",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "distributeCounters": 4
+        }
+      ],
+      "text": "When this creature enters, distribute four +1/+1 counters among any number of target creatures you control."
+    }
+  ]
+}

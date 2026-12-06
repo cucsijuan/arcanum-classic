@@ -1,0 +1,37 @@
+{
+  "name": "Tragic Fall",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "not": {
+            "atLeast": "handSize",
+            "value": 1
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              -13,
+              -13
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -3,
+              -3
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -3/-3 until end of turn. Hellbent — That creature gets -13/-13 until end of turn instead if you have no cards in hand."
+  }
+}

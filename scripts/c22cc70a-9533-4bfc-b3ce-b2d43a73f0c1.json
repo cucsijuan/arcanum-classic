@@ -1,0 +1,59 @@
+{
+  "name": "Bladewing the Risen",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Dragon",
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "target Dragon permanent card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the Dragon to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Bladewing enters, you may return target Dragon permanent card from your graveyard to the battlefield."
+    },
+    {
+      "cost": "{B}{R}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Dragon",
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "{B}{R}: Dragon creatures get +1/+1 until end of turn."
+    }
+  ]
+}

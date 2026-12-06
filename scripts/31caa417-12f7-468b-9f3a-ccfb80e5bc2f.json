@@ -1,0 +1,37 @@
+{
+  "name": "Prison Term",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "cantActivate": true
+      },
+      "text": "Enchanted creature can't attack or block, and its activated abilities can't be activated."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "may": "Attach Prison Term to that creature?",
+          "effects": [
+            {
+              "attach": "self",
+              "to": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature an opponent controls enters, you may attach this Aura to that creature."
+    }
+  ]
+}

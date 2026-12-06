@@ -1,0 +1,28 @@
+{
+  "name": "Rain of Daggers",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "controlledBy": "target"
+        }
+      },
+      {
+        "loseLife": {
+          "quantity": "destroyedThisWay",
+          "times": 2
+        }
+      }
+    ],
+    "text": "Destroy all creatures target opponent controls. You lose 2 life for each creature destroyed this way."
+  }
+}

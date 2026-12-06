@@ -1,0 +1,42 @@
+{
+  "name": "Blacksmith's Skill",
+  "spell": {
+    "targets": [
+      "permanent"
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Hexproof",
+          "Indestructible"
+        ]
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "allTypes": [
+              "artifact",
+              "creature"
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target permanent gains hexproof and indestructible until end of turn. If it's an artifact creature, it gets +2/+2 until end of turn."
+  }
+}

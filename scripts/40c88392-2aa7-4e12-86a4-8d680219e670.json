@@ -1,0 +1,123 @@
+{
+  "name": "Elspeth Conquers Death",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "controller": "opponent",
+            "minManaValue": 3
+          },
+          "text": "target permanent an opponent controls with mana value 3 or greater"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "I — Exile target permanent an opponent controls with mana value 3 or greater."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "opponentSpellsCostMoreUntilYourNextTurn": {
+            "not": [
+              "creature"
+            ]
+          },
+          "amount": 2
+        }
+      ],
+      "text": "II — Noncreature spells your opponents cast cost {2} more to cast until your next turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ]
+          },
+          "text": "target creature or planeswalker card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "allTypes": [
+                "creature",
+                "planeswalker"
+              ]
+            }
+          },
+          "then": [
+            {
+              "may": "Put a +1/+1 counter on it? (Otherwise a loyalty counter.)",
+              "effects": [
+                {
+                  "counters": 1,
+                  "what": "target"
+                }
+              ],
+              "else": [
+                {
+                  "counters": 1,
+                  "kind": "loyalty",
+                  "what": "target"
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "if": {
+                "target": "target",
+                "is": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "counters": 1,
+                  "what": "target"
+                }
+              ],
+              "else": [
+                {
+                  "counters": 1,
+                  "kind": "loyalty",
+                  "what": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "III — Return target creature or planeswalker card from your graveyard to the battlefield. Put a +1/+1 counter or a loyalty counter on it."
+    }
+  ]
+}

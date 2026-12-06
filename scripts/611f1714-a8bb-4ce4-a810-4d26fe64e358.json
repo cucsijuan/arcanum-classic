@@ -1,0 +1,36 @@
+{
+  "name": "Knight-Captain of Eos",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 white Soldier creature tokens."
+    },
+    {
+      "cost": "{W}, sacrificeAny:creature",
+      "sacrificeFilter": {
+        "subtype": "Soldier"
+      },
+      "effects": [
+        {
+          "preventDamage": true,
+          "combatOnly": true
+        }
+      ],
+      "text": "{W}, Sacrifice a Soldier: Prevent all combat damage that would be dealt this turn."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Yidaro, Wandering Monster",
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "effects": [
+        {
+          "if": {
+            "atLeast": "timesYouCycledThisName",
+            "value": 4
+          },
+          "then": [
+            {
+              "reanimate": "self"
+            }
+          ],
+          "else": [
+            {
+              "shuffleIntoLibrary": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When you cycle this card, shuffle it into your library from your graveyard. If you've cycled a card named Yidaro, Wandering Monster four or more times this game, put it onto the battlefield from your graveyard instead."
+    }
+  ]
+}

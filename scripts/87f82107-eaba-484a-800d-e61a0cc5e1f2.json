@@ -1,0 +1,38 @@
+{
+  "name": "Desolation Angel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": "kicked",
+          "then": [
+            {
+              "destroy": {
+                "each": {
+                  "types": [
+                    "land"
+                  ],
+                  "controller": "any"
+                }
+              }
+            }
+          ],
+          "else": [
+            {
+              "destroy": {
+                "each": {
+                  "types": [
+                    "land"
+                  ],
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, destroy all lands you control. If it was kicked, destroy all lands instead."
+    }
+  ]
+}

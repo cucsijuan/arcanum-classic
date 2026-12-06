@@ -1,0 +1,30 @@
+{
+  "name": "Eye of the Storm",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "token": false
+      },
+      "effects": [
+        {
+          "exileSpell": "triggered",
+          "linked": true
+        },
+        {
+          "eachPlayer": [
+            {
+              "castCopiesOfExiledFree": "exiledWithThis"
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player casts an instant or sorcery card, exile it. Then that player copies each instant or sorcery card exiled with this enchantment. For each copy, the player may cast the copy without paying its mana cost."
+    }
+  ]
+}

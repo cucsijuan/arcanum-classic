@@ -1,0 +1,35 @@
+{
+  "name": "Mischievous Quanar",
+  "abilities": [
+    {
+      "cost": "{3}{U}{U}",
+      "effects": [
+        {
+          "turnFaceDown": "self"
+        }
+      ],
+      "text": "{3}{U}{U}: Turn this creature face down."
+    },
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        {
+          "kind": "spell",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery spell"
+        }
+      ],
+      "effects": [
+        {
+          "copySpell": "target"
+        }
+      ],
+      "text": "When this creature is turned face up, copy target instant or sorcery spell. You may choose new targets for that copy."
+    }
+  ]
+}

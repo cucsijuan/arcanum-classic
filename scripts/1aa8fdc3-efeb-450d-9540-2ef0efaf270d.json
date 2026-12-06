@@ -1,0 +1,31 @@
+{
+  "name": "Aura Barbs",
+  "spell": {
+    "effects": [
+      {
+        "eachDealsDamageEqualToPower": {
+          "each": {
+            "types": [
+              "enchantment"
+            ],
+            "controller": "any"
+          }
+        },
+        "amount": 2,
+        "to": "itsController"
+      },
+      {
+        "eachDealsDamageEqualToPower": {
+          "each": {
+            "subtype": "Aura",
+            "controller": "any",
+            "attachedToCreature": true
+          }
+        },
+        "amount": 2,
+        "to": "attachedTo"
+      }
+    ],
+    "text": "Each enchantment deals 2 damage to its controller, then each Aura attached to a creature deals 2 damage to the creature it's attached to."
+  }
+}

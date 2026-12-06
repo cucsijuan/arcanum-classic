@@ -1,0 +1,43 @@
+{
+  "name": "Tourach, Dread Cantor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from white"
+        ]
+      },
+      "text": "Protection from white"
+    },
+    {
+      "trigger": "opponentDiscards",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever an opponent discards a card, put a +1/+1 counter on Tourach."
+    },
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discard": 2,
+          "who": "target",
+          "random": true
+        }
+      ],
+      "text": "When Tourach enters, if it was kicked, target opponent discards two cards at random."
+    }
+  ]
+}

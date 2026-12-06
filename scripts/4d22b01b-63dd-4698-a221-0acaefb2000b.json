@@ -1,0 +1,35 @@
+{
+  "name": "Dual Casting",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "grants": [
+          {
+            "cost": "{R}, {T}",
+            "targets": [
+              {
+                "kind": "spell",
+                "controller": "you",
+                "filter": {
+                  "types": [
+                    "instant",
+                    "sorcery"
+                  ]
+                },
+                "text": "target instant or sorcery spell you control"
+              }
+            ],
+            "effects": [
+              {
+                "copySpell": "target"
+              }
+            ],
+            "text": "{R}, {T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy."
+          }
+        ]
+      },
+      "text": "Enchanted creature has \"{R}, {T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy.\""
+    }
+  ]
+}

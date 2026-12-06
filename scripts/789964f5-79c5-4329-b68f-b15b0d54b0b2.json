@@ -1,0 +1,59 @@
+{
+  "name": "Sarulf, Realm Eater",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a permanent an opponent controls is put into a graveyard from the battlefield, put a +1/+1 counter on Sarulf."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "atLeast": {
+          "counters": "+1/+1"
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "may": "Remove all +1/+1 counters from Sarulf?",
+          "effects": [
+            {
+              "removeAllCounters": "self",
+              "kind": "+1/+1"
+            },
+            {
+              "if": {
+                "atLeast": "countersRemovedThisWay",
+                "value": 1
+              },
+              "then": [
+                {
+                  "exile": {
+                    "each": {
+                      "controller": "any",
+                      "other": true,
+                      "not": [
+                        "land"
+                      ]
+                    }
+                  },
+                  "maxManaValue": "countersRemovedThisWay"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if Sarulf has one or more +1/+1 counters on it, you may remove all of them. If you do, exile each other nonland permanent with mana value less than or equal to the number of counters removed this way."
+    }
+  ]
+}

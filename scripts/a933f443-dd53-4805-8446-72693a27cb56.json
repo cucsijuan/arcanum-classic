@@ -1,0 +1,60 @@
+{
+  "name": "Path to the World Tree",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "types": [
+              "land"
+            ]
+          },
+          "reveal": true
+        }
+      ],
+      "text": "When this enchantment enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{2}{W}{U}{B}{R}{G}, sacrifice",
+      "targets": [
+        "opponent",
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "gainLife": 2
+        },
+        {
+          "draw": 2
+        },
+        {
+          "loseLife": 2,
+          "who": "target"
+        },
+        {
+          "damage": 2,
+          "to": "target2"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Bear",
+            "types": "Creature — Bear",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "{2}{W}{U}{B}{R}{G}, Sacrifice this enchantment: You gain 2 life and draw two cards. Target opponent loses 2 life. This enchantment deals 2 damage to up to one target creature. You create a 2/2 green Bear creature token."
+    }
+  ]
+}

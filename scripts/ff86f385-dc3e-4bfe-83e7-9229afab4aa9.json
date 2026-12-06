@@ -1,0 +1,21 @@
+{
+  "name": "Arcbound Tracker",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "when": {
+        "atLeast": {
+          "spellsCast": {}
+        },
+        "value": 2
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a spell other than your first spell each turn, put a +1/+1 counter on this creature."
+    }
+  ]
+}

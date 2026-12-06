@@ -1,0 +1,47 @@
+{
+  "name": "Blackblade Reforged",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "count": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          {
+            "count": {
+              "types": [
+                "land"
+              ]
+            }
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+1 for each land you control."
+    },
+    {
+      "cost": "{3}",
+      "equip": true,
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "supertype": "legendary"
+          }
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip legendary creature {3}"
+    }
+  ]
+}

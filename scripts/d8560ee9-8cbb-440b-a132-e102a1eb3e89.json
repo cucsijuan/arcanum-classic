@@ -1,0 +1,26 @@
+{
+  "name": "Bloodlord of Vaasgoth",
+  "entersWithCounters": 3,
+  "entersWithCountersIf": {
+    "atLeast": "damageToOpponentsThisTurn",
+    "value": 1
+  },
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Vampire"
+      },
+      "effects": [
+        {
+          "gainsBloodthirst": 3,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever you cast a Vampire creature spell, it gains bloodthirst 3."
+    }
+  ]
+}

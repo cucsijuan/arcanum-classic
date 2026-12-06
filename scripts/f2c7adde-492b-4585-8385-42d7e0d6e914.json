@@ -1,0 +1,41 @@
+{
+  "name": "Scroll of the Masters",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "lore"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, put a lore counter on this artifact."
+    },
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "counters": "lore"
+            },
+            {
+              "counters": "lore"
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{3}, {T}: Target creature you control gets +1/+1 until end of turn for each lore counter on this artifact."
+    }
+  ]
+}

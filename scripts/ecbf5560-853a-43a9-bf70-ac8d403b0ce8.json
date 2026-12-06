@@ -1,0 +1,35 @@
+{
+  "name": "Polukranos, World Eater",
+  "abilities": [
+    {
+      "cost": "{X}{X}{G}",
+      "effects": [
+        {
+          "monstrosity": "X"
+        }
+      ],
+      "text": "{X}{X}{G}: Monstrosity X. (If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous.)"
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "targets": [
+        {
+          "kind": "creature",
+          "anyNumber": true,
+          "controller": "opponent",
+          "text": "any number of target creatures your opponents control"
+        }
+      ],
+      "effects": [
+        {
+          "divideDamage": "triggerAmount"
+        },
+        {
+          "eachDealsDamageEqualToPower": "eachTarget",
+          "to": "self"
+        }
+      ],
+      "text": "When Polukranos becomes monstrous, it deals X damage divided as you choose among any number of target creatures your opponents control. Each of those creatures deals damage equal to its power to Polukranos."
+    }
+  ]
+}

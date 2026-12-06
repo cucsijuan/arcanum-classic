@@ -1,0 +1,28 @@
+{
+  "name": "Esper Sentinel",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "nth": 1,
+      "effects": [
+        {
+          "playerMayPay": {
+            "power": "self"
+          },
+          "who": "triggeredPlayer",
+          "ifNot": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power."
+    }
+  ]
+}

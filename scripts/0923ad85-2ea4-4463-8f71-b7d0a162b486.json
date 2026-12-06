@@ -1,0 +1,31 @@
+{
+  "name": "Mogg Salvage",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": {
+      "all": [
+        {
+          "opponentControls": {
+            "subtype": "Island"
+          }
+        },
+        {
+          "control": {
+            "subtype": "Mountain"
+          }
+        }
+      ]
+    }
+  },
+  "spell": {
+    "targets": [
+      "artifact"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      }
+    ],
+    "text": "If an opponent controls an Island and you control a Mountain, you may cast this spell without paying its mana cost. Destroy target artifact."
+  }
+}

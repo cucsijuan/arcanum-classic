@@ -1,0 +1,43 @@
+{
+  "name": "Liliana's Devotee",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Zombie"
+        },
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Zombies you control get +1/+0."
+    },
+    {
+      "trigger": "endStep",
+      "if": "morbid",
+      "effects": [
+        {
+          "mayPay": "Pay {1}{B} to create a 2/2 black Zombie?",
+          "mana": "{1}{B}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Zombie",
+                "types": "Creature — Zombie",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if a creature died this turn, you may pay {1}{B}. If you do, create a 2/2 black Zombie creature token."
+    }
+  ]
+}

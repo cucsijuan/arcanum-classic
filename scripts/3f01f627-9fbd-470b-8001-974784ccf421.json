@@ -1,0 +1,25 @@
+{
+  "name": "Deep Wood",
+  "castOnlyIf": {
+    "all": [
+      {
+        "step": "DeclareAttackers"
+      },
+      "creatureAttackingYou"
+    ]
+  },
+  "spell": {
+    "effects": [
+      {
+        "preventDamage": "toYou",
+        "sources": {
+          "types": [
+            "creature"
+          ],
+          "attacking": true
+        }
+      }
+    ],
+    "text": "Cast this spell only during the declare attackers step and only if you've been attacked this step. Prevent all damage that would be dealt to you this turn by attacking creatures."
+  }
+}

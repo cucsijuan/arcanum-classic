@@ -1,0 +1,46 @@
+{
+  "name": "Crescendo of War",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "strife"
+        }
+      ],
+      "text": "At the beginning of each upkeep, put a strife counter on this enchantment."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "attacking": true
+        },
+        "pump": [
+          {
+            "counters": "strife"
+          },
+          0
+        ]
+      },
+      "text": "Attacking creatures get +1/+0 for each strife counter on this enchantment."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "blocking": true
+        },
+        "pump": [
+          {
+            "counters": "strife"
+          },
+          0
+        ]
+      },
+      "text": "Blocking creatures you control get +1/+0 for each strife counter on this enchantment."
+    }
+  ]
+}

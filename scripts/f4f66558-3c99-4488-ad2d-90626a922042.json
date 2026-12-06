@@ -1,0 +1,41 @@
+{
+  "name": "Foundry Helix",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "artifact",
+        "creature",
+        "enchantment",
+        "land",
+        "planeswalker",
+        "battle"
+      ]
+    }
+  },
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "damage": 4,
+        "to": "target"
+      },
+      {
+        "if": {
+          "sacrificed": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        "then": [
+          {
+            "gainLife": 4
+          }
+        ]
+      }
+    ],
+    "text": "Foundry Helix deals 4 damage to any target. If the sacrificed permanent was an artifact, you gain 4 life."
+  }
+}

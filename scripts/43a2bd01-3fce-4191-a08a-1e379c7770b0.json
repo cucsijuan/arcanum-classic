@@ -1,0 +1,55 @@
+{
+  "name": "Rakdos Riteknife",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "counters": "blood"
+          },
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}, sacrifice:creature",
+            "effects": [
+              {
+                "counters": 1,
+                "what": "granterPermanent",
+                "kind": "blood"
+              }
+            ],
+            "text": "{T}, Sacrifice a creature: Put a blood counter on Rakdos Riteknife."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+0 for each blood counter on this Equipment and has \"{T}, Sacrifice a creature: Put a blood counter on Rakdos Riteknife.\""
+    },
+    {
+      "cost": "{B}{R}, sacrifice",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "sacrifice": {
+            "counters": "blood"
+          },
+          "who": "target",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          }
+        }
+      ],
+      "text": "{B}{R}, Sacrifice this Equipment: Target player sacrifices a permanent of their choice for each blood counter on this Equipment."
+    }
+  ]
+}

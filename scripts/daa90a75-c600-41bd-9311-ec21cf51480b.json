@@ -1,0 +1,25 @@
+{
+  "name": "Detonate",
+  "spell": {
+    "targets": [
+      {
+        "kind": "artifact",
+        "filter": {
+          "manaValueIsX": true
+        },
+        "text": "target artifact with mana value X"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target",
+        "noRegeneration": true
+      },
+      {
+        "damage": "X",
+        "to": "targetController"
+      }
+    ],
+    "text": "Destroy target artifact with mana value X. It can't be regenerated. Detonate deals X damage to that artifact's controller."
+  }
+}

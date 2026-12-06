@@ -1,0 +1,43 @@
+{
+  "name": "Flourishing Strike",
+  "entwine": "{2}{G}",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Flourishing Strike deals 5 damage to target creature with flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 5,
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target creature gets +3/+3 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              3,
+              3
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

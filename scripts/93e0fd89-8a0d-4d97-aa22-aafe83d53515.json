@@ -1,0 +1,48 @@
+{
+  "name": "Time of Ice",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "doesntUntapWhileYouControlSource": "target"
+        }
+      ],
+      "text": "I, II — Tap target creature an opponent controls. It doesn't untap during its controller's untap step for as long as you control Time of Ice."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "bounce": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "tapped": true
+            }
+          }
+        }
+      ],
+      "text": "III — Return all tapped creatures to their owners' hands."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Grind // Dust",
+  "split": [
+    {
+      "spell": {
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "creature",
+            "optional": true,
+            "text": "up to two target creatures"
+          },
+          {
+            "kind": "creature",
+            "optional": true,
+            "text": "up to two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "counters": 1,
+            "kind": "-1/-1",
+            "what": "eachTarget"
+          }
+        ],
+        "text": "Put a -1/-1 counter on each of up to two target creatures."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "anyNumber": true,
+            "filter": {
+              "hasCounterKind": "-1/-1"
+            },
+            "text": "any number of target creatures that have -1/-1 counters on them"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "eachTarget"
+          }
+        ],
+        "text": "Exile any number of target creatures that have -1/-1 counters on them."
+      }
+    }
+  ]
+}

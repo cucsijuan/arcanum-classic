@@ -1,0 +1,65 @@
+{
+  "name": "Oko, the Trickster",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "+1: Put two +1/+1 counters on up to one target creature you control."
+    },
+    {
+      "cost": "0",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target"
+        },
+        {
+          "preventDamage": "all",
+          "to": "self"
+        }
+      ],
+      "text": "0: Until end of turn, Oko becomes a copy of target creature you control. Prevent all damage that would be dealt to him this turn."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "power": 10,
+          "toughness": 10,
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "−7: Until end of turn, each creature you control has base power and toughness 10/10 and gains trample."
+    }
+  ]
+}

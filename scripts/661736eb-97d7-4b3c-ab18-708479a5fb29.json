@@ -1,0 +1,36 @@
+{
+  "name": "Reduce to Memory",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Spirit",
+          "types": "Creature — Spirit",
+          "power": 3,
+          "toughness": 2,
+          "colors": [
+            "R",
+            "W"
+          ]
+        },
+        "for": "targetController"
+      }
+    ],
+    "text": "Exile target nonland permanent. Its controller creates a 3/2 red and white Spirit creature token."
+  }
+}

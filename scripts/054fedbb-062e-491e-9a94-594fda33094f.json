@@ -1,0 +1,41 @@
+{
+  "name": "Crested Sunmare",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Horse",
+          "other": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      "text": "Other Horses you control have indestructible."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": "gainedLife",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Horse",
+            "types": "Creature — Horse",
+            "power": 5,
+            "toughness": 5,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each end step, if you gained life this turn, create a 5/5 white Horse creature token."
+    }
+  ]
+}

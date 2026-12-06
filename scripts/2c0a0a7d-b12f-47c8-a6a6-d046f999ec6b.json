@@ -1,0 +1,46 @@
+{
+  "name": "Yusri, Fortune's Flame",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "chooseNumber": [
+            1,
+            5
+          ]
+        },
+        {
+          "repeat": "chosenNumber",
+          "effects": [
+            {
+              "flipCoin": true
+            }
+          ]
+        },
+        {
+          "draw": "coinFlipsWon"
+        },
+        {
+          "damage": {
+            "quantity": "coinFlipsLost",
+            "times": 2
+          },
+          "to": "you"
+        },
+        {
+          "if": {
+            "atLeast": "coinFlipsWon",
+            "value": 5
+          },
+          "then": [
+            {
+              "castFromHandFreeThisTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Yusri attacks, choose a number between 1 and 5. Flip that many coins. For each flip you win, draw a card. For each flip you lose, Yusri deals 2 damage to you. If you won five flips this way, you may cast spells from your hand this turn without paying their mana costs."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Reduce // Rubble",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target",
+            "unlessPays": "{3}"
+          }
+        ],
+        "text": "Counter target spell unless its controller pays {3}."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "land",
+            "upTo": 3,
+            "text": "up to three target lands"
+          }
+        ],
+        "effects": [
+          {
+            "skipNextUntap": "eachTarget"
+          }
+        ],
+        "text": "Up to three target lands don't untap during their controller's next untap step."
+      }
+    }
+  ]
+}

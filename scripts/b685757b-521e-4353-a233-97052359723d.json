@@ -1,0 +1,34 @@
+{
+  "name": "Questing Beast",
+  "cantBeBlockedBy": {
+    "maxPower": 2
+  },
+  "rules": [
+    "YourCreaturesCombatDamageUnpreventable"
+  ],
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "planeswalker"
+            ],
+            "controller": "any"
+          },
+          "controlledByTriggeredPlayer": true,
+          "text": "target planeswalker that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever Questing Beast deals combat damage to an opponent, it deals that much damage to target planeswalker that player controls."
+    }
+  ]
+}

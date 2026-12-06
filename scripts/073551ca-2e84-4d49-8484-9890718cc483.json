@@ -1,0 +1,37 @@
+{
+  "name": "Pandemonium",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "targetsChosenByTriggeredPlayer": true,
+      "targets": [
+        {
+          "kind": "any",
+          "text": "any target of their choice"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have the creature deal damage equal to its power to the target?",
+          "who": "triggeredController",
+          "effects": [
+            {
+              "damage": {
+                "power": "triggered"
+              },
+              "to": "target",
+              "from": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature enters, that creature's controller may have it deal damage equal to its power to any target of their choice."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Soulcatchers' Aerie",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Bird",
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "feather"
+        }
+      ],
+      "text": "Whenever a Bird is put into your graveyard from the battlefield, put a feather counter on this enchantment."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "subtype": "Bird",
+          "controller": "any"
+        },
+        "pump": [
+          {
+            "counters": "feather"
+          },
+          {
+            "counters": "feather"
+          }
+        ]
+      },
+      "text": "Bird creatures get +1/+1 for each feather counter on this enchantment."
+    }
+  ]
+}

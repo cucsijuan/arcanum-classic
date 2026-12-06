@@ -1,0 +1,35 @@
+{
+  "name": "Urborg Panther",
+  "abilities": [
+    {
+      "cost": "{B}, sacrifice",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "blockingSource": true
+          },
+          "text": "target creature blocking it"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{B}, Sacrifice this creature: Destroy target creature blocking it."
+    },
+    {
+      "cost": "sacrificeEachNamed:Feral Shadow+Breathstealer, sacrifice",
+      "effects": [
+        {
+          "search": {
+            "name": "Spirit of the Night"
+          },
+          "to": "battlefield"
+        }
+      ],
+      "text": "Sacrifice a creature named Feral Shadow, a creature named Breathstealer, and this creature: Search your library for a card named Spirit of the Night, put that card onto the battlefield, then shuffle."
+    }
+  ]
+}

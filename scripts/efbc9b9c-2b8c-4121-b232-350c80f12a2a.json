@@ -1,0 +1,33 @@
+{
+  "name": "Angelheart Vial",
+  "abilities": [
+    {
+      "trigger": "youAreDealtDamage",
+      "effects": [
+        {
+          "may": "Put that many charge counters on Angelheart Vial?",
+          "effects": [
+            {
+              "counters": "triggerAmount",
+              "what": "self",
+              "kind": "charge"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you're dealt damage, you may put that many charge counters on this artifact."
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:4:charge",
+      "effects": [
+        {
+          "gainLife": 2
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}, {T}, Remove four charge counters from this artifact: You gain 2 life and draw a card."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Territorial Kavu",
+  "powerFrom": "domain",
+  "toughnessFrom": "domain",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "text": "Whenever this creature attacks, choose one —",
+      "modes": [
+        {
+          "text": "Discard a card. If you do, draw a card.",
+          "effects": [
+            {
+              "discard": 1,
+              "who": "you"
+            },
+            {
+              "if": "youDiscarded",
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Exile up to one target card from a graveyard.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "optional": true,
+              "text": "up to one target card from a graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Break the Ice",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "land"
+          ],
+          "snowOrCouldProduceColorless": true
+        },
+        "text": "target land that is snow or could produce {C}"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      }
+    ],
+    "text": "Destroy target land that is snow or could produce {C}."
+  },
+  "overload": "{4}{B}{B}",
+  "overloaded": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "land"
+            ],
+            "controller": "opponent",
+            "snowOrCouldProduceColorless": true
+          }
+        }
+      }
+    ],
+    "text": "Destroy each land you don't control that is snow or could produce {C}."
+  }
+}

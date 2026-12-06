@@ -1,0 +1,63 @@
+{
+  "name": "Enclave Cryptologist",
+  "abilities": [
+    {
+      "cost": "{1}{U}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}{U}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 2
+        },
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "draw": 1
+              },
+              {
+                "discard": 1
+              }
+            ],
+            "text": "{T}: Draw a card, then discard a card."
+          }
+        ]
+      },
+      "text": "LEVEL 1-2: {T}: Draw a card, then discard a card."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "level"
+        },
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "draw": 1
+              }
+            ],
+            "text": "{T}: Draw a card."
+          }
+        ]
+      },
+      "text": "LEVEL 3+: {T}: Draw a card."
+    }
+  ]
+}

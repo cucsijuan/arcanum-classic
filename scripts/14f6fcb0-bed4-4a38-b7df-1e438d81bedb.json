@@ -1,0 +1,44 @@
+{
+  "name": "Chainer, Nightmare Adept",
+  "abilities": [
+    {
+      "cost": "discard",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "mayCastFromGraveyard": {
+            "types": [
+              "creature"
+            ]
+          },
+          "oneSpell": true
+        }
+      ],
+      "text": "Discard a card: You may cast a creature spell from your graveyard this turn. Activate only once each turn."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "notCastFromHand": true
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "triggered",
+          "keywords": [
+            "Haste"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "Whenever a nontoken creature you control enters, if you didn't cast it from your hand, it gains haste until your next turn."
+    }
+  ]
+}

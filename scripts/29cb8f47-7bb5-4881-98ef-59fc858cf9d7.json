@@ -1,0 +1,33 @@
+{
+  "name": "Jinxed Ring",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "token": false,
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "you"
+        }
+      ],
+      "text": "Whenever a nontoken permanent is put into your graveyard from the battlefield, this artifact deals 1 damage to you."
+    },
+    {
+      "cost": "sacrifice:creature",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "gainControl": "self",
+          "to": "target"
+        }
+      ],
+      "text": "Sacrifice a creature: Target opponent gains control of this artifact. (This effect lasts indefinitely.)"
+    }
+  ]
+}

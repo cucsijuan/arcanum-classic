@@ -1,0 +1,29 @@
+{
+  "name": "Gemstone Mine",
+  "entersWithCounters": 3,
+  "entersWithCounterKind": "mining",
+  "abilities": [
+    {
+      "cost": "{T}, removeCounters:1:mining",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        },
+        {
+          "if": {
+            "not": {
+              "counters": 1,
+              "kind": "mining"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{T}, Remove a mining counter from this land: Add one mana of any color. If there are no mining counters on this land, sacrifice it."
+    }
+  ]
+}

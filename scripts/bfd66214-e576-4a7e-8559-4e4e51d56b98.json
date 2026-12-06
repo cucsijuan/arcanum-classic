@@ -1,0 +1,37 @@
+{
+  "name": "The Tarrasque",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "grantsWard": "{10}",
+        "while": "wasCast"
+      },
+      "text": "The Tarrasque has haste and ward {10} as long as it was cast."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        }
+      ],
+      "text": "Whenever The Tarrasque attacks, it fights target creature defending player controls."
+    }
+  ]
+}

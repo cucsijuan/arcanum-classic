@@ -1,0 +1,38 @@
+{
+  "name": "Octopus Umbra",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "setPower": 8,
+        "setToughness": 8,
+        "grants": [
+          {
+            "trigger": "attacks",
+            "targets": [
+              {
+                "kind": "creature",
+                "filter": {
+                  "maxPower": 8
+                },
+                "text": "target creature with power 8 or less"
+              }
+            ],
+            "effects": [
+              {
+                "may": "Tap the target creature?",
+                "effects": [
+                  {
+                    "tap": "target"
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature attacks, you may tap target creature with power 8 or less."
+          }
+        ]
+      },
+      "text": "Enchanted creature has base power and toughness 8/8 and has \"Whenever this creature attacks, you may tap target creature with power 8 or less.\""
+    }
+  ]
+}

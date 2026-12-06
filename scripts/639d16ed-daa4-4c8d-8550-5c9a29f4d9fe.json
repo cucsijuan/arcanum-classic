@@ -1,0 +1,31 @@
+{
+  "name": "Necravolver",
+  "entersWithIf": [
+    {
+      "if": {
+        "kickedWith": 1
+      },
+      "counters": 2,
+      "keywords": [
+        "Trample"
+      ]
+    },
+    {
+      "if": {
+        "kickedWith": 2
+      },
+      "counters": 1,
+      "abilities": [
+        {
+          "trigger": "dealsDamage",
+          "effects": [
+            {
+              "gainLife": "triggerAmount"
+            }
+          ],
+          "text": "Whenever this creature deals damage, you gain that much life."
+        }
+      ]
+    }
+  ]
+}

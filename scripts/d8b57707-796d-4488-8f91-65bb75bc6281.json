@@ -1,0 +1,29 @@
+{
+  "name": "Dromar's Cavern",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "returnToHand": {
+                "types": [
+                  "land"
+                ],
+                "notSubtype": "Lair"
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this land enters, sacrifice it unless you return a non-Lair land you control to its owner's hand."
+    }
+  ]
+}

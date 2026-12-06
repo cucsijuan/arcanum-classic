@@ -1,0 +1,40 @@
+{
+  "name": "Sanctifier en-Vec",
+  "exiledInsteadOfGraveyard": {
+    "colors": [
+      "B",
+      "R"
+    ]
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from black",
+          "Protection from red"
+        ]
+      },
+      "text": "Protection from black and from red"
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileGraveyard": "everyone",
+          "filter": {
+            "colors": [
+              "B",
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, exile all cards that are black or red from all graveyards."
+    }
+  ]
+}

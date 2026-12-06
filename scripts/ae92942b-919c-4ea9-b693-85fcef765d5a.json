@@ -1,0 +1,40 @@
+{
+  "name": "Fire // Ice",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "any",
+          {
+            "kind": "any",
+            "optional": true,
+            "text": "any other target"
+          }
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "divideDamage": 2
+          }
+        ],
+        "text": "Fire deals 2 damage divided as you choose among one or two targets."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "permanent"
+        ],
+        "effects": [
+          {
+            "tap": "target"
+          },
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Tap target permanent. Draw a card."
+      }
+    }
+  ]
+}

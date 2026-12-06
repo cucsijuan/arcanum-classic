@@ -1,0 +1,47 @@
+{
+  "name": "Steel Dromedary",
+  "entersTapped": true,
+  "entersWithCounters": 2,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Doesn't untap"
+        ],
+        "while": {
+          "atLeast": {
+            "counters": "+1/+1"
+          },
+          "value": 1
+        }
+      },
+      "text": "This creature doesn't untap during your untap step if it has a +1/+1 counter on it."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Move a +1/+1 counter from this creature onto the target creature?",
+          "effects": [
+            {
+              "moveCounter": {
+                "kind": "+1/+1",
+                "from": "self",
+                "to": "target"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may move a +1/+1 counter from this creature onto target creature."
+    }
+  ]
+}

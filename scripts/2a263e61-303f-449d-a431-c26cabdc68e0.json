@@ -1,0 +1,45 @@
+{
+  "name": "Constable of the Realm",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "not": "renowned"
+      },
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        },
+        {
+          "becomeRenowned": "self"
+        }
+      ],
+      "text": "Renown 2 (When this creature deals combat damage to a player, if it isn't renowned, put two +1/+1 counters on it and it becomes renowned.)"
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "up to one other target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "Whenever one or more +1/+1 counters are put on this creature, exile up to one other target nonland permanent until this creature leaves the battlefield."
+    }
+  ]
+}

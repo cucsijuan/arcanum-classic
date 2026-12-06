@@ -1,0 +1,43 @@
+{
+  "name": "Cold Storage",
+  "abilities": [
+    {
+      "cost": "{3}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          },
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "{3}: Exile target creature you control."
+    },
+    {
+      "cost": "sacrifice",
+      "effects": [
+        {
+          "returnExiledWithThis": true,
+          "to": "battlefield",
+          "underYourControl": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "Sacrifice this artifact: Return each creature card exiled with this artifact to the battlefield under your control."
+    }
+  ]
+}

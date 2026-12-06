@@ -1,0 +1,35 @@
+{
+  "name": "Five-Alarm Fire",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "blaze"
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage, put a blaze counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:5:blaze",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 5,
+          "to": "target"
+        }
+      ],
+      "text": "Remove five blaze counters from this enchantment: It deals 5 damage to any target."
+    }
+  ]
+}

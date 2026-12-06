@@ -1,0 +1,35 @@
+{
+  "name": "Thran Forge",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "not": [
+              "artifact"
+            ]
+          },
+          "text": "target nonartifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "become": "target",
+          "addTypes": [
+            "artifact"
+          ]
+        }
+      ],
+      "text": "{2}: Until end of turn, target nonartifact creature gets +1/+0 and becomes an artifact in addition to its other types."
+    }
+  ]
+}

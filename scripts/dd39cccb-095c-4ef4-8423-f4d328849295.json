@@ -1,0 +1,35 @@
+{
+  "name": "Burdened Aerialist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "When this creature enters, create a Treasure token."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "token": true,
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice a token, this creature gains flying until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Energy Flux",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "artifact"
+          ],
+          "controller": "any"
+        },
+        "grants": [
+          {
+            "trigger": "upkeep",
+            "effects": [
+              {
+                "mayPay": "Pay {2}?",
+                "mana": "{2}",
+                "effects": [],
+                "else": [
+                  {
+                    "sacrificeIt": "self"
+                  }
+                ]
+              }
+            ],
+            "text": "At the beginning of your upkeep, sacrifice this artifact unless you pay {2}."
+          }
+        ]
+      },
+      "text": "All artifacts have \"At the beginning of your upkeep, sacrifice this artifact unless you pay {2}.\""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Wheel of Torture",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "damage": {
+            "quantity": "triggeredPlayerHandSize",
+            "times": -1,
+            "offset": 3
+          },
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, this artifact deals X damage to that player, where X is 3 minus the number of cards in their hand."
+    }
+  ]
+}

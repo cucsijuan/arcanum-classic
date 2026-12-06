@@ -1,0 +1,44 @@
+{
+  "name": "Orvar, the All-Form",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "spellTargets": {
+        "controller": "you",
+        "other": true,
+        "zone": "battlefield"
+      },
+      "effects": [
+        {
+          "copy": "batch",
+          "oneOf": {
+            "controller": "you",
+            "other": true
+          }
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, if it targets one or more other permanents you control, create a token that's a copy of one of those permanents."
+    },
+    {
+      "trigger": "discardedByOpponent",
+      "targets": [
+        {
+          "kind": "permanent",
+          "text": "target permanent"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target"
+        }
+      ],
+      "text": "When a spell or ability an opponent controls causes you to discard this card, create a token that's a copy of target permanent."
+    }
+  ]
+}

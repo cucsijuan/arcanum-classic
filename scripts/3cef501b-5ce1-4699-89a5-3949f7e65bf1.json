@@ -1,0 +1,52 @@
+{
+  "name": "Tolsimir, Friend to Wolves",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Voja, Friend to Elves",
+            "types": "Legendary Creature — Wolf",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G",
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When Tolsimir enters, create Voja, Friend to Elves, a legendary 3/3 green and white Wolf creature token."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Wolf",
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "fight": "triggered",
+          "with": "target"
+        }
+      ],
+      "text": "Whenever a Wolf you control enters, you gain 3 life and that creature fights up to one target creature you don't control."
+    }
+  ]
+}

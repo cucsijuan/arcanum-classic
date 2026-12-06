@@ -1,0 +1,30 @@
+{
+  "name": "Dermotaxi",
+  "asEntersExileFromGraveyard": {
+    "filter": {
+      "types": [
+        "creature"
+      ]
+    },
+    "oneFromAnyGraveyard": true
+  },
+  "abilities": [
+    {
+      "cost": "tapPermanents:2:creature",
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "exiledWithThis",
+          "ofExiledCard": true,
+          "addTypes": [
+            "artifact"
+          ],
+          "addSubtypes": [
+            "Vehicle"
+          ]
+        }
+      ],
+      "text": "Tap two untapped creatures you control: Until end of turn, this Vehicle becomes a copy of the exiled card, except it's a Vehicle artifact in addition to its other types."
+    }
+  ]
+}

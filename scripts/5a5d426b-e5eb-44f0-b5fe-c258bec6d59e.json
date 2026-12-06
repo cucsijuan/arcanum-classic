@@ -1,0 +1,72 @@
+{
+  "name": "Verdant Command",
+  "spell": {
+    "chooseCount": 2,
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Target player creates two tapped 1/1 green Squirrel creature tokens.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Squirrel",
+              "types": "Creature — Squirrel",
+              "colors": [
+                "G"
+              ],
+              "power": 1,
+              "toughness": 1
+            },
+            "tapped": true,
+            "for": "target"
+          }
+        ]
+      },
+      {
+        "text": "Counter target loyalty ability of a planeswalker.",
+        "targets": [
+          {
+            "kind": "ability",
+            "loyaltyOnly": true,
+            "text": "target loyalty ability of a planeswalker"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile target card from a graveyard.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "text": "target card from a graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target player gains 3 life.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "gainLife": 3,
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

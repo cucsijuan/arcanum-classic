@@ -1,0 +1,32 @@
+{
+  "name": "Nihil Spellbomb",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileGraveyard": "target"
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Exile target player's graveyard."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {B} to draw a card?",
+          "mana": "{B}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact is put into a graveyard from the battlefield, you may pay {B}. If you do, draw a card."
+    }
+  ]
+}

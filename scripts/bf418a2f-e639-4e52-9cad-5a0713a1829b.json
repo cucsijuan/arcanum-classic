@@ -1,0 +1,30 @@
+{
+  "name": "Morophon, the Boundless",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "chosenType": true
+        },
+        "amount": 1,
+        "colors": "{W}{U}{B}{R}{G}"
+      },
+      "text": "Spells of the chosen type you cast cost {W}{U}{B}{R}{G} less to cast. This effect reduces only the amount of colored mana you pay."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "chosenType": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other creatures you control of the chosen type get +1/+1."
+    }
+  ]
+}

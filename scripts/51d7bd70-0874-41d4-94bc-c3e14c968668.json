@@ -1,0 +1,37 @@
+{
+  "name": "Altar of the Goyf",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            "cardTypesInAllGraveyards",
+            "cardTypesInAllGraveyards"
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, it gets +X/+X until end of turn, where X is the number of card types among cards in all graveyards."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Lhurgoyf",
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Lhurgoyf creatures you control have trample."
+    }
+  ]
+}

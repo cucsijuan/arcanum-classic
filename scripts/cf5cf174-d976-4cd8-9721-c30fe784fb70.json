@@ -1,0 +1,24 @@
+{
+  "name": "Dark Suspicions",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "loseLife": {
+            "sum": [
+              "triggeredPlayerHandSize",
+              {
+                "quantity": "handSize",
+                "times": -1
+              }
+            ]
+          },
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, that player loses X life, where X is the number of cards in that player's hand minus the number of cards in your hand."
+    }
+  ]
+}

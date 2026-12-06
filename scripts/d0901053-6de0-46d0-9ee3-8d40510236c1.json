@@ -1,0 +1,39 @@
+{
+  "name": "Sword of Feast and Famine",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Protection from black",
+          "Protection from green"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has protection from black and from green."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "triggeredPlayer"
+        },
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "land"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, that player discards a card and you untap all lands you control."
+    }
+  ]
+}

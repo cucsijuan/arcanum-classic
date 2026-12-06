@@ -1,0 +1,41 @@
+{
+  "name": "Soulherder",
+  "abilities": [
+    {
+      "trigger": "creatureExiledFromBattlefield",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature is exiled from the battlefield, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "endStep",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "blink": "target"
+        }
+      ],
+      "text": "At the beginning of your end step, you may exile another target creature you control, then return that card to the battlefield under its owner's control."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Prophetic Titan",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "allModesIf": {
+        "cardTypesInGraveyard": 4
+      },
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "This creature deals 4 damage to any target.",
+          "targets": [
+            "any"
+          ],
+          "effects": [
+            {
+              "damage": 4,
+              "to": "target"
+            }
+          ]
+        },
+        {
+          "text": "Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in a random order.",
+          "effects": [
+            {
+              "lookAtTop": 4,
+              "take": 1
+            }
+          ]
+        }
+      ],
+      "text": "Delirium — When this creature enters, choose one. If there are four or more card types among cards in your graveyard, choose both instead."
+    }
+  ]
+}

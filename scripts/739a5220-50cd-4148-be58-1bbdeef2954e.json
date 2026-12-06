@@ -1,0 +1,67 @@
+{
+  "name": "Greymond, Avacyn's Stalwart",
+  "chooseOnEnter": "option",
+  "enterOptions": [
+    "first strike and vigilance",
+    "first strike and lifelink",
+    "vigilance and lifelink"
+  ],
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "keywords": [
+          "First strike",
+          "Vigilance"
+        ],
+        "while": {
+          "chosenOption": "first strike and vigilance"
+        }
+      }
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "keywords": [
+          "First strike",
+          "Lifelink"
+        ],
+        "while": {
+          "chosenOption": "first strike and lifelink"
+        }
+      }
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "keywords": [
+          "Vigilance",
+          "Lifelink"
+        ],
+        "while": {
+          "chosenOption": "vigilance and lifelink"
+        }
+      }
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "pump": [
+          2,
+          2
+        ],
+        "while": {
+          "control": {
+            "subtype": "Human"
+          },
+          "count": 4
+        }
+      },
+      "text": "As long as you control four or more Humans, Humans you control get +2/+2."
+    }
+  ]
+}

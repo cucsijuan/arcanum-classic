@@ -1,0 +1,47 @@
+{
+  "name": "Olivia, Mobilized for War",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "mayPay": "Discard a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "counters": 1,
+              "what": "triggered"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "triggered",
+              "keywords": [
+                "Haste"
+              ]
+            },
+            {
+              "become": "triggered",
+              "addSubtypes": [
+                "Vampire"
+              ],
+              "permanent": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature you control enters, you may discard a card. If you do, put a +1/+1 counter on that creature, it gains haste until end of turn, and it becomes a Vampire in addition to its other types."
+    }
+  ]
+}

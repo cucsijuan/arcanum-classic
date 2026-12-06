@@ -1,0 +1,37 @@
+{
+  "name": "Calibrated Blast",
+  "spell": {
+    "effects": [
+      {
+        "revealUntil": {
+          "not": [
+            "land"
+          ]
+        },
+        "to": "library"
+      },
+      {
+        "whenYouDo": {
+          "if": {
+            "atLeast": {
+              "found": {}
+            },
+            "value": 1
+          },
+          "amount": "foundManaValue",
+          "targets": [
+            "any"
+          ],
+          "effects": [
+            {
+              "damage": "triggerAmount",
+              "to": "target"
+            }
+          ],
+          "text": "When you reveal a nonland card this way, Calibrated Blast deals damage equal to that card's mana value to any target."
+        }
+      }
+    ],
+    "text": "Reveal cards from the top of your library until you reveal a nonland card. Put the revealed cards on the bottom of your library in a random order. When you reveal a nonland card this way, Calibrated Blast deals damage equal to that card's mana value to any target."
+  }
+}

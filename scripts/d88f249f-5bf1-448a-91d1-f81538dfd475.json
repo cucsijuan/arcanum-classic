@@ -1,0 +1,39 @@
+{
+  "name": "Clattering Augur",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "When this creature enters, you draw a card and you lose 1 life."
+    },
+    {
+      "cost": "{2}{B}{B}, fromGraveyard",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "{2}{B}{B}: Return this card from your graveyard to your hand."
+    }
+  ]
+}

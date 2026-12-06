@@ -1,0 +1,21 @@
+{
+  "name": "Phyrexian Tyranny",
+  "abilities": [
+    {
+      "trigger": "anyPlayerDraws",
+      "effects": [
+        {
+          "playerMayPay": 2,
+          "who": "triggeredPlayer",
+          "ifNot": [
+            {
+              "loseLife": 2,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a player draws a card, that player loses 2 life unless they pay {2}."
+    }
+  ]
+}

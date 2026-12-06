@@ -1,0 +1,44 @@
+{
+  "name": "Frost Titan",
+  "abilities": [
+    {
+      "trigger": "becomesTarget",
+      "effects": [
+        {
+          "counterTriggeringUnlessPays": "{2}"
+        }
+      ],
+      "text": "Whenever this creature becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays {2}."
+    },
+    {
+      "trigger": "enters",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, tap target permanent. It doesn't untap during its controller's next untap step."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, tap target permanent. It doesn't untap during its controller's next untap step."
+    }
+  ]
+}

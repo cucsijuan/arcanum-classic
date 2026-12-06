@@ -1,0 +1,106 @@
+{
+  "name": "Geyadrone Dihada",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from permanents with corruption counters on them"
+        ]
+      },
+      "text": "Protection from permanents with corruption counters on them"
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ],
+            "other": true
+          },
+          "text": "up to one other target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 2
+        },
+        {
+          "counters": 1,
+          "kind": "corruption",
+          "what": "target"
+        }
+      ],
+      "text": "+1: Each opponent loses 2 life and you gain 2 life. Put a corruption counter on up to one other target creature or planeswalker."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ]
+          },
+          "text": "target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "corruption",
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "−3: Gain control of target creature or planeswalker until end of turn. Untap it and put a corruption counter on it. It gains haste until end of turn."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "hasCounterKind": "corruption",
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "−7: Gain control of each permanent with a corruption counter on it."
+    }
+  ]
+}

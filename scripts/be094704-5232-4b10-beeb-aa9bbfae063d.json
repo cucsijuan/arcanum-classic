@@ -1,0 +1,35 @@
+{
+  "name": "Feldon of the Third Path",
+  "abilities": [
+    {
+      "cost": "{2}{R}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "addTypes": [
+            "artifact"
+          ],
+          "gainsHaste": true,
+          "atNextEndStep": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "{2}{R}, {T}: Create a token that's a copy of target creature card in your graveyard, except it's an artifact in addition to its other types. It gains haste. Sacrifice it at the beginning of the next end step."
+    }
+  ]
+}

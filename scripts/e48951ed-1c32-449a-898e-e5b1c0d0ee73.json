@@ -1,0 +1,47 @@
+{
+  "name": "Magus of the Bridge",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "colors": [
+              "B"
+            ],
+            "power": 2,
+            "toughness": 2
+          }
+        }
+      ],
+      "text": "Whenever a nontoken creature is put into your graveyard from the battlefield, create a 2/2 black Zombie creature token."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "notOwnedByYou": true
+      },
+      "effects": [
+        {
+          "exile": "self"
+        }
+      ],
+      "text": "When a creature is put into an opponent's graveyard from the battlefield, exile this creature."
+    }
+  ]
+}

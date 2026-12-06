@@ -1,0 +1,53 @@
+{
+  "name": "Gisa's Favorite Shovel",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Equipped creature gets +2/+0 and has menace."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "defendingPlayer"
+        },
+        {
+          "if": {
+            "atLeast": "sacrificedThisWay",
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Walker",
+                "types": "Creature — Zombie",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature attacks, defending player sacrifices a creature of their choice. If they do, you create a Walker token."
+    }
+  ]
+}

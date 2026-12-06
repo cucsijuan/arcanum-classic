@@ -1,0 +1,25 @@
+{
+  "name": "Mystic Redaction",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "At the beginning of your upkeep, scry 1."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mill": 2,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever you discard a card, each opponent mills two cards."
+    }
+  ]
+}

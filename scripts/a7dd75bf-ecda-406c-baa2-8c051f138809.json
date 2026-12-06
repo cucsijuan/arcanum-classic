@@ -1,0 +1,32 @@
+{
+  "name": "Lashweed Lurker",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Put the target on top of its owner's library?",
+          "effects": [
+            {
+              "toLibrary": "target",
+              "top": true
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell, you may put target nonland permanent on top of its owner's library."
+    }
+  ]
+}

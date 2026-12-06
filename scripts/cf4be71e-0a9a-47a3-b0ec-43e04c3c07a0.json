@@ -1,0 +1,40 @@
+{
+  "name": "Tide Shaper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "targets": [
+        "land"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "loseLandTypes": true,
+          "loseAbilities": true,
+          "addSubtypes": [
+            "Island"
+          ],
+          "grantsMana": "{U}",
+          "whileSource": true
+        }
+      ],
+      "text": "When this creature enters, if it was kicked, target land becomes an Island for as long as this creature remains on the battlefield."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          1,
+          1
+        ],
+        "while": {
+          "opponentControls": {
+            "subtype": "Island"
+          }
+        }
+      },
+      "text": "This creature gets +1/+1 as long as an opponent controls an Island."
+    }
+  ]
+}

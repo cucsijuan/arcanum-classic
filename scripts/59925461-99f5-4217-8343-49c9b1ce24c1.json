@@ -1,0 +1,65 @@
+{
+  "name": "Rise and Shine",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact"
+          ],
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature artifact you control"
+      }
+    ],
+    "effects": [
+      {
+        "become": "target",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "permanent": true
+      },
+      {
+        "counters": 4,
+        "what": "becameCreature"
+      }
+    ],
+    "text": "Target noncreature artifact you control becomes a 0/0 artifact creature. Put four +1/+1 counters on each artifact that became a creature this way."
+  },
+  "overload": "{4}{U}{U}",
+  "overloaded": {
+    "effects": [
+      {
+        "become": {
+          "each": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "permanent": true
+      },
+      {
+        "counters": 4,
+        "what": "becameCreature"
+      }
+    ],
+    "text": "Each noncreature artifact you control becomes a 0/0 artifact creature. Put four +1/+1 counters on each artifact that became a creature this way."
+  }
+}

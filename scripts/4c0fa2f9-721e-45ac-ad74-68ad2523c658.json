@@ -1,0 +1,41 @@
+{
+  "name": "Unstoppable Ash",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "champion": {
+            "anyOf": [
+              {
+                "subtype": "Treefolk"
+              },
+              {
+                "subtype": "Warrior"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Champion a Treefolk or Warrior (When this enters, sacrifice it unless you exile another Treefolk or Warrior you control. When this leaves the battlefield, that card returns to the battlefield.)"
+    },
+    {
+      "trigger": "creatureBecomesBlocked",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            5
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control becomes blocked, it gets +0/+5 until end of turn."
+    }
+  ]
+}

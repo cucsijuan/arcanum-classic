@@ -1,0 +1,32 @@
+{
+  "name": "Invasive Surgery",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "types": [
+            "sorcery"
+          ]
+        },
+        "text": "target sorcery spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      },
+      {
+        "if": {
+          "cardTypesInGraveyard": 4
+        },
+        "then": [
+          {
+            "namesakesOfTargetSpell": true
+          }
+        ]
+      }
+    ],
+    "text": "Counter target sorcery spell. Delirium — If there are four or more card types among cards in your graveyard, search the graveyard, hand, and library of that spell's controller for any number of cards with the same name as that spell, exile those cards, then that player shuffles."
+  }
+}

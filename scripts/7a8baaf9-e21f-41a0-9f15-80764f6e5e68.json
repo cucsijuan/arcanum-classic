@@ -1,0 +1,47 @@
+{
+  "name": "Sword of Truth and Justice",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Protection from white",
+          "Protection from blue"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has protection from white and from blue."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        {
+          "counters": 1,
+          "what": "chosen"
+        },
+        {
+          "proliferate": true
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, put a +1/+1 counter on a creature you control, then proliferate."
+    }
+  ]
+}

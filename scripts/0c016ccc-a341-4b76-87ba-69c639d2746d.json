@@ -1,0 +1,36 @@
+{
+  "name": "Dragon's Rage Channeler",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, surveil 1."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "cardTypesInGraveyard": 4
+        },
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Flying",
+          "Attacks each combat if able"
+        ]
+      },
+      "text": "Delirium — As long as there are four or more card types among cards in your graveyard, this creature gets +2/+2, has flying, and attacks each combat if able."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Piru, the Volatile",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Pay {R}{W}{B} to keep Piru?",
+          "mana": "{R}{W}{B}",
+          "effects": [],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice Piru unless you pay {R}{W}{B}."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "damage": 7,
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "notSupertype": "legendary"
+            }
+          }
+        }
+      ],
+      "text": "When Piru dies, it deals 7 damage to each nonlegendary creature."
+    }
+  ]
+}

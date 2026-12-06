@@ -1,0 +1,46 @@
+{
+  "name": "Vile Requiem",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Put a verse counter on Vile Requiem?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "verse",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may put a verse counter on this enchantment."
+    },
+    {
+      "cost": "{1}{B}, sacrifice",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "notColors": [
+              "B"
+            ]
+          },
+          "optional": true,
+          "upTo": {
+            "counters": "verse"
+          },
+          "text": "up to X target nonblack creatures"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "eachTarget",
+          "noRegeneration": true
+        }
+      ],
+      "text": "{1}{B}, Sacrifice this enchantment: Destroy up to X target nonblack creatures, where X is the number of verse counters on this enchantment. They can't be regenerated."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Nemata, Grove Guardian",
+  "abilities": [
+    {
+      "cost": "{2}{G}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Saproling",
+            "types": "Creature — Saproling",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "{2}{G}: Create a 1/1 green Saproling creature token."
+    },
+    {
+      "cost": "sacrificeAny:creature",
+      "sacrificeFilter": {
+        "subtype": "Saproling"
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Saproling",
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "Sacrifice a Saproling: Saproling creatures get +1/+1 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Counterbalance",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "effects": [
+        {
+          "revealTop": {
+            "sameManaValueAsTriggered": true
+          },
+          "optional": true,
+          "effects": [
+            {
+              "counter": "triggered"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, you may reveal the top card of your library. If you do, counter that spell if it has the same mana value as the revealed card."
+    }
+  ]
+}

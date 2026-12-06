@@ -1,0 +1,23 @@
+{
+  "name": "Sygg, River Cutthroat",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "atLeast": "greatestOpponentLifeLostThisTurn",
+        "value": 3
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each end step, if an opponent lost 3 or more life this turn, you may draw a card. (Damage causes loss of life.)"
+    }
+  ]
+}

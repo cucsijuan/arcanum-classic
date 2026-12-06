@@ -1,0 +1,20 @@
+{
+  "name": "Void Mirror",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "when": {
+        "not": {
+          "atLeast": "triggeredSpellColorsSpent",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "counter": "triggered"
+        }
+      ],
+      "text": "Whenever a player casts a spell, if no colored mana was spent to cast it, counter that spell."
+    }
+  ]
+}

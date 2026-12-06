@@ -1,0 +1,34 @@
+{
+  "name": "Faerie Artisans",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent",
+        "token": false
+      },
+      "effects": [
+        {
+          "copy": "triggered",
+          "addTypes": [
+            "artifact"
+          ]
+        },
+        {
+          "exile": {
+            "each": {
+              "token": true,
+              "createdWithThis": true,
+              "controller": "any"
+            }
+          },
+          "exceptCreated": true
+        }
+      ],
+      "text": "Whenever a nontoken creature an opponent controls enters, create a token that's a copy of that creature except it's an artifact in addition to its other types. Then exile all other tokens created with this creature."
+    }
+  ]
+}

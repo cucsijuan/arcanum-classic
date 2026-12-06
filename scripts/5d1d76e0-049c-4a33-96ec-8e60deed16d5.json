@@ -1,0 +1,49 @@
+{
+  "name": "Said // Done",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "text": "target instant or sorcery card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ],
+        "text": "Return target instant or sorcery card from your graveyard to your hand."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "optional": true,
+            "upTo": 2,
+            "text": "up to two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "tap": "eachTarget"
+          },
+          {
+            "skipNextUntap": "eachTarget"
+          }
+        ],
+        "text": "Tap up to two target creatures. Those creatures don't untap during their controller's next untap step."
+      }
+    }
+  ]
+}

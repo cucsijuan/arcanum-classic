@@ -1,0 +1,35 @@
+{
+  "name": "Goblin Assassin",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Goblin",
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "flipCoin": true,
+              "lost": [
+                {
+                  "sacrifice": 1,
+                  "filter": {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Goblin enters, each player flips a coin. Each player whose coin comes up tails sacrifices a creature of their choice."
+    }
+  ]
+}

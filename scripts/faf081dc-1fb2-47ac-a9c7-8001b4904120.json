@@ -1,0 +1,41 @@
+{
+  "name": "Callaphe, Beloved of the Sea",
+  "powerFrom": {
+    "devotion": "U"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            }
+          ]
+        },
+        "grants": [
+          {
+            "targetingCostIncrease": {
+              "filter": {
+                "self": true,
+                "controller": "any"
+              },
+              "amount": 1,
+              "spells": true
+            },
+            "text": "Spells your opponents cast that target this permanent cost {1} more to cast."
+          }
+        ]
+      },
+      "text": "Creatures and enchantments you control have \"Spells your opponents cast that target this permanent cost {1} more to cast.\""
+    }
+  ]
+}

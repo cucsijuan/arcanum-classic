@@ -1,0 +1,70 @@
+{
+  "name": "Budoka Gardener // Dokai, Weaver of Life",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true
+        },
+        {
+          "if": {
+            "control": {
+              "types": [
+                "land"
+              ]
+            },
+            "count": 10
+          },
+          "then": [
+            {
+              "flip": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: You may put a land card from your hand onto the battlefield. If you control ten or more lands, flip this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{4}{G}{G}, {T}",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Elemental",
+              "types": "Creature — Elemental",
+              "colors": [
+                "G"
+              ],
+              "power": 0,
+              "toughness": 0,
+              "powerFrom": {
+                "count": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "toughnessFrom": {
+                "count": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "text": "{4}{G}{G}, {T}: Create an X/X green Elemental creature token, where X is the number of lands you control."
+      }
+    ]
+  }
+}

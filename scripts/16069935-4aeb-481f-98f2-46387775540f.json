@@ -1,0 +1,75 @@
+{
+  "name": "Noggle Hedge-Mage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "atLeast": {
+          "count": {
+            "types": [
+              "land"
+            ],
+            "subtype": "Island"
+          }
+        },
+        "value": 2
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "text": "target permanent"
+        },
+        {
+          "kind": "permanent",
+          "optional": true,
+          "text": "target permanent"
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "may": "Tap the two target permanents?",
+          "effects": [
+            {
+              "tap": "eachTarget"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if you control two or more Islands, you may tap two target permanents."
+    },
+    {
+      "trigger": "enters",
+      "if": {
+        "atLeast": {
+          "count": {
+            "types": [
+              "land"
+            ],
+            "subtype": "Mountain"
+          }
+        },
+        "value": 2
+      },
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "text": "target player or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Deal 2 damage to the target?",
+          "effects": [
+            {
+              "damage": 2,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if you control two or more Mountains, you may have this creature deal 2 damage to target player or planeswalker."
+    }
+  ]
+}

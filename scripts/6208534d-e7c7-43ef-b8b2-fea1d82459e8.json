@@ -1,0 +1,29 @@
+{
+  "name": "Drinker of Sorrow",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "dealsCombatDamage",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "you",
+          "filter": {}
+        }
+      ],
+      "text": "Whenever this creature deals combat damage, sacrifice a permanent."
+    }
+  ]
+}

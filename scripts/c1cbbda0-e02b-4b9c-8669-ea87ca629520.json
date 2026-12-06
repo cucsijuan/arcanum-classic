@@ -1,0 +1,30 @@
+{
+  "name": "Dress Down",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this enchantment enters, draw a card."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "losesAbilities": true
+      },
+      "text": "Creatures lose all abilities."
+    },
+    {
+      "trigger": "eachEndStep",
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, sacrifice this enchantment."
+    }
+  ]
+}

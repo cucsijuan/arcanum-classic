@@ -1,0 +1,31 @@
+{
+  "name": "Virulent Sliver",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "subtype": "Sliver",
+          "controller": "any"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "poison": 1,
+                "who": "triggeredPlayer"
+              }
+            ],
+            "text": "Poisonous 1 (Whenever this creature deals combat damage to a player, that player gets a poison counter.)"
+          }
+        ]
+      },
+      "text": "All Sliver creatures have poisonous 1. (Whenever a Sliver deals combat damage to a player, that player gets a poison counter. A player with ten or more poison counters loses the game.)"
+    }
+  ]
+}

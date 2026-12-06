@@ -1,0 +1,36 @@
+{
+  "name": "Narfi, Betrayer King",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "anyOf": [
+            {
+              "supertype": "snow"
+            },
+            {
+              "subtype": "Zombie"
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other snow and Zombie creatures you control get +1/+1."
+    },
+    {
+      "cost": "{S}{S}{S}, fromGraveyard",
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true
+        }
+      ],
+      "text": "{S}{S}{S}: Return this card from your graveyard to the battlefield tapped. ({S} can be paid with one mana from a snow source.)"
+    }
+  ]
+}

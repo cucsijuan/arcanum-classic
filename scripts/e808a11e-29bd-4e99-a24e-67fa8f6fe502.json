@@ -1,0 +1,41 @@
+{
+  "name": "Eye of Doom",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "choose": {
+                "not": [
+                  "land"
+                ],
+                "controller": "any"
+              }
+            },
+            {
+              "counters": 1,
+              "what": "chosen",
+              "kind": "doom"
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact enters, each player chooses a nonland permanent and puts a doom counter on it."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "hasCounterKind": "doom"
+            }
+          }
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice this artifact: Destroy each permanent with a doom counter on it."
+    }
+  ]
+}

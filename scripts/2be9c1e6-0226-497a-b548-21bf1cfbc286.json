@@ -1,0 +1,37 @@
+{
+  "name": "Scuttletide",
+  "abilities": [
+    {
+      "cost": "{1}, discard",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Crab",
+            "types": "Creature — Crab",
+            "colors": [
+              "U"
+            ],
+            "power": 0,
+            "toughness": 3
+          }
+        }
+      ],
+      "text": "{1}, Discard a card: Create a 0/3 blue Crab creature token."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Crab",
+        "pump": [
+          1,
+          1
+        ],
+        "while": {
+          "cardTypesInGraveyard": 4
+        }
+      },
+      "text": "Delirium — Crabs you control get +1/+1 as long as there are four or more card types among cards in your graveyard."
+    }
+  ]
+}

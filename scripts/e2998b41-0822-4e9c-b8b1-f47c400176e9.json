@@ -1,0 +1,28 @@
+{
+  "name": "Walking Archive",
+  "entersWithCounters": 1,
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "draw": {
+            "counters": "+1/+1"
+          },
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player draws a card for each +1/+1 counter on this creature."
+    },
+    {
+      "cost": "{2}{W}{U}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "{2}{W}{U}: Put a +1/+1 counter on this creature."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Coalition Victory",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "all": [
+            {
+              "atLeast": "domain",
+              "value": 5
+            },
+            {
+              "atLeast": {
+                "colorsAmong": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "value": 5
+            }
+          ]
+        },
+        "then": [
+          {
+            "winGame": true
+          }
+        ]
+      }
+    ],
+    "text": "You win the game if you control a land of each basic land type and a creature of each color."
+  }
+}

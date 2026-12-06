@@ -1,0 +1,37 @@
+{
+  "name": "Angel of Serenity",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creatureOrGraveyardCreatureCard",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "optional": true,
+          "anyNumber": true,
+          "upTo": 3,
+          "text": "up to three other target creatures from the battlefield and/or creature cards from graveyards"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget",
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, you may exile up to three other target creatures from the battlefield and/or creature cards from graveyards."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnExiledWithThis": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return the exiled cards to their owners' hands."
+    }
+  ]
+}

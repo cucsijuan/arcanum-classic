@@ -1,0 +1,40 @@
+{
+  "name": "General Ferrous Rokiric",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Hexproof from monocolored"
+        ]
+      },
+      "text": "Hexproof from monocolored"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "multicolored": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Golem",
+            "types": "Artifact Creature — Golem",
+            "colors": [
+              "R",
+              "W"
+            ],
+            "power": 4,
+            "toughness": 4
+          }
+        }
+      ],
+      "text": "Whenever you cast a multicolored spell, create a 4/4 red and white Golem artifact creature token."
+    }
+  ]
+}

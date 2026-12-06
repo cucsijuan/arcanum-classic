@@ -1,0 +1,27 @@
+{
+  "name": "Master of Cruelties",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can only attack alone"
+        ]
+      },
+      "text": "This creature can only attack alone."
+    },
+    {
+      "trigger": "attacksPlayerUnblocked",
+      "effects": [
+        {
+          "lifeBecomes": 1,
+          "who": "triggeredPlayer"
+        },
+        {
+          "assignsNoCombatDamageThisCombat": true
+        }
+      ],
+      "text": "Whenever this creature attacks a player and isn't blocked, that player's life total becomes 1. This creature assigns no combat damage this combat."
+    }
+  ]
+}

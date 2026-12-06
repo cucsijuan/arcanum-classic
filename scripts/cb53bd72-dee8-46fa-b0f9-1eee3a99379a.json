@@ -1,0 +1,38 @@
+{
+  "name": "Knowledge Pool",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileTop": 3,
+          "who": "everyone",
+          "linked": true
+        }
+      ],
+      "text": "Imprint — When this artifact enters, each player exiles the top three cards of their library."
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "castFromHand": true
+      },
+      "effects": [
+        {
+          "exileSpell": "triggered",
+          "linked": true
+        },
+        {
+          "eachPlayer": [
+            {
+              "castOneExiledWithThisFree": true,
+              "otherThanExiledThisWay": true
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player casts a spell from their hand, that player exiles it. If the player does, they may cast a spell from among other cards exiled with this artifact without paying its mana cost."
+    }
+  ]
+}

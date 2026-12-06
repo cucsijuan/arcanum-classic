@@ -1,0 +1,35 @@
+{
+  "name": "So Shiny",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "token": true
+        }
+      },
+      "effects": [
+        {
+          "tap": "attached"
+        },
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When this Aura enters, if you control a token, tap enchanted creature, then scry 2."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Doesn't untap"
+        ]
+      },
+      "text": "Enchanted creature doesn't untap during its controller's untap step."
+    }
+  ]
+}

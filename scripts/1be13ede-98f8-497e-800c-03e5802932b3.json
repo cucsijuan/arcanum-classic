@@ -1,0 +1,44 @@
+{
+  "name": "Reveillark",
+  "abilities": [
+    {
+      "trigger": "leaves",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxPower": 2
+          },
+          "text": "up to two target creature cards with power 2 or less from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxPower": 2
+          },
+          "text": "up to two target creature cards with power 2 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        },
+        {
+          "reanimate": "target2"
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return up to two target creature cards with power 2 or less from your graveyard to the battlefield."
+    }
+  ]
+}

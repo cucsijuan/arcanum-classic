@@ -1,0 +1,34 @@
+{
+  "name": "Braids, Cabal Minion",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "triggeredPlayer",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "land"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player sacrifices an artifact, creature, or land of their choice."
+    }
+  ]
+}

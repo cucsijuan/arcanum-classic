@@ -1,0 +1,53 @@
+{
+  "name": "Breya's Apprentice",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 1/1 colorless Thopter artifact creature token with flying."
+    },
+    {
+      "cost": "{T}, sacrificeAny:artifact",
+      "modes": [
+        {
+          "text": "Exile the top card of your library. Until the end of your next turn, you may play that card.",
+          "effects": [
+            {
+              "exileTopPlayable": 1,
+              "untilNextTurn": true
+            }
+          ]
+        },
+        {
+          "text": "Target creature gets +2/+0 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{T}, Sacrifice an artifact: Choose one —"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Crown of Empires",
+  "abilities": [
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "if": {
+            "all": [
+              {
+                "control": {
+                  "name": "Scepter of Empires",
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              },
+              {
+                "control": {
+                  "name": "Throne of Empires",
+                  "types": [
+                    "artifact"
+                  ]
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "gainControl": "target"
+            }
+          ],
+          "else": [
+            {
+              "tap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{3}, {T}: Tap target creature. Gain control of that creature instead if you control artifacts named Scepter of Empires and Throne of Empires."
+    }
+  ]
+}
