@@ -44,6 +44,7 @@ prints, then commit the file with the set. A new set changes which cards the nic
   A Room (one card with two door halves, both permanents) is scripted as `"split": [door, door]`, each door with its own abilities and rules.
 - A mechanic the engine lacks goes into the engine first (see `engine-map.md`), with a test, then the script uses it.
 - New keywords go into `tools/engine-mechanics.txt` so the planner knows them.
+- `tools/collation_runs.py <page>` prints a set's print runs from the collation research as sheets for section 4.
 - Repeat step 2 until every card of the set is supported.
 
 ## 4. The set file
@@ -76,6 +77,24 @@ A sheet's printings of one card share one chance: the generator picks the card f
 random. So a sheet holds one printing of each card, and a card's other printings on the same booster sheet go on extra sheets with
 their own weights (mh2's generator splits each collation sheet this way: a card's showcase and borderless printings, or two basic
 land arts, each get a full chance).
+
+A sheet may give `"run": ["126", "69", ...]` instead of `numbers`: the collector numbers of a print run in printed order, with a card
+listed as often as it is on the printed strip. A special-treatment copy keeps its own number. The sheet's printings are only those
+numbers, so it needs no `numbers`. A slot that draws N cards from a run takes them in a row, from a random place on the strip, wrapping
+around at the end, as they are cut from the printed sheet. A slot may weight several run sheets (one is picked per booster), but it
+cannot mix run sheets with ordinary sheets: the generator refuses the booster then. A number missing from the card data empties the
+sheet, and the pack check reports it.
+
+Print runs use real paper data only: the public collation research at lethe.xyz (its collation project has a page per set code), which records
+each printing's runs and pack structure from opened boxes. US, Belgian and Japanese printings differ, so follow the printing the page
+names. Digital client packs are not a source. `tools/collation_runs.py <page URL or saved page> [--section <text>]` prints every run
+of the page as a ready-to-paste sheet: the section title, the run's description, and `"c_a": {"set": ..., "run": [...]}`. The pack
+structure (how many cards come from each run, and how often) is in the page's text and is written by hand as the booster's
+`"variants"`, one slot per run. Pick the printing the page says is most common, and say in the booster's `description` which printing
+it follows, the rates the page publishes, and how the others were derived. A set the research does not cover keeps random sheets.
+`sets/mh1.json` (Draft Booster, New US printing) is an example: runs commonA (white/blue/red), commonB (black/green), commonC1, commonC2,
+uncommonA and uncommonB, and 14 variants (7 common structures times 2 uncommon structures). The weights come from the page's rates: C1
+in 5/9 of packs, the fourth A card in 1/5, the third B card in 2/15, the fifth C1 card in 4/5 of C1 packs, and foil packs 3-2-4.
 
 A sheet can take its printings from another set. `"set": "<code>"` on a sheet makes its `numbers` refer to that set's printings
 (the booster generator uses the sheet's set code in place of the set's own). Two cases use it:
