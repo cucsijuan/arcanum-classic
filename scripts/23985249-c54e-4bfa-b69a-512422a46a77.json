@@ -1,0 +1,25 @@
+{
+  "name": "String of Disappearances",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "mayPay": "Pay {U}{U} to copy String of Disappearances (you may choose a new target for the copy)?",
+        "who": "targetController",
+        "mana": "{U}{U}",
+        "effects": [
+          {
+            "copySpell": "self",
+            "by": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand. Then that creature's controller may pay {U}{U}. If the player does, they may copy this spell and may choose a new target for that copy."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Sling-Gang Lieutenant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Goblin",
+            "types": "Creature — Goblin",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 red Goblin creature tokens."
+    },
+    {
+      "cost": "sacrificeAny:Goblin",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "target"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Sacrifice a Goblin: Target player loses 1 life and you gain 1 life."
+    }
+  ]
+}

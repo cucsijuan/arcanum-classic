@@ -1,0 +1,48 @@
+{
+  "name": "Hexdrinker",
+  "abilities": [
+    {
+      "cost": "{1}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "level",
+          "atMost": 7
+        },
+        "setPower": 4,
+        "setToughness": 4,
+        "protectionFromTypes": [
+          "instant"
+        ]
+      },
+      "text": "LEVEL 3-7: 4/4, Protection from instants"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "level"
+        },
+        "setPower": 6,
+        "setToughness": 6,
+        "keywords": [
+          "Protection from everything"
+        ]
+      },
+      "text": "LEVEL 8+: 6/6, Protection from everything"
+    }
+  ]
+}

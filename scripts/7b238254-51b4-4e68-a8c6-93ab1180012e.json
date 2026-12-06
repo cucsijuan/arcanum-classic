@@ -1,0 +1,47 @@
+{
+  "name": "Answered Prayers",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "if": {
+            "not": {
+              "sourceIs": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          },
+          "then": [
+            {
+              "become": "self",
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Angel"
+              ],
+              "power": 3,
+              "toughness": 3,
+              "keywords": [
+                "Flying"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control enters, you gain 1 life. If this enchantment isn't a creature, it becomes a 3/3 Angel creature with flying in addition to its other types until end of turn."
+    }
+  ]
+}

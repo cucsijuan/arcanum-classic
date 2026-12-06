@@ -1,0 +1,41 @@
+{
+  "name": "Smoke Shroud",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 and has flying."
+    },
+    {
+      "trigger": "creatureEnters",
+      "fromGraveyard": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Ninja",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Return this card to the battlefield attached to that creature?",
+          "effects": [
+            {
+              "reanimate": "self",
+              "attachTo": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "When a Ninja you control enters, you may return this card from your graveyard to the battlefield attached to that creature."
+    }
+  ]
+}

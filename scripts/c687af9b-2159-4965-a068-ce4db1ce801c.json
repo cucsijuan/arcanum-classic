@@ -1,0 +1,29 @@
+{
+  "name": "Blizzard Strix",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "supertype": "snow",
+          "other": true
+        }
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "other": true
+          },
+          "text": "target permanent other than this creature"
+        }
+      ],
+      "effects": [
+        {
+          "flicker": "target"
+        }
+      ],
+      "text": "When this creature enters, if you control another snow permanent, exile target permanent other than this creature. Return that card to the battlefield under its owner's control at the beginning of the next end step."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Prohibit",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "if": {
+              "target": "target",
+              "is": {
+                "maxManaValue": 4
+              }
+            },
+            "then": [
+              {
+                "counter": "target"
+              }
+            ]
+          }
+        ],
+        "else": [
+          {
+            "if": {
+              "target": "target",
+              "is": {
+                "maxManaValue": 2
+              }
+            },
+            "then": [
+              {
+                "counter": "target"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Counter target spell if its mana value is 2 or less. If this spell was kicked, counter that spell if its mana value is 4 or less instead."
+  }
+}

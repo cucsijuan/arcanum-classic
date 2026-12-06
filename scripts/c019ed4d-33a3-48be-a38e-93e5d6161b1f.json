@@ -1,0 +1,38 @@
+{
+  "name": "Force of Rage",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": {
+      "not": "yourTurn"
+    },
+    "extra": {
+      "exileFromHand": {
+        "colors": [
+          "R"
+        ]
+      }
+    }
+  },
+  "spell": {
+    "effects": [
+      {
+        "tokens": 2,
+        "token": {
+          "name": "Elemental",
+          "types": "Creature — Elemental",
+          "power": 3,
+          "toughness": 1,
+          "colors": [
+            "R"
+          ],
+          "keywords": [
+            "Trample",
+            "Haste"
+          ]
+        },
+        "sacrificeAtYourNextUpkeep": true
+      }
+    ],
+    "text": "Create two 3/1 red Elemental creature tokens with trample and haste. Sacrifice those tokens at the beginning of your next upkeep."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Kaya's Guile",
+  "entwine": "{3}",
+  "spell": {
+    "text": "Choose two —",
+    "chooseCount": 2,
+    "modes": [
+      {
+        "text": "Each opponent sacrifices a creature of their choice.",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "who": "opponents"
+          }
+        ]
+      },
+      {
+        "text": "Exile all opponents' graveyards.",
+        "effects": [
+          {
+            "exileGraveyard": "opponents"
+          }
+        ]
+      },
+      {
+        "text": "Create a 1/1 white and black Spirit creature token with flying.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W",
+                "B"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "You gain 4 life.",
+        "effects": [
+          {
+            "gainLife": 4
+          }
+        ]
+      }
+    ]
+  }
+}

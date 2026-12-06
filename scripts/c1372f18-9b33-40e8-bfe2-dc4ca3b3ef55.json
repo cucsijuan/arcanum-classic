@@ -1,0 +1,40 @@
+{
+  "name": "Shatter Assumptions",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target opponent reveals their hand and discards all colorless nonland cards.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardHand": "target",
+            "filter": {
+              "colorless": true,
+              "not": [
+                "land"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "Target opponent reveals their hand and discards all multicolored cards.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardHand": "target",
+            "filter": {
+              "multicolored": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

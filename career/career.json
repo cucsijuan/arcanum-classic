@@ -265,8 +265,8 @@
 
 
   // Boosters on the shelf; the featured set changes every Monday (UTC) in this order.
-  "sets": ["fdn", "m19", "ori", "hob", "ltr", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm", "tla", "trk", "msh", "spm", "mh2"],
-  "featured": ["fdn", "hob", "m19", "ltr", "ori", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm", "tla", "trk", "msh", "spm", "mh2"],
+  "sets": ["fdn", "m19", "ori", "hob", "ltr", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm", "tla", "trk", "msh", "spm", "mh2", "mh1"],
+  "featured": ["fdn", "hob", "m19", "ltr", "ori", "m10", "fin", "fra", "blb", "ecl", "tdm", "dsk", "sos", "eoe", "tmt", "woe", "otj", "lci", "dft", "mkm", "tla", "trk", "msh", "spm", "mh2", "mh1"],
 
   // Free decks the stores give away (not sold): a prize with "giftDeck" (the Saturday tournament's first) gives one at
   // random, of the featured set when it has some, otherwise of any set.
@@ -471,7 +471,7 @@
                 "trk-bg", "trk-br", "trk-rg", "trk-ub", "trk-ug", "trk-ur", "trk-wb", "trk-wg", "trk-wr", "trk-wu",
                 "msh-bg", "msh-br", "msh-rg", "msh-ub", "msh-ug", "msh-ur", "msh-wb", "msh-wg", "msh-wr", "msh-wu",
                 "spm-br", "spm-rg", "spm-ub", "spm-wg", "spm-wu",
-                "mh2-bg", "mh2-br", "mh2-rg", "mh2-ub", "mh2-ug", "mh2-ur", "mh2-wb", "mh2-wg", "mh2-wr", "mh2-wu"],
+                "mh2-bg", "mh1-bg", "mh2-br", "mh1-br", "mh2-rg", "mh1-rg", "mh2-ub", "mh1-ub", "mh2-ug", "mh1-ug", "mh2-ur", "mh1-ur", "mh2-wb", "mh1-wb", "mh2-wg", "mh1-wg", "mh2-wr", "mh1-wr", "mh2-wu", "mh1-wu"],
       "field": { "levels": [10, 25, 35, 20, 10], "powers": [15, 55, 30] },
       "prizes": [
         { "place": 1, "cash": 10000, "boosters": 4, "tokens": 1, "reputation": 15, "giftDeck": true },
@@ -514,7 +514,7 @@
                 "trk-bg", "trk-br", "trk-rg", "trk-ub", "trk-ug", "trk-ur", "trk-wb", "trk-wg", "trk-wr", "trk-wu",
                 "msh-bg", "msh-br", "msh-rg", "msh-ub", "msh-ug", "msh-ur", "msh-wb", "msh-wg", "msh-wr", "msh-wu",
                 "spm-br", "spm-rg", "spm-ub", "spm-wg", "spm-wu",
-                "mh2-bg", "mh2-br", "mh2-rg", "mh2-ub", "mh2-ug", "mh2-ur", "mh2-wb", "mh2-wg", "mh2-wr", "mh2-wu"],
+                "mh2-bg", "mh1-bg", "mh2-br", "mh1-br", "mh2-rg", "mh1-rg", "mh2-ub", "mh1-ub", "mh2-ug", "mh1-ug", "mh2-ur", "mh1-ur", "mh2-wb", "mh1-wb", "mh2-wg", "mh1-wg", "mh2-wr", "mh1-wr", "mh2-wu", "mh1-wu"],
       "field": { "levels": [5, 20, 35, 25, 15], "powers": [5, 45, 50] },
       "prizes": [
         { "place": 1, "cash": 15000, "boosters": 5, "reputation": 25 },
@@ -613,25 +613,25 @@
   // The store's regulars: the daily matches' opponents. "level": how well they play, 1 (a newcomer) to 5 (the
   // strongest; 4 and 5 think ahead). "core" (and rivals): always at the store; the others come and go (see "matchmaking").
   "opponents": [
-    { "id": "rosa", "name": "Rosa Quintero", "style": "Attacks every turn and dares you to keep up.", "decks": ["std-boros-dragons", "std-rakdos-aggro", "fdn-br", "blb-wr", "dsk-wr", "woe-br", "otj-br", "lci-wr", "dft-wr", "mkm-wr", "tla-wr", "trk-wr", "mh2-wr"], "tier": 1, "level": 4, "rival": true },
-    { "id": "theo", "name": "Theo Marsh", "style": "Big creatures, bigger smiles.", "decks": ["fdn-wg", "blb-bg", "tdm-wbg", "hob-bg", "std-mono-green-landfall", "woe-bg", "otj-bg", "lci-rg", "dft-rg", "mkm-rg", "tla-rg", "trk-rg", "msh-rg", "spm-rg", "mh2-rg"], "tier": 0, "level": 2, "core": true },
-    { "id": "ines", "name": "Ines Calder", "style": "Counts every card and answers every threat.", "decks": ["std-dimir-control", "std-azorius-control", "fdn-ub", "eoe-ub", "sos-ubg", "woe-ub", "otj-ub", "lci-ub", "dft-ub", "mkm-ub", "tla-ub", "trk-ub", "msh-ub", "spm-ub", "mh2-ub"], "tier": 1, "level": 4, "core": true },
-    { "id": "kofi", "name": "Kofi Mensah", "style": "Flyers, tricks and a grin when the trick works.", "decks": ["fdn-wu", "dsk-wu", "ltr-wu", "m19-wu", "std-azorius-fliers", "woe-wu", "otj-wu", "lci-wu", "dft-wu", "mkm-wu", "tla-wu", "trk-wu", "msh-wu", "spm-wu", "mh2-wu"], "tier": 0, "level": 3, "core": true },
-    { "id": "lena", "name": "Lena Varga", "style": "Plays whatever came out of the last booster.", "decks": ["ecl-br", "eoe-rg", "fin-wr", "tmt-ur", "fra-rg", "m10-br", "woe-rg", "otj-rg", "lci-ug", "dft-ug", "mkm-ug", "tla-ug", "trk-ug", "msh-ug", "mh2-ug"], "tier": 0, "level": 2 },
-    { "id": "sam", "name": "Sam Okafor", "style": "New to the game and learning fast.", "decks": ["fdn-starter-cat-attack", "fdn-starter-might-of-the-legion", "m10-rg", "m19-wg", "fin-starter-red-white", "fin-starter-blue-black", "mh2-rg", "mh2-wg"], "tier": 0, "level": 1, "core": true },
-    { "id": "marcus", "name": "Marcus Bell", "style": "The store's old-timer; has seen every trick twice.", "decks": ["m10-ub", "ori-wu", "m19-ub", "ltr-wb", "ori-bg", "mh2-ub", "mh2-wu", "mh2-wb", "mh2-bg"], "tier": 2, "level": 4, "core": true },
+    { "id": "rosa", "name": "Rosa Quintero", "style": "Attacks every turn and dares you to keep up.", "decks": ["std-boros-dragons", "std-rakdos-aggro", "fdn-br", "blb-wr", "dsk-wr", "woe-br", "otj-br", "lci-wr", "dft-wr", "mkm-wr", "tla-wr", "trk-wr", "mh2-wr", "mh1-wr"], "tier": 1, "level": 4, "rival": true },
+    { "id": "theo", "name": "Theo Marsh", "style": "Big creatures, bigger smiles.", "decks": ["fdn-wg", "blb-bg", "tdm-wbg", "hob-bg", "std-mono-green-landfall", "woe-bg", "otj-bg", "lci-rg", "dft-rg", "mkm-rg", "tla-rg", "trk-rg", "msh-rg", "spm-rg", "mh2-rg", "mh1-rg"], "tier": 0, "level": 2, "core": true },
+    { "id": "ines", "name": "Ines Calder", "style": "Counts every card and answers every threat.", "decks": ["std-dimir-control", "std-azorius-control", "fdn-ub", "eoe-ub", "sos-ubg", "woe-ub", "otj-ub", "lci-ub", "dft-ub", "mkm-ub", "tla-ub", "trk-ub", "msh-ub", "spm-ub", "mh2-ub", "mh1-ub"], "tier": 1, "level": 4, "core": true },
+    { "id": "kofi", "name": "Kofi Mensah", "style": "Flyers, tricks and a grin when the trick works.", "decks": ["fdn-wu", "dsk-wu", "ltr-wu", "m19-wu", "std-azorius-fliers", "woe-wu", "otj-wu", "lci-wu", "dft-wu", "mkm-wu", "tla-wu", "trk-wu", "msh-wu", "spm-wu", "mh2-wu", "mh1-wu"], "tier": 0, "level": 3, "core": true },
+    { "id": "lena", "name": "Lena Varga", "style": "Plays whatever came out of the last booster.", "decks": ["ecl-br", "eoe-rg", "fin-wr", "tmt-ur", "fra-rg", "m10-br", "woe-rg", "otj-rg", "lci-ug", "dft-ug", "mkm-ug", "tla-ug", "trk-ug", "msh-ug", "mh2-ug", "mh1-ug"], "tier": 0, "level": 2 },
+    { "id": "sam", "name": "Sam Okafor", "style": "New to the game and learning fast.", "decks": ["fdn-starter-cat-attack", "fdn-starter-might-of-the-legion", "m10-rg", "m19-wg", "fin-starter-red-white", "fin-starter-blue-black", "mh2-rg", "mh1-rg", "mh2-wg", "mh1-wg"], "tier": 0, "level": 1, "core": true },
+    { "id": "marcus", "name": "Marcus Bell", "style": "The store's old-timer; has seen every trick twice.", "decks": ["m10-ub", "ori-wu", "m19-ub", "ltr-wb", "ori-bg", "mh2-ub", "mh1-ub", "mh2-wu", "mh1-wu", "mh2-wb", "mh1-wb", "mh2-bg", "mh1-bg"], "tier": 2, "level": 4, "core": true },
     { "id": "yuki", "name": "Yuki Arai", "style": "Saturday tournament regular, practicing on weekdays.", "decks": ["std-jund-sacrifice", "std-dimir-tempo", "std-four-color-control", "std-izzet-prowess", "std-dimir-reanimator"], "tier": 3, "level": 5, "rival": true },
-    { "id": "arjun", "name": "Arjun Mehta", "style": "Never attacks before turn five, then never stops.", "decks": ["std-izzet-control", "std-golgari-control", "sos-ubg", "tdm-ubg", "fin-ub", "mh2-ub"], "tier": 0, "level": 3, "core": true },
-    { "id": "camila", "name": "Camila Rojas", "style": "Burns first, asks questions later.", "decks": ["fdn-ur", "eoe-wr", "tdm-wbr", "m19-br", "std-boros-fliers", "woe-ur", "otj-ur", "lci-ur", "dft-ur", "mkm-ur", "tla-ur", "trk-ur", "msh-ur", "mh2-ur"], "tier": 0, "level": 3 },
-    { "id": "felix", "name": "Felix Brandt", "style": "Swears by small white flyers, and lots of them.", "decks": ["fdn-wb", "eoe-wb", "tmt-wb", "blb-wu", "std-orzhov-lifegain", "woe-wb", "otj-wb", "lci-wb", "dft-wb", "mkm-wb", "tla-wb", "trk-wb", "msh-wb", "mh2-wb"], "tier": 0, "level": 3 },
-    { "id": "bea", "name": "Bea Fontaine", "style": "Trades for the shiniest rares and plays them all.", "decks": ["std-selesnya-aggro", "fra-ub", "fin-ubg", "sos-wur", "tdm-wur", "mh2-ub"], "tier": 1, "level": 3 },
+    { "id": "arjun", "name": "Arjun Mehta", "style": "Never attacks before turn five, then never stops.", "decks": ["std-izzet-control", "std-golgari-control", "sos-ubg", "tdm-ubg", "fin-ub", "mh2-ub", "mh1-ub"], "tier": 0, "level": 3, "core": true },
+    { "id": "camila", "name": "Camila Rojas", "style": "Burns first, asks questions later.", "decks": ["fdn-ur", "eoe-wr", "tdm-wbr", "m19-br", "std-boros-fliers", "woe-ur", "otj-ur", "lci-ur", "dft-ur", "mkm-ur", "tla-ur", "trk-ur", "msh-ur", "mh2-ur", "mh1-ur"], "tier": 0, "level": 3 },
+    { "id": "felix", "name": "Felix Brandt", "style": "Swears by small white flyers, and lots of them.", "decks": ["fdn-wb", "eoe-wb", "tmt-wb", "blb-wu", "std-orzhov-lifegain", "woe-wb", "otj-wb", "lci-wb", "dft-wb", "mkm-wb", "tla-wb", "trk-wb", "msh-wb", "mh2-wb", "mh1-wb"], "tier": 0, "level": 3 },
+    { "id": "bea", "name": "Bea Fontaine", "style": "Trades for the shiniest rares and plays them all.", "decks": ["std-selesnya-aggro", "fra-ub", "fin-ubg", "sos-wur", "tdm-wur", "mh2-ub", "mh1-ub"], "tier": 1, "level": 3 },
     { "id": "nico", "name": "Nico Ferrante", "style": "Borrowed a starter deck and loves every minute of it.", "decks": ["fin-starter-red-white", "blb-starter-hare-raising", "sos-welcome-red", "fdn-starter-reckless-raid"], "tier": 0, "level": 1 },
-    { "id": "ama", "name": "Ama Owusu", "style": "Picks cards for the art; every deck has a theme.", "decks": ["sos-theme-eerie", "sos-theme-lifegain", "blb-wg", "eoe-ug", "ltr-wg", "mh2-wg", "mh2-ug"], "tier": 0, "level": 2 },
-    { "id": "mei", "name": "Mei Tanaka", "style": "Builds every deck around one favorite card.", "decks": ["blb-ur", "m10-ug", "ori-ug", "hob-ug", "fin-ug", "mh2-ur", "mh2-ug"], "tier": 0, "level": 2 },
-    { "id": "pavel", "name": "Pavel Novak", "style": "Counts lethal out loud, every single turn.", "decks": ["m19-br", "dsk-br", "tmt-wr", "fra-br", "std-rakdos-aggro", "lci-br", "dft-br", "mkm-br", "tla-br", "trk-br", "msh-br", "spm-br", "mh2-br"], "tier": 0, "level": 3 },
-    { "id": "lucia", "name": "Lucía Benítez", "style": "Graveyard decks, the stranger the better.", "decks": ["dsk-bg", "ltr-bg", "fra-ubg", "sos-bg", "std-dimir-reanimator", "mh2-bg"], "tier": 0, "level": 3 },
-    { "id": "olu", "name": "Olu Adeyemi", "style": "Trades early, attacks often, never stops talking.", "decks": ["fdn-wr", "ori-wr", "eoe-wr", "ltr-wr", "std-selesnya-aggro", "lci-wg", "dft-wg", "mkm-wg", "tla-wg", "trk-wg", "msh-wg", "spm-wg", "mh2-wg"], "tier": 0, "level": 3 },
-    { "id": "jonah", "name": "Jonah Reyes", "style": "Drives to every qualifier in the region.", "decks": ["std-izzet-prowess", "std-azorius-fliers", "std-golgari-control", "eoe-ur", "tdm-urg", "mh2-ur"], "tier": 1, "level": 4 },
+    { "id": "ama", "name": "Ama Owusu", "style": "Picks cards for the art; every deck has a theme.", "decks": ["sos-theme-eerie", "sos-theme-lifegain", "blb-wg", "eoe-ug", "ltr-wg", "mh2-wg", "mh1-wg", "mh2-ug", "mh1-ug"], "tier": 0, "level": 2 },
+    { "id": "mei", "name": "Mei Tanaka", "style": "Builds every deck around one favorite card.", "decks": ["blb-ur", "m10-ug", "ori-ug", "hob-ug", "fin-ug", "mh2-ur", "mh1-ur", "mh2-ug", "mh1-ug"], "tier": 0, "level": 2 },
+    { "id": "pavel", "name": "Pavel Novak", "style": "Counts lethal out loud, every single turn.", "decks": ["m19-br", "dsk-br", "tmt-wr", "fra-br", "std-rakdos-aggro", "lci-br", "dft-br", "mkm-br", "tla-br", "trk-br", "msh-br", "spm-br", "mh2-br", "mh1-br"], "tier": 0, "level": 3 },
+    { "id": "lucia", "name": "Lucía Benítez", "style": "Graveyard decks, the stranger the better.", "decks": ["dsk-bg", "ltr-bg", "fra-ubg", "sos-bg", "std-dimir-reanimator", "mh2-bg", "mh1-bg"], "tier": 0, "level": 3 },
+    { "id": "olu", "name": "Olu Adeyemi", "style": "Trades early, attacks often, never stops talking.", "decks": ["fdn-wr", "ori-wr", "eoe-wr", "ltr-wr", "std-selesnya-aggro", "lci-wg", "dft-wg", "mkm-wg", "tla-wg", "trk-wg", "msh-wg", "spm-wg", "mh2-wg", "mh1-wg"], "tier": 0, "level": 3 },
+    { "id": "jonah", "name": "Jonah Reyes", "style": "Drives to every qualifier in the region.", "decks": ["std-izzet-prowess", "std-azorius-fliers", "std-golgari-control", "eoe-ur", "tdm-urg", "mh2-ur", "mh1-ur"], "tier": 1, "level": 4 },
     { "id": "sofia", "name": "Sofía Marchetti", "style": "A former regional champion who drops in now and then.", "decks": ["std-four-color-control", "std-dimir-tempo", "std-boros-dragons", "std-orzhov-lifegain", "std-izzet-control"], "tier": 2, "level": 5 }
   ]
 }

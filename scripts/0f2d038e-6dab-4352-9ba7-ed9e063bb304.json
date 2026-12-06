@@ -1,0 +1,32 @@
+{
+  "name": "Force of Despair",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": {
+      "not": "yourTurn"
+    },
+    "extra": {
+      "exileFromHand": {
+        "colors": [
+          "B"
+        ]
+      }
+    }
+  },
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any",
+            "putIntoZoneThisTurn": true
+          }
+        }
+      }
+    ],
+    "text": "Destroy all creatures that entered this turn."
+  }
+}

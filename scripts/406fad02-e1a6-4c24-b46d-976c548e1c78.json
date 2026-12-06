@@ -1,0 +1,45 @@
+{
+  "name": "Aria of Flame",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "gainLife": 10,
+          "who": "opponents"
+        }
+      ],
+      "text": "When this enchantment enters, each opponent gains 10 life."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "controller": "any",
+          "text": "target player or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "verse"
+        },
+        {
+          "damage": {
+            "counters": "verse"
+          },
+          "to": "target"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, put a verse counter on this enchantment, then it deals damage equal to the number of verse counters on it to target player or planeswalker."
+    }
+  ]
+}

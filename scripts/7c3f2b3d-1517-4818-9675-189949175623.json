@@ -1,0 +1,24 @@
+{
+  "name": "Lightning Skelemental",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "discard": 2,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, that player discards two cards."
+    },
+    {
+      "trigger": "eachEndStep",
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, sacrifice this creature."
+    }
+  ]
+}

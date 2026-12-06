@@ -1,0 +1,46 @@
+{
+  "name": "Excavating Anurid",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Sacrifice a land to draw a card?",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice a land. If you do, draw a card."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": "threshold",
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Threshold — As long as there are seven or more cards in your graveyard, this creature gets +1/+1 and has vigilance."
+    }
+  ]
+}

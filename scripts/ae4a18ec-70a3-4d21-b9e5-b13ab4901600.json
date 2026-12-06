@@ -1,0 +1,36 @@
+{
+  "name": "Frostwalk Bastion",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{1}{S}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 2,
+          "toughness": 3,
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "addSubtypes": [
+            "Construct"
+          ]
+        }
+      ],
+      "text": "{1}{S}: Until end of turn, this land becomes a 2/3 Construct artifact creature. It's still a land."
+    },
+    {
+      "trigger": "dealsCombatDamageToCreature",
+      "effects": [
+        {
+          "tap": "triggered"
+        },
+        {
+          "skipNextUntap": "triggered"
+        }
+      ],
+      "text": "Whenever this land deals combat damage to a creature, tap that creature and it doesn't untap during its controller's next untap step."
+    }
+  ]
+}

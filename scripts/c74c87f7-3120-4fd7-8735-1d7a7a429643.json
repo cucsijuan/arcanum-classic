@@ -1,0 +1,38 @@
+{
+  "name": "Savage Swipe",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "minPower": 2,
+            "maxPower": 2
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Target creature you control gets +2/+2 until end of turn if its power is 2. Then it fights target creature you don't control."
+  }
+}

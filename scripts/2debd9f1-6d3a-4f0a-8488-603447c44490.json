@@ -1,0 +1,36 @@
+{
+  "name": "Settle Beyond Reality",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Exile target creature you don't control.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "text": "target creature you don't control"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile target creature you control, then return it to the battlefield under its owner's control.",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "blink": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

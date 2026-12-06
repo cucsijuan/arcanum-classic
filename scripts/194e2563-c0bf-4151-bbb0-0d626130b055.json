@@ -1,0 +1,32 @@
+{
+  "name": "Nether Spirit",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "fromGraveyard": true,
+      "if": {
+        "not": {
+          "atLeast": {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "value": 2
+        }
+      },
+      "effects": [
+        {
+          "may": "Return this card to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this card is the only creature card in your graveyard, you may return this card to the battlefield."
+    }
+  ]
+}

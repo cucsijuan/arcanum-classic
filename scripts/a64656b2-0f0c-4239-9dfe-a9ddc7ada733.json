@@ -1,0 +1,36 @@
+{
+  "name": "Bladeback Sliver",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Sliver",
+        "while": {
+          "not": {
+            "atLeast": "handSize",
+            "value": 1
+          }
+        },
+        "grants": [
+          {
+            "cost": "{T}",
+            "targets": [
+              {
+                "kind": "playerOrPlaneswalker",
+                "text": "target player or planeswalker"
+              }
+            ],
+            "effects": [
+              {
+                "damage": 1,
+                "to": "target"
+              }
+            ],
+            "text": "{T}: This creature deals 1 damage to target player or planeswalker."
+          }
+        ]
+      },
+      "text": "Hellbent — As long as you have no cards in hand, Sliver creatures you control have \"{T}: This creature deals 1 damage to target player or planeswalker.\""
+    }
+  ]
+}

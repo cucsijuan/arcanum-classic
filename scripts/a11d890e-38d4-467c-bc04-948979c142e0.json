@@ -1,0 +1,56 @@
+{
+  "name": "Marit Lage's Slumber",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "supertype": "snow",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever Marit Lage's Slumber or another snow permanent you control enters, scry 1."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "atLeast": {
+          "count": {
+            "supertype": "snow"
+          }
+        },
+        "value": 10
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Marit Lage",
+                "types": "Legendary Creature — Avatar",
+                "power": 20,
+                "toughness": 20,
+                "colors": [
+                  "B"
+                ],
+                "keywords": [
+                  "Flying",
+                  "Indestructible"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if you control ten or more snow permanents, sacrifice Marit Lage's Slumber. If you do, create Marit Lage, a legendary 20/20 black Avatar creature token with flying and indestructible."
+    }
+  ]
+}

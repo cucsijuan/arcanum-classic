@@ -1,0 +1,37 @@
+{
+  "name": "Choking Tethers",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "upTo": 4,
+        "text": "up to four target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "tap": "eachTarget"
+      }
+    ],
+    "text": "Tap up to four target creatures."
+  },
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Tap target creature?",
+          "effects": [
+            {
+              "tap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When you cycle this card, you may tap target creature."
+    }
+  ]
+}

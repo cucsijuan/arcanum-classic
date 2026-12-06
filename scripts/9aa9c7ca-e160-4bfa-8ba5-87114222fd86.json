@@ -1,0 +1,22 @@
+{
+  "name": "Headless Specter",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "not": {
+          "atLeast": "handSize",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "discard": 1,
+          "random": true,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Hellbent — Whenever this creature deals combat damage to a player, if you have no cards in hand, that player discards a card at random."
+    }
+  ]
+}

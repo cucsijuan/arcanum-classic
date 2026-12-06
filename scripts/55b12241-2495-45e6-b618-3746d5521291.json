@@ -1,0 +1,37 @@
+{
+  "name": "Alpine Guide",
+  "attacksEachCombat": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a Mountain card?",
+          "effects": [
+            {
+              "search": {
+                "subtype": "Mountain"
+              },
+              "to": "battlefield",
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a Mountain card, put that card onto the battlefield tapped, then shuffle."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "subtype": "Mountain"
+          },
+          "who": "you"
+        }
+      ],
+      "text": "When this creature leaves the battlefield, sacrifice a Mountain."
+    }
+  ]
+}

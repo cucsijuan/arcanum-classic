@@ -1,0 +1,61 @@
+{
+  "name": "Quakefoot Cyclops",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true
+        },
+        {
+          "kind": "creature",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target2",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "When this creature enters, up to two target creatures can't block this turn."
+    },
+    {
+      "trigger": "cycled",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "When you cycle this card, target creature can't block this turn."
+    }
+  ]
+}

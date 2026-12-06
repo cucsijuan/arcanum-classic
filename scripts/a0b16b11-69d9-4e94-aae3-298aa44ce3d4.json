@@ -1,0 +1,34 @@
+{
+  "name": "Munitions Expert",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creatureOrPlaneswalker",
+          "text": "target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have it deal damage to target creature or planeswalker?",
+          "effects": [
+            {
+              "damage": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "subtype": "Goblin",
+                  "controller": "you"
+                }
+              },
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may have it deal damage to target creature or planeswalker equal to the number of Goblins you control."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Cabal Therapist",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "player"
+                ],
+                "effects": [
+                  {
+                    "nameNonlandDiscardAll": "target"
+                  }
+                ],
+                "text": "When you do, choose a nonland card name, then target player reveals their hand and discards all cards with that name."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, you may sacrifice a creature. When you do, choose a nonland card name, then target player reveals their hand and discards all cards with that name."
+    }
+  ]
+}

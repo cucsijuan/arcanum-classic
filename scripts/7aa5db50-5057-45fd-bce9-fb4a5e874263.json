@@ -1,0 +1,40 @@
+{
+  "name": "Astral Drift",
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Exile target creature?",
+          "effects": [
+            {
+              "flicker": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle this card, you may exile target creature. If you do, return that card to the battlefield under its owner's control at the beginning of the next end step."
+    },
+    {
+      "trigger": "playerCycles",
+      "when": "triggeredPlayerIsYou",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Exile target creature?",
+          "effects": [
+            {
+              "flicker": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle another card while this enchantment is on the battlefield, you may exile target creature. If you do, return that card to the battlefield under its owner's control at the beginning of the next end step."
+    }
+  ]
+}

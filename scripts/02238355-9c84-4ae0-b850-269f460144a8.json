@@ -1,0 +1,56 @@
+{
+  "name": "Seasoned Pyromancer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "discard": 2,
+          "who": "you"
+        },
+        {
+          "draw": 2
+        },
+        {
+          "tokens": {
+            "discarded": {
+              "not": [
+                "land"
+              ]
+            }
+          },
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "When this creature enters, discard two cards, then draw two cards. For each nonland card discarded this way, create a 1/1 red Elemental creature token."
+    },
+    {
+      "cost": "{3}{R}{R}, exileFromGraveyard",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "{3}{R}{R}, Exile this card from your graveyard: Create two 1/1 red Elemental creature tokens."
+    }
+  ]
+}

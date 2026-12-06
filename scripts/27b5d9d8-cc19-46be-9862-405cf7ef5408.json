@@ -1,0 +1,35 @@
+{
+  "name": "Rotwidow Pack",
+  "abilities": [
+    {
+      "cost": "{3}{B}{G}, exileGraveyardCards:1:creature",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spider",
+            "types": "Creature — Spider",
+            "power": 1,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Reach"
+            ]
+          }
+        },
+        {
+          "loseLife": {
+            "count": {
+              "subtype": "Spider",
+              "controller": "you"
+            }
+          },
+          "who": "opponents"
+        }
+      ],
+      "text": "{3}{B}{G}, Exile a creature card from your graveyard: Create a 1/2 green Spider creature token with reach, then each opponent loses 1 life for each Spider you control."
+    }
+  ]
+}
