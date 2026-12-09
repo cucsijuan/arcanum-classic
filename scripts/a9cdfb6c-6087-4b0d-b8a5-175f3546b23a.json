@@ -1,0 +1,36 @@
+{
+  "name": "Lavaball Trap",
+  "alternativeCost": {
+    "cost": "{3}{R}{R}",
+    "if": {
+      "opponentHadEnter": [
+        "land"
+      ],
+      "count": 2
+    }
+  },
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      "land",
+      "land"
+    ],
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      },
+      {
+        "damage": 4,
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        }
+      }
+    ],
+    "text": "Destroy two target lands. Lavaball Trap deals 4 damage to each creature."
+  }
+}

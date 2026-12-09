@@ -1,0 +1,24 @@
+{
+  "name": "Goblin Ruinblaster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "targets": [
+        {
+          "kind": "land",
+          "filter": {
+            "notSupertype": "basic"
+          },
+          "text": "target nonbasic land"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, if it was kicked, destroy target nonbasic land."
+    }
+  ]
+}

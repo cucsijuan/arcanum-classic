@@ -1,0 +1,52 @@
+{
+  "name": "Luminarch Ascension",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "not": "youLostLifeThisTurn"
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Luminarch Ascension?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each opponent's end step, if you didn't lose life this turn, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "{1}{W}",
+      "activateIf": {
+        "counters": 4,
+        "kind": "quest"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Angel",
+            "types": "Creature — Angel",
+            "colors": [
+              "W"
+            ],
+            "power": 4,
+            "toughness": 4,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{1}{W}: Create a 4/4 white Angel creature token with flying. Activate only if this enchantment has four or more quest counters on it."
+    }
+  ]
+}

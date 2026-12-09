@@ -1,0 +1,38 @@
+{
+  "name": "Relic Crush",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "enchantment"
+          ]
+        },
+        "text": "target artifact or enchantment"
+      },
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "enchantment"
+          ]
+        },
+        "optional": true,
+        "text": "up to one other target artifact or enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "destroy": "target2"
+      }
+    ],
+    "text": "Destroy target artifact or enchantment and up to one other target artifact or enchantment."
+  }
+}

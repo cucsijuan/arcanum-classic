@@ -190,6 +190,8 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   white, blue, black, red, green order. Every pair is equally likely, which matches the box: its color is uniform and the other half
   is uniform among the four. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so
   they are not sold: they are listed in `career/career.json` as `giftDecks` (see *Career*), one entry per file.
+  Intro Packs (a 41-card deck sold with a booster) are `decks/<code>-theme-<name>.txt` like theme decks. List each one in the career
+  precons with `"boosters": 1, "boosterSet": "<code>"` and its retail price, so the store sells the deck with its booster.
 
 ## 7. Draft ratings
 
@@ -203,6 +205,10 @@ rating out of 5 when the page shows one) into a JSON object of card name to rati
 pick order, use a rank-based rating instead, where the higher the number, the better the pick. That file is an input to the deck builder only (section 6,
 `--ratings`), so it is not kept in `ratings/`. The set mh2 used Draftsim's pick order this way (no 17Lands data), as spm did. The theme file `tools/themes/<code>.json` is written from the set's two-color signpost
 uncommons: for each archetype, a note, a card text regex and the creature types it favors.
+
+A set with neither 17Lands data nor a Draftsim page may use a community pick order compiled from public draft picks. Turn the order
+into rank-based ratings (rating = 230 − rank) in a JSON object of card name to rating, and pass it with `--ratings` (zen did this).
+It is an input to the deck builder only, so it is not kept in `ratings/`.
 
 ## 8. Career
 

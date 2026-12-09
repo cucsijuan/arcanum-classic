@@ -1,0 +1,48 @@
+{
+  "name": "Archmage Ascension",
+  "drawInstead": {
+    "effects": [
+      {
+        "search": {},
+        "to": "hand"
+      }
+    ],
+    "optional": true,
+    "while": {
+      "counters": 6,
+      "kind": "quest"
+    },
+    "text": "search your library for a card instead of drawing"
+  },
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "drawn": 2
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Archmage Ascension?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each end step, if you drew two or more cards this turn, you may put a quest counter on this enchantment."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "As long as this enchantment has six or more quest counters on it, if you would draw a card, you may instead search your library for a card, put that card into your hand, then shuffle."
+    }
+  ]
+}

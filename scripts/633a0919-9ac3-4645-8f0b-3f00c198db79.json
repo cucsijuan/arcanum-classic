@@ -1,0 +1,24 @@
+{
+  "name": "Hellfire Mongrel",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "not": {
+          "atLeast": "triggeredPlayerHandSize",
+          "value": 3
+        }
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, if that player has two or fewer cards in hand, this creature deals 2 damage to that player."
+    }
+  ]
+}

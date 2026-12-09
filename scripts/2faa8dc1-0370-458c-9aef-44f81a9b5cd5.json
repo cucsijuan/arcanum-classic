@@ -1,0 +1,23 @@
+{
+  "name": "Summoning Trap",
+  "alternativeCost": {
+    "cost": "{0}",
+    "if": "creatureSpellCounteredByOpponentThisTurn"
+  },
+  "spell": {
+    "effects": [
+      {
+        "lookAtTop": 7,
+        "take": 1,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "to": "battlefield",
+        "restAnyOrder": true
+      }
+    ],
+    "text": "Look at the top seven cards of your library. You may put a creature card from among them onto the battlefield. Put the rest on the bottom of your library in any order."
+  }
+}

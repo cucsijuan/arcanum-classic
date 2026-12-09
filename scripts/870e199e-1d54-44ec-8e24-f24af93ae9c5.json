@@ -1,0 +1,36 @@
+{
+  "name": "Malakir Bloodwitch",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from white"
+        ]
+      },
+      "text": "Flying, protection from white"
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "loseLife": {
+            "count": {
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          },
+          "who": "opponents"
+        },
+        {
+          "gainLife": "lifeLostThisWay"
+        }
+      ],
+      "text": "When this creature enters, each opponent loses life equal to the number of Vampires you control. You gain life equal to the life lost this way."
+    }
+  ]
+}

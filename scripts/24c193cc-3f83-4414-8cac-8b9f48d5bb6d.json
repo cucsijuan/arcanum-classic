@@ -1,0 +1,41 @@
+{
+  "name": "Grappling Hook",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Double strike"
+        ]
+      },
+      "text": "Equipped creature has double strike."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "attachedToSource": true,
+        "controller": "any"
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Have target creature block the equipped creature this turn if able?",
+          "effects": [
+            {
+              "blocksThisCombatIfAble": "target",
+              "attacker": "triggered",
+              "thisTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature attacks, you may have target creature block it this turn if able."
+    }
+  ]
+}

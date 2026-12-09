@@ -1,0 +1,48 @@
+{
+  "name": "Marsh Casualties",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "pump": [
+              -2,
+              -2
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            }
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -1,
+              -1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Creatures target player controls get -1/-1 until end of turn. If this spell was kicked, those creatures get -2/-2 until end of turn instead."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Sadistic Sacrament",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "search": {},
+            "count": 15,
+            "to": "exile",
+            "libraryOf": "target"
+          }
+        ],
+        "else": [
+          {
+            "search": {},
+            "count": 3,
+            "to": "exile",
+            "libraryOf": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Search target player's library for up to three cards, exile them, then that player shuffles. If this spell was kicked, instead search that player's library for up to fifteen cards, exile them, then that player shuffles."
+  }
+}

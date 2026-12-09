@@ -1,0 +1,34 @@
+{
+  "name": "Ondu Cleric",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "effects": [
+        {
+          "may": "Gain life equal to the number of Allies you control?",
+          "effects": [
+            {
+              "gainLife": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may gain life equal to the number of Allies you control."
+    }
+  ]
+}

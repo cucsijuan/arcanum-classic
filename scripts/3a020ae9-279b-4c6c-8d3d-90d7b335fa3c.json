@@ -1,0 +1,33 @@
+{
+  "name": "Bala Ged Thief",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "discardChosen": "target",
+          "revealCount": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Ally"
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, target player reveals a number of cards from their hand equal to the number of Allies you control. You choose one of them. That player discards that card."
+    }
+  ]
+}

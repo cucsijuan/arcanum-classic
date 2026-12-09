@@ -1,0 +1,38 @@
+{
+  "name": "World Queller",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Choose a card type? If you do, each player sacrifices a permanent of their choice of that type.",
+          "effects": [
+            {
+              "chooseType": true,
+              "options": [
+                "Artifact",
+                "Battle",
+                "Creature",
+                "Enchantment",
+                "Instant",
+                "Kindred",
+                "Land",
+                "Planeswalker",
+                "Sorcery"
+              ]
+            },
+            {
+              "sacrifice": 1,
+              "who": "everyone",
+              "filter": {
+                "chosenCardType": true,
+                "controller": "any"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may choose a card type. If you do, each player sacrifices a permanent of their choice of that type."
+    }
+  ]
+}

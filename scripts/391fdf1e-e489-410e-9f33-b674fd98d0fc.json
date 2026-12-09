@@ -1,0 +1,39 @@
+{
+  "name": "Turntimber Ranger",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "effects": [
+        {
+          "may": "Create a 2/2 green Wolf creature token?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Wolf",
+                "types": "Creature — Wolf",
+                "colors": [
+                  "G"
+                ],
+                "power": 2,
+                "toughness": 2
+              }
+            },
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may create a 2/2 green Wolf creature token. If you do, put a +1/+1 counter on this creature."
+    }
+  ]
+}

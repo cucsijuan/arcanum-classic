@@ -1,0 +1,38 @@
+{
+  "name": "Hagra Diabolist",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "may": "Have target player lose life?",
+          "effects": [
+            {
+              "loseLife": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              },
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may have target player lose life equal to the number of Allies you control."
+    }
+  ]
+}

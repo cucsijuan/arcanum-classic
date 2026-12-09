@@ -1,0 +1,44 @@
+{
+  "name": "Eldrazi Monument",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Flying",
+          "Indestructible"
+        ]
+      },
+      "text": "Creatures you control get +1/+1 and have flying and indestructible."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "sacrifice": 1
+            }
+          ],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice a creature. If you can't, sacrifice this artifact."
+    }
+  ]
+}

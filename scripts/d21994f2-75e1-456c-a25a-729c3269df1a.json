@@ -1,0 +1,46 @@
+{
+  "name": "Bold Defense",
+  "spell": {
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "First strike"
+            ]
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Creatures you control get +1/+1 until end of turn. If this spell was kicked, instead creatures you control get +2/+2 and gain first strike until end of turn."
+  }
+}

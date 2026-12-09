@@ -1,0 +1,33 @@
+{
+  "name": "Quest for Ancient Secrets",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "effects": [
+        {
+          "may": "Put a quest counter on Quest for Ancient Secrets?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a card is put into your graveyard from anywhere, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:5:quest, sacrifice",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "shuffleGraveyard": "target"
+        }
+      ],
+      "text": "Remove five quest counters from this enchantment and sacrifice it: Target player shuffles their graveyard into their library."
+    }
+  ]
+}

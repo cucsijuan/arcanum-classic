@@ -1,0 +1,23 @@
+{
+  "name": "Vampire Lacerator",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "opponentLifeAtMost": 10
+            }
+          },
+          "then": [
+            {
+              "loseLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you lose 1 life unless an opponent has 10 or less life."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Quest for the Gemblades",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToCreature",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Quest for the Gemblades?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a creature, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:1:quest, sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 4,
+          "what": "target"
+        }
+      ],
+      "text": "Remove a quest counter from this enchantment and sacrifice it: Put four +1/+1 counters on target creature."
+    }
+  ]
+}

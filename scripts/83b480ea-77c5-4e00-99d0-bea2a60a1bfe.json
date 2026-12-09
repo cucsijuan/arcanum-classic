@@ -1,0 +1,42 @@
+{
+  "name": "Kabira Evangel",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "effects": [
+        {
+          "may": "Choose a color? If you do, Allies you control gain protection from the chosen color until end of turn.",
+          "effects": [
+            {
+              "chooseColor": true
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              },
+              "protectionFromChosenColor": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may choose a color. If you do, Allies you control gain protection from the chosen color until end of turn."
+    }
+  ]
+}

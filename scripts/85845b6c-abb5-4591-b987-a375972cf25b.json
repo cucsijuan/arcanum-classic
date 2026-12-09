@@ -1,0 +1,52 @@
+{
+  "name": "Pyromancer Ascension",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "sharesNameWithYourGraveyard": true
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Pyromancer Ascension?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell that has the same name as a card in your graveyard, you may put a quest counter on this enchantment."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "when": {
+        "counters": 2,
+        "kind": "quest"
+      },
+      "effects": [
+        {
+          "may": "Copy that spell?",
+          "effects": [
+            {
+              "copySpell": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell while this enchantment has two or more quest counters on it, you may copy that spell. You may choose new targets for the copy."
+    }
+  ]
+}

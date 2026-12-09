@@ -1,0 +1,51 @@
+{
+  "name": "Zektar Shrine Expedition",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "may": "Put a quest counter on Zektar Shrine Expedition?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:3:quest, sacrifice",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "colors": [
+              "R"
+            ],
+            "power": 7,
+            "toughness": 1,
+            "keywords": [
+              "Trample",
+              "Haste"
+            ]
+          }
+        },
+        {
+          "atNextEndStepAbout": "created",
+          "effects": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Remove three quest counters from this enchantment and sacrifice it: Create a 7/1 red Elemental creature token with trample and haste. Exile it at the beginning of the next end step."
+    }
+  ]
+}

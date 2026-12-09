@@ -1,0 +1,38 @@
+{
+  "name": "Khalni Heart Expedition",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "may": "Put a quest counter on Khalni Heart Expedition?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:3:quest, sacrifice",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic"
+          },
+          "count": 2,
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "Remove three quest counters from this enchantment and sacrifice it: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

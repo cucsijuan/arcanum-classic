@@ -1,0 +1,41 @@
+{
+  "name": "Highland Berserker",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "effects": [
+        {
+          "may": "Have Ally creatures you control gain first strike until end of turn?",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              },
+              "keywords": [
+                "First strike"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may have Ally creatures you control gain first strike until end of turn."
+    }
+  ]
+}

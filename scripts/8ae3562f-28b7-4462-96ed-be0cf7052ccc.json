@@ -1,0 +1,31 @@
+{
+  "name": "Kor Outfitter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "target Equipment you control"
+        },
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "may": "Attach that Equipment to that creature?",
+          "effects": [
+            {
+              "attach": "target",
+              "to": "target2"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may attach target Equipment you control to target creature you control."
+    }
+  ]
+}

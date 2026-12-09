@@ -1,0 +1,46 @@
+{
+  "name": "Lullmage Mentor",
+  "abilities": [
+    {
+      "trigger": "yourSpellOrAbilityCountersSpell",
+      "effects": [
+        {
+          "may": "Create a 1/1 blue Merfolk creature token?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Merfolk",
+                "types": "Creature — Merfolk",
+                "colors": [
+                  "U"
+                ],
+                "power": 1,
+                "toughness": 1
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a spell or ability you control counters a spell, you may create a 1/1 blue Merfolk creature token."
+    },
+    {
+      "cost": "tapPermanents:7:creature",
+      "tapFilter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Merfolk"
+      },
+      "targets": [
+        "spell"
+      ],
+      "effects": [
+        {
+          "counter": "target"
+        }
+      ],
+      "text": "Tap seven untapped Merfolk you control: Counter target spell."
+    }
+  ]
+}

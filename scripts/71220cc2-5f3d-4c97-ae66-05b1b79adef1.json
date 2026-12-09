@@ -1,0 +1,30 @@
+{
+  "name": "Quest for Pure Flame",
+  "abilities": [
+    {
+      "trigger": "yourSourceDealsDamageToOpponent",
+      "effects": [
+        {
+          "may": "Put a quest counter on Quest for Pure Flame?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a source you control deals damage to an opponent, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:4:quest, sacrifice",
+      "effects": [
+        {
+          "doubleDamageOfYourSources": true
+        }
+      ],
+      "text": "Remove four quest counters from this enchantment and sacrifice it: If any source you control would deal damage to a permanent or player this turn, it deals double that damage to that permanent or player instead."
+    }
+  ]
+}

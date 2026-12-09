@@ -19,7 +19,7 @@ Secret council Survival Void""".replace("\n", " ").split(" ") if w} | {
     "council's dilemma", "fateful hour", "join forces", "pack tactics", "spell mastery", "tempting offer",
     "will of the council", "secret council"}
 # Card frames the engine runs (CardFactory); a card with any other layout is blocked by that layout, whatever its keywords.
-LAYOUTS = {"normal", "token", "saga", "meld", "class", "adventure", "prepare", "split", "transform", "modal_dfc", "case"}
+LAYOUTS = {"normal", "token", "saga", "meld", "class", "adventure", "prepare", "split", "transform", "modal_dfc", "case", "flip"}
 
 set_types = {}
 

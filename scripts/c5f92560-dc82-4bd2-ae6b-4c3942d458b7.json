@@ -1,0 +1,45 @@
+{
+  "name": "Quest for the Gravelord",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Quest for the Gravelord?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature dies, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:3:quest, sacrifice",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie Giant",
+            "types": "Creature — Zombie Giant",
+            "colors": [
+              "B"
+            ],
+            "power": 5,
+            "toughness": 5
+          }
+        }
+      ],
+      "text": "Remove three quest counters from this enchantment and sacrifice it: Create a 5/5 black Zombie Giant creature token."
+    }
+  ]
+}

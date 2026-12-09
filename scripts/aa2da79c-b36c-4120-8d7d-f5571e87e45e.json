@@ -1,0 +1,37 @@
+{
+  "name": "Blood Tribute",
+  "kickerCost": {
+    "tap": {
+      "types": [
+        "creature"
+      ],
+      "subtype": "Vampire"
+    },
+    "tapCount": 1
+  },
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "eachPlayer": [
+          {
+            "loseLife": "affectedHalfLife",
+            "who": "you"
+          }
+        ],
+        "who": "target"
+      },
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "gainLife": "lifeLostThisWay"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent loses half their life, rounded up. If this spell was kicked, you gain life equal to the life lost this way."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Electropotence",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2}{R}?",
+          "mana": "{2}{R}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": {
+                      "power": "triggered"
+                    },
+                    "to": "target",
+                    "from": "triggered"
+                  }
+                ],
+                "text": "That creature deals damage equal to its power to any target."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control enters, you may pay {2}{R}. If you do, that creature deals damage equal to its power to any target."
+    }
+  ]
+}

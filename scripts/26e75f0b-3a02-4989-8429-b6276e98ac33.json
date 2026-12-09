@@ -1,0 +1,27 @@
+{
+  "name": "Pitfall Trap",
+  "alternativeCost": {
+    "cost": "{W}",
+    "if": {
+      "attackersExactly": 1
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "attacking": true,
+          "without": "Flying"
+        },
+        "text": "target attacking creature without flying"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      }
+    ],
+    "text": "Destroy target attacking creature without flying."
+  }
+}

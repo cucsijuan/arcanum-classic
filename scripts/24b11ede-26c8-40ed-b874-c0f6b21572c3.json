@@ -1,0 +1,55 @@
+{
+  "name": "Soul Stair Expedition",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "may": "Put a quest counter on Soul Stair Expedition?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may put a quest counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:3:quest, sacrifice",
+      "effects": [
+        {
+          "bounce": "target"
+        },
+        {
+          "bounce": "target2"
+        }
+      ],
+      "text": "Remove three quest counters from this enchantment and sacrifice it: Return up to two target creature cards from your graveyard to your hand.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "optional": true
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

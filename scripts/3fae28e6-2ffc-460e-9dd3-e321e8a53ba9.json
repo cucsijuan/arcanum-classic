@@ -1,0 +1,67 @@
+{
+  "name": "Chandra Ablaze",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "you"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "discarded": {
+                "colors": [
+                  "R"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "damage": 4,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "+1: Discard a card. If a red card is discarded this way, Chandra Ablaze deals 4 damage to any target."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "discardHand": "everyone"
+        },
+        {
+          "draw": 3,
+          "who": "everyone"
+        }
+      ],
+      "text": "−2: Each player discards their hand, then draws three cards."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "castFromGraveyardFree": {
+            "types": [
+              "instant",
+              "sorcery"
+            ],
+            "colors": [
+              "R"
+            ]
+          },
+          "anyNumber": true
+        }
+      ],
+      "text": "−7: Cast any number of red instant and/or sorcery cards from your graveyard without paying their mana costs."
+    }
+  ]
+}

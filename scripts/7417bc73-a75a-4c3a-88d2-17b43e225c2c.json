@@ -1,0 +1,41 @@
+{
+  "name": "Celestial Mantle",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Enchanted creature gets +3/+3."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "lifeBecomes": {
+                "sum": [
+                  "life",
+                  "life"
+                ]
+              }
+            }
+          ],
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever enchanted creature deals combat damage to a player, double its controller's life total."
+    }
+  ]
+}

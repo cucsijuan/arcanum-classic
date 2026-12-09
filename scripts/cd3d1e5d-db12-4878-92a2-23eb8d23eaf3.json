@@ -1,0 +1,52 @@
+{
+  "name": "Blazing Torch",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "cantBeBlockedBy": {
+          "anyOf": [
+            {
+              "subtype": "Vampire"
+            },
+            {
+              "subtype": "Zombie"
+            }
+          ],
+          "controller": "any"
+        }
+      },
+      "text": "Equipped creature can't be blocked by Vampires or Zombies."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}, sacrificeGranter",
+            "targets": [
+              "any"
+            ],
+            "effects": [
+              {
+                "damage": 2,
+                "to": "target",
+                "from": "granterPermanent"
+              }
+            ],
+            "text": "{T}, Sacrifice Blazing Torch: Blazing Torch deals 2 damage to any target."
+          }
+        ]
+      },
+      "text": "Equipped creature has \"{T}, Sacrifice Blazing Torch: Blazing Torch deals 2 damage to any target.\""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Murasa Pyromancer",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Have this creature deal damage to target creature?",
+          "effects": [
+            {
+              "damage": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              },
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may have this creature deal damage to target creature equal to the number of Allies you control."
+    }
+  ]
+}
