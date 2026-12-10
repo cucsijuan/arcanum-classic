@@ -1,0 +1,118 @@
+{
+  "name": "Grist, Voracious Larva // Grist, the Plague Swarm",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "enteredOrCastFromGraveyard": true
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {G} to exile Grist and return it transformed?",
+          "mana": "{G}",
+          "effects": [
+            {
+              "blink": "self",
+              "transformed": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Grist or another creature you control enters, if it entered from your graveyard or you cast it from your graveyard, you may pay {G}. If you do, exile Grist, then return it to the battlefield transformed under its owner's control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "+1",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Insect",
+              "types": "Creature — Insect",
+              "colors": [
+                "B",
+                "G"
+              ],
+              "power": 1,
+              "toughness": 1
+            }
+          },
+          {
+            "mill": 2
+          },
+          {
+            "if": {
+              "atLeast": {
+                "milled": {
+                  "colors": [
+                    "B"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            "then": [
+              {
+                "counters": 1,
+                "kind": "deathtouch",
+                "what": "created"
+              }
+            ]
+          }
+        ],
+        "text": "+1: Create a 1/1 black and green Insect creature token, then mill two cards. Put a deathtouch counter on the token if a black card was milled this way."
+      },
+      {
+        "cost": "-2",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            }
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "−2: Destroy target artifact or enchantment."
+      },
+      {
+        "cost": "-6",
+        "effects": [
+          {
+            "copy": {
+              "inYourGraveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "each": true,
+            "setPower": 1,
+            "setToughness": 1,
+            "setColors": [
+              "B",
+              "G"
+            ],
+            "setSubtypes": [
+              "Insect"
+            ]
+          }
+        ],
+        "text": "−6: For each creature card in your graveyard, create a token that's a copy of it, except it's a 1/1 black and green Insect."
+      }
+    ]
+  }
+}

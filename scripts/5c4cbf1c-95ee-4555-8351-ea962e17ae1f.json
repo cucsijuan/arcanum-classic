@@ -1,0 +1,55 @@
+{
+  "name": "Corrupted Shapeshifter",
+  "chooseOnEnter": "option",
+  "enterOptions": [
+    "3/3 creature with flying",
+    "2/5 creature with vigilance",
+    "0/12 creature with defender"
+  ],
+  "powerFrom": 0,
+  "toughnessFrom": 0,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 3,
+        "setToughness": 3,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "if": {
+        "chosenOption": "3/3 creature with flying"
+      },
+      "text": "(It's a 3/3 creature with flying.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 2,
+        "setToughness": 5,
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "if": {
+        "chosenOption": "2/5 creature with vigilance"
+      },
+      "text": "(It's a 2/5 creature with vigilance.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 0,
+        "setToughness": 12,
+        "keywords": [
+          "Defender"
+        ]
+      },
+      "if": {
+        "chosenOption": "0/12 creature with defender"
+      },
+      "text": "(It's a 0/12 creature with defender.)"
+    }
+  ]
+}

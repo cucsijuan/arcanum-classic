@@ -1,0 +1,42 @@
+{
+  "name": "Cranial Ram",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Phyrexian Germ",
+            "types": "Creature — Phyrexian Germ",
+            "colors": [
+              "B"
+            ],
+            "power": 0,
+            "toughness": 0
+          }
+        },
+        {
+          "attach": "created"
+        }
+      ],
+      "text": "Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)"
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "count": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          1
+        ]
+      },
+      "text": "Equipped creature gets +X/+1, where X is the number of artifacts you control."
+    }
+  ]
+}

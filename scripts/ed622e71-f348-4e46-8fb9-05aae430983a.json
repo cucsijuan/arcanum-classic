@@ -1,0 +1,59 @@
+{
+  "name": "Ugin's Binding",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      }
+    ],
+    "text": "Return target nonland permanent you don't control to its owner's hand."
+  },
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "fromGraveyard": true,
+      "filter": {
+        "colorless": true,
+        "minManaValue": 7
+      },
+      "effects": [
+        {
+          "may": "Exile Ugin's Binding from your graveyard?",
+          "effects": [
+            {
+              "exile": "self"
+            },
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "bounceAll": {
+                      "not": [
+                        "land"
+                      ],
+                      "controller": "opponent"
+                    }
+                  }
+                ],
+                "text": "Return each nonland permanent you don't control to its owner's hand."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a colorless spell with mana value 7 or greater, you may exile this card from your graveyard. When you do, return each nonland permanent you don't control to its owner's hand."
+    }
+  ]
+}

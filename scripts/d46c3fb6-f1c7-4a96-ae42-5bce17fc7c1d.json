@@ -1,0 +1,43 @@
+{
+  "name": "Ziatora, the Incinerator",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": "target"
+                  },
+                  {
+                    "tokens": 3,
+                    "token": "Treasure"
+                  }
+                ],
+                "text": "Ziatora deals damage equal to that creature's power to any target and you create three Treasure tokens."
+              },
+              "amount": "sacrificedPower"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may sacrifice another creature. When you do, Ziatora deals damage equal to that creature's power to any target and you create three Treasure tokens."
+    }
+  ]
+}

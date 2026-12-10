@@ -1,0 +1,49 @@
+{
+  "name": "Filigree Racer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 4
+        }
+      ],
+      "text": "When this Vehicle enters, you get {E}{E}{E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "types": [
+                        "instant",
+                        "sorcery"
+                      ]
+                    },
+                    "text": "target instant or sorcery card in your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "grantJumpStart": "target"
+                  }
+                ],
+                "text": "Target instant or sorcery card in your graveyard gains jump-start until end of turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Vehicle attacks, you may pay {E}{E}. When you do, target instant or sorcery card in your graveyard gains jump-start until end of turn."
+    }
+  ]
+}

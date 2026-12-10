@@ -1,0 +1,46 @@
+{
+  "name": "Riddle Gate Gargoyle",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}{E}."
+    },
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "target",
+                    "keywords": [
+                      "Lifelink"
+                    ]
+                  }
+                ],
+                "text": "When you do, target creature you control gains lifelink until end of turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may pay {E}{E}. When you do, target creature you control gains lifelink until end of turn."
+    }
+  ]
+}

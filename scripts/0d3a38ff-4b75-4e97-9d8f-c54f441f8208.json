@@ -1,0 +1,46 @@
+{
+  "name": "Conduit Goblin",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {E} to give it +1/+0 and haste?",
+          "energyFrom": 1,
+          "effects": [
+            {
+              "pump": [
+                1,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {E}. If you do, another target creature you control gets +1/+0 and gains haste until end of turn."
+    }
+  ]
+}

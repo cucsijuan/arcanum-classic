@@ -1,0 +1,41 @@
+{
+  "name": "Blaster Hulk",
+  "costReduction": {
+    "amount": 0,
+    "amountFrom": "energyPaidOrLostThisTurn"
+  },
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "getEnergy": 2
+        },
+        {
+          "mayPay": "Pay eight {E}?",
+          "energyFrom": 8,
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "any",
+                    "upTo": 8,
+                    "text": "up to eight targets"
+                  }
+                ],
+                "effects": [
+                  {
+                    "divideDamage": 8
+                  }
+                ],
+                "text": "This creature deals 8 damage divided as you choose among up to eight targets."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you get {E}{E}, then you may pay eight {E}. When you do, this creature deals 8 damage divided as you choose among up to eight targets."
+    }
+  ]
+}

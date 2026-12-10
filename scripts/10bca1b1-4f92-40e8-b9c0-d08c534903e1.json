@@ -1,0 +1,42 @@
+{
+  "name": "Cyclops Superconductor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}{E}."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}{E}?",
+          "energyFrom": 3,
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": {
+                      "power": "self"
+                    },
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, this creature deals damage equal to its power to any target."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may pay {E}{E}{E}. When you do, this creature deals damage equal to its power to any target."
+    }
+  ]
+}

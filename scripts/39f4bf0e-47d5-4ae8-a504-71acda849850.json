@@ -1,0 +1,45 @@
+{
+  "name": "Kozilek, the Broken Reality",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "player",
+          "optional": true,
+          "text": "up to two target players"
+        },
+        {
+          "kind": "player",
+          "optional": true,
+          "text": "up to two target players"
+        }
+      ],
+      "effects": [
+        {
+          "manifestFromHand": 2,
+          "who": "eachTarget"
+        },
+        {
+          "draw": "createdThisWay"
+        }
+      ],
+      "text": "When you cast this spell, up to two target players each manifest two cards from their hands. For each card manifested this way, you draw a card."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colorless": true
+        },
+        "pump": [
+          3,
+          2
+        ]
+      },
+      "text": "Other colorless creatures you control get +3/+2."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Strix Serenade",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ]
+            }
+          ]
+        },
+        "text": "target artifact, creature, or planeswalker spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Bird",
+          "types": "Creature — Bird",
+          "colors": [
+            "U"
+          ],
+          "power": 2,
+          "toughness": 2,
+          "keywords": [
+            "Flying"
+          ]
+        },
+        "for": "targetController"
+      }
+    ],
+    "text": "Counter target artifact, creature, or planeswalker spell. Its controller creates a 2/2 blue Bird creature token with flying."
+  }
+}

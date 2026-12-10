@@ -1,0 +1,22 @@
+{
+  "name": "Bismuth Mindrender",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "revealUntil": {
+            "not": [
+              "land"
+            ]
+          },
+          "from": "triggeredPlayer",
+          "castFree": true,
+          "castForLife": true,
+          "rest": "exile"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, that player exiles cards from the top of their library until they exile a nonland card. You may cast that card by paying life equal to the spell's mana value rather than paying its mana cost."
+    }
+  ]
+}

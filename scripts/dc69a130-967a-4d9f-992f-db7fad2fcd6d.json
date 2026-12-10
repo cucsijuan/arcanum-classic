@@ -1,0 +1,41 @@
+{
+  "name": "Ondu Knotmaster // Throw a Line",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "modified": true
+      },
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another modified creature you control dies, put two +1/+1 counters on this creature."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        "creature",
+        {
+          "kind": "creature",
+          "optional": true
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "distributeCounters": 2
+        }
+      ],
+      "text": "Distribute two +1/+1 counters among one or two target creatures."
+    }
+  }
+}

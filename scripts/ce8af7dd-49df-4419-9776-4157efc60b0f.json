@@ -1,0 +1,45 @@
+{
+  "name": "Satya, Aetherflux Genius",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true,
+            "token": false
+          },
+          "text": "up to one other target nontoken creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "tapped": true,
+          "attacking": true,
+          "atNextEndStep": [
+            {
+              "mayPay": "Pay {E} equal to the token's mana value to keep it?",
+              "energyFrom": {
+                "manaValue": "triggered"
+              },
+              "effects": [],
+              "else": [
+                {
+                  "sacrificeIt": "triggered"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "Whenever Satya attacks, create a tapped and attacking token that's a copy of up to one other target nontoken creature you control. You get {E}{E}. At the beginning of the next end step, sacrifice that token unless you pay an amount of {E} equal to its mana value."
+    }
+  ]
+}

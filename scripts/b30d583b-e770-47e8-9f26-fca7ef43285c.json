@@ -1,0 +1,81 @@
+{
+  "name": "Idol of False Gods",
+  "abilities": [
+    {
+      "cost": "{1}{C}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "{1}{C}, {T}: Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\""
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Eldrazi",
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Eldrazi you control dies, put a +1/+1 counter on this artifact."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 0,
+        "setToughness": 0,
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "sacrifice": 2,
+                "filter": {},
+                "who": "triggeredPlayer"
+              }
+            ],
+            "text": "Annihilator 2 (Whenever this creature attacks, defending player sacrifices two permanents.)"
+          }
+        ],
+        "while": {
+          "atLeast": {
+            "counters": "+1/+1"
+          },
+          "value": 8
+        }
+      },
+      "text": "As long as this artifact has eight or more +1/+1 counters on it, it's a 0/0 creature in addition to its other types and it has annihilator 2. (Whenever this creature attacks, defending player sacrifices two permanents.)"
+    }
+  ]
+}

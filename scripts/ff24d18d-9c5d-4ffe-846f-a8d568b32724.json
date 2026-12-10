@@ -1,0 +1,56 @@
+{
+  "name": "Scurry of Gremlins",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Gremlin",
+            "types": "Creature — Gremlin",
+            "colors": [
+              "R"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        },
+        {
+          "getEnergy": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create two 1/1 red Gremlin creature tokens. Then you get an amount of {E} equal to the number of creatures you control."
+    },
+    {
+      "cost": "energy:4",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "Pay {E}{E}{E}{E}: Creatures you control get +1/+0 and gain haste until end of turn."
+    }
+  ]
+}

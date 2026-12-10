@@ -1,0 +1,32 @@
+{
+  "name": "Coram, the Undertaker",
+  "playsMilledCards": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "greatestPowerInAllGraveyards": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          0
+        ]
+      },
+      "text": "Coram gets +X/+0, where X is the greatest power among creature cards in all graveyards."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mill": 1,
+          "who": "everyone"
+        }
+      ],
+      "text": "Whenever Coram attacks, each player mills a card."
+    }
+  ]
+}

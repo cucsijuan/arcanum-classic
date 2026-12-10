@@ -1,0 +1,38 @@
+{
+  "name": "Sundering Eruption // Volcanic Fissure",
+  "spell": {
+    "targets": [
+      "land"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "search": {
+          "types": [
+            "land"
+          ],
+          "supertype": "basic"
+        },
+        "to": "battlefield",
+        "tapped": true,
+        "who": "targetController",
+        "optional": true
+      },
+      {
+        "cantBlockThisTurn": {
+          "types": [
+            "creature"
+          ],
+          "without": "Flying"
+        }
+      }
+    ],
+    "text": "Destroy target land. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle. Creatures without flying can't block this turn."
+  },
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}

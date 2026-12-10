@@ -1,0 +1,53 @@
+{
+  "name": "Argent Dais",
+  "entersWithCounters": 2,
+  "entersWithCounterKind": "oil",
+  "abilities": [
+    {
+      "trigger": "creaturesAttackMatching",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "if": {
+        "atLeast": "triggerAmount",
+        "value": 2
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "oil",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever two or more creatures attack, put an oil counter on this artifact."
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:2:oil",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "another target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "draw": 2,
+          "who": "targetController"
+        }
+      ],
+      "text": "{2}, {T}, Remove two oil counters from this artifact: Exile another target nonland permanent. Its controller draws two cards."
+    }
+  ]
+}

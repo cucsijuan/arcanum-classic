@@ -1,0 +1,30 @@
+{
+  "name": "Thriving Skyclaw",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}{E}?",
+          "energyFrom": 3,
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}{E}{E}. If you do, put a +1/+1 counter on it."
+    }
+  ]
+}

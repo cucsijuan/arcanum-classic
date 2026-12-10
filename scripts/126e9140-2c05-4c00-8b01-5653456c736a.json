@@ -1,0 +1,39 @@
+{
+  "name": "Lair of the Hydra",
+  "entersTappedUnless": {
+    "not": {
+      "atLeast": {
+        "count": {
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "value": 2
+    }
+  },
+  "tapForMana": "{G}",
+  "abilities": [
+    {
+      "cost": "{X}{G}",
+      "minX": 1,
+      "effects": [
+        {
+          "become": "self",
+          "powerFrom": "X",
+          "toughnessFrom": "X",
+          "colors": [
+            "G"
+          ],
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Hydra"
+          ]
+        }
+      ],
+      "text": "{X}{G}: Until end of turn, this land becomes an X/X green Hydra creature. It's still a land. X can't be 0."
+    }
+  ]
+}

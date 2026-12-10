@@ -1,0 +1,29 @@
+{
+  "name": "Mutated Cultist",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "permanentOrPlayer",
+          "optional": true,
+          "playerOpponent": true,
+          "text": "up to one target permanent or opponent"
+        }
+      ],
+      "effects": [
+        {
+          "removeAllCounters": "target"
+        },
+        {
+          "spellsCostLessThisTurn": {
+            "filter": {},
+            "amount": "countersRemovedThisWay",
+            "next": true
+          }
+        }
+      ],
+      "text": "When you cast this spell, remove all counters from up to one target permanent or opponent. The next spell you cast this turn costs {1} less to cast for each counter removed this way."
+    }
+  ]
+}

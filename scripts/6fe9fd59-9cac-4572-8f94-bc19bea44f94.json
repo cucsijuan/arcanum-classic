@@ -1,0 +1,76 @@
+{
+  "name": "Ashling, Flame Dancer",
+  "replaces": [
+    "KeepRedMana"
+  ],
+  "abilities": [
+    {
+      "trigger": "castOrCopy",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "discard": 1
+        },
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "all": [
+              {
+                "resolvedThisTurn": 2
+              },
+              {
+                "not": {
+                  "resolvedThisTurn": 3
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "damage": 2,
+              "to": "opponents"
+            },
+            {
+              "damage": 2,
+              "to": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "opponent"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "all": [
+              {
+                "resolvedThisTurn": 3
+              },
+              {
+                "not": {
+                  "resolvedThisTurn": 4
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "addMana": "{R}{R}{R}{R}"
+            }
+          ]
+        }
+      ],
+      "text": "Magecraft — Whenever you cast or copy an instant or sorcery spell, discard a card, then draw a card. If this is the second time this ability has resolved this turn, Ashling deals 2 damage to each opponent and each creature they control. If it's the third time, add {R}{R}{R}{R}."
+    }
+  ]
+}

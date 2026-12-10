@@ -1,0 +1,41 @@
+{
+  "name": "Volatile Stormdrake",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "exchangeControl": "self",
+          "with": "target"
+        },
+        {
+          "if": {
+            "atLeast": "controlGainedThisWay",
+            "value": 1
+          },
+          "then": [
+            {
+              "getEnergy": 4
+            },
+            {
+              "mayPay": "Pay {E} equal to its mana value to keep it?",
+              "energyFrom": {
+                "manaValue": "target"
+              },
+              "effects": [],
+              "else": [
+                {
+                  "sacrificeIt": "lastControlled"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, exchange control of this creature and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value."
+    }
+  ]
+}

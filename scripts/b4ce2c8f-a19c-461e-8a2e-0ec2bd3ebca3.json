@@ -1,0 +1,39 @@
+{
+  "name": "Ocelot Pride",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "gainedLife",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Cat",
+            "types": "Creature — Cat",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        },
+        {
+          "if": "citysBlessing",
+          "then": [
+            {
+              "copy": {
+                "each": {
+                  "token": true,
+                  "enteredThisTurn": true,
+                  "controller": "you"
+                }
+              },
+              "each": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you gained life this turn, create a 1/1 white Cat creature token. Then if you have the city's blessing, for each token you control that entered this turn, create a token that's a copy of it."
+    }
+  ]
+}

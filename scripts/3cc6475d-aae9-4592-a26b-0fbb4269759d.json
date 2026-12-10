@@ -1,0 +1,45 @@
+{
+  "name": "Wastescape Battlemage",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": {
+        "kickedWith": 1
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "When you cast this spell, if it was kicked with its {G} kicker, exile target artifact or enchantment an opponent controls."
+    },
+    {
+      "trigger": "castThis",
+      "if": {
+        "kickedWith": 2
+      },
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When you cast this spell, if it was kicked with its {1}{U} kicker, return target creature an opponent controls to its owner's hand."
+    }
+  ]
+}

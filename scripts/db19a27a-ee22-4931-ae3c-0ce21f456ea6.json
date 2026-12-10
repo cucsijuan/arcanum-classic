@@ -1,0 +1,39 @@
+{
+  "name": "Drowner of Truth // Drowned Jungle",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": {
+        "spentToCast": "{C}"
+      },
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "When you cast this spell, if {C} was spent to cast it, create two 0/1 colorless Eldrazi Spawn creature tokens with \"Sacrifice this token: Add {C}.\""
+    }
+  ],
+  "back": {
+    "entersTapped": true
+  }
+}

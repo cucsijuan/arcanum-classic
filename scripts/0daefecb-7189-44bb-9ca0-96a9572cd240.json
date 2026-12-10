@@ -1,0 +1,83 @@
+{
+  "name": "Ajani Fells the Godsire",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "minPower": 3
+          },
+          "text": "target creature an opponent controls with power 3 or greater"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "I — Exile target creature an opponent controls with power 3 or greater."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Cat Warrior",
+            "types": "Creature — Cat Warrior",
+            "colors": [
+              "W"
+            ],
+            "power": 2,
+            "toughness": 1
+          }
+        },
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        {
+          "counters": 1,
+          "kind": "vigilance",
+          "what": "chosen"
+        }
+      ],
+      "text": "II — Create a 2/1 white Cat Warrior creature token, then put a vigilance counter on a creature you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Double strike"
+          ]
+        }
+      ],
+      "text": "III — Target creature you control gains double strike until end of turn."
+    }
+  ]
+}

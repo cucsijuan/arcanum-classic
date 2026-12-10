@@ -1,0 +1,68 @@
+{
+  "name": "Terastodon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "up to three target noncreature permanents"
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "up to three target noncreature permanents"
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "up to three target noncreature permanents"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy the targets?",
+          "effects": [
+            {
+              "destroy": "eachTarget"
+            },
+            {
+              "tokens": 1,
+              "for": "eachDestroyedToGraveyardController",
+              "token": {
+                "name": "Elephant",
+                "types": "Creature — Elephant",
+                "colors": [
+                  "G"
+                ],
+                "power": 3,
+                "toughness": 3
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may destroy up to three target noncreature permanents. For each permanent put into a graveyard this way, its controller creates a 3/3 green Elephant creature token."
+    }
+  ]
+}

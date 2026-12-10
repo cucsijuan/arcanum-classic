@@ -1,0 +1,49 @@
+{
+  "name": "Propagator Drone",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Evolve"
+        ]
+      },
+      "text": "Creature tokens you control have evolve."
+    },
+    {
+      "cost": "{3}{G}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "{3}{G}: Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Bridgeworks Battle // Tanglespan Bridgeworks",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to one target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Target creature you control gets +2/+2 until end of turn. It fights up to one target creature you don't control."
+  },
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}

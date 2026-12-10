@@ -1,0 +1,47 @@
+{
+  "name": "Smelted Chargebug",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true,
+            "attacking": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {E}?",
+          "energyFrom": 1,
+          "effects": [
+            {
+              "pump": [
+                1,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Menace"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}. If you do, another target attacking creature gets +1/+0 and gains menace until end of turn."
+    }
+  ]
+}

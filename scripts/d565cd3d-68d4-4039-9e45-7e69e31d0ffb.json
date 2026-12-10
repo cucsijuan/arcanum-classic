@@ -1,0 +1,43 @@
+{
+  "name": "Ugin's Labyrinth",
+  "extraMana": [
+    {
+      "types": "{C}",
+      "amount": 1,
+      "while": {
+        "not": "cardsExiledWithThis"
+      }
+    },
+    {
+      "types": "{C}",
+      "amount": 2,
+      "while": "cardsExiledWithThis"
+    }
+  ],
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromHand": 1,
+          "upTo": true,
+          "linked": true,
+          "filter": {
+            "colorless": true,
+            "minManaValue": 7
+          }
+        }
+      ],
+      "text": "Imprint — When this land enters, you may exile a colorless card with mana value 7 or greater from your hand."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "returnExiledWithThis": true
+        }
+      ],
+      "text": "{T}: Return the exiled card to its owner's hand."
+    }
+  ]
+}

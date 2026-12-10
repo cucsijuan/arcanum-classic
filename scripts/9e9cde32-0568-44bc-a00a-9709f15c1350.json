@@ -1,0 +1,35 @@
+{
+  "name": "Aether Refinery",
+  "doubleEnergy": true,
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "getEnergy": 1
+        },
+        {
+          "mayPayX": "Pay how much {E}?",
+          "energy": true,
+          "min": 1,
+          "effects": [
+            {
+              "tokens": 1,
+              "size": "X",
+              "token": {
+                "name": "Aetherborn",
+                "types": "Creature — Aetherborn",
+                "colors": [
+                  "B"
+                ],
+                "power": 0,
+                "toughness": 0
+              }
+            }
+          ]
+        }
+      ],
+      "text": "{T}: You get {E}, then you may pay one or more {E}. If you do, create an X/X black Aetherborn creature token, where X is the amount of {E} paid this way."
+    }
+  ]
+}

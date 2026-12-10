@@ -1,0 +1,34 @@
+{
+  "name": "Barrowgoyf",
+  "powerFrom": "cardTypesInAllGraveyards",
+  "toughnessFrom": {
+    "sum": [
+      "cardTypesInAllGraveyards",
+      1
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Mill that many cards?",
+          "effects": [
+            {
+              "mill": "triggerAmount"
+            },
+            {
+              "takeMilled": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may mill that many cards. If you do, you may put a creature card from among them into your hand."
+    }
+  ]
+}

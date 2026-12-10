@@ -1,0 +1,28 @@
+{
+  "name": "Eladamri, Korvecdal",
+  "replaces": [
+    "LookAtLibraryTop",
+    "CastCreaturesFromLibraryTop"
+  ],
+  "abilities": [
+    {
+      "cost": "{G}, {T}, tapPermanents:2:creature",
+      "tapFilter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "activateIf": "yourTurn",
+      "effects": [
+        {
+          "revealHandOrTopPut": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "{G}, {T}, Tap two untapped creatures you control: Reveal a card from your hand or the top card of your library. If you reveal a creature card this way, put it onto the battlefield. Activate only during your turn."
+    }
+  ]
+}

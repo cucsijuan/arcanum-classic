@@ -1,0 +1,53 @@
+{
+  "name": "Disa the Restless",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "notFromZone": "battlefield",
+      "filter": {
+        "subtype": "Lhurgoyf",
+        "types": [
+          "artifact",
+          "creature",
+          "enchantment",
+          "planeswalker",
+          "battle",
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "reanimate": "triggered"
+        }
+      ],
+      "text": "Whenever a Lhurgoyf permanent card is put into your graveyard from anywhere other than the battlefield, put it onto the battlefield."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Tarmogoyf",
+            "types": "Creature — Lhurgoyf",
+            "colors": [
+              "G"
+            ],
+            "power": 0,
+            "toughness": 1,
+            "powerFrom": "cardTypesInAllGraveyards",
+            "toughnessFrom": {
+              "sum": [
+                "cardTypesInAllGraveyards",
+                1
+              ]
+            },
+            "text": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1."
+          }
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, create a Tarmogoyf token."
+    }
+  ]
+}

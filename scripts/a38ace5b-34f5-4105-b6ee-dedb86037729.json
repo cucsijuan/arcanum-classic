@@ -1,0 +1,43 @@
+{
+  "name": "Pyretic Rebirth",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ]
+        },
+        "text": "target artifact or creature card from your graveyard"
+      },
+      {
+        "kind": "creatureOrPlaneswalker",
+        "optional": true,
+        "text": "up to one target creature or planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "damage": {
+          "manaValue": "target"
+        },
+        "to": "target2"
+      }
+    ],
+    "text": "Return target artifact or creature card from your graveyard to your hand. Pyretic Rebirth deals damage equal to that card's mana value to up to one target creature or planeswalker."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Essence Reliquary",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "activateIf": "yourTurn",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target permanent you control"
+        }
+      ],
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "bounce": {
+                "each": {
+                  "subtype": "Aura",
+                  "controller": "you"
+                },
+                "attachedTo": "target"
+              }
+            },
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Return another target permanent you control and all Auras you control attached to it to their owner's hand. Activate only during your turn."
+    }
+  ]
+}

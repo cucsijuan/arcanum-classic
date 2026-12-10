@@ -1,0 +1,58 @@
+{
+  "name": "Path of Annihilation",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create two 0/1 colorless Eldrazi Spawn creature tokens with \"Sacrifice this token: Add {C}.\""
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Eldrazi"
+        },
+        "grantsMana": "any"
+      },
+      "text": "Eldrazi you control have \"{T}: Add one mana of any color.\""
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "minManaValue": 7
+      },
+      "effects": [
+        {
+          "gainLife": 4
+        }
+      ],
+      "text": "Whenever you cast a creature spell with mana value 7 or greater, you gain 4 life."
+    }
+  ]
+}

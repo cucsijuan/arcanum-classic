@@ -1,0 +1,32 @@
+{
+  "name": "Suffer the Past",
+  "spell": {
+    "targetRule": "targetPlayersGraveyard",
+    "targets": [
+      "player",
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "countOf": "X",
+        "text": "X target cards from target player's graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "eachTarget"
+      },
+      {
+        "loseLife": {
+          "exiled": {}
+        },
+        "who": "target"
+      },
+      {
+        "gainLife": {
+          "exiled": {}
+        }
+      }
+    ],
+    "text": "Exile X target cards from target player's graveyard. For each card exiled this way, that player loses 1 life and you gain 1 life."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Echoes of Eternity",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "other": true,
+        "filter": {
+          "colorless": true
+        },
+        "extraTriggers": true,
+        "extraTriggersSpells": true
+      },
+      "text": "If a triggered ability of a colorless spell you control or another colorless permanent you control triggers, that ability triggers an additional time."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colorless": true
+      },
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "Whenever you cast a colorless spell, copy it. You may choose new targets for the copy."
+    }
+  ]
+}

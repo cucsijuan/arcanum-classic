@@ -1,0 +1,133 @@
+{
+  "name": "Ral, Monsoon Mage // Ral, Leyline Prodigy",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Instant and sorcery spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "when": "yourTurn",
+      "effects": [
+        {
+          "flipCoin": true,
+          "won": [
+            {
+              "may": "Exile Ral, then return him to the battlefield transformed?",
+              "effects": [
+                {
+                  "blink": "self",
+                  "transformed": true
+                }
+              ]
+            }
+          ],
+          "lost": [
+            {
+              "damage": 1,
+              "to": "you"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell during your turn, flip a coin. If you lose the flip, Ral deals 1 damage to you. If you win the flip, you may exile Ral. If you do, return him to the battlefield transformed under his owner's control."
+    }
+  ],
+  "back": {
+    "entersWithCounters": {
+      "spellsCast": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      }
+    },
+    "entersWithCounterKind": "loyalty",
+    "abilities": [
+      {
+        "cost": "+1",
+        "effects": [
+          {
+            "spellsCostLessThisTurn": {
+              "filter": {
+                "types": [
+                  "instant",
+                  "sorcery"
+                ]
+              },
+              "amount": 1,
+              "untilYourNextTurn": true
+            }
+          }
+        ],
+        "text": "+1: Until your next turn, instant and sorcery spells you cast cost {1} less to cast."
+      },
+      {
+        "cost": "-2",
+        "targets": [
+          "any",
+          {
+            "kind": "any",
+            "optional": true,
+            "text": "any other target"
+          }
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "divideDamage": 2
+          },
+          {
+            "if": {
+              "control": {
+                "colors": [
+                  "U"
+                ],
+                "other": true
+              }
+            },
+            "then": [
+              {
+                "draw": 1
+              }
+            ]
+          }
+        ],
+        "text": "−2: Ral deals 2 damage divided as you choose among one or two targets. Draw a card if you control a blue permanent other than Ral."
+      },
+      {
+        "cost": "-8",
+        "effects": [
+          {
+            "exileTop": 8
+          },
+          {
+            "playableThisTurn": "exiled",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "free": true
+          }
+        ],
+        "text": "−8: Exile the top eight cards of your library. You may cast instant and sorcery spells from among them this turn without paying their mana costs."
+      }
+    ]
+  }
+}

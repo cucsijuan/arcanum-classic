@@ -1,0 +1,54 @@
+{
+  "name": "The Hunger Tide Rises",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Insect",
+            "types": "Creature — Insect",
+            "colors": [
+              "B",
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "I, II, III — Create a 1/1 black and green Insect creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        4
+      ],
+      "effects": [
+        {
+          "sacrificeAnyNumber": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        {
+          "searchLibraryOrGraveyard": {
+            "types": [
+              "creature"
+            ]
+          },
+          "to": "battlefield",
+          "maxManaValue": "sacrificedThisWay"
+        }
+      ],
+      "text": "IV — Sacrifice any number of creatures. Search your library and/or graveyard for a creature card with mana value less than or equal to the number of creatures sacrificed this way and put it onto the battlefield. If you search your library this way, shuffle."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Phyrexian Ironworks",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever you attack, you get {E}."
+    },
+    {
+      "cost": "{T}, energy:3",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Phyrexian Golem",
+            "types": "Artifact Creature — Phyrexian Golem",
+            "power": 3,
+            "toughness": 3
+          }
+        }
+      ],
+      "text": "{T}, Pay {E}{E}{E}: Create a 3/3 colorless Phyrexian Golem artifact creature token. Activate only as a sorcery."
+    }
+  ]
+}

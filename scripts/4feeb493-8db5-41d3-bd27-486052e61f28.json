@@ -1,0 +1,34 @@
+{
+  "name": "Expanding Ooze",
+  "abilities": [
+    {
+      "cost": "{B}{G}",
+      "effects": [
+        {
+          "adapt": 1
+        }
+      ],
+      "text": "{B}{G}: Adapt 1."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "modified": true
+          },
+          "text": "target modified creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, put a +1/+1 counter on target modified creature you control."
+    }
+  ]
+}

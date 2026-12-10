@@ -1,0 +1,40 @@
+{
+  "name": "March from Velis Vel",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "chooseNonbasicLandType": true
+      },
+      {
+        "become": {
+          "each": {
+            "types": [
+              "land"
+            ],
+            "controller": "you",
+            "chosenType": true
+          }
+        },
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "becomeCopy": {
+          "each": {
+            "types": [
+              "land"
+            ],
+            "controller": "you",
+            "chosenType": true
+          }
+        },
+        "target": "target"
+      }
+    ],
+    "text": "Choose a nonbasic land type. Each land you control of that type becomes a copy of target creature you control until end of turn and gains haste until end of turn."
+  }
+}

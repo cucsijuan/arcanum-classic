@@ -1,0 +1,33 @@
+{
+  "name": "Hydroelectric Specimen // Hydroelectric Laboratory",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ],
+            "singleTarget": true
+          },
+          "text": "target instant or sorcery spell with a single target"
+        }
+      ],
+      "effects": [
+        {
+          "changeTarget": "target",
+          "to": "self"
+        }
+      ],
+      "text": "When this creature enters, you may change the target of target instant or sorcery spell with a single target to this creature."
+    }
+  ],
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}

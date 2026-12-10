@@ -1,0 +1,90 @@
+{
+  "name": "Kozilek's Command",
+  "spell": {
+    "chooseCount": 2,
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Target player creates X 0/1 colorless Eldrazi Spawn creature tokens with \"Sacrifice this token: Add {C}.\"",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "tokens": "X",
+            "token": {
+              "name": "Eldrazi Spawn",
+              "types": "Creature — Eldrazi Spawn",
+              "power": 0,
+              "toughness": 1,
+              "colors": [],
+              "abilities": [
+                {
+                  "cost": "sacrifice",
+                  "effects": [
+                    {
+                      "addMana": "{C}"
+                    }
+                  ],
+                  "text": "Sacrifice this token: Add {C}."
+                }
+              ],
+              "text": "Sacrifice this token: Add {C}."
+            },
+            "for": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target player scries X, then draws a card.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "scry": "X",
+            "who": "target"
+          },
+          {
+            "draw": 1,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile target creature with mana value X or less.",
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "maxManaValueX": true
+            },
+            "text": "target creature with mana value X or less"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile up to X target cards from graveyards.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "optional": true,
+            "upTo": "X",
+            "text": "up to X target cards from graveyards"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "eachTarget"
+          }
+        ]
+      }
+    ]
+  }
+}

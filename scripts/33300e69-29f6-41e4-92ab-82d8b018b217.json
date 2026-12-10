@@ -1,0 +1,55 @@
+{
+  "name": "Emrakul, the World Anew",
+  "madness": "{C}{C}{C}{C}{C}{C}",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from spells and from permanents that were cast this turn"
+        ]
+      },
+      "text": "Protection from spells and from permanents that were cast this turn"
+    },
+    {
+      "trigger": "castThis",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "target"
+          }
+        }
+      ],
+      "text": "When you cast this spell, gain control of all creatures target player controls."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "sacrificeIt": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When Emrakul leaves the battlefield, sacrifice all creatures you control."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Jolted Awake",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ]
+        },
+        "text": "up to one target artifact or creature card in your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "getEnergy": 2
+      },
+      {
+        "mayPay": "Pay energy equal to its mana value to return it?",
+        "energyFrom": {
+          "manaValue": "target"
+        },
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose up to one target artifact or creature card in your graveyard. You get {E}{E}. Then you may pay an amount of {E} equal to that card's mana value. If you do, return it from your graveyard to the battlefield."
+  }
+}

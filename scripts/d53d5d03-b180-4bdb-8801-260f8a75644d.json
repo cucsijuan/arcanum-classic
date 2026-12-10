@@ -1,0 +1,79 @@
+{
+  "name": "Tamiyo Meets the Story Circle",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "emblem": "Tamiyo Meets the Story Circle effect",
+          "untilYourNextTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureAttacks",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "attackingYou": true
+              },
+              "effects": [
+                {
+                  "pump": [
+                    -2,
+                    0
+                  ],
+                  "what": "triggered"
+                }
+              ],
+              "text": "Whenever a creature attacks you or a planeswalker you control, it gets -2/-0 until end of turn."
+            }
+          ]
+        }
+      ],
+      "text": "I — Until your next turn, whenever a creature attacks you or a planeswalker you control, it gets -2/-0 until end of turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "discardAnyNumber": true
+        },
+        {
+          "tokens": {
+            "discarded": {},
+            "times": 2
+          },
+          "token": "Clue"
+        }
+      ],
+      "text": "II — Discard any number of cards, then investigate twice for each card discarded this way."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "upTo": 3,
+          "text": "up to three target cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "shuffleIntoLibrary": "eachTarget"
+        }
+      ],
+      "text": "III — Shuffle up to three target cards from your graveyard into your library."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Aether Spike",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "getEnergy": 2
+      },
+      {
+        "mayPayX": "Pay how much {E}?",
+        "energy": true,
+        "effects": [
+          {
+            "counter": "target",
+            "unlessPays": "X"
+          }
+        ]
+      }
+    ],
+    "text": "Choose target spell. You get {E}{E}, then you may pay any amount of {E}. Counter that spell unless its controller pays {1} for each {E} paid this way."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Ulamog, the Defiler",
+  "wardCost": {
+    "sacrifice": {},
+    "sacrificeCount": 2
+  },
+  "entersWithCounters": "greatestManaValueInExile",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileTop": "halfLibraryUp",
+          "who": "target"
+        }
+      ],
+      "text": "When you cast this spell, target opponent exiles the top half of their library, rounded up."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "sacrifice": {
+            "counters": "+1/+1"
+          },
+          "filter": {},
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Ulamog has annihilator X, where X is the number of +1/+1 counters on it. (Whenever this creature attacks, defending player sacrifices X permanents.)"
+    }
+  ]
+}

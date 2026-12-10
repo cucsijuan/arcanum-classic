@@ -1,0 +1,56 @@
+{
+  "name": "Imskir Iron-Eater",
+  "costReduction": {
+    "amount": 1,
+    "perPermanent": {
+      "types": [
+        "artifact"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": {
+            "halfDown": {
+              "count": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "loseLife": {
+            "halfDown": {
+              "count": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "text": "When Imskir enters, you draw X cards and you lose X life, where X is half the number of artifacts you control, rounded down."
+    },
+    {
+      "cost": "{3}{R}, sacrificeAny:artifact",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "quantity": "sacrificedManaValue"
+          },
+          "to": "target"
+        }
+      ],
+      "text": "{3}{R}, Sacrifice an artifact: Imskir deals damage equal to the sacrificed artifact's mana value to any target."
+    }
+  ]
+}

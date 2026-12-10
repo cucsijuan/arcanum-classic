@@ -1,0 +1,100 @@
+{
+  "name": "Ral and the Implicit Maze",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": {
+            "each": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "types": [
+                    "planeswalker"
+                  ]
+                }
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "I — This Saga deals 2 damage to each creature and planeswalker your opponents control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "may": "Discard a card to exile the top two cards of your library?",
+          "effects": [
+            {
+              "discard": 1
+            },
+            {
+              "if": "youDiscarded",
+              "then": [
+                {
+                  "exileTopPlayable": 2,
+                  "chooseOne": false,
+                  "untilNextTurn": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "II — You may discard a card. If you do, exile the top two cards of your library. You may play them until the end of your next turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spellgorger Weird",
+            "types": "Creature — Weird",
+            "colors": [
+              "R"
+            ],
+            "power": 0,
+            "toughness": 1,
+            "abilities": [
+              {
+                "trigger": "castSpell",
+                "filter": {
+                  "not": [
+                    "creature"
+                  ]
+                },
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "self"
+                  }
+                ],
+                "text": "Whenever you cast a noncreature spell, put a +1/+1 counter on this creature."
+              }
+            ],
+            "text": "Whenever you cast a noncreature spell, put a +1/+1 counter on this creature."
+          }
+        }
+      ],
+      "text": "III — Create a Spellgorger Weird token."
+    }
+  ]
+}

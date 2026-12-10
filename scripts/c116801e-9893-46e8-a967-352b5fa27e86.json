@@ -1,0 +1,28 @@
+{
+  "name": "Wumpus Aberration",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": {
+        "not": {
+          "spentToCast": "{C}"
+        }
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ]
+          },
+          "one": true,
+          "who": "target"
+        }
+      ],
+      "text": "When you cast this spell, if {C} wasn't spent to cast it, target opponent may put a creature card from their hand onto the battlefield."
+    }
+  ]
+}

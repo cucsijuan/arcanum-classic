@@ -1,0 +1,83 @@
+{
+  "name": "Sorin of House Markov // Sorin, Ravenous Neonate",
+  "abilities": [
+    {
+      "trigger": "postcombatMain",
+      "if": {
+        "atLeast": "lifeGained",
+        "value": 3
+      },
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true
+        }
+      ],
+      "text": "At the beginning of each of your postcombat main phases, if you gained 3 or more life this turn, exile Sorin, then return him to the battlefield transformed under his owner's control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "+2",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": "Food"
+          }
+        ],
+        "text": "+2: Create a Food token."
+      },
+      {
+        "cost": "-1",
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "damage": "lifeGained",
+            "to": "target"
+          }
+        ],
+        "text": "−1: Sorin deals damage equal to the amount of life you gained this turn to any target."
+      },
+      {
+        "cost": "-6",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "gainControl": "target"
+          },
+          {
+            "become": "target",
+            "permanent": true,
+            "addSubtypes": [
+              "Vampire"
+            ]
+          },
+          {
+            "if": {
+              "control": {
+                "colors": [
+                  "W"
+                ],
+                "other": true
+              },
+              "exceptTarget": true
+            },
+            "then": [
+              {
+                "counters": 1,
+                "kind": "lifelink",
+                "what": "target"
+              }
+            ]
+          }
+        ],
+        "text": "−6: Gain control of target creature. It becomes a Vampire in addition to its other types. Put a lifelink counter on it if you control a white permanent other than that creature or Sorin."
+      }
+    ]
+  }
+}

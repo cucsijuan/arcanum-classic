@@ -1,0 +1,47 @@
+{
+  "name": "Fangs of Kalonia",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "counters": 1,
+        "what": "target"
+      },
+      {
+        "doubleCounters": "target",
+        "kind": "+1/+1"
+      }
+    ],
+    "text": "Put a +1/+1 counter on target creature you control, then double the number of +1/+1 counters on each creature that had a +1/+1 counter put on it this way."
+  },
+  "overload": "{4}{G}{G}",
+  "overloaded": {
+    "effects": [
+      {
+        "counters": 1,
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "doubleCounters": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "kind": "+1/+1"
+      }
+    ],
+    "text": "Put a +1/+1 counter on each creature you control, then double the number of +1/+1 counters on each creature that had a +1/+1 counter put on it this way."
+  }
+}

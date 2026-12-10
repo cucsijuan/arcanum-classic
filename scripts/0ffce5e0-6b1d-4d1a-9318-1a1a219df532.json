@@ -1,0 +1,54 @@
+{
+  "name": "Glaring Fleshraker",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colorless": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "Whenever you cast a colorless spell, create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\""
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "colorless": true
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever another colorless creature you control enters, this creature deals 1 damage to each opponent."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Guide of Souls",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever another creature you control enters, you gain 1 life and get {E}."
+    },
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}{E}?",
+          "energyFrom": 3,
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "controller": "any",
+                    "filter": {
+                      "attacking": true
+                    },
+                    "text": "target attacking creature"
+                  }
+                ],
+                "effects": [
+                  {
+                    "counters": 2,
+                    "what": "target"
+                  },
+                  {
+                    "counters": 1,
+                    "kind": "flying",
+                    "what": "target"
+                  },
+                  {
+                    "become": "target",
+                    "addSubtypes": [
+                      "Angel"
+                    ],
+                    "permanent": true
+                  }
+                ],
+                "text": "When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may pay {E}{E}{E}. When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types."
+    }
+  ]
+}

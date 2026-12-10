@@ -1,0 +1,40 @@
+{
+  "name": "Stone Idol Generator",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever a creature you control attacks, you get {E}."
+    },
+    {
+      "cost": "{T}, energy:6",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "colors": [],
+            "power": 6,
+            "toughness": 12,
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "{T}, Pay six {E}: Create a 6/12 colorless Construct artifact creature token with trample. Activate only as a sorcery."
+    }
+  ]
+}

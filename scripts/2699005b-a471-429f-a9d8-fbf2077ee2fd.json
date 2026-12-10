@@ -1,0 +1,40 @@
+{
+  "name": "Disciple of Freyalise // Garden of Freyalise",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Sacrifice another creature?",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "other": true
+              }
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "gainLife": "sacrificedPower"
+                },
+                {
+                  "draw": "sacrificedPower"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice another creature. If you do, you gain X life and draw X cards, where X is that creature's power."
+    }
+  ],
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Aetherstorm Roc",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever this creature or another creature you control enters, you get {E}."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "controlledByDefendingPlayer": true,
+          "optional": true,
+          "text": "up to one target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E} to put a +1/+1 counter on this creature and tap up to one target creature?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            },
+            {
+              "tap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}{E}. If you do, put a +1/+1 counter on it and tap up to one target creature defending player controls."
+    }
+  ]
+}

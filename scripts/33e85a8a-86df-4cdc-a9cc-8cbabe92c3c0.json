@@ -1,0 +1,37 @@
+{
+  "name": "Urza's Mine",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "if": {
+            "all": [
+              {
+                "control": {
+                  "subtype": "Urza's Power-Plant"
+                }
+              },
+              {
+                "control": {
+                  "subtype": "Urza's Tower"
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "addMana": "{C}{C}"
+            }
+          ],
+          "else": [
+            {
+              "addMana": "{C}"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Add {C}. If you control an Urza's Power-Plant and an Urza's Tower, add {C}{C} instead."
+    }
+  ]
+}

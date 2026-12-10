@@ -1,0 +1,102 @@
+{
+  "name": "Nissa, Steward of Elements",
+  "entersWithCounters": "X",
+  "entersWithCounterKind": "loyalty",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "+2: Scry 2."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "lookAtTop": 1,
+          "take": 1,
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "land"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ]
+              }
+            ]
+          },
+          "maxManaValue": {
+            "counters": "loyalty"
+          },
+          "to": "battlefield",
+          "rest": "top"
+        }
+      ],
+      "text": "0: Look at the top card of your library. If it's a land card or a creature card with mana value less than or equal to the number of loyalty counters on Nissa, you may put that card onto the battlefield."
+    },
+    {
+      "cost": "-6",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "optional": true,
+          "text": "up to two target lands you control"
+        },
+        {
+          "kind": "land",
+          "controller": "you",
+          "optional": true,
+          "text": "up to two target lands you control"
+        }
+      ],
+      "effects": [
+        {
+          "untap": "target"
+        },
+        {
+          "untap": "target2"
+        },
+        {
+          "become": "target",
+          "power": 5,
+          "toughness": 5,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ],
+          "keywords": [
+            "Flying",
+            "Haste"
+          ]
+        },
+        {
+          "become": "target2",
+          "power": 5,
+          "toughness": 5,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ],
+          "keywords": [
+            "Flying",
+            "Haste"
+          ]
+        }
+      ],
+      "text": "−6: Untap up to two target lands you control. They become 5/5 Elemental creatures with flying and haste until end of turn. They're still lands."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Decree of Justice",
+  "spell": {
+    "effects": [
+      {
+        "tokens": "X",
+        "token": {
+          "name": "Angel",
+          "types": "Creature — Angel",
+          "colors": [
+            "W"
+          ],
+          "power": 4,
+          "toughness": 4,
+          "keywords": [
+            "Flying"
+          ]
+        }
+      }
+    ],
+    "text": "Create X 4/4 white Angel creature tokens with flying."
+  },
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "effects": [
+        {
+          "mayPayX": "Pay {X} to create X 1/1 Soldiers?",
+          "effects": [
+            {
+              "tokens": "X",
+              "token": {
+                "name": "Soldier",
+                "types": "Creature — Soldier",
+                "colors": [
+                  "W"
+                ],
+                "power": 1,
+                "toughness": 1
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When you cycle this card, you may pay {X}. If you do, create X 1/1 white Soldier creature tokens."
+    }
+  ]
+}

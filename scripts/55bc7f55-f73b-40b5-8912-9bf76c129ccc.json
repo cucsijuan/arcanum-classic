@@ -1,0 +1,75 @@
+{
+  "name": "Azlask, the Swelling Scourge",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "colorless": true
+      },
+      "effects": [
+        {
+          "getExperienceCounter": true
+        }
+      ],
+      "text": "Whenever Azlask or another colorless creature you control dies, you get an experience counter."
+    },
+    {
+      "cost": "{W}{U}{B}{R}{G}",
+      "effects": [
+        {
+          "pump": [
+            "experience",
+            "experience"
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "become": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "anyOf": [
+                {
+                  "subtype": "Scion"
+                },
+                {
+                  "subtype": "Spawn"
+                }
+              ]
+            }
+          },
+          "keywords": [
+            "Indestructible"
+          ],
+          "abilities": [
+            {
+              "trigger": "attacks",
+              "effects": [
+                {
+                  "sacrifice": 1,
+                  "filter": {},
+                  "who": "triggeredPlayer"
+                }
+              ],
+              "text": "Annihilator 1 (Whenever this creature attacks, defending player sacrifices a permanent.)"
+            }
+          ]
+        }
+      ],
+      "text": "{W}{U}{B}{R}{G}: Creatures you control get +X/+X until end of turn, where X is the number of experience counters you have. Scions and Spawns you control gain indestructible and annihilator 1 until end of turn."
+    }
+  ]
+}

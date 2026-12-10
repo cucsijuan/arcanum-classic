@@ -1,0 +1,30 @@
+{
+  "name": "Electrozoa",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "mayPay": "Pay {E} to keep this creature untapped?",
+          "energyFrom": 1,
+          "effects": [],
+          "else": [
+            {
+              "tap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, tap this creature unless you pay {E}."
+    }
+  ]
+}

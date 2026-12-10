@@ -1,0 +1,44 @@
+{
+  "name": "Oblivion Stone",
+  "abilities": [
+    {
+      "cost": "{4}, {T}",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "fate",
+          "what": "target"
+        }
+      ],
+      "text": "{4}, {T}: Put a fate counter on target permanent."
+    },
+    {
+      "cost": "{5}, {T}, sacrifice",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "controller": "any",
+              "not": [
+                "land"
+              ],
+              "noCounterKind": "fate"
+            }
+          }
+        },
+        {
+          "removeAllCounters": {
+            "each": {
+              "controller": "any"
+            }
+          },
+          "kind": "fate"
+        }
+      ],
+      "text": "{5}, {T}, Sacrifice this artifact: Destroy each nonland permanent without a fate counter on it, then remove all fate counters from all permanents."
+    }
+  ]
+}

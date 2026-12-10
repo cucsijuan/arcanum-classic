@@ -1,0 +1,36 @@
+{
+  "name": "Shifting Woodland",
+  "abilities": [
+    {
+      "cost": "{2}{G}{G}",
+      "activateIf": {
+        "cardTypesInGraveyard": 4
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "target permanent card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "ofGraveyardCard": true
+        }
+      ],
+      "text": "Delirium — {2}{G}{G}: This land becomes a copy of target permanent card in your graveyard until end of turn. Activate only if there are four or more card types among cards in your graveyard."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Thought-Knot Seer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discardChosen": "target",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "exileInstead": true
+        }
+      ],
+      "text": "When this creature enters, target opponent reveals their hand. You choose a nonland card from it and exile that card."
+    },
+    {
+      "trigger": "leaves",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "draw": 1,
+          "who": "target"
+        }
+      ],
+      "text": "When this creature leaves the battlefield, target opponent draws a card."
+    }
+  ]
+}

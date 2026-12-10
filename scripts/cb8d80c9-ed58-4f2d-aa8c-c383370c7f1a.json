@@ -1,0 +1,33 @@
+{
+  "name": "Kaalia of the Vast",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "triggeredAttacksPlayer",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "anyOf": [
+              {
+                "subtype": "Angel"
+              },
+              {
+                "subtype": "Demon"
+              },
+              {
+                "subtype": "Dragon"
+              }
+            ]
+          },
+          "one": true,
+          "tapped": true,
+          "attackingSameDefender": true
+        }
+      ],
+      "text": "Whenever Kaalia attacks an opponent, you may put an Angel, Demon, or Dragon creature card from your hand onto the battlefield tapped and attacking that opponent."
+    }
+  ]
+}

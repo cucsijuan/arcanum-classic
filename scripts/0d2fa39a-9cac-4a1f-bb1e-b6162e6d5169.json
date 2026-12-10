@@ -1,0 +1,49 @@
+{
+  "name": "Lazotep Quarry",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{T}, sacrificeAny:creature",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}, Sacrifice a creature: Add one mana of any color."
+    },
+    {
+      "cost": "{X}{2}, {T}, sacrificeAny:Desert",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target creature card with mana value X from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "copy": "exiled",
+          "setPower": 4,
+          "setToughness": 4,
+          "setColors": [
+            "B"
+          ],
+          "setSubtypes": [
+            "Zombie"
+          ]
+        }
+      ],
+      "text": "{X}{2}, {T}, Sacrifice a Desert: Exile target creature card with mana value X from your graveyard. Create a token that's a copy of it, except it's a 4/4 black Zombie. Activate only as a sorcery."
+    }
+  ]
+}

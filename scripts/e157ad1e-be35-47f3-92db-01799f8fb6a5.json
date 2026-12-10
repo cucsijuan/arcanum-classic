@@ -1,0 +1,40 @@
+{
+  "name": "Psychic Frog",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayerOrPlaneswalker",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player or planeswalker, draw a card."
+    },
+    {
+      "cost": "discard",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Discard a card: Put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "exileGraveyardCards:3",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Exile three cards from your graveyard: This creature gains flying until end of turn."
+    }
+  ]
+}

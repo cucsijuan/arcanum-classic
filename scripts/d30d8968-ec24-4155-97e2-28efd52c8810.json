@@ -1,0 +1,43 @@
+{
+  "name": "Malevolent Rumble",
+  "spell": {
+    "effects": [
+      {
+        "lookAtTop": 4,
+        "revealAll": true,
+        "filter": {
+          "not": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "take": 1,
+        "to": "hand",
+        "rest": "graveyard"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Eldrazi Spawn",
+          "types": "Creature — Eldrazi Spawn",
+          "power": 0,
+          "toughness": 1,
+          "colors": [],
+          "abilities": [
+            {
+              "cost": "sacrifice",
+              "effects": [
+                {
+                  "addMana": "{C}"
+                }
+              ],
+              "text": "Sacrifice this token: Add {C}."
+            }
+          ],
+          "text": "Sacrifice this token: Add {C}."
+        }
+      }
+    ],
+    "text": "Reveal the top four cards of your library. You may put a permanent card from among them into your hand. Put the rest into your graveyard. Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\""
+  }
+}

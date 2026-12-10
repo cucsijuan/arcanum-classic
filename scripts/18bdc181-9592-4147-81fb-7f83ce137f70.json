@@ -1,0 +1,68 @@
+{
+  "name": "Ugin, the Ineffable",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "colorless": true
+        },
+        "amount": 2
+      },
+      "text": "Colorless spells you cast cost {2} less to cast."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "exileTopFaceDown": "you"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "colors": [],
+            "power": 2,
+            "toughness": 2
+          }
+        },
+        {
+          "whenLeaves": "created",
+          "carryExiled": true,
+          "effects": [
+            {
+              "bounce": "found"
+            }
+          ],
+          "text": "When that token leaves the battlefield, put the exiled card into your hand."
+        }
+      ],
+      "text": "+1: Exile the top card of your library face down and look at it. Create a 2/2 colorless Spirit creature token. When that token leaves the battlefield, put the exiled card into your hand."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "colors": [
+              "W",
+              "U",
+              "B",
+              "R",
+              "G"
+            ]
+          },
+          "text": "target permanent that's one or more colors"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−3: Destroy target permanent that's one or more colors."
+    }
+  ]
+}

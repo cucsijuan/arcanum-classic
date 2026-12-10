@@ -1,0 +1,28 @@
+{
+  "name": "Crabomination",
+  "emerge": "{5}{B}{B}",
+  "emergeFrom": "artifact",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileTop": 1,
+          "who": "target",
+          "andAtRandomFrom": [
+            "graveyard",
+            "hand"
+          ]
+        },
+        {
+          "castFreeNow": "exiled",
+          "most": 1
+        }
+      ],
+      "text": "When this creature enters, target opponent exiles the top card of their library, a card at random from their graveyard, and a card at random from their hand. You may cast a spell from among cards exiled this way without paying its mana cost."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Benthic Anomaly",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent"
+          },
+          "perOpponent": true
+        },
+        {
+          "copy": "chosen",
+          "oneOf": true,
+          "setPowerFrom": "chosenTotalPower",
+          "setToughnessFrom": "chosenTotalToughness",
+          "setColors": [],
+          "setTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Eldrazi"
+          ]
+        }
+      ],
+      "text": "When you cast this spell, for each opponent, choose a creature that player controls. Create a token that's a copy of one of those creatures, except its power is equal to the total power of those creatures, its toughness is equal to the total toughness of those creatures, and it's a colorless Eldrazi creature."
+    }
+  ]
+}

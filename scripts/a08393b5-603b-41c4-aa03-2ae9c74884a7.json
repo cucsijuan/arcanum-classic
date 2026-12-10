@@ -1,0 +1,45 @@
+{
+  "name": "Rampant Frogantua",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "quantity": "playersWhoLostTheGame",
+            "times": 10
+          },
+          {
+            "quantity": "playersWhoLostTheGame",
+            "times": 10
+          }
+        ]
+      },
+      "text": "This creature gets +10/+10 for each player who has lost the game."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Mill that many cards?",
+          "effects": [
+            {
+              "mill": "triggerAmount"
+            },
+            {
+              "takeMilled": {
+                "types": [
+                  "land"
+                ]
+              },
+              "count": 99,
+              "to": "battlefield",
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may mill that many cards. Put any number of land cards from among them onto the battlefield tapped."
+    }
+  ]
+}

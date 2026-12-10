@@ -1,0 +1,40 @@
+{
+  "name": "Depth Defiler",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "chooseCount": 1,
+      "allModesIf": "kicked",
+      "modes": [
+        {
+          "text": "Return target creature to its owner's hand.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target player draws two cards, then discards a card.",
+          "targets": [
+            "player"
+          ],
+          "effects": [
+            {
+              "draw": 2,
+              "who": "target"
+            },
+            {
+              "discard": 1,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell, choose one. If it was kicked, choose both instead. • Return target creature to its owner's hand. • Target player draws two cards, then discards a card."
+    }
+  ]
+}

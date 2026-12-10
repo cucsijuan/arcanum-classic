@@ -1,0 +1,53 @@
+{
+  "name": "Sage of the Maze",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaCombination": 2,
+          "types": "{W}{U}{B}{R}{G}"
+        }
+      ],
+      "text": "{T}: Add two mana in any combination of colors."
+    },
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "powerFrom": {
+            "quantity": {
+              "count": {
+                "subtype": "Gate"
+              }
+            },
+            "times": 2
+          },
+          "toughnessFrom": {
+            "quantity": {
+              "count": {
+                "subtype": "Gate"
+              }
+            },
+            "times": 2
+          },
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Citizen"
+          ],
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "{T}: Until end of turn, target land you control becomes an X/X Citizen creature with haste in addition to its other types, where X is twice the number of Gates you control. Activate only as a sorcery."
+    }
+  ]
+}

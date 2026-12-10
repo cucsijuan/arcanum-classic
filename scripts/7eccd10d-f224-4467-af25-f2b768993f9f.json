@@ -1,0 +1,62 @@
+{
+  "name": "Thraben Charm",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Thraben Charm deals damage equal to twice the number of creatures you control to target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "times": 2
+            },
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target enchantment.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "enchantment"
+              ]
+            },
+            "text": "target enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile any number of target players' graveyards.",
+        "targets": [
+          {
+            "kind": "player",
+            "anyNumber": true,
+            "text": "any number of target players"
+          }
+        ],
+        "effects": [
+          {
+            "exileGraveyard": "eachTarget"
+          }
+        ]
+      }
+    ]
+  }
+}

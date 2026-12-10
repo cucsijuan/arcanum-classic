@@ -1,0 +1,40 @@
+{
+  "name": "Drown in Dreams",
+  "spell": {
+    "text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.",
+    "extraModeIf": {
+      "control": {
+        "commander": true
+      }
+    },
+    "modes": [
+      {
+        "text": "Target player draws X cards.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "draw": "X",
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target player mills twice X cards.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "mill": {
+              "quantity": "X",
+              "times": 2
+            },
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

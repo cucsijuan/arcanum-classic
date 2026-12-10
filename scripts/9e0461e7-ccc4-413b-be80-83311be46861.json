@@ -1,0 +1,49 @@
+{
+  "name": "Golden-Tail Trainer",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "anyOf": [
+            {
+              "subtype": "Aura"
+            },
+            {
+              "subtype": "Equipment"
+            }
+          ]
+        },
+        "amount": {
+          "power": "self"
+        }
+      },
+      "text": "Aura and Equipment spells you cast cost {X} less to cast, where X is this creature's power."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "self"
+            },
+            {
+              "power": "self"
+            }
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true,
+              "modified": true
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks, other modified creatures you control get +X/+X until end of turn, where X is this creature's power."
+    }
+  ]
+}

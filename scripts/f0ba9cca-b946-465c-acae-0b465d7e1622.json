@@ -1,0 +1,36 @@
+{
+  "name": "Muster the Departed",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 1/1 white Spirit creature token with flying."
+    },
+    {
+      "trigger": "endStep",
+      "if": "morbid",
+      "effects": [
+        {
+          "populate": true
+        }
+      ],
+      "text": "Morbid — At the beginning of your end step, if a creature died this turn, populate."
+    }
+  ]
+}

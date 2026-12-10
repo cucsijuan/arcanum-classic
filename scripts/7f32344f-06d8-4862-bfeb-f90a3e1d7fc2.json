@@ -1,0 +1,90 @@
+{
+  "name": "The Creation of Avacyn",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "search": {},
+          "count": 1,
+          "to": "exile",
+          "faceDown": true,
+          "linked": true
+        }
+      ],
+      "text": "I — Search your library for a card, exile it face down, then shuffle."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "turnExiledFaceUp": "exiledWithThis"
+        },
+        {
+          "if": {
+            "foundHas": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "loseLife": {
+                "manaValue": "found"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "II — Turn the exiled card face up. If it's a creature card, you lose life equal to its mana value."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "turnExiledFaceUp": "exiledWithThis"
+        },
+        {
+          "if": {
+            "foundHas": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "may": "Put the exiled creature card onto the battlefield?",
+              "effects": [
+                {
+                  "reanimate": "found"
+                }
+              ],
+              "else": [
+                {
+                  "bounce": "found"
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "bounce": "found"
+            }
+          ]
+        }
+      ],
+      "text": "III — You may put the exiled card onto the battlefield if it's a creature card. If you don't put it onto the battlefield, put it into its owner's hand."
+    }
+  ]
+}

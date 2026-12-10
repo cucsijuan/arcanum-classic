@@ -1,0 +1,46 @@
+{
+  "name": "Wheel of Potential",
+  "spell": {
+    "effects": [
+      {
+        "getEnergy": 3
+      },
+      {
+        "mayPayX": "Pay how much {E}?",
+        "energy": true,
+        "evenZero": true,
+        "effects": [
+          {
+            "eachPlayer": [
+              {
+                "may": "Exile your hand and draw cards equal to the {E} paid?",
+                "effects": [
+                  {
+                    "exileHand": "you"
+                  },
+                  {
+                    "draw": "X"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "if": {
+              "atLeast": "X",
+              "value": 7
+            },
+            "then": [
+              {
+                "playableThisTurn": "exiled",
+                "untilEndOfYourNextTurn": true,
+                "ownedOnly": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "You get {E}{E}{E}, then you may pay any amount of {E}.\nEach player may exile their hand and draw a number of cards equal to the amount of {E} paid this way. If seven or more {E} was paid this way, you may play cards you own exiled this way until the end of your next turn."
+  }
+}

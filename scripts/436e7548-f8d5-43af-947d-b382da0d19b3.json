@@ -1,0 +1,29 @@
+{
+  "name": "Arna Kennerüd, Skycaptain",
+  "wardCost": {
+    "discard": 1
+  },
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "modified": true
+      },
+      "effects": [
+        {
+          "doubleCounters": "triggered"
+        },
+        {
+          "copy": "nontokenAttachedToTriggered",
+          "each": true,
+          "attachTo": "triggered"
+        }
+      ],
+      "text": "Whenever a modified creature you control attacks, double the number of each kind of counter on it. Then for each nontoken permanent attached to it, create a token that's a copy of that permanent attached to that creature."
+    }
+  ]
+}

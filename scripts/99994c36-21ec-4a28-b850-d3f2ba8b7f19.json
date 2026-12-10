@@ -1,0 +1,24 @@
+{
+  "name": "Wonderscape Sage",
+  "abilities": [
+    {
+      "cost": "{T}, returnPermanent:land",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": "returnedHadNonbasicLandType"
+          },
+          "then": [
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "{T}, Return a land you control to its owner's hand: Draw a card. Then discard a card unless that land had a nonbasic land type."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Nadu, Winged Wisdom",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "becomesTargetOfAny",
+            "timesPerTurn": 2,
+            "effects": [
+              {
+                "revealTop": {
+                  "types": [
+                    "land"
+                  ]
+                },
+                "effects": [
+                  {
+                    "reanimate": "found"
+                  }
+                ],
+                "else": [
+                  {
+                    "bounce": "found"
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn."
+          }
+        ]
+      },
+      "text": "Creatures you control have \"Whenever this creature becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn.\""
+    }
+  ]
+}

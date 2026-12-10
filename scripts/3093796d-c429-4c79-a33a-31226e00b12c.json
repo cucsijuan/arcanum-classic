@@ -1,0 +1,27 @@
+{
+  "name": "Gluttonous Hellkite",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "sacrifice": "triggeredSpellX",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "everyone"
+        },
+        {
+          "entersWithAdditionalCounters": "triggered",
+          "count": {
+            "quantity": "sacrificedThisWay",
+            "times": 2
+          }
+        }
+      ],
+      "text": "When you cast this spell, each player sacrifices X creatures. This creature enters with two +1/+1 counters on it for each creature sacrificed this way."
+    }
+  ]
+}

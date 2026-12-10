@@ -1,0 +1,37 @@
+{
+  "name": "Chthonian Nightmare",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this enchantment enters, you get {E}{E}{E}."
+    },
+    {
+      "cost": "energy:X, sacrificeAny:creature, returnToHand",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target creature card with mana value X from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Pay X {E}, Sacrifice a creature, Return this enchantment to its owner's hand: Return target creature card with mana value X from your graveyard to the battlefield. Activate only as a sorcery."
+    }
+  ]
+}

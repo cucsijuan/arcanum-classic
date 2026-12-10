@@ -1,0 +1,35 @@
+{
+  "name": "Pyrogoyf",
+  "powerFrom": "cardTypesInAllGraveyards",
+  "toughnessFrom": {
+    "sum": [
+      "cardTypesInAllGraveyards",
+      1
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Lhurgoyf",
+        "controller": "you"
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "power": "triggered"
+          },
+          "to": "target",
+          "from": "triggered"
+        }
+      ],
+      "text": "Whenever this creature or another Lhurgoyf creature you control enters, that creature deals damage equal to its power to any target."
+    }
+  ]
+}

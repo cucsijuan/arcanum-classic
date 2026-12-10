@@ -1,0 +1,89 @@
+{
+  "name": "Razorfield Ripper",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "getEnergy": 1
+        },
+        {
+          "pump": [
+            "energy",
+            "energy"
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever this creature or equipped creature attacks, you get {E}, then it gets +X/+X until end of turn, where X is the amount of {E} you have."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "getEnergy": 1
+        },
+        {
+          "pump": [
+            "energy",
+            "energy"
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever this creature or equipped creature attacks, you get {E}, then it gets +X/+X until end of turn, where X is the amount of {E} you have."
+    },
+    {
+      "cost": "{2}",
+      "costOptions": [
+        {
+          "cost": "{2}",
+          "label": "Pay {2}"
+        },
+        {
+          "cost": "energy:3",
+          "label": "Pay {E}{E}{E}"
+        }
+      ],
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "target",
+          "reconfigure": true
+        }
+      ],
+      "text": "Reconfigure—Pay {2} or {E}{E}{E}: Attach to target creature you control. Activate only as a sorcery."
+    },
+    {
+      "cost": "{2}",
+      "costOptions": [
+        {
+          "cost": "{2}",
+          "label": "Pay {2}"
+        },
+        {
+          "cost": "energy:3",
+          "label": "Pay {E}{E}{E}"
+        }
+      ],
+      "sorcery": true,
+      "activateIf": "attachedToCreature",
+      "effects": [
+        {
+          "unattach": "self"
+        }
+      ],
+      "text": "Reconfigure—Pay {2} or {E}{E}{E}: Unattach this Equipment. Activate only as a sorcery and only if it's attached to a creature."
+    }
+  ]
+}

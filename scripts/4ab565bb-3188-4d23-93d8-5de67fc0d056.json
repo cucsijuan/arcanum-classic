@@ -1,0 +1,54 @@
+{
+  "name": "Lethal Throwdown",
+  "additionalCostOptions": [
+    {
+      "cost": {
+        "sacrifice": {
+          "types": [
+            "creature"
+          ]
+        }
+      }
+    },
+    {
+      "cost": {
+        "sacrifice": {
+          "types": [
+            "creature"
+          ],
+          "modified": true
+        }
+      }
+    }
+  ],
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        },
+        "text": "target creature or planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "additionalCostOptionPaid": 1
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "As an additional cost to cast this spell, sacrifice a creature or sacrifice a modified creature.\nDestroy target creature or planeswalker. If the modified creature was sacrificed, draw a card."
+  }
+}

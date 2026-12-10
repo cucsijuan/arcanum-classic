@@ -1,0 +1,48 @@
+{
+  "name": "Writhing Chrysalis",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "When you cast this spell, create two 0/1 colorless Eldrazi Spawn creature tokens with \"Sacrifice this token: Add {C}.\""
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Eldrazi",
+        "other": true,
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you sacrifice another Eldrazi, put a +1/+1 counter on this creature."
+    }
+  ]
+}

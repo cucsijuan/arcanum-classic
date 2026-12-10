@@ -1,0 +1,38 @@
+{
+  "name": "Cursed Wombat",
+  "abilities": [
+    {
+      "cost": "{2}{B}{G}",
+      "effects": [
+        {
+          "adapt": 2
+        }
+      ],
+      "text": "{2}{B}{G}: Adapt 2."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "countersPlaced",
+            "onSelf": true,
+            "oncePerTurn": true,
+            "effects": [
+              {
+                "counters": 1,
+                "what": "self"
+              }
+            ],
+            "text": "Whenever one or more +1/+1 counters are put on this permanent, put an additional +1/+1 counter on it. This ability triggers only once each turn."
+          }
+        ]
+      },
+      "text": "Permanents you control have \"Whenever one or more +1/+1 counters are put on this permanent, put an additional +1/+1 counter on it. This ability triggers only once each turn.\""
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Thief of Existence",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "creature",
+              "land"
+            ],
+            "maxManaValue": 4
+          },
+          "text": "up to one target noncreature, nonland permanent an opponent controls with mana value 4 or less"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {}
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "become": "self",
+              "permanent": true,
+              "abilities": [
+                {
+                  "trigger": "leaves",
+                  "targets": [
+                    "opponent"
+                  ],
+                  "effects": [
+                    {
+                      "draw": 1,
+                      "who": "target"
+                    }
+                  ],
+                  "text": "When this creature leaves the battlefield, target opponent draws a card."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell, exile up to one target noncreature, nonland permanent an opponent controls with mana value 4 or less. If you do, Thief of Existence gains \"When this creature leaves the battlefield, target opponent draws a card.\""
+    }
+  ]
+}

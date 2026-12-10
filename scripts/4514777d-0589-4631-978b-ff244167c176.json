@@ -1,0 +1,29 @@
+{
+  "name": "Vexing Bauble",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "if": {
+        "not": {
+          "atLeast": "manaSpent",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "counter": "triggered"
+        }
+      ],
+      "text": "Whenever a player casts a spell, if no mana was spent to cast it, counter that spell."
+    },
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice this artifact: Draw a card."
+    }
+  ]
+}

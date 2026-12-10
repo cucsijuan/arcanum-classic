@@ -1,0 +1,55 @@
+{
+  "name": "Kozilek's Unsealing",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "minManaValue": 4,
+        "maxManaValue": 6
+      },
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Eldrazi Spawn",
+            "types": "Creature — Eldrazi Spawn",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "Whenever you cast a creature spell with mana value 4, 5, or 6, create two 0/1 colorless Eldrazi Spawn creature tokens with \"Sacrifice this token: Add {C}.\""
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "minManaValue": 7
+      },
+      "effects": [
+        {
+          "draw": 3
+        }
+      ],
+      "text": "Whenever you cast a creature spell with mana value 7 or greater, draw three cards."
+    }
+  ]
+}

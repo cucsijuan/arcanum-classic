@@ -1,0 +1,46 @@
+{
+  "name": "Localized Destruction",
+  "spell": {
+    "effects": [
+      {
+        "getEnergy": 1
+      },
+      {
+        "mayPayX": "Pay how much {E}?",
+        "energy": true,
+        "min": 1,
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "minPowerFrom": "X",
+                "maxPowerFrom": "X"
+              }
+            },
+            "keywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      },
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "You get {E}, then you may pay one or more {E}. If you do, each creature you control with power equal to the amount of {E} paid this way gains indestructible until end of turn.\nDestroy all creatures."
+  }
+}

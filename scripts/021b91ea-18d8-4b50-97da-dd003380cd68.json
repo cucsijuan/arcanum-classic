@@ -1,0 +1,84 @@
+{
+  "name": "Omo, Queen of Vesuva",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target land"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "everything",
+          "what": "eachTarget"
+        }
+      ],
+      "text": "Whenever Omo enters or attacks, put an everything counter on each of up to one target land and up to one target creature."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target land"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "everything",
+          "what": "eachTarget"
+        }
+      ],
+      "text": "Whenever Omo enters or attacks, put an everything counter on each of up to one target land and up to one target creature."
+    },
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "land"
+          ],
+          "hasCounterKind": "everything"
+        },
+        "everyLandType": true
+      },
+      "text": "Each land with an everything counter on it is every land type in addition to its other types."
+    },
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "not": [
+            "land"
+          ],
+          "hasCounterKind": "everything"
+        },
+        "everyCreatureType": true
+      },
+      "text": "Each nonland creature with an everything counter on it is every creature type."
+    }
+  ]
+}

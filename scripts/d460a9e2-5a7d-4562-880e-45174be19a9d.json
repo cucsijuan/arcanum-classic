@@ -1,0 +1,68 @@
+{
+  "name": "Breya, Etherium Shaper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "colors": [
+              "U"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When Breya enters, create two 1/1 blue Thopter artifact creature tokens with flying."
+    },
+    {
+      "cost": "{2}, sacrifice:artifact*2",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Breya deals 3 damage to target player or planeswalker.",
+          "targets": [
+            "playerOrPlaneswalker"
+          ],
+          "effects": [
+            {
+              "damage": 3,
+              "to": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target creature gets -4/-4 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "pump": [
+                -4,
+                -4
+              ],
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "You gain 5 life.",
+          "effects": [
+            {
+              "gainLife": 5
+            }
+          ]
+        }
+      ],
+      "text": "{2}, Sacrifice two artifacts: Choose one — • Breya deals 3 damage to target player or planeswalker. • Target creature gets -4/-4 until end of turn. • You gain 5 life."
+    }
+  ]
+}

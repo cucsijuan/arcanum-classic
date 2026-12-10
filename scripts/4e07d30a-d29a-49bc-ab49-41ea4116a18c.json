@@ -1,0 +1,45 @@
+{
+  "name": "Siege Smash",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target creature gets +3/+2 and gains trample until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              3,
+              2
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Wrath of the Skies",
+  "spell": {
+    "effects": [
+      {
+        "getEnergy": "X"
+      },
+      {
+        "mayPayX": "Pay how much {E}?",
+        "energy": true,
+        "evenZero": true,
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "artifact",
+                  "creature",
+                  "enchantment"
+                ],
+                "controller": "any",
+                "maxManaValueX": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "text": "You get X {E}, then you may pay any amount of {E}. Destroy each artifact, creature, and enchantment with mana value less than or equal to the amount of {E} paid this way."
+  }
+}

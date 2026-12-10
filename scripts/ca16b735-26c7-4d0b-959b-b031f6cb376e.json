@@ -1,0 +1,95 @@
+{
+  "name": "Genku, Future Shaper",
+  "abilities": [
+    {
+      "trigger": "permanentLeaves",
+      "filter": {
+        "controller": "you",
+        "other": true,
+        "token": false
+      },
+      "chooseCount": 1,
+      "modesOncePerTurn": true,
+      "modes": [
+        {
+          "text": "2/2 white Fox with vigilance.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Fox",
+                "types": "Creature — Fox",
+                "colors": [
+                  "W"
+                ],
+                "power": 2,
+                "toughness": 2,
+                "keywords": [
+                  "Vigilance"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "1/2 blue Moonfolk with flying.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Moonfolk",
+                "types": "Creature — Moonfolk",
+                "colors": [
+                  "U"
+                ],
+                "power": 1,
+                "toughness": 2,
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "1/1 black Rat with lifelink.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Rat",
+                "types": "Creature — Rat",
+                "colors": [
+                  "B"
+                ],
+                "power": 1,
+                "toughness": 1,
+                "keywords": [
+                  "Lifelink"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken permanent you control leaves the battlefield, choose one that hasn't been chosen this turn. Create a creature token with those characteristics. • 2/2 white Fox with vigilance. • 1/2 blue Moonfolk with flying. • 1/1 black Rat with lifelink."
+    },
+    {
+      "cost": "{3}{W}{U}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{3}{W}{U}: Put a +1/+1 counter on each creature you control."
+    }
+  ]
+}

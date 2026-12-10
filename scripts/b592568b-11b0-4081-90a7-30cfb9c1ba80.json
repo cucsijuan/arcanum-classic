@@ -1,0 +1,39 @@
+{
+  "name": "Suppression Ray // Orderly Plaza",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "tap": {
+          "each": {
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledBy": "target"
+        }
+      },
+      {
+        "mayPayX": "Pay how much {E}?",
+        "energy": true,
+        "effects": [
+          {
+            "chooseAmong": "tappedThisWay",
+            "upTo": "X"
+          },
+          {
+            "counters": 1,
+            "kind": "stun",
+            "what": "chosen"
+          }
+        ]
+      }
+    ],
+    "text": "Tap all creatures target player controls. You may pay any amount of {E}. If you do, choose up to that many creatures tapped this way. Put a stun counter on each of them."
+  },
+  "back": {
+    "entersTapped": true
+  }
+}

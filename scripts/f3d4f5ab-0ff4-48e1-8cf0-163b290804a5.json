@@ -1,0 +1,37 @@
+{
+  "name": "Unstable Amulet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this artifact enters, you get {E}{E}."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "notCastFromHand": true
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever you cast a spell from anywhere other than your hand, this artifact deals 1 damage to each opponent."
+    },
+    {
+      "cost": "{T}, energy:2",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "untilAnotherExiled": true
+        }
+      ],
+      "text": "{T}, Pay {E}{E}: Exile the top card of your library. You may play it until you exile another card with this artifact."
+    }
+  ]
+}

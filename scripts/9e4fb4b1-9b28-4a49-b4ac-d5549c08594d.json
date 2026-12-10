@@ -1,0 +1,33 @@
+{
+  "name": "Hydra Broodmaster",
+  "abilities": [
+    {
+      "cost": "{X}{X}{G}",
+      "effects": [
+        {
+          "monstrosity": "X"
+        }
+      ],
+      "text": "{X}{X}{G}: Monstrosity X. (If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous.)"
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "effects": [
+        {
+          "tokens": "triggerAmount",
+          "token": {
+            "name": "Hydra",
+            "types": "Creature — Hydra",
+            "colors": [
+              "G"
+            ],
+            "power": 0,
+            "toughness": 0
+          },
+          "size": "triggerAmount"
+        }
+      ],
+      "text": "When this creature becomes monstrous, create X X/X green Hydra creature tokens."
+    }
+  ]
+}

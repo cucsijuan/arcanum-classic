@@ -1,0 +1,50 @@
+{
+  "name": "Riveteers Charm",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target opponent sacrifices a creature or planeswalker they control with the greatest mana value among creatures and planeswalkers they control.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "choose": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ],
+              "controller": "you",
+              "greatestManaValueAmongTheirs": true
+            },
+            "chooser": "target"
+          },
+          {
+            "sacrificeIt": "chosen"
+          }
+        ]
+      },
+      {
+        "text": "Exile the top three cards of your library. Until your next end step, you may play those cards.",
+        "effects": [
+          {
+            "exileTopPlayable": 3,
+            "untilYourNextEndStep": true
+          }
+        ]
+      },
+      {
+        "text": "Exile target player's graveyard.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "exileGraveyard": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

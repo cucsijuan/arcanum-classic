@@ -1,0 +1,37 @@
+{
+  "name": "Infested Thrinax",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "wheneverCreatureDiesThisTurn": [
+            {
+              "tokens": {
+                "power": "triggered"
+              },
+              "token": {
+                "name": "Saproling",
+                "types": "Creature — Saproling",
+                "colors": [
+                  "G"
+                ],
+                "power": 1,
+                "toughness": 1
+              }
+            }
+          ],
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "token": false
+          },
+          "text": "Whenever a nontoken creature you control dies this turn, create a number of 1/1 green Saproling creature tokens equal to that creature's power."
+        }
+      ],
+      "text": "When this creature enters, until end of turn, whenever a nontoken creature you control dies, create a number of 1/1 green Saproling creature tokens equal to that creature's power."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Devourer of Destiny",
+  "openingHandReveal": {
+    "trigger": "upkeep",
+    "effects": [
+      {
+        "lookAtTop": 4,
+        "take": 1,
+        "to": "top",
+        "rest": "exile"
+      }
+    ],
+    "text": "You may reveal this card from your opening hand. If you do, at the beginning of your first upkeep, look at the top four cards of your library. You may put one of those cards back on top of your library. Exile the rest."
+  },
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "colorless": false
+          },
+          "text": "target permanent that's one or more colors"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "When you cast this spell, exile target permanent that's one or more colors."
+    }
+  ]
+}

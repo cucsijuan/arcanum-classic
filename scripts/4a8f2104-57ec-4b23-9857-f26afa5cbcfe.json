@@ -1,0 +1,30 @@
+{
+  "name": "Twins of Discord",
+  "othersHaveBloodthirst": 2,
+  "othersBloodthirstFilter": {
+    "types": [
+      "creature"
+    ],
+    "colorless": true
+  },
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "chooseParity": true
+        },
+        {
+          "cantBlockThisTurn": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any",
+            "manaValueParityChosen": true
+          }
+        }
+      ],
+      "text": "Whenever you attack, choose odd or even. Creatures with mana value of the chosen quality can't block this turn."
+    }
+  ]
+}

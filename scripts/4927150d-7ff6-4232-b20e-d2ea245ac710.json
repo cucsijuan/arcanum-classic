@@ -1,0 +1,32 @@
+{
+  "name": "Tectonic Edge",
+  "abilities": [
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "any",
+          "filter": {
+            "notSupertype": "basic"
+          },
+          "text": "target nonbasic land"
+        }
+      ],
+      "activateIf": {
+        "opponentControls": {
+          "types": [
+            "land"
+          ]
+        },
+        "count": 4
+      },
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice this land: Destroy target nonbasic land. Activate only if an opponent controls four or more lands."
+    }
+  ]
+}

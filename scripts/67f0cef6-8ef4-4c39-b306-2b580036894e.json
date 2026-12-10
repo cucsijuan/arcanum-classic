@@ -1,0 +1,48 @@
+{
+  "name": "Jyoti, Moag Ancient",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "commanderCasts",
+          "token": {
+            "name": "Forest Dryad",
+            "types": "Land Creature — Forest Dryad",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When Jyoti enters, create a 1/1 green Forest Dryad land creature token for each time you've cast your commander from the command zone this game."
+    },
+    {
+      "trigger": "eachBeginCombat",
+      "effects": [
+        {
+          "pump": [
+            {
+              "power": "self"
+            },
+            {
+              "power": "self"
+            }
+          ],
+          "what": {
+            "each": {
+              "allTypes": [
+                "land",
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of each combat, land creatures you control get +X/+X until end of turn, where X is Jyoti's power."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "The Necrobloom",
+  "graveyardLandsHaveDredge": 2,
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "if": {
+            "differentNames": {
+              "types": [
+                "land"
+              ]
+            },
+            "count": 7
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Zombie",
+                "types": "Creature — Zombie",
+                "colors": [
+                  "B"
+                ],
+                "power": 2,
+                "toughness": 2
+              }
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Plant",
+                "types": "Creature — Plant",
+                "colors": [
+                  "G"
+                ],
+                "power": 0,
+                "toughness": 1
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, create a 0/1 green Plant creature token. If you control seven or more lands with different names, create a 2/2 black Zombie creature token instead."
+    }
+  ]
+}

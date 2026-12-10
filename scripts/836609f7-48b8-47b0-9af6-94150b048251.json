@@ -1,0 +1,70 @@
+{
+  "name": "Voltstorm Angel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}{E}."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "whenYouDo": {
+                "chooseCount": 1,
+                "modes": [
+                  {
+                    "text": "This creature gains vigilance and lifelink until end of turn.",
+                    "effects": [
+                      {
+                        "pump": [
+                          0,
+                          0
+                        ],
+                        "what": "self",
+                        "keywords": [
+                          "Vigilance",
+                          "Lifelink"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Other creatures you control get +1/+1 until end of turn.",
+                    "effects": [
+                      {
+                        "pump": [
+                          1,
+                          1
+                        ],
+                        "what": {
+                          "each": {
+                            "types": [
+                              "creature"
+                            ],
+                            "controller": "you",
+                            "other": true
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "text": "When you do, choose one — • This creature gains vigilance and lifelink until end of turn. • Other creatures you control get +1/+1 until end of turn."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {E}{E}. When you do, choose one — • This creature gains vigilance and lifelink until end of turn. • Other creatures you control get +1/+1 until end of turn."
+    }
+  ]
+}

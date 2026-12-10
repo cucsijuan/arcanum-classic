@@ -1,0 +1,104 @@
+{
+  "name": "Desert Warfare",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Desert"
+      },
+      "effects": [
+        {
+          "atNextEndStepOf": "you",
+          "about": "triggered",
+          "effects": [
+            {
+              "reanimate": "triggered"
+            }
+          ],
+          "text": "Put that card onto the battlefield under your control at the beginning of your next end step."
+        }
+      ],
+      "text": "Whenever you sacrifice a Desert and whenever a Desert card is put into your graveyard from your hand or library, put that card onto the battlefield under your control at the beginning of your next end step."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "fromZone": "hand",
+      "filter": {
+        "subtype": "Desert"
+      },
+      "effects": [
+        {
+          "atNextEndStepOf": "you",
+          "about": "triggered",
+          "effects": [
+            {
+              "reanimate": "triggered"
+            }
+          ],
+          "text": "Put that card onto the battlefield under your control at the beginning of your next end step."
+        }
+      ],
+      "text": "Whenever you sacrifice a Desert and whenever a Desert card is put into your graveyard from your hand or library, put that card onto the battlefield under your control at the beginning of your next end step."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "fromZone": "library",
+      "filter": {
+        "subtype": "Desert"
+      },
+      "effects": [
+        {
+          "atNextEndStepOf": "you",
+          "about": "triggered",
+          "effects": [
+            {
+              "reanimate": "triggered"
+            }
+          ],
+          "text": "Put that card onto the battlefield under your control at the beginning of your next end step."
+        }
+      ],
+      "text": "Whenever you sacrifice a Desert and whenever a Desert card is put into your graveyard from your hand or library, put that card onto the battlefield under your control at the beginning of your next end step."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "control": {
+          "subtype": "Desert"
+        },
+        "count": 5
+      },
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "subtype": "Desert"
+            }
+          },
+          "token": {
+            "name": "Sand Warrior",
+            "types": "Creature — Sand Warrior",
+            "colors": [
+              "R",
+              "G",
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "created",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control five or more Deserts, create that many 1/1 red, green, and white Sand Warrior creature tokens. They gain haste."
+    }
+  ]
+}

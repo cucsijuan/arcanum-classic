@@ -1,0 +1,46 @@
+{
+  "name": "Inspired Inventor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "You get {E}{E}{E}.",
+          "effects": [
+            {
+              "getEnergy": 3
+            }
+          ]
+        },
+        {
+          "text": "Put a +1/+1 counter on target creature.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "Create a 1/1 colorless Servo artifact creature token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Servo",
+                "types": "Artifact Creature — Servo",
+                "power": 1,
+                "toughness": 1
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one — • You get {E}{E}{E}. • Put a +1/+1 counter on target creature. • Create a 1/1 colorless Servo artifact creature token."
+    }
+  ]
+}

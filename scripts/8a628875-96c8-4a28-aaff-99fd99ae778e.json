@@ -1,0 +1,61 @@
+{
+  "name": "Charitable Levy",
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "not": [
+            "creature"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Noncreature spells cost {1} more to cast."
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "collection",
+          "what": "self"
+        },
+        {
+          "if": {
+            "counters": 3,
+            "kind": "collection"
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "draw": 1
+            },
+            {
+              "may": "Search your library for a Plains card and put it onto the battlefield tapped?",
+              "effects": [
+                {
+                  "search": {
+                    "types": [
+                      "land"
+                    ],
+                    "subtype": "Plains"
+                  },
+                  "to": "battlefield",
+                  "tapped": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a player casts a noncreature spell, put a collection counter on this enchantment. Then if there are three or more collection counters on it, sacrifice it. If you do, draw a card, then you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

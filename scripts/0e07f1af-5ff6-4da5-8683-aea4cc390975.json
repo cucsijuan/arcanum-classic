@@ -1,0 +1,38 @@
+{
+  "name": "Evolution Witness",
+  "abilities": [
+    {
+      "cost": "{1}{G}",
+      "effects": [
+        {
+          "adapt": 2
+        }
+      ],
+      "text": "{1}{G}: Adapt 2."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "+1/+1",
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Whenever one or more +1/+1 counters are put on this creature, return target permanent card from your graveyard to your hand.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target permanent card from your graveyard"
+        }
+      ]
+    }
+  ]
+}

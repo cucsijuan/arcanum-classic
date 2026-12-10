@@ -1,0 +1,49 @@
+{
+  "name": "Aurora Shifter",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "getEnergy": "triggerAmount"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you get that many {E}."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "controller": "you",
+                    "filter": {
+                      "other": true
+                    },
+                    "text": "another target creature you control"
+                  }
+                ],
+                "effects": [
+                  {
+                    "becomeCopy": "self",
+                    "target": "target",
+                    "lasting": true,
+                    "keepPrintedAbilities": true
+                  }
+                ],
+                "text": "This creature becomes a copy of another target creature you control, except it has this ability and \"Whenever this creature deals combat damage to a player, you get that many {E}.\""
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {E}{E}. When you do, this creature becomes a copy of another target creature you control, except it has this ability and \"Whenever this creature deals combat damage to a player, you get that many {E}.\""
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Overclocked Electromancer",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E}{E} to put a +1/+1 counter on this creature?",
+          "energyFrom": 3,
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {E}{E}{E}. If you do, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "doublePower": "self"
+        }
+      ],
+      "text": "Whenever this creature attacks, double its power until end of turn."
+    },
+    {
+      "trigger": "dealsCombatDamageToCreature",
+      "if": {
+        "atLeast": "triggeredExcessDamageThisTurn",
+        "value": 1
+      },
+      "effects": [
+        {
+          "getEnergy": "triggeredExcessDamageThisTurn"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a creature, if that creature was dealt excess damage this turn, you get X {E}, where X is that excess damage."
+    }
+  ]
+}

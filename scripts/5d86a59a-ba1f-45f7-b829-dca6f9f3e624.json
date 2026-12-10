@@ -1,0 +1,51 @@
+{
+  "name": "Phelia, Exuberant Shepherd",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "up to one other target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "atNextEndStepAbout": "target",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "ownerControl": true
+            },
+            {
+              "if": {
+                "enteredThisWay": {
+                  "controller": "you"
+                }
+              },
+              "then": [
+                {
+                  "counters": 1,
+                  "what": "self"
+                }
+              ]
+            }
+          ],
+          "text": "At the beginning of the next end step, return that card to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on Phelia."
+        }
+      ],
+      "text": "Whenever Phelia attacks, exile up to one other target nonland permanent. At the beginning of the next end step, return that card to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on Phelia."
+    }
+  ]
+}

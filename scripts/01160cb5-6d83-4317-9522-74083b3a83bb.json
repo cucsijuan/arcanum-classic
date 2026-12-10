@@ -1,0 +1,73 @@
+{
+  "name": "Eldrazi Confluence",
+  "spell": {
+    "chooseCount": 3,
+    "modesRepeat": true,
+    "text": "Choose three. You may choose the same mode more than once.",
+    "modes": [
+      {
+        "text": "Target creature gets +3/-3 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              3,
+              -3
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "text": "Exile target nonland permanent, then return it to the battlefield tapped under its owner's control.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent"
+          }
+        ],
+        "effects": [
+          {
+            "blink": "target",
+            "tapped": true
+          }
+        ]
+      },
+      {
+        "text": "Create a 1/1 colorless Eldrazi Scion creature token with \"Sacrifice this token: Add {C}.\"",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Eldrazi Scion",
+              "types": "Creature — Eldrazi Scion",
+              "power": 1,
+              "toughness": 1,
+              "colors": [],
+              "abilities": [
+                {
+                  "cost": "sacrifice",
+                  "effects": [
+                    {
+                      "addMana": "{C}"
+                    }
+                  ],
+                  "text": "Sacrifice this token: Add {C}."
+                }
+              ],
+              "text": "Sacrifice this token: Add {C}."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

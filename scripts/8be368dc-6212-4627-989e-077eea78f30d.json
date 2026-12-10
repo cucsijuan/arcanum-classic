@@ -1,0 +1,24 @@
+{
+  "name": "Powerbalance",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "effects": [
+        {
+          "revealTop": {
+            "sameManaValueAsTriggered": true
+          },
+          "optional": true,
+          "effects": [
+            {
+              "castFreeNow": "found",
+              "most": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, you may reveal the top card of your library. If you do, you may cast that card without paying its mana cost if the two spells have the same mana value."
+    }
+  ]
+}

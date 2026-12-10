@@ -1,0 +1,37 @@
+{
+  "name": "Aether Revolt",
+  "damageBonus": {
+    "sources": {
+      "controller": "you"
+    },
+    "amount": 2,
+    "noncombat": true,
+    "toOpponents": true,
+    "while": "yourPermanentLeft"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Revolt — As long as a permanent left the battlefield under your control this turn, if a source you control would deal noncombat damage to an opponent or a permanent an opponent controls, it deals that much damage plus 2 instead."
+    },
+    {
+      "trigger": "youGetEnergy",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever you get one or more {E}, this enchantment deals that much damage to any target."
+    }
+  ]
+}

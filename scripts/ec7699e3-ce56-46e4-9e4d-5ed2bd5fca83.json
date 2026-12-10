@@ -1,0 +1,42 @@
+{
+  "name": "Null Elemental Blast",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Counter target multicolored spell.",
+        "targets": [
+          {
+            "kind": "spell",
+            "filter": {
+              "multicolored": true
+            },
+            "text": "target multicolored spell"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target multicolored permanent.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "multicolored": true
+            },
+            "text": "target multicolored permanent"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

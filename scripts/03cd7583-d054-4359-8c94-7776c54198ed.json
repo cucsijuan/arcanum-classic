@@ -1,0 +1,29 @@
+{
+  "name": "Party Thrasher",
+  "spellsHaveConvoke": {
+    "not": [
+      "creature"
+    ],
+    "fromExile": true
+  },
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "mayPay": "Discard a card to exile the top two cards of your library?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "exileTopPlayable": 2,
+              "chooseOne": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, you may discard a card. If you do, exile the top two cards of your library, then choose one of them. You may play that card this turn."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Cat Warrior",
+            "types": "Creature — Cat Warrior",
+            "colors": [
+              "W"
+            ],
+            "power": 2,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When Ajani enters, create a 2/1 white Cat Warrior creature token."
+    },
+    {
+      "trigger": "creatureDies",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Cat",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Exile Ajani, then return him to the battlefield transformed?",
+          "effects": [
+            {
+              "blink": "self",
+              "transformed": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more other Cats you control die, you may exile Ajani, then return him to the battlefield transformed under his owner's control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "+2",
+        "effects": [
+          {
+            "counters": 1,
+            "what": {
+              "each": {
+                "subtype": "Cat",
+                "controller": "you"
+              }
+            }
+          }
+        ],
+        "text": "+2: Put a +1/+1 counter on each Cat you control."
+      },
+      {
+        "cost": "0",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Cat Warrior",
+              "types": "Creature — Cat Warrior",
+              "colors": [
+                "W"
+              ],
+              "power": 2,
+              "toughness": 1
+            }
+          },
+          {
+            "whenYouDo": {
+              "if": {
+                "control": {
+                  "colors": [
+                    "R"
+                  ],
+                  "other": true
+                }
+              },
+              "targets": [
+                "any"
+              ],
+              "effects": [
+                {
+                  "damage": {
+                    "count": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you"
+                    }
+                  },
+                  "to": "target"
+                }
+              ],
+              "text": "When you do, if you control a red permanent other than Ajani, he deals damage equal to the number of creatures you control to any target."
+            }
+          }
+        ],
+        "text": "0: Create a 2/1 white Cat Warrior creature token. When you do, if you control a red permanent other than Ajani, he deals damage equal to the number of creatures you control to any target."
+      },
+      {
+        "cost": "-4",
+        "effects": [
+          {
+            "keepOneOfEachType": "opponents",
+            "kinds": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker"
+            ],
+            "nonlandOnly": true
+          }
+        ],
+        "text": "−4: Each opponent chooses an artifact, a creature, an enchantment, and a planeswalker from among the nonland permanents they control, then sacrifices the rest."
+      }
+    ]
+  }
+}

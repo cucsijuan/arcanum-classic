@@ -1,0 +1,44 @@
+{
+  "name": "Etched Slith",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": "countersPutThisWay",
+              "value": 1
+            },
+            "targets": [
+              {
+                "kind": "permanentOrPlayer",
+                "playerOpponent": true,
+                "filter": {
+                  "other": true
+                },
+                "text": "another target permanent or opponent"
+              }
+            ],
+            "effects": [
+              {
+                "may": "Remove a counter from it?",
+                "effects": [
+                  {
+                    "removeACounter": "target"
+                  }
+                ]
+              }
+            ],
+            "text": "You may remove a counter from another target permanent or opponent."
+          }
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, put a +1/+1 counter on it. When you do, you may remove a counter from another target permanent or opponent."
+    }
+  ]
+}

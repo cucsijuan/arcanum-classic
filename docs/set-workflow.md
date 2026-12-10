@@ -127,7 +127,7 @@ A set without a public draft dataset (the download fails, so there is no draft f
 not publish from the public collation dataset's booster sheets instead. The booster's `description` says which odds were derived that
 way (`sets/spm.json` is an example).
 
-A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. Other special foils (such as facet or double rainbow) are shown as traditional foils.
+A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. A ripple foil printing is marked the same way. Other special foils (such as facet or double rainbow) are shown as traditional foils.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that
 sheet). A slot with `"pair": true` gives both cards of one pair per pick, so its `"count"` is the number of pairs and the slot holds

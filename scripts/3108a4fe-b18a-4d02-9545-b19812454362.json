@@ -1,0 +1,36 @@
+{
+  "name": "Rosheen, Roaring Prophet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 6
+        },
+        {
+          "takeMilled": {
+            "hasX": true
+          },
+          "count": 1
+        }
+      ],
+      "text": "When Rosheen enters, mill six cards. You may put a card with {X} in its mana cost from among them into your hand."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "revealAnyNumberFromHand": {
+            "hasX": true
+          }
+        },
+        {
+          "addMana": "{C}{C}",
+          "times": "foundThisWay",
+          "xCostsOnly": true
+        }
+      ],
+      "text": "{T}: Reveal any number of cards with {X} in their mana cost in your hand. Add {C}{C} for each card revealed this way. Spend this mana only on costs that contain {X}."
+    }
+  ]
+}

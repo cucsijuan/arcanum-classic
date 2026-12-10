@@ -1,0 +1,32 @@
+{
+  "name": "Expel the Unworthy",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "maxManaValue": 3
+        },
+        "onlyIfNotKicked": true,
+        "text": "target creature with mana value 3 or less"
+      },
+      {
+        "kind": "creature",
+        "onlyIfKicked": true,
+        "text": "target creature"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "gainLife": {
+          "manaValue": "target"
+        },
+        "who": "targetController"
+      }
+    ],
+    "text": "Choose target creature with mana value 3 or less. If this spell was kicked, instead choose target creature. Exile the chosen creature, then its controller gains life equal to its mana value."
+  }
+}
