@@ -258,7 +258,12 @@ absolute path in place of `ARCANUM_SMOKE_SET`. The games then use those cards; a
 Run `python3 tools/mart_prices.py` before each release. It rewrites `career/mart.json.gz`, the printings and real-world prices
 the online singles market (CardMart) lists. It keeps the card data source's paper, English, non-digital printings of cards
 legal in the formats `sources.json` includes, and skips token-like set types. Prices are frozen per run, so every player and
-the career service work out the same market. Commit the new file with the release. A set's era (new, mid, old) comes from
+the career service work out the same market. Commit the new file with the release. The same run also writes the real-world
+price of each sealed booster the module's sets open (the play or draft booster and the kinds under `boosters` in
+`sets/<code>.json`), read from the sealed-product price guide named in `sources.json` (`sealed`). It needs network access
+to that guide. A booster without a price there is left out, and the store charges its store price for it. The run also
+appends the rotating format's sets to the catalog's `standard` history when that list changed (dated the day it runs);
+the store sells only those sets' boosters from `standardBoostersSince`. A set's era (new, mid, old) comes from
 its release date, so a set added since the last run is listed only after this run. `mart.since` in `career/career.json` is the
 first day the market is open. It only needs to be set once, to a date no later than the release that first ships the market
 (it is 2026-12-01). Later releases leave it. Careers before that day replay unchanged, since the market changes nothing but its own purchases.

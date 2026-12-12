@@ -4,6 +4,19 @@
   "boosterPrice": 450,
   // The sets' other boosters by kind; a kind without a price isn't sold. A Jumpstart Booster costs what a Play Booster does.
   "boosterPrices": { "set": 600, "collector": 2500, "jumpstart": 450 },
+  // From this day the store sells only the boosters of sets in the rotating format (career/mart.json.gz "standard"), plus
+  // the week's featured set; the market lists the others now and then. Before it the store sold every set's boosters.
+  "standardBoostersSince": "2026-12-14",
+  // How the store got the week's featured set when it is out of the rotating format, one picked each week: {set} is
+  // filled in, and the owner signs it.
+  "shipments": [
+    { "title": "Found in the basement", "text": "Cleaning out the basement, I found three sealed cases of {set} behind the old boiler. They're on the rack until Sunday." },
+    { "title": "A collector's stash", "text": "A collector moving abroad sold me his whole stash of {set}, still in shrink. On the rack this week only." },
+    { "title": "A warehouse clear-out", "text": "An old distributor emptied its warehouse and I bought every {set} box they had left. Get them before Sunday." },
+    { "title": "Left at the door", "text": "Someone left a box of {set} at the door with a note: \"for the Wednesday crowd\". Price is what the box is worth, this week only." },
+    { "title": "From a closing store", "text": "A store two towns over closed down and I took their last cases of {set}. They're here until Sunday." },
+    { "title": "Back of the stockroom", "text": "Moving shelves in the stockroom, I found a forgotten pallet of {set}. This week only, while the rack lasts." }
+  ],
   "preconPrice": 2000,
   "playmats": {
     "grid": 1500, "slate": 1500, "felt": 1500, "ocean": 1500, "crimson": 1500, "nebula": 1800,
@@ -593,6 +606,14 @@
     "sellers": { "new": [25, 30, 25, 20], "mid": [40, 30, 20, 10], "old": [55, 30, 10, 5] },
     "copies": [50, 25, 15, 10],
     "noise": 0.05, "most": 3,
+    // Sealed boosters of the store's sets out of the rotating format (from "standardBoostersSince"): the chance each kind
+    // is listed on a day ("booster": the play or draft booster), times the set's era; a seller says where theirs came from.
+    "boosterListed": { "booster": 0.6, "set": 0.4, "collector": 0.25, "jumpstart": 0.4 },
+    "boosterStories": ["Found a case in my uncle's attic, still in shrink.", "Estate sale find. Stored cool and dry.",
+                       "Opened the box, kept these sealed.", "Bought a closing store's last stock.",
+                       "Been sitting in my closet since release.", "Storage unit auction, the box was full of these.",
+                       "My old playgroup split up, selling what we never opened.", "Kept them for a draft that never happened.",
+                       "Traded a binder for a box of these years ago.", "Found behind a shelf when we moved house."],
     "nicknames": ["binderdragon", "TopdeckTina", "mana_screwed", "CardboardKing", "sleevesnstuff", "PlaysetPete",
                   "foilfiend99", "TheBulkBin", "ManaFlood", "lgs_rat", "DraftChamp", "graveyard_greg", "TappedOut_Tom",
                   "mulligan_mia", "SecondaryMarketSam", "shuffle_up", "CollectorKai", "netdecker", "the_card_cave",
