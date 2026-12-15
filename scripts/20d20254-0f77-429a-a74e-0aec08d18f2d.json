@@ -1,0 +1,33 @@
+{
+  "name": "Myojin of Roaring Blades",
+  "entersWithCounters": 1,
+  "entersWithCounterKind": "indestructible",
+  "entersWithCountersIf": "castFromHand",
+  "abilities": [
+    {
+      "cost": "removeCounters:1:indestructible",
+      "targets": [
+        {
+          "kind": "any",
+          "optional": true
+        },
+        {
+          "kind": "any",
+          "optional": true
+        },
+        {
+          "kind": "any",
+          "optional": true
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "damage": 7,
+          "to": "eachTarget"
+        }
+      ],
+      "text": "Remove an indestructible counter from Myojin of Roaring Blades: It deals 7 damage to each of up to three targets."
+    }
+  ]
+}

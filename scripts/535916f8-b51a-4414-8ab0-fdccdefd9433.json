@@ -1,0 +1,65 @@
+{
+  "name": "Kumano Faces Kakkazan // Etching of Kumano",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        },
+        {
+          "damage": 1,
+          "to": {
+            "each": {
+              "types": [
+                "planeswalker"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "I — Kumano Faces Kakkazan deals 1 damage to each opponent and each planeswalker they control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "nextCreatureSpell": {
+            "counters": 1
+          }
+        }
+      ],
+      "text": "II — When you next cast a creature spell this turn, that creature enters with an additional +1/+1 counter on it."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "exiledInsteadOfGraveyard": {
+      "types": [
+        "creature"
+      ],
+      "dealtDamageThisTurnByYourSource": true
+    }
+  }
+}

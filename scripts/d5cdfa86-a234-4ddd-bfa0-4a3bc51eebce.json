@@ -1,0 +1,32 @@
+{
+  "name": "Saiba Trespassers",
+  "abilities": [
+    {
+      "cost": "{3}{U}, discardThis",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature you don't control"
+        },
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one other target creature you don't control"
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "tap": "eachTarget"
+        },
+        {
+          "skipNextUntap": "eachTarget"
+        }
+      ],
+      "text": "Channel — {3}{U}, Discard this card: Tap up to two target creatures you don't control. Those creatures don't untap during their controller's next untap step."
+    }
+  ]
+}

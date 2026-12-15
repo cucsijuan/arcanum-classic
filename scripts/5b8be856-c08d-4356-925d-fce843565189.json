@@ -1,0 +1,79 @@
+{
+  "name": "Hidetsugu Consumes All // Vessel of the All-Consuming",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "not": [
+                "land"
+              ],
+              "maxManaValue": 1,
+              "controller": "any"
+            }
+          }
+        }
+      ],
+      "text": "I — Destroy each nonland permanent with mana value 1 or less."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "exileGraveyard": "everyone"
+        }
+      ],
+      "text": "II — Exile all graveyards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "dealsDamage",
+        "effects": [
+          {
+            "counters": 1,
+            "what": "self"
+          }
+        ],
+        "text": "Whenever this creature deals damage, put a +1/+1 counter on it."
+      },
+      {
+        "trigger": "dealsDamageToPlayer",
+        "if": {
+          "atLeast": "sourceDamageToTriggeredPlayerThisTurn",
+          "value": 10
+        },
+        "effects": [
+          {
+            "loseGame": true,
+            "who": "triggeredPlayer"
+          }
+        ],
+        "text": "Whenever this creature deals damage to a player, if it has dealt 10 or more damage to that player this turn, they lose the game."
+      }
+    ]
+  }
+}

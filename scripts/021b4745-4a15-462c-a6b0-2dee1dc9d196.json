@@ -1,0 +1,91 @@
+{
+  "name": "Tamiyo, Compleated Sage",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "up to one target artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "+1: Tap up to one target artifact or creature. It doesn't untap during its controller's next untap step."
+    },
+    {
+      "cost": "-X",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker",
+              "battle"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target nonland permanent card with mana value X from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "copy": "exiled"
+        }
+      ],
+      "text": "−X: Exile target nonland permanent card with mana value X from your graveyard. Create a token that's a copy of that card."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Tamiyo's Notebook",
+            "types": "Legendary Artifact — Book",
+            "colors": [],
+            "abilities": [
+              {
+                "spellCost": {
+                  "spells": {},
+                  "amount": 2
+                },
+                "text": "Spells you cast cost {2} less to cast."
+              },
+              {
+                "cost": "{T}",
+                "effects": [
+                  {
+                    "draw": 1
+                  }
+                ],
+                "text": "{T}: Draw a card."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "−7: Create Tamiyo's Notebook, a legendary colorless Book artifact token with \"Spells you cast cost {2} less to cast\" and \"{T}: Draw a card.\""
+    }
+  ]
+}

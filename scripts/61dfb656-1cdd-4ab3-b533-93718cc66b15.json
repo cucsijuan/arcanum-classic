@@ -1,0 +1,43 @@
+{
+  "name": "Lethal Exploit",
+  "asCastQuantity": {
+    "count": {
+      "types": [
+        "creature"
+      ],
+      "controller": "you",
+      "modified": true
+    }
+  },
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          {
+            "sum": [
+              -2,
+              {
+                "quantity": "asCastQuantity",
+                "times": -1
+              }
+            ]
+          },
+          {
+            "sum": [
+              -2,
+              {
+                "quantity": "asCastQuantity",
+                "times": -1
+              }
+            ]
+          }
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Target creature gets -2/-2 until end of turn. It gets an additional -1/-1 until end of turn for each modified creature you controlled as you cast this spell."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Kotori, Pilot Prodigy",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "subtype": "Vehicle",
+        "grants": [
+          {
+            "cost": "crew:2",
+            "effects": [
+              {
+                "become": "self",
+                "addTypes": [
+                  "creature"
+                ]
+              }
+            ],
+            "text": "Crew 2"
+          }
+        ]
+      },
+      "text": "Vehicles you control have crew 2."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Lifelink",
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target artifact creature you control gains lifelink and vigilance until end of turn."
+    }
+  ]
+}

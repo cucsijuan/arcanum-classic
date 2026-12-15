@@ -1,0 +1,48 @@
+{
+  "name": "Kappa Tech-Wrecker",
+  "entersWithCounters": 1,
+  "entersWithCounterKind": "deathtouch",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mayPay": "Remove a deathtouch counter from Kappa Tech-Wrecker?",
+          "cost": {
+            "removeCountersFromCreatures": 1,
+            "removeCountersFrom": {
+              "self": true
+            },
+            "removeCountersKind": "deathtouch"
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controlledByTriggeredPlayer": true,
+                    "filter": {
+                      "types": [
+                        "artifact",
+                        "enchantment"
+                      ]
+                    },
+                    "text": "target artifact or enchantment that player controls"
+                  }
+                ],
+                "effects": [
+                  {
+                    "exile": "target"
+                  }
+                ],
+                "text": "Exile target artifact or enchantment that player controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may remove a deathtouch counter from it. When you do, exile target artifact or enchantment that player controls."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Kairi, the Swirling Sky",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "text": "When Kairi dies, choose one —",
+      "modes": [
+        {
+          "text": "Return any number of target nonland permanents with total mana value 6 or less to their owners' hands.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "anyNumber": true,
+              "totalManaValueAtMost": 6,
+              "filter": {
+                "not": [
+                  "land"
+                ]
+              },
+              "text": "any number of target nonland permanents with total mana value 6 or less"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "eachTarget"
+            }
+          ]
+        },
+        {
+          "text": "Mill six cards, then return up to two instant and/or sorcery cards from your graveyard to your hand.",
+          "effects": [
+            {
+              "mill": 6
+            },
+            {
+              "returnFromGraveyard": {
+                "types": [
+                  "instant",
+                  "sorcery"
+                ],
+                "controller": "you"
+              },
+              "count": 2,
+              "upTo": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Banishing Slash",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "optional": true,
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ],
+              "tapped": true
+            }
+          ]
+        },
+        "text": "up to one target artifact, enchantment, or tapped creature"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "all": [
+            {
+              "control": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            },
+            {
+              "control": {
+                "types": [
+                  "enchantment"
+                ]
+              }
+            }
+          ]
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Samurai",
+              "types": "Creature — Samurai",
+              "colors": [
+                "W"
+              ],
+              "power": 2,
+              "toughness": 2,
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Destroy up to one target artifact, enchantment, or tapped creature. Then if you control an artifact and an enchantment, create a 2/2 white Samurai creature token with vigilance."
+  }
+}

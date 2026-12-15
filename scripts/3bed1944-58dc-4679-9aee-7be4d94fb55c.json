@@ -1,0 +1,38 @@
+{
+  "name": "Mirror Box",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "noLegendRuleForYou": true
+      },
+      "text": "The \"legend rule\" doesn't apply to permanents you control."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "supertype": "legendary"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Each legendary creature you control gets +1/+1."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": false
+        },
+        "pump": [
+          "otherCreaturesYouControlNamedLikeAffected",
+          "otherCreaturesYouControlNamedLikeAffected"
+        ]
+      },
+      "text": "Each nontoken creature you control gets +1/+1 for each other creature you control with the same name as that creature."
+    }
+  ]
+}

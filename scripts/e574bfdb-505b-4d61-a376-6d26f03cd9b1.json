@@ -1,0 +1,34 @@
+{
+  "name": "Reito Sentinel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": 3,
+          "who": "target"
+        }
+      ],
+      "text": "When this creature enters, target player mills three cards."
+    },
+    {
+      "cost": "{3}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "bottom": true
+        }
+      ],
+      "text": "{3}: Put target card from a graveyard on the bottom of its owner's library."
+    }
+  ]
+}

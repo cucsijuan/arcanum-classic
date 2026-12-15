@@ -1,0 +1,55 @@
+{
+  "name": "Smoke Spirits' Aid",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "optional": true,
+        "upTo": "X",
+        "text": "up to X target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "tokens": 1,
+        "attachTo": "eachTarget",
+        "attachToEach": true,
+        "token": {
+          "name": "Smoke Blessing",
+          "types": "Enchantment — Aura",
+          "colors": [
+            "R"
+          ],
+          "keywords": [],
+          "aura": "creature",
+          "text": "Enchant creature\nWhen enchanted creature dies, it deals 1 damage to its controller and you create a Treasure token.",
+          "abilities": [
+            {
+              "trigger": "creatureDies",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "attachedToSource": true
+              },
+              "effects": [
+                {
+                  "damage": 1,
+                  "from": "triggered",
+                  "to": "triggeredController"
+                },
+                {
+                  "tokens": 1,
+                  "token": "Treasure"
+                }
+              ],
+              "text": "When enchanted creature dies, it deals 1 damage to its controller and you create a Treasure token."
+            }
+          ]
+        }
+      }
+    ],
+    "text": "For each of up to X target creatures, create a red Aura enchantment token named Smoke Blessing attached to that creature. Those tokens have enchant creature and \"When enchanted creature dies, it deals 1 damage to its controller and you create a Treasure token.\""
+  }
+}

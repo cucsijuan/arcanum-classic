@@ -1,0 +1,39 @@
+{
+  "name": "Jin-Gitaxias, Progress Tyrant",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact",
+          "instant",
+          "sorcery"
+        ]
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "copySpell": "triggered"
+        }
+      ],
+      "text": "Whenever you cast an artifact, instant, or sorcery spell, copy that spell. You may choose new targets for the copy. This ability triggers only once each turn."
+    },
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "types": [
+          "artifact",
+          "instant",
+          "sorcery"
+        ]
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "counter": "triggered"
+        }
+      ],
+      "text": "Whenever an opponent casts an artifact, instant, or sorcery spell, counter that spell. This ability triggers only once each turn."
+    }
+  ]
+}

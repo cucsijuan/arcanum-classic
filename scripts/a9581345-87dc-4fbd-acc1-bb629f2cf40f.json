@@ -1,0 +1,33 @@
+{
+  "name": "Primeval Protector",
+  "costReduction": {
+    "amount": 1,
+    "perPermanent": {
+      "types": [
+        "creature"
+      ],
+      "controller": "opponent"
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on each other creature you control."
+    }
+  ],
+  "text": "This spell costs {1} less to cast for each creature your opponents control."
+}

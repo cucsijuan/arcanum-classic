@@ -127,6 +127,11 @@ A set without a public draft dataset (the download fails, so there is no draft f
 not publish from the public collation dataset's booster sheets instead. The booster's `description` says which odds were derived that
 way (`sets/spm.json` is an example).
 
+When a set's article gives a booster-wide odd instead of a slot odd (for example, a published share of boosters with two rares or
+mythics, or a share with an alternate-treatment rare, or with a land of a special art treatment), the builder holds that figure fixed.
+It re-weights the slot shares from the public collation data, and solves for the slot share that gives the published booster-wide
+figure. The booster's `description` says which of these odds were derived this way, and gives the published figure each one was solved from.
+
 A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. A ripple foil printing is marked the same way. Other special foils (such as facet or double rainbow) are shown as traditional foils.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that
@@ -183,6 +188,8 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   Refresh them when the format changes.
 - Commander precons: the official decklists as `decks/<code>-<name>.txt`, with the "official decklist" header line. The exact list,
   with collector numbers, foil flags and the basic land printings, can be taken from the deck files a public card database publishes (they list each card's set, number and finish).
+  When the printed product has a misprint that a deck can't legally play (for example, a duplicate nonbasic card in a singleton deck),
+  the deck file keeps the rest as printed, replaces the extra copy with a basic land of the deck's colors, and says so in a header comment line.
 - Other official decks: 60-card theme decks as `decks/<code>-theme-<name>.txt` and Welcome Decks, with the "official decklist" header
   line, taken from the same public deck files as the commander precons (type "Welcome Deck" for the Welcome Decks). A Welcome Deck
   sold as one 40-card deck is `decks/<code>-welcome-<color>.txt`. A Welcome Deck sold as two 30-card half-decks (the box's color

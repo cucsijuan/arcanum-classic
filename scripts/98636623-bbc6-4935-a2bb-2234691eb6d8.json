@@ -1,0 +1,32 @@
+{
+  "name": "Thousand-Faced Shadow",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "sourceIs": {
+          "enteredFromHand": true,
+          "attacking": true
+        }
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "tapped": true,
+          "attacking": true
+        }
+      ],
+      "text": "When this creature enters from your hand, if it's attacking, create a token that's a copy of another target attacking creature. The token enters tapped and attacking."
+    }
+  ]
+}

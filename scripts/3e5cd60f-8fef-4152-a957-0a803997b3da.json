@@ -1,0 +1,45 @@
+{
+  "name": "Invoke Justice",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "text": "target permanent card from your graveyard"
+      },
+      "player"
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "distributeCountersAmong": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "count": 4,
+        "controlledBy": "target2"
+      }
+    ],
+    "text": "Return target permanent card from your graveyard to the battlefield, then distribute four +1/+1 counters among any number of creatures and/or Vehicles target player controls."
+  }
+}

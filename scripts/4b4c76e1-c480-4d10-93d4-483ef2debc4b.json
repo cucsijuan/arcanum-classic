@@ -1,0 +1,36 @@
+{
+  "name": "Akki Ronin",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "mayPay": "Discard a card to draw a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, you may discard a card. If you do, draw a card."
+    }
+  ]
+}

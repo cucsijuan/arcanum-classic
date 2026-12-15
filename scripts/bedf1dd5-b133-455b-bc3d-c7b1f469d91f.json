@@ -1,0 +1,31 @@
+{
+  "name": "Imperial Subduer",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, tap target creature you don't control."
+    }
+  ]
+}

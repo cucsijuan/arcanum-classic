@@ -1,0 +1,34 @@
+{
+  "name": "Myojin of Towering Might",
+  "entersWithCounters": 1,
+  "entersWithCounterKind": "indestructible",
+  "entersWithCountersIf": "castFromHand",
+  "abilities": [
+    {
+      "cost": "removeCounters:1:indestructible",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "anyNumber": true
+        }
+      ],
+      "effects": [
+        {
+          "distributeCounters": 8
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "Remove an indestructible counter from Myojin of Towering Might: Distribute eight +1/+1 counters among any number of target creatures you control. They gain trample until end of turn."
+    }
+  ]
+}

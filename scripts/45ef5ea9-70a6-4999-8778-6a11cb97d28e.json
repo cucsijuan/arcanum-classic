@@ -1,0 +1,30 @@
+{
+  "name": "Gravelighter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": "morbid",
+          "then": [
+            {
+              "draw": 1
+            }
+          ],
+          "else": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "who": "everyone"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, draw a card if a creature died this turn. Otherwise, each player sacrifices a creature of their choice."
+    }
+  ]
+}

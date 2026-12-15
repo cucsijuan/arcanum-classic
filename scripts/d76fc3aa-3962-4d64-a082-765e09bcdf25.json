@@ -1,0 +1,31 @@
+{
+  "name": "Kami's Flare",
+  "spell": {
+    "targets": [
+      "creatureOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "if": {
+          "control": {
+            "types": [
+              "creature"
+            ],
+            "modified": true
+          }
+        },
+        "then": [
+          {
+            "damage": 2,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Kami's Flare deals 3 damage to target creature or planeswalker. Kami's Flare also deals 2 damage to that permanent's controller if you control a modified creature."
+  }
+}

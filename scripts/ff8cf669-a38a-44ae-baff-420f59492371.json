@@ -1,0 +1,41 @@
+{
+  "name": "Go-Shintai of Hidden Cruelty",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "destroy": "target"
+                  }
+                ],
+                "text": "Destroy target creature with toughness X or less, where X is the number of Shrines you control.",
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "filter": {
+                      "maxToughnessFrom": {
+                        "count": {
+                          "subtype": "Shrine",
+                          "controller": "you"
+                        }
+                      }
+                    },
+                    "text": "target creature with toughness X or less"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may pay {1}. When you do, destroy target creature with toughness X or less, where X is the number of Shrines you control."
+    }
+  ]
+}

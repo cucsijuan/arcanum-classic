@@ -1,0 +1,34 @@
+{
+  "name": "Gloomshrieker",
+  "replaces": [
+    "ExileInsteadOfDying"
+  ],
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature",
+              "artifact",
+              "enchantment",
+              "planeswalker",
+              "land",
+              "battle"
+            ]
+          },
+          "text": "target permanent card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, return target permanent card from your graveyard to your hand."
+    }
+  ]
+}

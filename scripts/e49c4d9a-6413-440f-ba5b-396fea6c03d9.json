@@ -1,0 +1,36 @@
+{
+  "name": "Simian Sling",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "defendingPlayer"
+        }
+      ],
+      "text": "Whenever this creature or equipped creature becomes blocked, it deals 1 damage to defending player."
+    },
+    {
+      "trigger": "equippedBecomesBlocked",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "defendingPlayer",
+          "from": "triggered"
+        }
+      ],
+      "text": "Whenever this creature or equipped creature becomes blocked, it deals 1 damage to defending player."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Kaito Shizuki",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "sourceIs": {
+          "putIntoZoneThisTurn": true
+        }
+      },
+      "effects": [
+        {
+          "phaseOut": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if Kaito entered this turn, he phases out."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": "raid"
+          },
+          "then": [
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "+1: Draw a card. Then discard a card unless you attacked this turn."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ninja",
+            "types": "Creature — Ninja",
+            "colors": [
+              "U"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Can't be blocked"
+            ]
+          }
+        }
+      ],
+      "text": "−2: Create a 1/1 blue Ninja creature token with \"This token can't be blocked.\""
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "emblem": "Kaito Shizuki emblem",
+          "abilities": [
+            {
+              "trigger": "creatureCombatDamageToPlayer",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "search": {
+                    "types": [
+                      "creature"
+                    ],
+                    "anyOf": [
+                      {
+                        "colors": [
+                          "U"
+                        ]
+                      },
+                      {
+                        "colors": [
+                          "B"
+                        ]
+                      }
+                    ]
+                  },
+                  "to": "battlefield"
+                }
+              ],
+              "text": "Whenever a creature you control deals combat damage to a player, search your library for a blue or black creature card, put it onto the battlefield, then shuffle."
+            }
+          ]
+        }
+      ],
+      "text": "−7: You get an emblem with \"Whenever a creature you control deals combat damage to a player, search your library for a blue or black creature card, put it onto the battlefield, then shuffle.\""
+    }
+  ]
+}

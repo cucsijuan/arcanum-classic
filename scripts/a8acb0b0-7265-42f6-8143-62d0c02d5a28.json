@@ -1,0 +1,60 @@
+{
+  "name": "Dragonspark Reactor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever this artifact or another artifact you control enters, put a charge counter on this artifact."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever this artifact or another artifact you control enters, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{4}, sacrifice",
+      "targets": [
+        "player",
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": {
+            "counters": "charge"
+          },
+          "to": "target"
+        },
+        {
+          "damage": {
+            "counters": "charge"
+          },
+          "to": "target2"
+        }
+      ],
+      "text": "{4}, Sacrifice this artifact: It deals damage equal to the number of charge counters on it to target player and that much damage to up to one target creature."
+    }
+  ]
+}

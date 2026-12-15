@@ -1,0 +1,51 @@
+{
+  "name": "Reckoner Shakedown",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "discardChosen": "target",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "optional": true
+      },
+      {
+        "if": {
+          "not": {
+            "atLeast": {
+              "discarded": {}
+            },
+            "value": 1
+          }
+        },
+        "then": [
+          {
+            "choose": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ],
+              "controller": "you"
+            }
+          },
+          {
+            "counters": 2,
+            "what": "chosen"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals their hand. You may choose a nonland card from it. If you do, that player discards that card. If you don't, put two +1/+1 counters on a creature or Vehicle you control."
+  }
+}

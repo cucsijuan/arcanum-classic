@@ -1,0 +1,43 @@
+{
+  "name": "Storyweave",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Put two +1/+1 counters on target creature you control.",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "counters": 2,
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "text": "Put two lore counters on target Saga you control. The next time one or more enchantment creatures you control enter this turn, each enters with two additional +1/+1 counters on it.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "you",
+            "filter": {
+              "subtype": "Saga"
+            },
+            "text": "target Saga you control"
+          }
+        ],
+        "effects": [
+          {
+            "counters": 2,
+            "what": "target",
+            "kind": "lore"
+          },
+          {
+            "nextEnchantmentCreaturesEnterWithCounters": 2
+          }
+        ]
+      }
+    ]
+  }
+}

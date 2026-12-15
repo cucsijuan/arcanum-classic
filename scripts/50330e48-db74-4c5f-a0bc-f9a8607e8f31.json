@@ -1,0 +1,55 @@
+{
+  "name": "Lion Sash",
+  "abilities": [
+    {
+      "cost": "{W}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ]
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{W}: Exile target card from a graveyard. If it was a permanent card, put a +1/+1 counter on this permanent."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "counters": "+1/+1"
+          },
+          {
+            "counters": "+1/+1"
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+1 for each +1/+1 counter on this Equipment."
+    }
+  ]
+}

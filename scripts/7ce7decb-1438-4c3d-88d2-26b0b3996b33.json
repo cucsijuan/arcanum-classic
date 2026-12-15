@@ -1,0 +1,27 @@
+{
+  "name": "Replication Specialist",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "token": false,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}{U} to copy that artifact?",
+          "mana": "{1}{U}",
+          "effects": [
+            {
+              "copy": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken artifact you control enters, you may pay {1}{U}. If you do, create a token that's a copy of that artifact."
+    }
+  ]
+}

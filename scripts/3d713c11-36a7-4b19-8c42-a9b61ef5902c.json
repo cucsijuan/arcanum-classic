@@ -1,0 +1,31 @@
+{
+  "name": "Thundering Raiju",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "damage": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "modified": true,
+              "other": true
+            }
+          },
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever this creature attacks, put a +1/+1 counter on target creature you control. Then this creature deals X damage to each opponent, where X is the number of modified creatures you control other than this creature."
+    }
+  ]
+}

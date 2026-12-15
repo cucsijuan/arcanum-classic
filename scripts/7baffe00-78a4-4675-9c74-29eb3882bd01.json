@@ -1,0 +1,36 @@
+{
+  "name": "Kami of Transience",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "enchantment"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast an enchantment spell, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "eachEndStep",
+      "fromGraveyard": true,
+      "if": "enchantmentPutIntoYourGraveyardFromBattlefieldThisTurn",
+      "effects": [
+        {
+          "may": "Return Kami of Transience from your graveyard to your hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each end step, if an enchantment was put into your graveyard from the battlefield this turn, you may return this card from your graveyard to your hand."
+    }
+  ]
+}

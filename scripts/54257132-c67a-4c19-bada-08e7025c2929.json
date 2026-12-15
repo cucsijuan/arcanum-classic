@@ -1,0 +1,56 @@
+{
+  "name": "Okiba Reckoner Raid // Nezumi Road Captain",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "I, II — Each opponent loses 1 life and you gain 1 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "permanents:you",
+          "filter": {
+            "subtype": "Vehicle"
+          },
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Menace"
+          ]
+        },
+        "text": "Vehicles you control have menace."
+      }
+    ]
+  }
+}

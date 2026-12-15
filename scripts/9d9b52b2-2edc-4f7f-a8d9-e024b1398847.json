@@ -1,0 +1,102 @@
+{
+  "name": "The Restoration of Eiganjo // Architect of Restoration",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "search": {
+            "subtype": "Plains",
+            "supertype": "basic"
+          },
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "I — Search your library for a basic Plains card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "mayPay": "Discard a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "types": [
+                        "artifact",
+                        "creature",
+                        "enchantment",
+                        "land",
+                        "planeswalker",
+                        "battle"
+                      ],
+                      "maxManaValue": 2
+                    },
+                    "text": "target permanent card with mana value 2 or less from your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "reanimate": "target",
+                    "tapped": true
+                  }
+                ],
+                "text": "Return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "II — You may discard a card. When you do, return target permanent card with mana value 2 or less from your graveyard to the battlefield tapped."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacksOrBlocks",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": []
+            }
+          }
+        ],
+        "text": "Whenever this creature attacks or blocks, create a 1/1 colorless Spirit creature token."
+      }
+    ]
+  }
+}

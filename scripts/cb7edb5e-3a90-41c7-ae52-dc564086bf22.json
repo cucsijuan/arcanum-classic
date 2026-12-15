@@ -1,0 +1,138 @@
+{
+  "name": "Teachings of the Kirin // Kirin-Touched Orochi",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mill": 3
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "I — Mill three cards. Create a 1/1 colorless Spirit creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "II — Put a +1/+1 counter on target creature you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "text": "Whenever this creature attacks, choose one —",
+        "modes": [
+          {
+            "text": "Exile target creature card from a graveyard. When you do, create a 1/1 colorless Spirit creature token.",
+            "targets": [
+              {
+                "kind": "graveyardCard",
+                "controller": "any",
+                "filter": {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                "text": "target creature card from a graveyard"
+              }
+            ],
+            "effects": [
+              {
+                "exile": "target"
+              },
+              {
+                "whenYouDo": {
+                  "effects": [
+                    {
+                      "tokens": 1,
+                      "token": {
+                        "name": "Spirit",
+                        "types": "Creature — Spirit",
+                        "power": 1,
+                        "toughness": 1,
+                        "colors": []
+                      }
+                    }
+                  ],
+                  "text": "Create a 1/1 colorless Spirit creature token."
+                }
+              }
+            ]
+          },
+          {
+            "text": "Exile target noncreature card from a graveyard. When you do, put a +1/+1 counter on target creature you control.",
+            "targets": [
+              {
+                "kind": "graveyardCard",
+                "controller": "any",
+                "filter": {
+                  "not": [
+                    "creature"
+                  ]
+                },
+                "text": "target noncreature card from a graveyard"
+              }
+            ],
+            "effects": [
+              {
+                "exile": "target"
+              },
+              {
+                "whenYouDo": {
+                  "targets": [
+                    "creature:you"
+                  ],
+                  "effects": [
+                    {
+                      "counters": 1,
+                      "what": "target"
+                    }
+                  ],
+                  "text": "Put a +1/+1 counter on target creature you control."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

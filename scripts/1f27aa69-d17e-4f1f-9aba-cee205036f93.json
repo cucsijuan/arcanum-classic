@@ -1,0 +1,60 @@
+{
+  "name": "When We Were Young",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one target creature"
+      },
+      {
+        "kind": "creature",
+        "optional": true,
+        "text": "up to one other target creature"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "eachTarget"
+      },
+      {
+        "if": {
+          "all": [
+            {
+              "control": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            },
+            {
+              "control": {
+                "types": [
+                  "enchantment"
+                ]
+              }
+            }
+          ]
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "eachTarget",
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Up to two target creatures each get +2/+2 until end of turn. If you control an artifact and an enchantment, those creatures also gain lifelink until end of turn."
+  }
+}

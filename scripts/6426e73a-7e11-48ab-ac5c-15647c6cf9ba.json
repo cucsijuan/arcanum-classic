@@ -1,0 +1,51 @@
+{
+  "name": "Kura, the Boundless Sky",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "text": "When Kura dies, choose one —",
+      "modes": [
+        {
+          "text": "Search your library for up to three land cards, reveal them, put them into your hand, then shuffle.",
+          "effects": [
+            {
+              "search": {
+                "types": [
+                  "land"
+                ]
+              },
+              "to": "hand",
+              "count": 3,
+              "reveal": true
+            }
+          ]
+        },
+        {
+          "text": "Create an X/X green Spirit creature token, where X is the number of lands you control.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Spirit",
+                "types": "Creature — Spirit",
+                "colors": [
+                  "G"
+                ],
+                "power": 0,
+                "toughness": 0
+              },
+              "size": {
+                "count": {
+                  "types": [
+                    "land"
+                  ],
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

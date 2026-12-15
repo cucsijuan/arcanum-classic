@@ -1,0 +1,31 @@
+{
+  "name": "Seismic Wave",
+  "spell": {
+    "targets": [
+      "any",
+      "opponent"
+    ],
+    "effects": [
+      {
+        "damage": 2,
+        "to": "target"
+      },
+      {
+        "damage": 1,
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "not": [
+              "artifact"
+            ],
+            "controller": "any"
+          },
+          "controlledBy": "target2"
+        }
+      }
+    ],
+    "text": "Seismic Wave deals 2 damage to any target and 1 damage to each nonartifact creature target opponent controls."
+  }
+}

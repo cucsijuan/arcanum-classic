@@ -1,0 +1,39 @@
+{
+  "name": "Flame Discharge",
+  "asCastCondition": {
+    "control": {
+      "types": [
+        "creature"
+      ],
+      "modified": true
+    }
+  },
+  "spell": {
+    "targets": [
+      "creatureOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "if": "asCastConditionHeld",
+        "then": [
+          {
+            "damage": {
+              "sum": [
+                "X",
+                2
+              ]
+            },
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": "X",
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Flame Discharge deals X damage to target creature or planeswalker. If you controlled a modified creature as you cast this spell, it deals X plus 2 damage instead."
+  }
+}

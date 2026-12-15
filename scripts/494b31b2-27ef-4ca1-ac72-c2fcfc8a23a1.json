@@ -1,0 +1,42 @@
+{
+  "name": "Weaver of Harmony",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "enchantment"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other enchantment creatures you control get +1/+1."
+    },
+    {
+      "cost": "{G}, {T}",
+      "targets": [
+        {
+          "kind": "ability",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "enchantment"
+            ]
+          },
+          "text": "target activated or triggered ability you control from an enchantment source"
+        }
+      ],
+      "effects": [
+        {
+          "copyAbility": "target"
+        }
+      ],
+      "text": "{G}, {T}: Copy target activated or triggered ability you control from an enchantment source. You may choose new targets for the copy."
+    }
+  ]
+}

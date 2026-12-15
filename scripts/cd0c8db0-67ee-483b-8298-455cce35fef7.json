@@ -1,0 +1,22 @@
+{
+  "name": "Iron Apprentice",
+  "entersWithCounters": 1,
+  "abilities": [
+    {
+      "trigger": "dies",
+      "if": {
+        "sourceHadCounters": "any"
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "takeCountersOfTriggered": true,
+          "onto": "target"
+        }
+      ],
+      "text": "When this creature dies, if it had counters on it, put those counters on target creature you control."
+    }
+  ]
+}

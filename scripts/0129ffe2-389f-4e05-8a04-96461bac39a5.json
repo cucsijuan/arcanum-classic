@@ -1,0 +1,36 @@
+{
+  "name": "Greasefang, Okiba Boss",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Vehicle"
+          },
+          "text": "target Vehicle card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "keywords": [
+            "Haste"
+          ]
+        },
+        {
+          "atNextEndStepAbout": "enteredThisWay",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ],
+          "text": "Return it to its owner's hand at the beginning of your next end step."
+        }
+      ],
+      "text": "At the beginning of combat on your turn, return target Vehicle card from your graveyard to the battlefield. It gains haste. Return it to its owner's hand at the beginning of your next end step."
+    }
+  ]
+}

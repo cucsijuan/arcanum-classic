@@ -1,0 +1,38 @@
+{
+  "name": "Kosei, Penitent Warlord",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "while": {
+          "sourceIs": {
+            "enchanted": true,
+            "equipped": true,
+            "hasCounters": true
+          }
+        },
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "if": "triggeredPlayerIsOpponent",
+            "effects": [
+              {
+                "draw": "triggerAmount"
+              },
+              {
+                "damage": "triggerAmount",
+                "to": "otherOpponents"
+              }
+            ],
+            "text": "Whenever Kosei deals combat damage to an opponent, you draw that many cards and Kosei deals that much damage to each other opponent."
+          }
+        ]
+      },
+      "text": "As long as Kosei is enchanted, equipped, and has a counter on it, Kosei has \"Whenever Kosei deals combat damage to an opponent, you draw that many cards and Kosei deals that much damage to each other opponent.\""
+    }
+  ]
+}

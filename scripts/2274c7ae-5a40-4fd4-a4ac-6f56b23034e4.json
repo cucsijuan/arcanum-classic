@@ -1,0 +1,71 @@
+{
+  "name": "Jace, Architect of Thought",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "emblem": "Jace, Architect of Thought",
+          "untilYourNextTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureAttacks",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "opponent"
+              },
+              "effects": [
+                {
+                  "pump": [
+                    -1,
+                    0
+                  ],
+                  "what": "triggered"
+                }
+              ],
+              "text": "Whenever a creature an opponent controls attacks, it gets -1/-0 until end of turn."
+            }
+          ]
+        }
+      ],
+      "text": "+1: Until your next turn, whenever a creature an opponent controls attacks, it gets -1/-0 until end of turn."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "piles": 3,
+          "opponentSeparates": true,
+          "revealed": true,
+          "restOnBottom": true
+        }
+      ],
+      "text": "−2: Reveal the top three cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other on the bottom of your library in any order."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "search": {
+            "not": [
+              "land"
+            ]
+          },
+          "to": "exile",
+          "libraryOf": "everyone"
+        },
+        {
+          "castFromGraveyard": {},
+          "card": "found",
+          "fromExile": true,
+          "free": true,
+          "count": 8,
+          "noExile": true
+        }
+      ],
+      "text": "−8: For each player, search that player's library for a nonland card and exile it, then that player shuffles. You may cast those cards without paying their mana costs."
+    }
+  ]
+}

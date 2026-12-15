@@ -1,0 +1,75 @@
+{
+  "name": "Born to Drive",
+  "aura": {
+    "kind": "permanent",
+    "filter": {
+      "types": [
+        "artifact",
+        "creature"
+      ]
+    },
+    "text": "artifact or creature"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          {
+            "count": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ],
+              "controller": "you"
+            }
+          },
+          {
+            "count": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ],
+              "controller": "you"
+            }
+          }
+        ]
+      },
+      "text": "As long as enchanted permanent is a creature, it gets +1/+1 for each creature and/or Vehicle you control."
+    },
+    {
+      "cost": "{2}{W}, discardThis",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Pilot",
+            "types": "Creature — Pilot",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "crewsAsThoughPowerGreater": 2
+          }
+        }
+      ],
+      "text": "Channel — {2}{W}, Discard this card: Create two 1/1 colorless Pilot creature tokens with \"This token crews Vehicles as though its power were 2 greater.\""
+    }
+  ]
+}

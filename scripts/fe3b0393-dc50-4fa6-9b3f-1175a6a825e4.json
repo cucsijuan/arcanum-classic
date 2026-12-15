@@ -1,0 +1,32 @@
+{
+  "name": "Peerless Samurai",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "spellsCostLessThisTurn": {
+            "filter": {},
+            "amount": 1,
+            "next": true
+          }
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, the next spell you cast this turn costs {1} less to cast."
+    }
+  ]
+}

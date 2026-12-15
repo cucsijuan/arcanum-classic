@@ -1,0 +1,33 @@
+{
+  "name": "Silver-Fur Master",
+  "abilities": [
+    {
+      "abilityCost": {
+        "amount": 1,
+        "ninjutsuOnly": true
+      },
+      "text": "Ninjutsu abilities you activate cost {1} less to activate."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Ninja"
+            },
+            {
+              "subtype": "Rogue"
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Ninja and Rogue creatures you control get +1/+1."
+    }
+  ]
+}

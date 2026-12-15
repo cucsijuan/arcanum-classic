@@ -1,0 +1,32 @@
+{
+  "name": "Myrsmith",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Myr",
+                "types": "Artifact Creature — Myr",
+                "power": 1,
+                "toughness": 1,
+                "colors": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, you may pay {1}. If you do, create a 1/1 colorless Myr artifact creature token."
+    }
+  ]
+}

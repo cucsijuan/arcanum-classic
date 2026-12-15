@@ -1,0 +1,41 @@
+{
+  "name": "Dokuchi Silencer",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mayPay": "Discard a creature card?",
+          "cost": {
+            "discard": 1,
+            "discardFilter": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "creatureOrPlaneswalker",
+                    "controlledByDefendingPlayer": true,
+                    "text": "target creature or planeswalker that player controls"
+                  }
+                ],
+                "effects": [
+                  {
+                    "destroy": "target"
+                  }
+                ],
+                "text": "Destroy target creature or planeswalker that player controls."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may discard a creature card. When you do, destroy target creature or planeswalker that player controls."
+    }
+  ]
+}

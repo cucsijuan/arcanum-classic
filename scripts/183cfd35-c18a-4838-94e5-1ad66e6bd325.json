@@ -1,0 +1,43 @@
+{
+  "name": "Go-Shintai of Boundless Vigor",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "counters": {
+                      "count": {
+                        "subtype": "Shrine",
+                        "controller": "you"
+                      }
+                    },
+                    "what": "target"
+                  }
+                ],
+                "text": "Put a +1/+1 counter on target Shrine for each Shrine you control.",
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "any",
+                    "filter": {
+                      "subtype": "Shrine"
+                    },
+                    "text": "target Shrine"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may pay {1}. When you do, put a +1/+1 counter on target Shrine for each Shrine you control."
+    }
+  ]
+}

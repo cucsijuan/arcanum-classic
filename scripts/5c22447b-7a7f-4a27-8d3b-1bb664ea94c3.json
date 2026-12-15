@@ -1,0 +1,41 @@
+{
+  "name": "Biting-Palm Ninja",
+  "entersWithCounters": 1,
+  "entersWithCounterKind": "menace",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mayPay": "Remove a menace counter from Biting-Palm Ninja?",
+          "cost": {
+            "removeCountersFromCreatures": 1,
+            "removeCountersFrom": {
+              "self": true
+            },
+            "removeCountersKind": "menace"
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "discardChosen": "triggeredPlayer",
+                    "filter": {
+                      "not": [
+                        "land"
+                      ]
+                    },
+                    "exileInstead": true
+                  }
+                ],
+                "text": "That player reveals their hand and you choose a nonland card from it. Exile that card."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may remove a menace counter from it. When you do, that player reveals their hand and you choose a nonland card from it. Exile that card."
+    }
+  ]
+}

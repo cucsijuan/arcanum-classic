@@ -1,0 +1,52 @@
+{
+  "name": "Ancestral Katana",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to attach Ancestral Katana to it?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "attach": "self",
+                    "to": "triggered"
+                  }
+                ],
+                "text": "Attach this Equipment to it."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, you may pay {1}. When you do, attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +2/+1."
+    }
+  ]
+}

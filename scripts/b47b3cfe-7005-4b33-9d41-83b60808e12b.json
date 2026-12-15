@@ -1,0 +1,46 @@
+{
+  "name": "Tameshi, Reality Architect",
+  "abilities": [
+    {
+      "trigger": "permanentReturnedToHand",
+      "filter": {
+        "not": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "batched": true,
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more noncreature permanents are returned to hand, draw a card. This ability triggers only once each turn."
+    },
+    {
+      "cost": "{X}{W}, returnPermanent:land",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ],
+            "maxManaValueX": true
+          },
+          "text": "target artifact or enchantment card with mana value X or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "{X}{W}, Return a land you control to its owner's hand: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield. Activate only as a sorcery."
+    }
+  ]
+}

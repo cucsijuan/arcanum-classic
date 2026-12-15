@@ -1,0 +1,52 @@
+{
+  "name": "Dance of the Manse",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "upTo": "X",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ],
+              "notSubtype": "Aura"
+            }
+          ],
+          "maxManaValueX": true
+        },
+        "text": "up to X target artifact and/or non-Aura enchantment cards each with mana value X or less from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "eachTarget"
+      },
+      {
+        "if": {
+          "xAtLeast": 6
+        },
+        "then": [
+          {
+            "become": "enteredThisWay",
+            "addTypes": [
+              "creature"
+            ],
+            "power": 4,
+            "toughness": 4,
+            "permanent": true
+          }
+        ]
+      }
+    ],
+    "text": "Return up to X target artifact and/or non-Aura enchantment cards each with mana value X or less from your graveyard to the battlefield. If X is 6 or more, those permanents are 4/4 creatures in addition to their other types."
+  }
+}

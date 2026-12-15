@@ -1,0 +1,130 @@
+{
+  "name": "Jugan Defends the Temple // Remnant of the Rising Star",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Monk",
+            "types": "Creature — Human Monk",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ],
+            "tapForMana": "{G}"
+          }
+        }
+      ],
+      "text": "I — Create a 1/1 green Human Monk creature token with \"{T}: Add {G}.\""
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "counters": 1,
+          "what": "target2"
+        }
+      ],
+      "text": "II — Put a +1/+1 counter on each of up to two target creatures."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "permanentEnters",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you",
+          "other": true
+        },
+        "effects": [
+          {
+            "mayPayX": "Pay {X}? When you do, put X +1/+1 counters on that creature.",
+            "effects": [
+              {
+                "whenYouDo": {
+                  "amount": "X",
+                  "effects": [
+                    {
+                      "counters": "triggerAmount",
+                      "what": "triggered"
+                    }
+                  ],
+                  "text": "Put X +1/+1 counters on that creature."
+                }
+              }
+            ]
+          }
+        ],
+        "text": "Whenever another creature you control enters, you may pay {X}. When you do, put X +1/+1 counters on that creature."
+      },
+      {
+        "static": {
+          "affects": "self",
+          "while": {
+            "atLeast": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "modified": true
+              }
+            },
+            "value": 5
+          },
+          "pump": [
+            5,
+            5
+          ],
+          "keywords": [
+            "Trample"
+          ]
+        },
+        "text": "As long as you control five or more modified creatures, this creature gets +5/+5 and has trample."
+      }
+    ]
+  }
+}

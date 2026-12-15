@@ -1,0 +1,39 @@
+{
+  "name": "Scrap Welder",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice:artifact",
+      "xFromSacrificedManaValue": {
+        "targetBelowX": true
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card with mana value less than X from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "enteredThisWay",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "{T}, Sacrifice an artifact with mana value X: Return target artifact card with mana value less than X from your graveyard to the battlefield. It gains haste until end of turn."
+    }
+  ]
+}

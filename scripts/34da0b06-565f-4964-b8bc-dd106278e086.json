@@ -1,0 +1,31 @@
+{
+  "name": "Myojin of Cryptic Dreams",
+  "entersWithCounters": 1,
+  "entersWithCounterKind": "indestructible",
+  "entersWithCountersIf": "castFromHand",
+  "abilities": [
+    {
+      "cost": "removeCounters:1:indestructible",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target permanent spell you control"
+        }
+      ],
+      "effects": [
+        {
+          "copySpell": "target",
+          "count": 3
+        }
+      ],
+      "text": "Remove an indestructible counter from Myojin of Cryptic Dreams: Copy target permanent spell you control three times. (The copies become tokens.)"
+    }
+  ]
+}

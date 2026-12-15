@@ -1,0 +1,34 @@
+{
+  "name": "Akki Battle Squad",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "modified": true
+      },
+      "batched": true,
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "modified": true
+            }
+          }
+        },
+        {
+          "additionalCombat": true
+        }
+      ],
+      "text": "Whenever one or more modified creatures you control attack, untap all modified creatures you control. After this phase, there is an additional combat phase. This ability triggers only once each turn."
+    }
+  ]
+}

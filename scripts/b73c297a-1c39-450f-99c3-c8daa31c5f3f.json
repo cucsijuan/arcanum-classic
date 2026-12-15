@@ -1,0 +1,65 @@
+{
+  "name": "Ogre-Head Helm",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "Equipped creature gets +2/+2."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Sacrifice Ogre-Head Helm to discard your hand and draw three cards?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "discardHand": "you"
+                },
+                {
+                  "draw": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or equipped creature deals combat damage to a player, you may sacrifice it. If you do, discard your hand, then draw three cards."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Sacrifice Ogre-Head Helm to discard your hand and draw three cards?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "discardHand": "you"
+                },
+                {
+                  "draw": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or equipped creature deals combat damage to a player, you may sacrifice it. If you do, discard your hand, then draw three cards."
+    }
+  ]
+}

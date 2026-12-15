@@ -1,0 +1,50 @@
+{
+  "name": "Regent's Authority",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "anyOf": [
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "supertype": "legendary"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "counters": 1,
+            "what": "target"
+          },
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets +2/+2 until end of turn. If it's an enchantment creature or legendary creature, instead put a +1/+1 counter on it and it gets +1/+1 until end of turn."
+  }
+}

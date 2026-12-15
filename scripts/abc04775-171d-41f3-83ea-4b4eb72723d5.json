@@ -1,0 +1,46 @@
+{
+  "name": "Mech Hangar",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1,
+          "onlyFor": {
+            "anyOf": [
+              {
+                "subtype": "Pilot"
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "{T}: Add one mana of any color. Spend this mana only to cast a Pilot or Vehicle spell."
+    },
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "subtype": "Vehicle"
+          },
+          "text": "target Vehicle"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "{3}, {T}: Target Vehicle becomes an artifact creature until end of turn."
+    }
+  ]
+}

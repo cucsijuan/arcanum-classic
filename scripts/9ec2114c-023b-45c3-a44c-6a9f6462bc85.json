@@ -1,0 +1,35 @@
+{
+  "name": "Unforgiving One",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValueFrom": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "modified": true
+              }
+            }
+          },
+          "text": "target creature card with mana value X or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, return target creature card with mana value X or less from your graveyard to the battlefield, where X is the number of modified creatures you control."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Selfless Samurai",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "triggered",
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, it gains lifelink until end of turn."
+    },
+    {
+      "cost": "sacrifice",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "Sacrifice this creature: Another target creature you control gains indestructible until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Concord with the Kami",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "chooseCount": 3,
+      "upTo": true,
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on target creature with a counter on it.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "any",
+              "filter": {
+                "hasCounters": true
+              },
+              "text": "target creature with a counter on it"
+            }
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "Draw a card if you control an enchanted creature.",
+          "effects": [
+            {
+              "if": {
+                "control": {
+                  "types": [
+                    "creature"
+                  ],
+                  "enchanted": true
+                }
+              },
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Create a 1/1 colorless Spirit creature token if you control an equipped creature.",
+          "effects": [
+            {
+              "if": {
+                "control": {
+                  "types": [
+                    "creature"
+                  ],
+                  "equipped": true
+                }
+              },
+              "then": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Spirit",
+                    "types": "Creature — Spirit",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": []
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, choose one or more —"
+    }
+  ]
+}

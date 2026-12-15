@@ -1,0 +1,37 @@
+{
+  "name": "Mindlink Mech",
+  "abilities": [
+    {
+      "trigger": "becomesCrewed",
+      "oncePerTurn": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "crewedSourceThisTurn": true,
+            "notSupertype": "legendary"
+          },
+          "text": "target nonlegendary creature that crewed it this turn"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target",
+          "setPower": 4,
+          "setToughness": 3,
+          "addTypes": [
+            "artifact"
+          ],
+          "addSubtypes": [
+            "Vehicle"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever this Vehicle becomes crewed for the first time each turn, until end of turn, this Vehicle becomes a copy of target nonlegendary creature that crewed it this turn, except it's 4/3, it's a Vehicle artifact in addition to its other types, and it has flying."
+    }
+  ]
+}

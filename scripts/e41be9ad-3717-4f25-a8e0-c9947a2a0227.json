@@ -1,0 +1,75 @@
+{
+  "name": "Satsuki, the Living Lore",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "lore",
+          "what": {
+            "each": {
+              "subtype": "Saga",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{T}: Put a lore counter on each Saga you control. Activate only as a sorcery."
+    },
+    {
+      "trigger": "dies",
+      "chooseUpTo": 1,
+      "text": "When Satsuki dies, choose up to one —",
+      "modes": [
+        {
+          "text": "Return target Saga or enchantment creature you control to its owner's hand.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "you",
+              "filter": {
+                "anyOf": [
+                  {
+                    "subtype": "Saga"
+                  },
+                  {
+                    "allTypes": [
+                      "enchantment",
+                      "creature"
+                    ]
+                  }
+                ]
+              },
+              "text": "target Saga or enchantment creature you control"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Return target Saga card from your graveyard to your hand.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "subtype": "Saga"
+              },
+              "text": "target Saga card from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

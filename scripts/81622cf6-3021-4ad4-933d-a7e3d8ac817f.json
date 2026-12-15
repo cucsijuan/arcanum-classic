@@ -1,0 +1,83 @@
+{
+  "name": "Tribute to Horobi // Echo of Death's Wail",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "for": "opponents",
+          "token": {
+            "name": "Rat Rogue",
+            "types": "Creature — Rat Rogue",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "I, II — Each opponent creates a 1/1 black Rat Rogue creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "enters",
+        "effects": [
+          {
+            "gainControl": {
+              "each": {
+                "subtype": "Rat",
+                "token": true,
+                "controller": "any"
+              }
+            }
+          }
+        ],
+        "text": "When this creature enters, gain control of all Rat tokens."
+      },
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "mayPay": "Sacrifice another creature?",
+            "cost": {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ],
+                "other": true
+              }
+            },
+            "effects": [
+              {
+                "draw": 1
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature attacks, you may sacrifice another creature. If you do, draw a card."
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Elemental Mastery",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "tokens": {
+                  "power": "self"
+                },
+                "token": {
+                  "name": "Elemental",
+                  "types": "Creature — Elemental",
+                  "power": 1,
+                  "toughness": 1,
+                  "colors": [
+                    "R"
+                  ],
+                  "keywords": [
+                    "Haste"
+                  ]
+                }
+              },
+              {
+                "atNextEndStepAbout": "created",
+                "effects": [
+                  {
+                    "exile": "triggered"
+                  }
+                ]
+              }
+            ],
+            "text": "{T}: Create X 1/1 red Elemental creature tokens with haste, where X is this creature's power. Exile them at the beginning of the next end step."
+          }
+        ]
+      },
+      "text": "Enchanted creature has \"{T}: Create X 1/1 red Elemental creature tokens with haste, where X is this creature's power. Exile them at the beginning of the next end step.\""
+    }
+  ]
+}

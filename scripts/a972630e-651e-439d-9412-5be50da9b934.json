@@ -1,0 +1,37 @@
+{
+  "name": "Invigorating Hot Spring",
+  "entersWithCounters": 4,
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "modified": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Modified creatures you control have haste."
+    },
+    {
+      "cost": "removeCounters:1",
+      "sorcery": true,
+      "oncePerTurn": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Remove a +1/+1 counter from this enchantment: Put a +1/+1 counter on target creature you control. Activate only as a sorcery and only once each turn."
+    }
+  ]
+}

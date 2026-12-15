@@ -1,0 +1,55 @@
+{
+  "name": "Chishiro, the Shattered Blade",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "subtype": "Aura"
+          },
+          {
+            "subtype": "Equipment"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever an Aura or Equipment you control enters, create a 2/2 red Spirit creature token with menace."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "modified": true
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, put a +1/+1 counter on each modified creature you control."
+    }
+  ]
+}

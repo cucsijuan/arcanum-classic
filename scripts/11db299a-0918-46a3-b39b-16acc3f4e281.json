@@ -1,0 +1,45 @@
+{
+  "name": "Experimental Synthesizer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "When this artifact enters or leaves the battlefield, exile the top card of your library. Until end of turn, you may play that card."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "When this artifact enters or leaves the battlefield, exile the top card of your library. Until end of turn, you may play that card."
+    },
+    {
+      "cost": "{2}{R}, sacrifice",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Samurai",
+            "types": "Creature — Samurai",
+            "colors": [
+              "W"
+            ],
+            "power": 2,
+            "toughness": 2,
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "{2}{R}, Sacrifice this artifact: Create a 2/2 white Samurai creature token with vigilance. Activate only as a sorcery."
+    }
+  ]
+}

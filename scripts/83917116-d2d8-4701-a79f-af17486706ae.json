@@ -1,0 +1,49 @@
+{
+  "name": "Light the Way",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Put a +1/+1 counter on target creature or Vehicle. Untap it.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ]
+            },
+            "text": "target creature or Vehicle"
+          }
+        ],
+        "effects": [
+          {
+            "counters": 1,
+            "what": "target"
+          },
+          {
+            "untap": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target permanent you control to its owner's hand.",
+        "targets": [
+          "permanent:you"
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

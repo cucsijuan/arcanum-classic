@@ -1,0 +1,38 @@
+{
+  "name": "Awakened Awareness",
+  "aura": {
+    "kind": "permanent",
+    "filter": {
+      "types": [
+        "artifact",
+        "creature"
+      ]
+    },
+    "text": "artifact or creature"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": "X",
+          "what": "attached"
+        }
+      ],
+      "text": "When this Aura enters, put X +1/+1 counters on enchanted permanent."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "setPower": 1,
+        "setToughness": 1
+      },
+      "text": "As long as enchanted permanent is a creature, it has base power and toughness 1/1."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Prodigy's Prototype",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "subtype": "Vehicle",
+            "controller": "you"
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Pilot",
+            "types": "Creature — Pilot",
+            "colors": [],
+            "power": 1,
+            "toughness": 1,
+            "crewsAsThoughPowerGreater": 2
+          }
+        }
+      ],
+      "text": "Whenever one or more Vehicles you control attack, create a 1/1 colorless Pilot creature token with \"This token crews Vehicles as though its power were 2 greater.\""
+    }
+  ]
+}

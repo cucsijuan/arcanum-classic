@@ -1,0 +1,36 @@
+{
+  "name": "Raiyuu, Storm's Edge",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "untap": "triggered"
+        },
+        {
+          "if": "firstCombatPhase",
+          "then": [
+            {
+              "additionalCombat": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, untap it. If it's the first combat phase of the turn, there is an additional combat phase after this phase."
+    }
+  ]
+}

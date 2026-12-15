@@ -1,0 +1,40 @@
+{
+  "name": "Kaito's Pursuit",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "discard": 2,
+        "who": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "anyOf": [
+              {
+                "subtype": "Ninja"
+              },
+              {
+                "subtype": "Rogue"
+              }
+            ]
+          }
+        },
+        "keywords": [
+          "Menace"
+        ]
+      }
+    ],
+    "text": "Target player discards two cards. Ninjas and Rogues you control gain menace until end of turn."
+  }
+}

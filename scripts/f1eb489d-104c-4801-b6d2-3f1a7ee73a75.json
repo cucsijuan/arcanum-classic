@@ -1,0 +1,60 @@
+{
+  "name": "Mechtitan Core",
+  "abilities": [
+    {
+      "cost": "{5}, exile",
+      "exileYouControl": {
+        "anyOf": [
+          {
+            "allTypes": [
+              "artifact",
+              "creature"
+            ]
+          },
+          {
+            "subtype": "Vehicle"
+          }
+        ]
+      },
+      "exileYouControlCount": 4,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Mechtitan",
+            "types": "Legendary Artifact Creature — Construct",
+            "power": 10,
+            "toughness": 10,
+            "colors": [
+              "W",
+              "U",
+              "B",
+              "R",
+              "G"
+            ],
+            "keywords": [
+              "Flying",
+              "Vigilance",
+              "Trample",
+              "Lifelink",
+              "Haste"
+            ]
+          }
+        },
+        {
+          "whenLeaves": "created",
+          "carryExiledForCost": true,
+          "effects": [
+            {
+              "reanimate": "found",
+              "tapped": true,
+              "ownerControl": true
+            }
+          ],
+          "text": "When that token leaves the battlefield, return all cards exiled with Mechtitan Core except Mechtitan Core to the battlefield tapped under their owners' control."
+        }
+      ],
+      "text": "{5}, Exile this Vehicle and four other artifact creatures and/or Vehicles you control: Create Mechtitan, a legendary 10/10 Construct artifact creature token with flying, vigilance, trample, lifelink, and haste that's all colors. When that token leaves the battlefield, return all cards exiled with this Vehicle except this card to the battlefield tapped under their owners' control."
+    }
+  ]
+}

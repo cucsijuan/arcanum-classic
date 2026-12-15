@@ -1,0 +1,30 @@
+{
+  "name": "Prosperous Thief",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "subtype": "Ninja"
+          },
+          {
+            "subtype": "Rogue"
+          }
+        ]
+      },
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever one or more Ninja or Rogue creatures you control deal combat damage to a player, create a Treasure token."
+    }
+  ]
+}

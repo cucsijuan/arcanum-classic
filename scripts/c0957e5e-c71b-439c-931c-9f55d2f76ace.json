@@ -1,0 +1,103 @@
+{
+  "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Goblin Shaman",
+            "types": "Creature — Goblin Shaman",
+            "colors": [
+              "R"
+            ],
+            "power": 2,
+            "toughness": 2,
+            "abilities": [
+              {
+                "trigger": "attacks",
+                "effects": [
+                  {
+                    "tokens": 1,
+                    "token": "Treasure"
+                  }
+                ],
+                "text": "Whenever this token attacks, create a Treasure token."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 2/2 red Goblin Shaman creature token with \"Whenever this token attacks, create a Treasure token.\""
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "discardUpTo": 2
+        },
+        {
+          "draw": {
+            "discarded": {}
+          }
+        }
+      ],
+      "text": "II — You may discard up to two cards. If you do, draw that many cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{1}, {T}",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "filter": {
+              "other": true,
+              "notSupertype": "legendary"
+            },
+            "text": "another target nonlegendary creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "copy": "target",
+            "haste": true
+          },
+          {
+            "atNextEndStepAbout": "created",
+            "effects": [
+              {
+                "sacrificeIt": "triggered"
+              }
+            ],
+            "text": "Sacrifice it at the beginning of the next end step."
+          }
+        ],
+        "text": "{1}, {T}: Create a token that's a copy of another target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step."
+      }
+    ]
+  }
+}

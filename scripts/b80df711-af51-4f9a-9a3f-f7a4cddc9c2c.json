@@ -1,0 +1,58 @@
+{
+  "name": "Goro-Goro, Disciple of Ryusei",
+  "abilities": [
+    {
+      "cost": "{R}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "{R}: Creatures you control gain haste until end of turn."
+    },
+    {
+      "cost": "{3}{R}{R}",
+      "activateIf": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "modified": true,
+          "attacking": true
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dragon Spirit",
+            "types": "Creature — Dragon Spirit",
+            "colors": [
+              "R"
+            ],
+            "power": 5,
+            "toughness": 5,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{3}{R}{R}: Create a 5/5 red Dragon Spirit creature token with flying. Activate only if you control an attacking modified creature."
+    }
+  ]
+}

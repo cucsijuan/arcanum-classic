@@ -1,0 +1,32 @@
+{
+  "name": "March of Burgeoning Life",
+  "additionalExileFromHandAny": {
+    "colors": [
+      "G"
+    ]
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "manaValueLessThanX": true
+        },
+        "text": "target creature with mana value less than X"
+      }
+    ],
+    "effects": [
+      {
+        "search": {
+          "types": [
+            "creature"
+          ]
+        },
+        "sameNameAs": "target",
+        "to": "battlefield",
+        "tapped": true
+      }
+    ],
+    "text": "As an additional cost to cast this spell, you may exile any number of green cards from your hand. This spell costs {2} less to cast for each card exiled this way. Choose target creature with mana value less than X. Search your library for a creature card with the same name as that creature, put it onto the battlefield tapped, then shuffle."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Tatsunari, Toad Rider",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "enchantment"
+        ]
+      },
+      "if": {
+        "not": {
+          "control": {
+            "types": [
+              "creature"
+            ],
+            "name": "Keimi"
+          }
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Keimi",
+            "types": "Legendary Creature — Frog",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "B",
+              "G"
+            ],
+            "abilities": [
+              {
+                "trigger": "castSpell",
+                "filter": {
+                  "types": [
+                    "enchantment"
+                  ]
+                },
+                "effects": [
+                  {
+                    "loseLife": 1,
+                    "who": "opponents"
+                  },
+                  {
+                    "gainLife": 1
+                  }
+                ],
+                "text": "Whenever you cast an enchantment spell, each opponent loses 1 life and you gain 1 life."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast an enchantment spell, if you don't control a creature named Keimi, create Keimi, a legendary 3/3 black and green Frog creature token with \"Whenever you cast an enchantment spell, each opponent loses 1 life and you gain 1 life.\""
+    },
+    {
+      "cost": "{1}{G/U}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Frog"
+          },
+          "text": "target Frog you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "cantBeBlockedBy": {
+            "without": [
+              "Flying",
+              "Reach"
+            ]
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "cantBeBlockedBy": {
+            "without": [
+              "Flying",
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "{1}{G/U}: Tatsunari and target Frog you control can't be blocked this turn except by creatures with flying or reach."
+    }
+  ]
+}

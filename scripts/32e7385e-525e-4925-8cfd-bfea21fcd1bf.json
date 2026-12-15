@@ -1,0 +1,47 @@
+{
+  "name": "Asari Captain",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "anyOf": [
+                  {
+                    "subtype": "Samurai"
+                  },
+                  {
+                    "subtype": "Warrior"
+                  }
+                ],
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            0
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, it gets +1/+0 until end of turn for each Samurai or Warrior you control."
+    }
+  ]
+}

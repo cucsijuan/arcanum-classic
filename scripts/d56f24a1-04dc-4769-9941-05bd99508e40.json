@@ -1,0 +1,49 @@
+{
+  "name": "Hidetsugu, Devouring Chaos",
+  "abilities": [
+    {
+      "cost": "{B}, sacrifice:creature",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "{B}, Sacrifice a creature: Scry 2."
+    },
+    {
+      "cost": "{2}{R}, {T}",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            "targets": [
+              "any"
+            ],
+            "effects": [
+              {
+                "damage": {
+                  "manaValue": "exiled"
+                },
+                "to": "target"
+              }
+            ],
+            "text": "Hidetsugu deals damage equal to the exiled card's mana value to any target."
+          }
+        }
+      ],
+      "text": "{2}{R}, {T}: Exile the top card of your library. You may play that card this turn. When you exile a nonland card this way, Hidetsugu deals damage equal to the exiled card's mana value to any target."
+    }
+  ]
+}

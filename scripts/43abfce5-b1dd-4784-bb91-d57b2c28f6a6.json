@@ -1,0 +1,65 @@
+{
+  "name": "Roaring Earth",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "text": "target creature or Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, put a +1/+1 counter on target creature or Vehicle you control."
+    },
+    {
+      "cost": "{X}{G}{G}, discardThis",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "counters": "X",
+          "what": "target"
+        },
+        {
+          "become": "target",
+          "permanent": true,
+          "power": 0,
+          "toughness": 0,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Spirit"
+          ],
+          "colors": [
+            "G"
+          ],
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "Channel — {X}{G}{G}, Discard this card: Put X +1/+1 counters on target land you control. It becomes a 0/0 green Spirit creature with haste. It's still a land."
+    }
+  ]
+}

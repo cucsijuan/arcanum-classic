@@ -1,0 +1,38 @@
+{
+  "name": "Kitsune Ace",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "subtype": "Vehicle",
+        "controller": "you"
+      },
+      "text": "Whenever a Vehicle you control attacks, choose one —",
+      "modes": [
+        {
+          "text": "That Vehicle gains first strike until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "triggered",
+              "keywords": [
+                "First strike"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Untap this creature.",
+          "effects": [
+            {
+              "untap": "self"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

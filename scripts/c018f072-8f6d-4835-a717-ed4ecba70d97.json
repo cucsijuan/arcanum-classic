@@ -1,0 +1,43 @@
+{
+  "name": "Oni-Cult Anvil",
+  "abilities": [
+    {
+      "trigger": "permanentLeaves",
+      "batched": true,
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you"
+      },
+      "if": "yourTurn",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "colors": [],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Whenever one or more artifacts you control leave the battlefield during your turn, create a 1/1 colorless Construct artifact creature token. This ability triggers only once each turn."
+    },
+    {
+      "cost": "{T}, sacrifice:artifact",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "{T}, Sacrifice an artifact: This artifact deals 1 damage to each opponent. You gain 1 life."
+    }
+  ]
+}

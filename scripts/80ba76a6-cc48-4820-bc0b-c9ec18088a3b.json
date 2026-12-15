@@ -1,0 +1,105 @@
+{
+  "name": "Katsumasa, the Animator",
+  "abilities": [
+    {
+      "cost": "{2}{U}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        },
+        {
+          "if": {
+            "not": {
+              "target": "target",
+              "is": {
+                "subtype": "Vehicle"
+              }
+            }
+          },
+          "then": [
+            {
+              "become": "target",
+              "power": 1,
+              "toughness": 1
+            }
+          ]
+        }
+      ],
+      "text": "{2}{U}: Until end of turn, target noncreature artifact you control becomes an artifact creature and gains flying. If it's not a Vehicle, it has base power and toughness 1/1 until end of turn."
+    },
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ]
+          }
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "not": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "targetRule": "allDifferent",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "eachTarget"
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a +1/+1 counter on each of up to three target noncreature artifacts."
+    }
+  ]
+}

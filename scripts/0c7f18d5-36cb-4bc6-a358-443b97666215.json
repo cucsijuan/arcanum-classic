@@ -1,0 +1,75 @@
+{
+  "name": "The Wandering Emperor",
+  "loyaltyAtInstantSpeedIfEnteredThisTurn": true,
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "First strike"
+          ]
+        }
+      ],
+      "text": "+1: Put a +1/+1 counter on up to one target creature. It gains first strike until end of turn."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Samurai",
+            "types": "Creature — Samurai",
+            "colors": [
+              "W"
+            ],
+            "power": 2,
+            "toughness": 2,
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "−1: Create a 2/2 white Samurai creature token with vigilance."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "−2: Exile target tapped creature. You gain 2 life."
+    }
+  ]
+}

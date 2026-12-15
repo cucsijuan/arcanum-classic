@@ -1,0 +1,68 @@
+{
+  "name": "Historian's Wisdom",
+  "aura": {
+    "kind": "permanent",
+    "filter": {
+      "types": [
+        "artifact",
+        "creature"
+      ]
+    },
+    "text": "artifact or creature"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "all": [
+          {
+            "target": "attached",
+            "is": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          {
+            "not": {
+              "lessThan": [
+                {
+                  "power": "attached"
+                },
+                {
+                  "greatestPowerAmong": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this Aura enters, if enchanted permanent is a creature with the greatest power among creatures on the battlefield, draw a card."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "As long as enchanted permanent is a creature, it gets +2/+1."
+    }
+  ]
+}

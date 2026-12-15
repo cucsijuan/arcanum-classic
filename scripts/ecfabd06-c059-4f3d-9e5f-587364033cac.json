@@ -1,0 +1,37 @@
+{
+  "name": "Kami of Celebration",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "modified": true
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "Whenever a modified creature you control attacks, exile the top card of your library. You may play that card this turn."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "fromExile": true
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you cast a spell from exile, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

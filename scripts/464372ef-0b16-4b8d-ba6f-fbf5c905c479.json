@@ -1,0 +1,87 @@
+{
+  "name": "Behold the Unspeakable // Vision of the Unspeakable",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "pump": [
+            -2,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          },
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "I — Creatures you don't control get -2/-0 until your next turn."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "if": {
+            "lessThan": [
+              "handSize",
+              2
+            ]
+          },
+          "then": [
+            {
+              "draw": 4
+            }
+          ],
+          "else": [
+            {
+              "scry": 2
+            },
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "II — If you have one or fewer cards in hand, draw four cards. Otherwise, scry 2, then draw two cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            "handSize",
+            "handSize"
+          ]
+        },
+        "text": "This creature gets +1/+1 for each card in your hand."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Ironsoul Enforcer",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "commander": true
+          }
+        ]
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Whenever this creature or a commander you control attacks alone, return target artifact card from your graveyard to the battlefield."
+    }
+  ]
+}

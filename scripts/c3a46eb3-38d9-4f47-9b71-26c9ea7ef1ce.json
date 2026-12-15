@@ -1,0 +1,81 @@
+{
+  "name": "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "effects": [
+        {
+          "gainLife": 2
+        },
+        {
+          "lookAtTop": 3,
+          "take": 1,
+          "to": "exile",
+          "required": true,
+          "faceDown": true,
+          "exileCounter": "hatching",
+          "restAnyOrder": true
+        }
+      ],
+      "text": "I, II — You gain 2 life. Look at the top three cards of your library. Exile one of them face down with a hatching counter on it, then put the rest on the bottom of your library in any order."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "dies",
+        "effects": [
+          {
+            "castFromGraveyard": {
+              "types": [
+                "creature"
+              ],
+              "hasCounterKind": "hatching"
+            },
+            "fromExile": true,
+            "free": true
+          }
+        ],
+        "text": "Whenever this creature or a Dragon you control dies, you may cast a creature spell from among cards you own in exile with hatching counters on them without paying its mana cost."
+      },
+      {
+        "trigger": "creatureDies",
+        "filter": {
+          "subtype": "Dragon",
+          "controller": "you"
+        },
+        "effects": [
+          {
+            "castFromGraveyard": {
+              "types": [
+                "creature"
+              ],
+              "hasCounterKind": "hatching"
+            },
+            "fromExile": true,
+            "free": true
+          }
+        ],
+        "text": "Whenever this creature or a Dragon you control dies, you may cast a creature spell from among cards you own in exile with hatching counters on them without paying its mana cost."
+      }
+    ]
+  }
+}

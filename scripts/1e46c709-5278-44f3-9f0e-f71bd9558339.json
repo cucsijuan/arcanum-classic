@@ -1,0 +1,58 @@
+{
+  "name": "Soul Transfer",
+  "spell": {
+    "text": "Choose one. If you control an artifact and an enchantment as you cast this spell, you may choose both instead.",
+    "extraModeIf": {
+      "all": [
+        {
+          "control": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        {
+          "control": {
+            "types": [
+              "enchantment"
+            ]
+          }
+        }
+      ]
+    },
+    "modes": [
+      {
+        "text": "Exile target creature or planeswalker.",
+        "targets": [
+          "creatureOrPlaneswalker"
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target creature or planeswalker card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ]
+            },
+            "text": "target creature or planeswalker card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

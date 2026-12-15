@@ -1,0 +1,43 @@
+{
+  "name": "Reckoner Bankbuster",
+  "entersWithCounters": 3,
+  "entersWithCounterKind": "charge",
+  "abilities": [
+    {
+      "cost": "{2}, {T}, removeCounters:1:charge",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": {
+              "atLeast": {
+                "counters": "charge"
+              },
+              "value": 1
+            }
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Pilot",
+                "types": "Creature — Pilot",
+                "colors": [],
+                "power": 1,
+                "toughness": 1,
+                "crewsAsThoughPowerGreater": 2
+              }
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}, Remove a charge counter from this Vehicle: Draw a card. Then if there are no charge counters on this Vehicle, create a Treasure token and a 1/1 colorless Pilot creature token with \"This token crews Vehicles as though its power were 2 greater.\""
+    }
+  ]
+}

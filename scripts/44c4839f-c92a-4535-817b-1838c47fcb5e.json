@@ -1,0 +1,32 @@
+{
+  "name": "Risona, Asari Commander",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "sourceIs": {
+          "noCounterKind": "indestructible"
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "indestructible"
+        }
+      ],
+      "text": "Whenever Risona deals combat damage to a player, if it doesn't have an indestructible counter on it, put an indestructible counter on it."
+    },
+    {
+      "trigger": "combatDamageToYou",
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "self",
+          "kind": "indestructible"
+        }
+      ],
+      "text": "Whenever combat damage is dealt to you, remove an indestructible counter from Risona."
+    }
+  ]
+}

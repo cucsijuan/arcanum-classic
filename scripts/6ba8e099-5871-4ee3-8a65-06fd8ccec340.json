@@ -1,0 +1,66 @@
+{
+  "name": "The Fall of Lord Konda // Fragment of Konda",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "minManaValue": 4
+          },
+          "text": "target creature an opponent controls with mana value 4 or greater"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "I — Exile target creature an opponent controls with mana value 4 or greater."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "ownersGainControl": {}
+        }
+      ],
+      "text": "II — Each player gains control of all permanents they own."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "dies",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "When this creature dies, draw a card."
+      }
+    ]
+  }
+}

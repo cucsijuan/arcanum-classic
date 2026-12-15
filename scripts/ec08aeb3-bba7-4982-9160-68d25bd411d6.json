@@ -1,0 +1,91 @@
+{
+  "name": "Boseiju Reaches Skyward // Branch of Boseiju",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "search": {
+            "subtype": "Forest",
+            "supertype": "basic"
+          },
+          "to": "hand",
+          "count": 2,
+          "reveal": true
+        }
+      ],
+      "text": "I — Search your library for up to two basic Forest cards, reveal them, put them into your hand, then shuffle."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "up to one target land card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "top": true
+        }
+      ],
+      "text": "II — Put up to one target land card from your graveyard on top of your library."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "land"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "land"
+                ],
+                "controller": "you"
+              }
+            }
+          ]
+        },
+        "text": "This creature gets +1/+1 for each land you control."
+      }
+    ]
+  }
+}

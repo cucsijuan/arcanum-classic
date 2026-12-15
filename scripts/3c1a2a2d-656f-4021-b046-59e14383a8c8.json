@@ -1,0 +1,30 @@
+{
+  "name": "Mobilizer Mech",
+  "abilities": [
+    {
+      "trigger": "becomesCrewed",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Vehicle",
+            "other": true
+          },
+          "text": "up to one other target Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        }
+      ],
+      "text": "Whenever this Vehicle becomes crewed, up to one other target Vehicle you control becomes an artifact creature until end of turn."
+    }
+  ]
+}

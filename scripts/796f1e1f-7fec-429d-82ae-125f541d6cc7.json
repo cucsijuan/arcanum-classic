@@ -1,0 +1,69 @@
+{
+  "name": "Ulasht, the Hate Seed",
+  "entersWithCounters": {
+    "sum": [
+      {
+        "count": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you",
+          "other": true,
+          "colors": [
+            "R"
+          ]
+        }
+      },
+      {
+        "count": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you",
+          "other": true,
+          "colors": [
+            "G"
+          ]
+        }
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "cost": "{1}, removeCounters:1",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Ulasht deals 1 damage to target creature.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "damage": 1,
+              "to": "target"
+            }
+          ]
+        },
+        {
+          "text": "Create a 1/1 green Saproling creature token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Saproling",
+                "types": "Creature — Saproling",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "{1}, Remove a +1/+1 counter from Ulasht: Choose one —"
+    }
+  ]
+}

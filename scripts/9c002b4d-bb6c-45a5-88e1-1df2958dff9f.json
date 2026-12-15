@@ -1,0 +1,37 @@
+{
+  "name": "Return to Action",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "trigger": "dies",
+            "effects": [
+              {
+                "reanimate": "self",
+                "tapped": true,
+                "ownerControl": true
+              }
+            ],
+            "text": "When this creature dies, return it to the battlefield tapped under its owner's control."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature gets +1/+0 and gains lifelink and \"When this creature dies, return it to the battlefield tapped under its owner's control.\""
+  }
+}

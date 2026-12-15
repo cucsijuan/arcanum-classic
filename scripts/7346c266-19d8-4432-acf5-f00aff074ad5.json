@@ -1,0 +1,34 @@
+{
+  "name": "Moonsnare Prototype",
+  "abilities": [
+    {
+      "cost": "{T}, tapPermanents:1:artifact|creature",
+      "effects": [
+        {
+          "addMana": "{C}"
+        }
+      ],
+      "text": "{T}, Tap an untapped artifact or creature you control: Add {C}."
+    },
+    {
+      "cost": "{4}{U}, discardThis",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target"
+        }
+      ],
+      "text": "Channel — {4}{U}, Discard this card: The owner of target nonland permanent puts it on their choice of the top or bottom of their library."
+    }
+  ]
+}

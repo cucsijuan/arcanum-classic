@@ -1,0 +1,47 @@
+{
+  "name": "Grafted Growth",
+  "aura": "land",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "subtype": "Vehicle"
+              }
+            ]
+          },
+          "text": "target creature or Vehicle you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "When this Aura enters, put a +1/+1 counter on target creature or Vehicle you control."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "grantsMana": "any",
+        "grantsManaAmount": 2,
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Enchanted land has \"{T}: Add two mana of any one color.\""
+    }
+  ]
+}

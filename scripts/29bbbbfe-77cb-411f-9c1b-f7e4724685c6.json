@@ -1,0 +1,38 @@
+{
+  "name": "Suit Up",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle"
+      }
+    ],
+    "effects": [
+      {
+        "become": "target",
+        "power": 4,
+        "toughness": 5,
+        "addTypes": [
+          "artifact",
+          "creature"
+        ]
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Until end of turn, target creature or Vehicle becomes an artifact creature with base power and toughness 4/5. Draw a card."
+  }
+}

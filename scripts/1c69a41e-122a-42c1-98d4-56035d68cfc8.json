@@ -1,0 +1,36 @@
+{
+  "name": "Unquenchable Fury",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "damage": "defendingPlayerHandSize",
+                "to": "defendingPlayer"
+              }
+            ],
+            "text": "Whenever this creature attacks, it deals X damage to defending player, where X is the number of cards in their hand."
+          }
+        ]
+      },
+      "text": "Enchanted creature has \"Whenever this creature attacks, it deals X damage to defending player, where X is the number of cards in their hand.\""
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "When this Aura is put into your graveyard from the battlefield, return it to your hand."
+    }
+  ]
+}

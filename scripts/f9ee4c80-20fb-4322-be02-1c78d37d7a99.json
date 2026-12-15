@@ -1,0 +1,203 @@
+{
+  "name": "Invoke Despair",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "sacrifice": 1,
+        "who": "target",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "if": {
+          "lessThan": [
+            "sacrificedThisWay",
+            1
+          ]
+        },
+        "then": [
+          {
+            "loseLife": 2,
+            "who": "target"
+          },
+          {
+            "draw": 1
+          },
+          {
+            "sacrifice": 1,
+            "who": "target",
+            "filter": {
+              "types": [
+                "enchantment"
+              ]
+            }
+          },
+          {
+            "if": {
+              "lessThan": [
+                "sacrificedThisWay",
+                1
+              ]
+            },
+            "then": [
+              {
+                "loseLife": 2,
+                "who": "target"
+              },
+              {
+                "draw": 1
+              },
+              {
+                "sacrifice": 1,
+                "who": "target",
+                "filter": {
+                  "types": [
+                    "planeswalker"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "lessThan": [
+                    "sacrificedThisWay",
+                    1
+                  ]
+                },
+                "then": [
+                  {
+                    "loseLife": 2,
+                    "who": "target"
+                  },
+                  {
+                    "draw": 1
+                  }
+                ],
+                "else": []
+              }
+            ],
+            "else": [
+              {
+                "sacrifice": 1,
+                "who": "target",
+                "filter": {
+                  "types": [
+                    "planeswalker"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "lessThan": [
+                    "sacrificedThisWay",
+                    2
+                  ]
+                },
+                "then": [
+                  {
+                    "loseLife": 2,
+                    "who": "target"
+                  },
+                  {
+                    "draw": 1
+                  }
+                ],
+                "else": []
+              }
+            ]
+          }
+        ],
+        "else": [
+          {
+            "sacrifice": 1,
+            "who": "target",
+            "filter": {
+              "types": [
+                "enchantment"
+              ]
+            }
+          },
+          {
+            "if": {
+              "lessThan": [
+                "sacrificedThisWay",
+                2
+              ]
+            },
+            "then": [
+              {
+                "loseLife": 2,
+                "who": "target"
+              },
+              {
+                "draw": 1
+              },
+              {
+                "sacrifice": 1,
+                "who": "target",
+                "filter": {
+                  "types": [
+                    "planeswalker"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "lessThan": [
+                    "sacrificedThisWay",
+                    2
+                  ]
+                },
+                "then": [
+                  {
+                    "loseLife": 2,
+                    "who": "target"
+                  },
+                  {
+                    "draw": 1
+                  }
+                ],
+                "else": []
+              }
+            ],
+            "else": [
+              {
+                "sacrifice": 1,
+                "who": "target",
+                "filter": {
+                  "types": [
+                    "planeswalker"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "lessThan": [
+                    "sacrificedThisWay",
+                    3
+                  ]
+                },
+                "then": [
+                  {
+                    "loseLife": 2,
+                    "who": "target"
+                  },
+                  {
+                    "draw": 1
+                  }
+                ],
+                "else": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent sacrifices a creature of their choice. If they can't, they lose 2 life and you draw a card. Then repeat this process for an enchantment and a planeswalker."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Boseiju, Who Endures",
+  "abilities": [
+    {
+      "cost": "{1}{G}, discardThis",
+      "costReductionPer": {
+        "types": [
+          "creature"
+        ],
+        "supertype": "legendary"
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "land"
+                ],
+                "notSupertype": "basic"
+              }
+            ]
+          },
+          "text": "target artifact, enchantment, or nonbasic land an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "anyOf": [
+              {
+                "subtype": "Plains"
+              },
+              {
+                "subtype": "Island"
+              },
+              {
+                "subtype": "Swamp"
+              },
+              {
+                "subtype": "Mountain"
+              },
+              {
+                "subtype": "Forest"
+              }
+            ]
+          },
+          "to": "battlefield",
+          "who": "targetController",
+          "optional": true
+        }
+      ],
+      "text": "Channel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control."
+    }
+  ]
+}

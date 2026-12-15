@@ -1,0 +1,37 @@
+{
+  "name": "One with the Kami",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "attachedToSource": true
+          },
+          {
+            "modified": true
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": {
+            "power": "triggered"
+          },
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "Whenever enchanted creature or another modified creature you control dies, create X 1/1 colorless Spirit creature tokens, where X is that creature's power."
+    }
+  ]
+}

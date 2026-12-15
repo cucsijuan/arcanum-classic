@@ -1,0 +1,50 @@
+{
+  "name": "Komainu Battle Armor",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has menace."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "goad": {
+            "each": {
+              "types": [
+                "creature"
+              ]
+            },
+            "controlledBy": "triggeredPlayer"
+          }
+        }
+      ],
+      "text": "Whenever this creature or equipped creature deals combat damage to a player, goad each creature that player controls."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "goad": {
+            "each": {
+              "types": [
+                "creature"
+              ]
+            },
+            "controlledBy": "triggeredPlayer"
+          }
+        }
+      ],
+      "text": "Whenever this creature or equipped creature deals combat damage to a player, goad each creature that player controls."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Heiko Yamazaki, the General",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Samurai"
+          },
+          {
+            "subtype": "Warrior"
+          }
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyardThisTurn": "target"
+        }
+      ],
+      "text": "Whenever a Samurai or Warrior you control attacks alone, you may cast target artifact card from your graveyard this turn."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Anchor to Reality",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "artifact",
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "effects": [
+      {
+        "search": {
+          "anyOf": [
+            {
+              "subtype": "Equipment"
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "count": 1,
+        "to": "battlefield"
+      },
+      {
+        "if": {
+          "all": [
+            {
+              "atLeast": {
+                "found": {}
+              },
+              "value": 1
+            },
+            {
+              "lessThan": [
+                "foundManaValue",
+                "sacrificedManaValue"
+              ]
+            }
+          ]
+        },
+        "then": [
+          {
+            "scry": 2
+          }
+        ]
+      }
+    ],
+    "text": "Search your library for an Equipment or Vehicle card, put that card onto the battlefield, then shuffle. If it has mana value less than the sacrificed permanent's mana value, scry 2."
+  }
+}

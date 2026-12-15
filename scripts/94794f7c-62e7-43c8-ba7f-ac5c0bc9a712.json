@@ -1,0 +1,85 @@
+{
+  "name": "Michiko's Reign of Truth // Portrait of Michiko",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "artifact",
+                  "enchantment"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "artifact",
+                  "enchantment"
+                ],
+                "controller": "you"
+              }
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "I, II — Target creature gets +1/+1 until end of turn for each artifact and/or enchantment you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "blink": "self",
+          "transformed": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "III — Exile this Saga, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "artifact",
+                  "enchantment"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "artifact",
+                  "enchantment"
+                ],
+                "controller": "you"
+              }
+            }
+          ]
+        },
+        "text": "This creature gets +1/+1 for each artifact and/or enchantment you control."
+      }
+    ]
+  }
+}

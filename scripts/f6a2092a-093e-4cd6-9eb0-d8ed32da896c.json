@@ -1,0 +1,36 @@
+{
+  "name": "Go-Shintai of Lost Wisdom",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Pay {1}?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "effects": [
+                  {
+                    "mill": {
+                      "count": {
+                        "subtype": "Shrine",
+                        "controller": "you"
+                      }
+                    },
+                    "who": "target"
+                  }
+                ],
+                "text": "Target player mills X cards, where X is the number of Shrines you control.",
+                "targets": [
+                  "player"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may pay {1}. When you do, target player mills X cards, where X is the number of Shrines you control."
+    }
+  ]
+}
