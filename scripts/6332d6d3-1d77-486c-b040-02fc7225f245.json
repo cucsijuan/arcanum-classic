@@ -1,0 +1,46 @@
+{
+  "name": "Nahiri, Storm of Stone",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "while": "yourTurn",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "During your turn, creatures you control have first strike and equip abilities you activate cost {1} less to activate."
+    },
+    {
+      "abilityCost": {
+        "amount": 1,
+        "equipOnly": true,
+        "while": "yourTurn"
+      },
+      "text": "During your turn, creatures you control have first strike and equip abilities you activate cost {1} less to activate."
+    },
+    {
+      "cost": "-X",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "X",
+          "to": "target"
+        }
+      ],
+      "text": "−X: Nahiri deals X damage to target tapped creature."
+    }
+  ]
+}

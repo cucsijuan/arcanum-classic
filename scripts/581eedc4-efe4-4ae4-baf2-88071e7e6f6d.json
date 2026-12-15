@@ -1,0 +1,61 @@
+{
+  "name": "Nicol Bolas, Dragon-God",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "otherPlaneswalkersLoyaltyAbilities": true
+      },
+      "text": "Nicol Bolas has all loyalty abilities of all other planeswalkers on the battlefield."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "exileHandCardOrPermanent": "opponents"
+        }
+      ],
+      "text": "+1: You draw a card. Each opponent exiles a card from their hand or a permanent they control."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creatureOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−3: Destroy target creature or planeswalker."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "loseGame": true,
+          "who": "opponents",
+          "unlessControls": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ],
+                "supertype": "legendary"
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "text": "−8: Each opponent who doesn't control a legendary creature or planeswalker loses the game."
+    }
+  ]
+}

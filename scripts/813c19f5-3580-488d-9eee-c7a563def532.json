@@ -1,0 +1,113 @@
+{
+  "name": "Gideon Blackblade",
+  "replaces": [
+    "PreventDamageToSelfDuringYourTurn"
+  ],
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "while": "yourTurn",
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Human",
+          "Soldier"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      "text": "During your turn, Gideon Blackblade is a 4/4 Human Soldier creature with indestructible that's still a planeswalker."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Vigilance",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Vigilance"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Lifelink",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Lifelink"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Indestructible",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Indestructible"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "+1: Up to one other target creature you control gains your choice of vigilance, lifelink, or indestructible until end of turn."
+    },
+    {
+      "cost": "-6",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "−6: Exile target nonland permanent."
+    }
+  ]
+}

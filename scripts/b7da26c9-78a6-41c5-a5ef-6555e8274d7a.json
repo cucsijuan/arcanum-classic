@@ -1,0 +1,46 @@
+{
+  "name": "Ral, Storm Conduit",
+  "abilities": [
+    {
+      "trigger": "castOrCopy",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "playerOpponent": true,
+          "text": "target opponent or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever you cast or copy an instant or sorcery spell, Ral deals 1 damage to target opponent or planeswalker."
+    },
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "+2: Scry 1."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "copyNextInstantOrSorcery": true
+        }
+      ],
+      "text": "−2: When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy."
+    }
+  ]
+}

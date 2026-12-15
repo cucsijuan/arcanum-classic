@@ -1,0 +1,44 @@
+{
+  "name": "The Ur-Dragon",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Dragon",
+          "other": true
+        },
+        "amount": 1,
+        "fromCommandZone": true
+      },
+      "text": "Eminence — As long as The Ur-Dragon is in the command zone or on the battlefield, other Dragon spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Dragon"
+      },
+      "effects": [
+        {
+          "draw": "triggerAmount"
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "Whenever one or more Dragons you control attack, draw that many cards, then you may put a permanent card from your hand onto the battlefield."
+    }
+  ]
+}

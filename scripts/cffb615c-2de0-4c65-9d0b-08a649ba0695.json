@@ -1,0 +1,63 @@
+{
+  "name": "Sorin, Vengeful Bloodlord",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        },
+        "while": "yourTurn",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      "text": "During your turn, creatures and planeswalkers you control have lifelink."
+    },
+    {
+      "cost": "+2",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "+2: Sorin deals 1 damage to target player or planeswalker."
+    },
+    {
+      "cost": "-X",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target creature card with mana value X from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "addSubtypes": [
+            "Vampire"
+          ]
+        }
+      ],
+      "text": "−X: Return target creature card with mana value X from your graveyard to the battlefield. That creature is a Vampire in addition to its other types."
+    }
+  ]
+}

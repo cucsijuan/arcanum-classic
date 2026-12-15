@@ -592,6 +592,35 @@
     }
   ],
 
+  // The drop shop, the computer's third website (from "since" on): twice a month a drop of limited products goes on
+  // sale at their original prices (career/drops.json.gz, tools/drop_catalog.py: products, prices and the schedule of
+  // drop days). A drop day opens at each of "openings" (UTC); the most wanted products sell only in the first
+  // "hotMinutes" of each opening, the others for "regularHours" from the first. Orders arrive by mail the next day.
+  "drops": {
+    "since": "2026-12-15",
+    "name": "Secret Dungeon",
+    "tagline": "Limited drops of special printings, at their original prices. When they're gone, they're gone.",
+    "logo": "career/drops/logo.png",
+    "pack": "career/drops/pack.png",
+    "packSeals": [0.07, 0.06],
+    "openings": ["18:00", "23:00"],
+    "hotMinutes": 60,
+    "regularHours": 24,
+    "limit": 1,
+    "queueSeconds": 5,
+    "intro": [
+      "Twice a month, on the 1st and the 16th, {shop} opens its doors for a new drop: a handful of products, each one a few special printings in a sealed pack, some with a bonus card nobody knows in advance.",
+      "Every drop opens twice that day, once for each side of the world: 18:00 UTC (the evening in Europe) and 23:00 UTC (the evening in the Americas). The countdown at the top tells you how long until the next one.",
+      "When it opens, get in the queue. The most wanted products are only there for the first hour of each opening, and then they're gone until the next one. The rest stay on sale for the whole day.",
+      "Your order ships right away and arrives in your mailbox the next day. Open it there, like a booster."
+    ],
+    "mailSubject": "Your {product} has arrived",
+    "mail": [
+      "Your order from {shop} is here: {product}, sealed and ready.",
+      "Open it below. Who knows, maybe the bonus card is the good one."
+    ]
+  },
+
   // The online singles market, the computer's second website (from "since" on). Printings and real-world prices come
   // from career/mart.json.gz (tools/mart_prices.py, run before each release). A copy's base price is "base" cents plus
   // "perEuro" cents per euro cent, never under "floor" times the most the store or the forum asks. Each day a printing

@@ -244,6 +244,46 @@ without a pitch still shows, with its most valuable card as the key card.
 The owner's portrait for the tour is `kit/career/owner.png` in the art pack; without it the owner's initial is shown.
 How they are shown is in the game's `docs/career-mode.md`, *Mailbox* and *Guided tour*.
 
+### Drop shop catalog
+
+The drop shop sells limited drops. Its settings are the `drops` section of
+`career/career.json`: `since`, `name`, `tagline`, `intro`, `logo`, `pack` and `packSeals` (the pack picture of an opened order),
+`openings` (UTC times, `"HH:mm"`, when a drop day opens), `hotMinutes` (how long the most wanted products last after each opening),
+`regularHours` (how long the others are on sale from the first opening), `limit` (copies of a product one player can order in a
+drop), `queueSeconds`, `mailSubject` and `mail` (the mail an arrived order sends; `{product}` and `{shop}` are filled in).
+
+`career/drops.json.gz` is built by `tools/drop_catalog.py` from the drop series' public set file. Do not edit it by hand:
+
+```sh
+tools/drop_catalog.py --source <series set file> --support "$WORK/support.tsv" --cards "$CARDS" \
+    --sets <address of the other sets' files, with {code}> --cache <folder> --report "$WORK/drops-report.txt"
+```
+
+- `--source`: the series' set file (`.json` or `.json.gz`): every product, its decks, its bonus sheet and its release day.
+  A deck that takes cards from another set needs that set's file (`--sets`, downloaded into `--cache`). Without `--cache`
+  such decks are not used.
+- `--support`: `support.tsv` from SupportDump (step 2). A product is offered only when every card it can hold (its bonus sheet
+  too) is fully supported. With `--cards`, every printing it holds must also be in the card data. `--report` lists the products
+  left out and why.
+- `career/drops-retail.tsv`: each drop's original price, non-foil and foil, keyed by collector number.
+  `career/drops-names.json`: the shop's names. The series' own prefixes are removed from a product's name (repeatedly). A
+  collaboration name ("<series> x <brand> <title>") loses the brand in front, so it reads "<shop name>: <title>"; a
+  collaboration with no title of its own keeps the brand. `strip` lists the brands that may be dropped that way; other names
+  keep any brand they contain. `names` sets a whole name, keyed by the product's lowest series collector number. The finish
+  suffix (Foil, Rainbow Foil, Etched and the like) stays on the name. A name must not carry a licensed brand.
+- `career/mart.json.gz` (the market's prices): the most wanted products are the third of a drop's products with the most value
+  for their price, at least one.
+- Schedule: drop days are the 1st and the 16th of each month, from the tool's start day. `--months` sets how far ahead it plans
+  (default 12). `--order chronological` (the default) releases the drops in order; `--order random --seed N` shuffles them.
+- Drop special: each drop day also gets one more product, drawn at random (seeded by the day) from the products of the other
+  drops, a different one each day. The schedule keeps it as `special` (`<drop id>/<product id>`). A day up to `--today` keeps
+  its special, and a day that has none gets one only after `--today`.
+- Days up to `--today` (default: today, UTC) keep their drop, since careers replay them. Later days that already have a drop are
+  kept, unless `--replan` plans them again.
+
+Rerun it after the support of the module's cards grows and before each release. Use `--replan` only for the days after today.
+A season file can still put another drop on a day (see the game's `docs/career-mode.md`, *Drop shop*).
+
 When the scripts use new vocabulary, the manifest's `apiVersion` must match the engine's `ContentModule.SupportedApiVersion`
 (`src/Arcanum.Data/Modules/ContentModule.cs` in the main repository).
 
