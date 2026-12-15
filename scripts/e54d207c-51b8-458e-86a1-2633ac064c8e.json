@@ -1,0 +1,23 @@
+{
+  "name": "Saskia the Unyielding",
+  "chooseOnEnter": "player",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "chosenPlayer",
+          "from": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a player, it deals that much damage to the chosen player."
+    }
+  ]
+}

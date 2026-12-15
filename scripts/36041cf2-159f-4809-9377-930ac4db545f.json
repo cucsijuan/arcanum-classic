@@ -1,0 +1,48 @@
+{
+  "name": "Iroas, God of Victory",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "R",
+                "W"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to red and white is less than seven, Iroas isn't a creature."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Creatures you control have menace."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "attacking": true
+        },
+        "preventDamage": "all"
+      },
+      "text": "Prevent all damage that would be dealt to attacking creatures you control."
+    }
+  ]
+}

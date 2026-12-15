@@ -1,0 +1,43 @@
+{
+  "name": "Chandra, Fire Artisan",
+  "abilities": [
+    {
+      "trigger": "counterRemoved",
+      "counterKind": "loyalty",
+      "batched": true,
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "playerOpponent": true,
+          "text": "target opponent or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever one or more loyalty counters are removed from Chandra, she deals that much damage to target opponent or planeswalker."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "+1: Exile the top card of your library. You may play it this turn."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "exileTopPlayable": 7,
+          "chooseOne": false
+        }
+      ],
+      "text": "−7: Exile the top seven cards of your library. You may play them this turn."
+    }
+  ]
+}

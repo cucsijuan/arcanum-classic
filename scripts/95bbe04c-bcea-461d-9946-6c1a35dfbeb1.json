@@ -1,0 +1,38 @@
+{
+  "name": "Dovin, Hand of Control",
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "types": [
+            "artifact",
+            "instant",
+            "sorcery"
+          ],
+          "controller": "opponent"
+        },
+        "amount": 1
+      },
+      "text": "Artifact, instant, and sorcery spells your opponents cast cost {1} more to cast."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        "permanent:opponent"
+      ],
+      "effects": [
+        {
+          "preventDamage": true,
+          "to": "target",
+          "untilYourNextTurn": true
+        },
+        {
+          "preventDamage": true,
+          "dealtBy": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "−1: Until your next turn, prevent all damage that would be dealt to and dealt by target permanent an opponent controls."
+    }
+  ]
+}

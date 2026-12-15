@@ -1,0 +1,34 @@
+{
+  "name": "Erebos, God of the Dead",
+  "opponentsCantGainLife": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "B"
+              ]
+            },
+            "value": 5
+          }
+        }
+      },
+      "text": "As long as your devotion to black is less than five, Erebos isn't a creature."
+    },
+    {
+      "cost": "{1}{B}, life:2",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}{B}, Pay 2 life: Draw a card."
+    }
+  ]
+}

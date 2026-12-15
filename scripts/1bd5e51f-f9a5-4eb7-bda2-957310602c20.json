@@ -1,0 +1,37 @@
+{
+  "name": "Davriel, Rogue Shadowmage",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "not": {
+          "atLeast": "triggeredPlayerHandSize",
+          "value": 2
+        }
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, if that player has one or fewer cards in hand, Davriel deals 2 damage to them."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "target"
+        }
+      ],
+      "text": "−1: Target player discards a card."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Vraska, Swarm's Eminence",
+  "abilities": [
+    {
+      "trigger": "creatureDamageToPlayerOrPlaneswalker",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "keyword": "Deathtouch"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control with deathtouch deals damage to a player or planeswalker, put a +1/+1 counter on that creature."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Assassin",
+            "types": "Creature — Assassin",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Deathtouch"
+            ],
+            "abilities": [
+              {
+                "trigger": "dealsDamageTo",
+                "filter": {
+                  "types": [
+                    "planeswalker"
+                  ],
+                  "controller": "any"
+                },
+                "effects": [
+                  {
+                    "destroy": "triggered"
+                  }
+                ],
+                "text": "Whenever this token deals damage to a planeswalker, destroy that planeswalker."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "−2: Create a 1/1 black Assassin creature token with deathtouch and \"Whenever this token deals damage to a planeswalker, destroy that planeswalker.\""
+    }
+  ]
+}

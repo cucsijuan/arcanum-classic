@@ -1,0 +1,55 @@
+{
+  "name": "Athreos, God of Passage",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "W",
+                "B"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to white and black is less than seven, Athreos isn't a creature."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "other": true,
+        "ownedByYou": true
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "unless": "target",
+          "options": [
+            {
+              "life": 3
+            }
+          ],
+          "otherwise": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature you own dies, return it to your hand unless target opponent pays 3 life."
+    }
+  ]
+}

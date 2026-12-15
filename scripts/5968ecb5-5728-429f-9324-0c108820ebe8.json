@@ -1,0 +1,35 @@
+{
+  "name": "Ephara, God of the Polis",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "W",
+                "U"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to white and blue is less than seven, Ephara isn't a creature."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": "anotherCreatureEnteredLastTurn",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "At the beginning of each upkeep, if you had another creature enter the battlefield under your control last turn, draw a card."
+    }
+  ]
+}

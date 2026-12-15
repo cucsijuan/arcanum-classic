@@ -1,0 +1,58 @@
+{
+  "name": "Keranos, God of Storms",
+  "revealsFirstDrawEachTurn": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "U",
+                "R"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to blue and red is less than seven, Keranos isn't a creature."
+    },
+    {
+      "trigger": "youRevealFirstDraw",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you reveal a land card this way, draw a card."
+    },
+    {
+      "trigger": "youRevealFirstDraw",
+      "filter": {
+        "not": [
+          "land"
+        ]
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever you reveal a nonland card this way, Keranos deals 3 damage to any target."
+    }
+  ]
+}

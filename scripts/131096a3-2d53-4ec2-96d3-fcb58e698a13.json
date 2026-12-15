@@ -1,0 +1,82 @@
+{
+  "name": "Vraska, Golgari Queen",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "may": "Sacrifice another permanent to gain 1 life and draw a card?",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "other": true
+              }
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "gainLife": 1
+                },
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "+2: You may sacrifice another permanent. If you do, you gain 1 life and draw a card."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target nonland permanent with mana value 3 or less"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−3: Destroy target nonland permanent with mana value 3 or less."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "emblem": "Vraska, Golgari Queen emblem",
+          "abilities": [
+            {
+              "trigger": "creatureCombatDamageToPlayer",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "loseGame": true,
+                  "who": "triggeredPlayer"
+                }
+              ],
+              "text": "Whenever a creature you control deals combat damage to a player, that player loses the game."
+            }
+          ],
+          "emblemText": "Whenever a creature you control deals combat damage to a player, that player loses the game."
+        }
+      ],
+      "text": "−9: You get an emblem with \"Whenever a creature you control deals combat damage to a player, that player loses the game.\""
+    }
+  ]
+}

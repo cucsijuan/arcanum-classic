@@ -1,0 +1,63 @@
+{
+  "name": "Pharika, God of Affliction",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "B",
+                "G"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to black and green is less than seven, Pharika isn't a creature."
+    },
+    {
+      "cost": "{B}{G}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "tokens": 1,
+          "for": "targetOwner",
+          "token": {
+            "name": "Snake",
+            "types": "Enchantment Creature — Snake",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B",
+              "G"
+            ],
+            "keywords": [
+              "Deathtouch"
+            ]
+          }
+        }
+      ],
+      "text": "{B}{G}: Exile target creature card from a graveyard. Its owner creates a 1/1 black and green Snake enchantment creature token with deathtouch."
+    }
+  ]
+}

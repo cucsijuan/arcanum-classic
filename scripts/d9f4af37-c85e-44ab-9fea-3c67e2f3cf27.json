@@ -1,0 +1,38 @@
+{
+  "name": "Dovescape",
+  "abilities": [
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counter": "triggered"
+        },
+        {
+          "tokens": {
+            "manaValue": "triggered"
+          },
+          "for": "triggeredPlayer",
+          "token": {
+            "name": "Bird",
+            "types": "Creature — Bird",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W",
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a player casts a noncreature spell, counter that spell. That player creates X 1/1 white and blue Bird creature tokens with flying, where X is the spell's mana value."
+    }
+  ]
+}

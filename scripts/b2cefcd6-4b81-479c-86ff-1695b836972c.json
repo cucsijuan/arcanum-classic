@@ -1,0 +1,29 @@
+{
+  "name": "Kruphix, God of Horizons",
+  "replaces": [
+    "NoMaximumHandSize"
+  ],
+  "unspentManaBecomesColorless": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "removeTypes": [
+          "creature"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "devotion": [
+                "G",
+                "U"
+              ]
+            },
+            "value": 7
+          }
+        }
+      },
+      "text": "As long as your devotion to green and blue is less than seven, Kruphix isn't a creature."
+    }
+  ]
+}

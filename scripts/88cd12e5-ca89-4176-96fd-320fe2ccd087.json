@@ -1,0 +1,31 @@
+{
+  "name": "Ob Nixilis, the Hate-Twisted",
+  "abilities": [
+    {
+      "trigger": "opponentDraws",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent draws a card, Ob Nixilis deals 1 damage to that player."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "draw": 2,
+          "who": "targetController"
+        }
+      ],
+      "text": "−2: Destroy target creature. Its controller draws two cards."
+    }
+  ]
+}

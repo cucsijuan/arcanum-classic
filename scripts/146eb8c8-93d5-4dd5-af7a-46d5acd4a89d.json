@@ -1,0 +1,58 @@
+{
+  "name": "Vivien, Champion of the Wilds",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "creature"
+          ]
+        },
+        "amount": 0,
+        "grantsFlash": true
+      },
+      "text": "You may cast creature spells as though they had flash."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Reach",
+            "Vigilance"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Until your next turn, up to one target creature gains reach and vigilance."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "lookAtTopExileOneFaceDown": 3,
+          "of": "you",
+          "castOnly": true,
+          "castTypes": [
+            "creature"
+          ],
+          "normalMana": true,
+          "restAnyOrder": true
+        }
+      ],
+      "text": "−2: Look at the top three cards of your library. Exile one face down and put the rest on the bottom of your library in any order. For as long as it remains exiled, you may cast it if it's a creature spell."
+    }
+  ]
+}
