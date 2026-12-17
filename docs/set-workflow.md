@@ -202,20 +202,38 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
 
 ## 7. Draft ratings
 
-For a set that can be drafted, run `tools/draft_ratings.py <code> [format]` (format default PremierDraft). It downloads the set's public
-game and draft datasets into `~/.cache/arcanum/17lands` and writes `ratings/<code>.json`, which ships with the module. A set without
-public datasets fails the download and gets no file; the computer drafters then use the engine's own ratings. Commit the file with the set.
+The file `ratings/<code>.json` gives the computer drafters, and the career drafts' grades, a view of each card. Use the
+best source the set has, in this order:
 
-A set with no public 17Lands dataset (the download fails and no `ratings/<code>.json` is written) gets its archetype ratings from
-Draftsim's pick order page for that set instead. Open the page in a browser and read its text. Parse each pick line (rank, card name,
-rating out of 5 when the page shows one) into a JSON object of card name to rating, one entry per card. If the page shows only the
-pick order, use a rank-based rating instead, where the higher the number, the better the pick. That file is an input to the deck builder only (section 6,
-`--ratings`), so it is not kept in `ratings/`. The set mh2 used Draftsim's pick order this way (no 17Lands data), as spm did. The theme file `tools/themes/<code>.json` is written from the set's two-color signpost
-uncommons: for each archetype, a note, a card text regex and the creature types it favors.
+1. **Public statistics.** For a set that can be drafted, run `tools/draft_ratings.py <code> [format]` (format default
+   PremierDraft). It downloads the set's public game and draft datasets into `~/.cache/arcanum/17lands` and writes
+   `ratings/<code>.json`, which ships with the module. Try it first, also with the TradDraft format
+   (`tools/draft_ratings.py <code> TradDraft`) when the set's game data is only published in that one. Statistics always win:
+   replace a pick order with them when the set's data is published.
+2. **A pick order**, only when one is known good. A set with no public dataset (the download fails and no
+   `ratings/<code>.json` is written) can use a pick order: Draftsim's pick order page for that set, or a community pick order
+   compiled from public draft picks. Open the page in a browser and read its text. Parse each pick line (rank, card name,
+   rating out of 5 when the page shows one) into a JSON object of card name to rating, one entry per card; if the page shows
+   only the pick order, use a rank-based rating instead, where the higher the number, the better the pick (for a community
+   order: rating = 230 − rank). That file is an input to the deck builder only (section 6, `--ratings`). The order also becomes
+   `ratings/<code>.json` with `tools/pick_order_ratings.py <code> <order file> --credit <text>` (add `--also <names file>`
+   for a bonus sheet's cards; its docstring has the order file formats). Those sets have a pick order in `ratings/` and no
+   win rates, so the grades show the card's place. The sets m19, mh1, mh2 and spm use Draftsim's pick
+   order this way (no 17Lands data).
+3. **Games between the computer players**, when neither exists. The game's optional test `BotDraftTests` drafts the set
+   with the computer players and writes the win rates of their games to `ratings/<code>.json` (format `BotDraft`, with
+   a credit that says so). Run it from the game repository with `ARCANUM_MODULE_PATH` set to this module and the card data
+   the other optional tests need (see the game's `docs/building.md`):
+   `ARCANUM_BOT_RATINGS=<code> dotnet test tests/Arcanum.Data.Tests`. The default is 270 drafts (about 30 minutes for 300).
+   Before running it, keep a copy of the file that is there, if any. Then check the new file against that copy:
+   `ARCANUM_RATINGS_CHECK=<code>` with `ARCANUM_RATINGS_A=<new file>` and `ARCANUM_RATINGS_B=<copy>` (or no `ARCANUM_RATINGS_B`
+   when there was no file). Keep the better one: the check prints the first file's share of the wins with its 95% interval.
+   The bot ratings are the last resort, since they say how the computer players do, not how people do.
 
-A set with neither 17Lands data nor a Draftsim page may use a community pick order compiled from public draft picks. Turn the order
-into rank-based ratings (rating = 230 − rank) in a JSON object of card name to rating, and pass it with `--ratings` (zen did this).
-It is an input to the deck builder only, so it is not kept in `ratings/`.
+The theme file `tools/themes/<code>.json` is written from the set's two-color signpost uncommons: for each archetype, a note,
+a card text regex and the creature types it favors. It is needed for the deck builder (section 6).
+
+Commit the ratings file with the set.
 
 ## 8. Career
 

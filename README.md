@@ -22,7 +22,7 @@ builds the zip. It checks out the game repository's `main` branch to run `tools/
 | `formats/` | Deck construction rules |
 | `decks/` | Decks: archetype decks per set, competitive Standard decks, and official decks (starter decks, precons) |
 | `sets/` | Card sets: their cards, how their boosters are made (sheets and slots) and limited settings |
-| `ratings/` | Draft statistics per set (from `tools/draft_ratings.py`) |
+| `ratings/` | Draft statistics per set (from `tools/draft_ratings.py`), a community pick order (from `tools/pick_order_ratings.py`), or win rates from games between the computer players (`BotDraftTests` in the game repository) |
 | `cubes/` | Cube lists for cube drafts (deck-list format) |
 | `career/` | Career mode: the store, prices, starting decks, daily matches, featured sets, preconstructed decks sold and the store's regulars |
 
@@ -46,9 +46,14 @@ file, with optional themes, for sets without it; every line names the set's prin
 `tools/build_cube.py` builds a 360-card cube of supported cards.
 
 `tools/draft_ratings.py <set> [format]` writes `ratings/<set>.json`, the draft statistics (win rate with a card in hand,
-average pick) that the computer drafters and career drafts use. Sets without public datasets have no file.
+average pick) that the computer drafters and career drafts use. Sets without public datasets have no file from it; some have a
+community pick order instead, written by `tools/pick_order_ratings.py <set> <order file> --credit <text>`; some have games between the
+computer players instead.
 
 Card ratings: 17Lands public data (CC BY 4.0), [17lands.com/public_datasets](https://www.17lands.com/public_datasets)
+
+Some sets' grades come from games between the computer players, and some have a community draft pick order instead of win rates
+(the credit line in their `ratings/` file says which)
 
 Commander suggestions: community statistics from EDHREC, [edhrec.com](https://edhrec.com), fetched by the game when asked
 
