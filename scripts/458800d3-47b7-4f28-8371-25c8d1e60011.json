@@ -1,0 +1,49 @@
+{
+  "name": "Scrib Nibblers",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileTop": 1,
+          "who": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Exile the top card of target player's library. If it's a land card, you gain 1 life."
+    },
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "may": "Untap this creature?",
+          "effects": [
+            {
+              "untap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may untap this creature."
+    }
+  ]
+}

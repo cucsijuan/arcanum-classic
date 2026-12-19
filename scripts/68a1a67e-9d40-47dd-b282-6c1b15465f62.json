@@ -1,0 +1,41 @@
+{
+  "name": "Crusher Zendikon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Beast"
+        ],
+        "setPower": 4,
+        "setToughness": 2,
+        "setColors": [
+          "R"
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Enchanted land is a 4/2 red Beast creature with trample. It's still a land."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "bounce": "triggered"
+        }
+      ],
+      "text": "When enchanted land dies, return that card to its owner's hand."
+    }
+  ]
+}

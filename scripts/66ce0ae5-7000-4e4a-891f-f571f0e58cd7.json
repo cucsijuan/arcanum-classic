@@ -1,0 +1,38 @@
+{
+  "name": "Slingbow Trap",
+  "alternativeCost": {
+    "cost": "{G}",
+    "if": {
+      "control": {
+        "types": [
+          "creature"
+        ],
+        "colors": [
+          "B"
+        ],
+        "keyword": "Flying",
+        "attacking": true,
+        "controller": "any"
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "attacking": true,
+          "keyword": "Flying"
+        },
+        "text": "target attacking creature with flying"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      }
+    ],
+    "text": "Destroy target attacking creature with flying."
+  }
+}

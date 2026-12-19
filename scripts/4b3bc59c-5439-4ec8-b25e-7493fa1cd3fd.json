@@ -1,0 +1,38 @@
+{
+  "name": "Tomb Hex",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "enteredThisTurn": {
+            "types": [
+              "land"
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              -4,
+              -4
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -2,
+              -2
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -2/-2 until end of turn.\nLandfall — If you had a land enter the battlefield under your control this turn, that creature gets -4/-4 until end of turn instead."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Agadeem Occultist",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "maxManaValueFrom": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              }
+            }
+          },
+          "then": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Put target creature card from an opponent's graveyard onto the battlefield under your control if its mana value is less than or equal to the number of Allies you control."
+    }
+  ]
+}

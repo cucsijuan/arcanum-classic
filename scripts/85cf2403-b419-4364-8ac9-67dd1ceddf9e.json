@@ -1,0 +1,41 @@
+{
+  "name": "Tuktuk Scrapper",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "targets": [
+        "artifact"
+      ],
+      "effects": [
+        {
+          "may": "Destroy target artifact?",
+          "effects": [
+            {
+              "destroy": "target"
+            },
+            {
+              "damage": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "subtype": "Ally"
+                }
+              },
+              "to": "eachDestroyedToGraveyardController"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, you may destroy target artifact. If that artifact is put into a graveyard this way, this creature deals damage to that artifact's controller equal to the number of Allies you control."
+    }
+  ]
+}

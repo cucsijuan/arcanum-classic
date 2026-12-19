@@ -1,0 +1,44 @@
+{
+  "name": "Nemesis Trap",
+  "alternativeCost": {
+    "cost": "{B}{B}",
+    "if": {
+      "control": {
+        "types": [
+          "creature"
+        ],
+        "colors": [
+          "W"
+        ],
+        "attacking": true,
+        "controller": "any"
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "attacking": true
+        },
+        "text": "target attacking creature"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "copy": "target",
+        "atNextEndStep": [
+          {
+            "exile": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target attacking creature. Create a token that's a copy of that creature. Exile it at the beginning of the next end step."
+  }
+}

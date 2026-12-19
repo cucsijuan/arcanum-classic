@@ -1,0 +1,37 @@
+{
+  "name": "Kor Firewalker",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from red"
+        ]
+      },
+      "text": "Protection from red"
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "colors": [
+          "R"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a player casts a red spell, you may gain 1 life."
+    }
+  ]
+}

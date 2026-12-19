@@ -1,0 +1,33 @@
+{
+  "name": "Halimar Excavator",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Ally"
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Ally"
+            }
+          },
+          "who": "target"
+        }
+      ],
+      "text": "Whenever this creature or another Ally you control enters, target player mills X cards, where X is the number of Allies you control."
+    }
+  ]
+}

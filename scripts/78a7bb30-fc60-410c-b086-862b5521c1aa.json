@@ -1,0 +1,42 @@
+{
+  "name": "Admonition Angel",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "target nonland permanent other than this creature"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exile target nonland permanent other than this creature?",
+          "effects": [
+            {
+              "exile": "target",
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may exile target nonland permanent other than this creature."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return all cards exiled with it to the battlefield under their owners' control."
+    }
+  ]
+}

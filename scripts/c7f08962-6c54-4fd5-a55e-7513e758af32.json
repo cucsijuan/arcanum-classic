@@ -1,0 +1,32 @@
+{
+  "name": "Rest for the Weary",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": {
+          "enteredThisTurn": {
+            "types": [
+              "land"
+            ]
+          }
+        },
+        "then": [
+          {
+            "gainLife": 8,
+            "who": "target"
+          }
+        ],
+        "else": [
+          {
+            "gainLife": 4,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player gains 4 life.\nLandfall — If you had a land enter the battlefield under your control this turn, that player gains 8 life instead."
+  }
+}

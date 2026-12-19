@@ -1,0 +1,38 @@
+{
+  "name": "Stone Idol Trap",
+  "costReductionPer": {
+    "types": [
+      "creature"
+    ],
+    "attacking": true,
+    "controller": "any"
+  },
+  "spell": {
+    "effects": [
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Construct",
+          "types": "Artifact Creature — Construct",
+          "power": 6,
+          "toughness": 12,
+          "colors": [],
+          "keywords": [
+            "Trample"
+          ]
+        }
+      },
+      {
+        "atNextEndStepOf": "you",
+        "about": "created",
+        "effects": [
+          {
+            "exile": "triggered"
+          }
+        ],
+        "text": "At the beginning of your next end step, exile it."
+      }
+    ],
+    "text": "This spell costs {1} less to cast for each attacking creature.\nCreate a 6/12 colorless Construct artifact creature token with trample. Exile it at the beginning of your next end step."
+  }
+}

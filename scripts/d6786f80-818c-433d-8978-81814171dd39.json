@@ -1,0 +1,41 @@
+{
+  "name": "Wind Zendikon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "setPower": 2,
+        "setToughness": 2,
+        "setColors": [
+          "U"
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Enchanted land is a 2/2 blue Elemental creature with flying. It's still a land."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "bounce": "triggered"
+        }
+      ],
+      "text": "When enchanted land dies, return that card to its owner's hand."
+    }
+  ]
+}

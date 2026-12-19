@@ -1,0 +1,36 @@
+{
+  "name": "Dead Reckoning",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      },
+      "creature"
+    ],
+    "effects": [
+      {
+        "may": "Put that card on top of your library?",
+        "effects": [
+          {
+            "toLibrary": "target",
+            "top": true
+          },
+          {
+            "damage": {
+              "power": "target"
+            },
+            "to": "target2"
+          }
+        ]
+      }
+    ],
+    "text": "You may put target creature card from your graveyard on top of your library. If you do, Dead Reckoning deals damage equal to that card's power to target creature."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bazaar Trader",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "player",
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "land"
+            ]
+          },
+          "text": "target artifact, creature, or land you control"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target2",
+          "to": "target"
+        }
+      ],
+      "text": "{T}: Target player gains control of target artifact, creature, or land you control."
+    }
+  ]
+}

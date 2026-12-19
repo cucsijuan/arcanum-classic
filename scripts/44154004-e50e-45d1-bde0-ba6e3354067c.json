@@ -1,0 +1,41 @@
+{
+  "name": "Guardian Zendikon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Wall"
+        ],
+        "setPower": 2,
+        "setToughness": 6,
+        "setColors": [
+          "W"
+        ],
+        "keywords": [
+          "Defender"
+        ]
+      },
+      "text": "Enchanted land is a 2/6 white Wall creature with defender. It's still a land."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "bounce": "triggered"
+        }
+      ],
+      "text": "When enchanted land dies, return that card to its owner's hand."
+    }
+  ]
+}

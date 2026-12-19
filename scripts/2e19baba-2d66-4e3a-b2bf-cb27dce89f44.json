@@ -1,0 +1,42 @@
+{
+  "name": "Quest for the Goblin Lord",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Goblin"
+      },
+      "effects": [
+        {
+          "may": "Put a quest counter on Quest for the Goblin Lord?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Goblin you control enters, you may put a quest counter on this enchantment."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "while": {
+          "counters": 5,
+          "kind": "quest"
+        },
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "As long as this enchantment has five or more quest counters on it, creatures you control get +2/+0."
+    }
+  ]
+}

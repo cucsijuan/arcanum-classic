@@ -1,0 +1,48 @@
+{
+  "name": "Twitch",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "land"
+          ]
+        },
+        "text": "target artifact, creature, or land"
+      }
+    ],
+    "effects": [
+      {
+        "chooseEffect": [
+          {
+            "text": "Tap it",
+            "effects": [
+              {
+                "tap": "target"
+              }
+            ]
+          },
+          {
+            "text": "Untap it",
+            "effects": [
+              {
+                "untap": "target"
+              }
+            ]
+          },
+          {
+            "text": "Neither",
+            "effects": []
+          }
+        ]
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "You may tap or untap target artifact, creature, or land.\nDraw a card."
+  }
+}

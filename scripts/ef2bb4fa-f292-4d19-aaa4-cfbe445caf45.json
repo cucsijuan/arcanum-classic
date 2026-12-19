@@ -1,0 +1,30 @@
+{
+  "name": "Quicksand",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true,
+            "without": "Flying"
+          },
+          "text": "target attacking creature without flying"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{T}, Sacrifice this land: Target attacking creature without flying gets -1/-2 until end of turn."
+    }
+  ]
+}

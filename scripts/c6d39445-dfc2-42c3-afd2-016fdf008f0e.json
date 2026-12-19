@@ -1,0 +1,28 @@
+{
+  "name": "Slavering Nulls",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "control": {
+          "subtype": "Swamp",
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "may": "Have that player discard a card?",
+          "effects": [
+            {
+              "discard": 1,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, if you control a Swamp, you may have that player discard a card."
+    }
+  ]
+}

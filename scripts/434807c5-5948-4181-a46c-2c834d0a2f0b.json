@@ -1,0 +1,59 @@
+{
+  "name": "Quest for Ula's Temple",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "revealTop": {
+            "types": [
+              "creature"
+            ]
+          },
+          "optional": true,
+          "lookFirst": true,
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may look at the top card of your library. If it's a creature card, you may reveal it and put a quest counter on this enchantment."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "counters": 3,
+        "kind": "quest"
+      },
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "anyOf": [
+              {
+                "subtype": "Kraken"
+              },
+              {
+                "subtype": "Leviathan"
+              },
+              {
+                "subtype": "Octopus"
+              },
+              {
+                "subtype": "Serpent"
+              }
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "At the beginning of each end step, if there are three or more quest counters on this enchantment, you may put a Kraken, Leviathan, Octopus, or Serpent creature card from your hand onto the battlefield."
+    }
+  ]
+}

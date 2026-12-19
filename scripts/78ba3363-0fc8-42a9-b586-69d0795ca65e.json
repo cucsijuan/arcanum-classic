@@ -1,0 +1,46 @@
+{
+  "name": "Hammer of Ruin",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "targets": [
+        {
+          "kind": "artifact",
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "controlledByTriggeredPlayer": true,
+          "text": "target Equipment that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy target Equipment that player controls?",
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, you may destroy target Equipment that player controls."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Tideforce Elemental",
+  "abilities": [
+    {
+      "cost": "{U}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Tap it",
+              "effects": [
+                {
+                  "tap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Untap it",
+              "effects": [
+                {
+                  "untap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Neither",
+              "effects": []
+            }
+          ]
+        }
+      ],
+      "text": "{U}, {T}: You may tap or untap another target creature."
+    },
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "may": "Untap this creature?",
+          "effects": [
+            {
+              "untap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may untap this creature."
+    }
+  ]
+}

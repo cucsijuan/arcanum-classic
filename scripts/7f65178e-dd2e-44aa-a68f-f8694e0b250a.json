@@ -1,0 +1,53 @@
+{
+  "name": "Quest for the Nihil Stone",
+  "abilities": [
+    {
+      "trigger": "opponentDiscards",
+      "effects": [
+        {
+          "may": "Put a quest counter on Quest for the Nihil Stone?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "quest",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent discards a card, you may put a quest counter on this enchantment."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "all": [
+          {
+            "not": {
+              "atLeast": "triggeredPlayerHandSize",
+              "value": 1
+            }
+          },
+          {
+            "counters": 2,
+            "kind": "quest"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Have that player lose 5 life?",
+          "effects": [
+            {
+              "loseLife": 5,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, if that player has no cards in hand and this enchantment has two or more quest counters on it, you may have that player lose 5 life.",
+      "when": {
+        "not": "yourTurn"
+      }
+    }
+  ]
+}

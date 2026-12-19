@@ -1,0 +1,28 @@
+{
+  "name": "Rumbling Aftershocks",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "kicked": true
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "may": "Have this enchantment deal damage to any target equal to the number of times that spell was kicked?",
+          "effects": [
+            {
+              "damage": {
+                "quantity": "triggeredTimesKicked"
+              },
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a kicked spell, you may have this enchantment deal damage to any target equal to the number of times that spell was kicked."
+    }
+  ]
+}

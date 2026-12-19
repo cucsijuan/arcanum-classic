@@ -1,0 +1,26 @@
+{
+  "name": "Spell Contortion",
+  "multikicker": "{1}{U}",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "playerMayPay": 2,
+        "who": "targetController",
+        "ifNot": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "draw": {
+          "quantity": "timesKicked"
+        }
+      }
+    ],
+    "text": "Counter target spell unless its controller pays {2}. Draw a card for each time this spell was kicked."
+  }
+}

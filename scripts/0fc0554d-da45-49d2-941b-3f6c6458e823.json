@@ -1,0 +1,39 @@
+{
+  "name": "Refraction Trap",
+  "alternativeCost": {
+    "cost": "{W}",
+    "if": {
+      "opponentCastSpellThisTurn": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "colors": [
+          "R"
+        ]
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "preventNextFromChosenSource": {
+          "amount": 3,
+          "andYourPermanents": true,
+          "immediately": true,
+          "effects": [
+            {
+              "damage": "triggerAmount",
+              "to": "target"
+            }
+          ],
+          "text": "If damage is prevented this way, Refraction Trap deals that much damage to any target."
+        }
+      }
+    ],
+    "text": "Prevent the next 3 damage that a source of your choice would deal to you and/or permanents you control this turn. If damage is prevented this way, Refraction Trap deals that much damage to any target."
+  }
+}
