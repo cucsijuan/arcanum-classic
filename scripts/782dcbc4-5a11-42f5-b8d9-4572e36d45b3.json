@@ -1,0 +1,38 @@
+{
+  "name": "Summoner's Pact",
+  "spell": {
+    "effects": [
+      {
+        "search": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "G"
+          ]
+        },
+        "to": "hand",
+        "reveal": true
+      },
+      {
+        "atNextUpkeep": {
+          "effects": [
+            {
+              "mayPay": "Pay {2}{G}{G}? (If you don't, you lose the game.)",
+              "mana": "{2}{G}{G}",
+              "effects": [],
+              "else": [
+                {
+                  "loseGame": true
+                }
+              ]
+            }
+          ],
+          "text": "At the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game."
+        },
+        "yours": true
+      }
+    ],
+    "text": "Search your library for a green creature card, reveal it, put it into your hand, then shuffle.\nAt the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game."
+  }
+}

@@ -156,6 +156,8 @@
   // practice post.
   "forum": {
     "name": "TCG Forum",
+    // Steps of the circuit announced but not held yet: the forum's spotlight lists them last, "(coming soon)".
+    "circuitComingSoon": ["International tournament"],
     "anteTitles": [
       "Anyone up for an ante game?", "Playing for keeps tonight", "LF ante opponent, bring your best", "Ante match? I've got trades to make",
       "Feeling lucky? Ante game today", "Put a card on the table and let's play", "Ante tonight, winner takes both", "Who wants to risk a rare?"
@@ -566,7 +568,7 @@
       // The circuit's first step: the first weekend of every month, Friday to Sunday (the rounds can be played on any of
       // the three days). Swiss rounds by attendance (16 to 64 players), best of three, then a top 8. The winner (and the
       // finalist when 33 or more played) is invited to the next regional championship.
-      "id": "regional-qualifier", "name": "Regional qualifier", "when": "firstFriday", "days": 3, "kind": "constructed", "format": "standard",
+      "id": "regional-qualifier", "name": "Regional qualifier", "when": "firstFriday", "days": 3, "kind": "constructed", "format": "standard", "circuit": true,
       "players": 16, "playersMax": 64, "rounds": 0, "bestOf": 3, "topCut": 8, "roundMinutes": 50, "entry": 4000,
       // The visitors' decks.
       "decks": ["std-azorius-control", "std-azorius-fliers", "std-boros-dragons", "std-boros-fliers", "std-dimir-control", "std-dimir-reanimator", "std-dimir-tempo", "std-four-color-control",
@@ -586,7 +588,7 @@
       // invitation. 14 Swiss rounds, best of three; after round 8 (day 1) only the players with 18 points (6-2) or better
       // play on; then a top 8.
       "id": "regional-championship", "name": "Regional championship", "when": "thirdSaturday", "months": [3, 6, 9, 12], "days": 2,
-      "kind": "constructed", "format": "standard", "invitational": true, "tournamentMat": true,
+      "kind": "constructed", "format": "standard", "invitational": true, "tournamentMat": true, "circuit": true,
       "players": 128, "playersMax": 256, "rounds": 14, "cutAfter": 8, "cutPoints": 18, "bestOf": 3, "topCut": 8, "roundMinutes": 50, "entry": 7500,
       // The visitors' decks.
       "decks": ["std-azorius-control", "std-azorius-fliers", "std-boros-dragons", "std-boros-fliers", "std-dimir-control", "std-dimir-reanimator", "std-dimir-tempo", "std-four-color-control",

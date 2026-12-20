@@ -186,6 +186,8 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   doesn't support yet are replaced by a card that does the same job in that deck's plan (found by searching for cards with the same
   effect), at a close cost and in the deck's colors, not just any card of the color. Each file's header lists the replacements.
   Refresh them when the format changes.
+- Competitive Modern decks: `decks/mod-<archetype>.txt` (no set code), the same way and with the same header line, from a current tournament
+  list. The Sunday Modern event takes them as its visitors' `decks` (`career/season.json`); the Standard night takes the `std-*` decks.
 - Commander precons: the official decklists as `decks/<code>-<name>.txt`, with the "official decklist" header line. The exact list,
   with collector numbers, foil flags and the basic land printings, can be taken from the deck files a public card database publishes (they list each card's set, number and finish).
   When the printed product has a misprint that a deck can't legally play (for example, a duplicate nonbasic card in a singleton deck),

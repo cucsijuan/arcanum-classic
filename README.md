@@ -20,7 +20,7 @@ builds the zip. It checks out the game repository's `main` branch to run `tools/
 | `sources.json` | Card data, image, commander statistics and deck search sources. The release workflow downloads the card data from them; the game downloads it only when a zip doesn't bring `card-data.bin`, and fetches the images and the rest at runtime |
 | `scripts/` | Card ability scripts |
 | `formats/` | Deck construction rules |
-| `decks/` | Decks: archetype decks per set, competitive Standard decks, and official decks (starter decks, precons) |
+| `decks/` | Decks: archetype decks per set, competitive Standard and Modern decks, and official decks (starter decks, precons) |
 | `sets/` | Card sets: their cards, how their boosters are made (sheets and slots) and limited settings |
 | `ratings/` | Draft statistics per set (from `tools/draft_ratings.py`), a community pick order (from `tools/pick_order_ratings.py`), or win rates from games between the computer players (`BotDraftTests` in the game repository) |
 | `cubes/` | Cube lists for cube drafts (deck-list format) |
