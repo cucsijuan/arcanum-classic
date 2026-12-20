@@ -1,0 +1,44 @@
+{
+  "name": "Shrine of Boundless Growth",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a green spell, put a charge counter on this artifact."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "G"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a green spell, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{T}, sacrifice",
+      "effects": [
+        {
+          "addMana": "{C}",
+          "times": {
+            "counters": "charge"
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Add {C} for each charge counter on this artifact."
+    }
+  ]
+}

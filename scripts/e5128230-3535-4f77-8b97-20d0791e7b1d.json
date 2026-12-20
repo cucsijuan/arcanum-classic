@@ -1,0 +1,24 @@
+{
+  "name": "Psychic Surgery",
+  "abilities": [
+    {
+      "trigger": "opponentShufflesLibrary",
+      "effects": [
+        {
+          "may": "Look at the top two cards of that library?",
+          "effects": [
+            {
+              "lookAtTop": 2,
+              "of": "triggeredPlayer",
+              "to": "exile",
+              "take": 1,
+              "rest": "top",
+              "restAnyOrder": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent shuffles their library, you may look at the top two cards of that library. You may exile one of those cards. Then put the rest on top of that library in any order."
+    }
+  ]
+}

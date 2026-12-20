@@ -1,0 +1,24 @@
+{
+  "name": "Corrupted Resolve",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "if": {
+          "atLeast": {
+            "poisonCounters": "targetController"
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "counter": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Counter target spell if its controller is poisoned."
+  }
+}

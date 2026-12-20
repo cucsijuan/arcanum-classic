@@ -1,0 +1,28 @@
+{
+  "name": "Furnace Scamp",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Sacrifice this creature to have it deal 3 damage to that player?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "damage": 3,
+                  "to": "triggeredPlayer"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may sacrifice it. If you do, this creature deals 3 damage to that player."
+    }
+  ]
+}

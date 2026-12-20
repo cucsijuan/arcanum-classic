@@ -1,0 +1,25 @@
+{
+  "name": "Vorinclex, Voice of Hunger",
+  "extraManaFromLands": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Whenever you tap a land for mana, add one mana of any type that land produced."
+    },
+    {
+      "trigger": "opponentTapsLandForMana",
+      "effects": [
+        {
+          "skipNextUntap": "triggered"
+        }
+      ],
+      "text": "Whenever an opponent taps a land for mana, that land doesn't untap during its controller's next untap step."
+    }
+  ]
+}

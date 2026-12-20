@@ -1,0 +1,30 @@
+{
+  "name": "Whispering Specter",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Sacrifice this creature to have that player discard a card for each poison counter they have?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "discard": {
+                    "poisonCounters": "triggeredPlayer"
+                  },
+                  "who": "triggeredPlayer"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may sacrifice it. If you do, that player discards a card for each poison counter they have."
+    }
+  ]
+}

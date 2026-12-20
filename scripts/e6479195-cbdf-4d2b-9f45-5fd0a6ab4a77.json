@@ -1,0 +1,41 @@
+{
+  "name": "Arm with Aether",
+  "spell": {
+    "effects": [
+      {
+        "become": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "abilities": [
+          {
+            "trigger": "dealsDamageToOpponent",
+            "targets": [
+              {
+                "kind": "creature",
+                "controlledByTriggeredPlayer": true,
+                "text": "target creature that player controls"
+              }
+            ],
+            "effects": [
+              {
+                "may": "Return the target creature to its owner's hand?",
+                "effects": [
+                  {
+                    "bounce": "target"
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature deals damage to an opponent, you may return target creature that player controls to its owner's hand."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, creatures you control gain \"Whenever this creature deals damage to an opponent, you may return target creature that player controls to its owner's hand.\""
+  }
+}

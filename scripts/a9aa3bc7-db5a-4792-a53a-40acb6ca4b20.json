@@ -1,0 +1,54 @@
+{
+  "name": "Bludgeon Brawl",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "artifact"
+          ],
+          "not": [
+            "creature"
+          ],
+          "notSubtype": "Equipment"
+        },
+        "addSubtypes": [
+          "Equipment"
+        ],
+        "grants": [
+          {
+            "cost": "{X}",
+            "xIs": {
+              "manaValue": "self"
+            },
+            "sorcery": true,
+            "equip": true,
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "attach": "target"
+              }
+            ],
+            "text": "Equip {X}"
+          },
+          {
+            "static": {
+              "affects": "equipped",
+              "pump": [
+                {
+                  "manaValue": "self"
+                },
+                0
+              ]
+            },
+            "text": "Equipped creature gets +X/+0, where X is this artifact's mana value."
+          }
+        ]
+      },
+      "text": "Each noncreature, non-Equipment artifact is an Equipment with equip {X} and \"Equipped creature gets +X/+0,\" where X is that artifact's mana value."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Exclusion Ritual",
+  "playersCantCastExiledName": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "Imprint — When this enchantment enters, exile target nonland permanent."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Players can't cast spells with the same name as the exiled card."
+    }
+  ]
+}

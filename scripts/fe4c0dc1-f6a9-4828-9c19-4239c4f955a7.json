@@ -1,0 +1,39 @@
+{
+  "name": "Invader Parasite",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "any",
+          "text": "target land"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "Imprint — When this creature enters, exile target land."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "opponent",
+        "sameNameAsExiledWithSource": true
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredController"
+        }
+      ],
+      "text": "Whenever a land an opponent controls with the same name as the exiled card enters, this creature deals 2 damage to that player."
+    }
+  ]
+}

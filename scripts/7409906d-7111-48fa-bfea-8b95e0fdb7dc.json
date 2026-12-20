@@ -1,0 +1,26 @@
+{
+  "name": "Rot Wolf",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "damagedBySource": true
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature dealt damage by Rot Wolf this turn dies, you may draw a card."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Mortis Dogs",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature attacks, it gets +2/+0 until end of turn."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "loseLife": {
+            "power": "self"
+          },
+          "who": "target"
+        }
+      ],
+      "text": "When this creature dies, target player loses life equal to its power."
+    }
+  ]
+}

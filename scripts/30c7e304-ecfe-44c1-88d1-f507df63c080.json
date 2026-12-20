@@ -1,0 +1,34 @@
+{
+  "name": "Blind Zealot",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Sacrifice this creature to destroy the target creature?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "destroy": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may sacrifice it. If you do, destroy target creature that player controls."
+    }
+  ]
+}

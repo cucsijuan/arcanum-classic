@@ -1,0 +1,23 @@
+{
+  "name": "Enslave",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "givesControl": true
+      },
+      "text": "You control enchanted creature."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "attachedOwner",
+          "from": "attached"
+        }
+      ],
+      "text": "At the beginning of your upkeep, enchanted creature deals 1 damage to its owner."
+    }
+  ]
+}

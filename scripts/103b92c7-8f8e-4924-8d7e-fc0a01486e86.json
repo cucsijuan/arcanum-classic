@@ -1,0 +1,38 @@
+{
+  "name": "Auriok Survivors",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "target Equipment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the target Equipment card to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "target"
+            },
+            {
+              "may": "Attach it to this creature?",
+              "effects": [
+                {
+                  "attach": "enteredThisWay",
+                  "to": "self"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may return target Equipment card from your graveyard to the battlefield. If you do, you may attach it to this creature."
+    }
+  ]
+}

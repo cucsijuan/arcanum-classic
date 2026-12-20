@@ -1,0 +1,43 @@
+{
+  "name": "Precursor Golem",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Golem",
+            "types": "Artifact Creature — Golem",
+            "power": 3,
+            "toughness": 3,
+            "colors": []
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 3/3 colorless Golem artifact creature tokens."
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "singleTarget": true,
+        "controller": "any"
+      },
+      "spellTargets": {
+        "subtype": "Golem"
+      },
+      "effects": [
+        {
+          "copyForEachOtherCreatureItCouldTarget": {
+            "subtype": "Golem"
+          }
+        }
+      ],
+      "text": "Whenever a player casts an instant or sorcery spell that targets only a single Golem, that player copies that spell for each other Golem that spell could target. Each copy targets a different one of those Golems."
+    }
+  ]
+}

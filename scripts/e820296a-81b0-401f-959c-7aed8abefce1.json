@@ -1,0 +1,48 @@
+{
+  "name": "Entomber Exarch",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Return target creature card from your graveyard to your hand.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "text": "target creature card from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target opponent reveals their hand. You choose a noncreature card from it. That player discards that card.",
+          "targets": [
+            "opponent"
+          ],
+          "effects": [
+            {
+              "discardChosen": "target",
+              "filter": {
+                "not": [
+                  "creature"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —\n• Return target creature card from your graveyard to your hand.\n• Target opponent reveals their hand. You choose a noncreature card from it. That player discards that card."
+    }
+  ]
+}

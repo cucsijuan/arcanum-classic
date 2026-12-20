@@ -1,0 +1,56 @@
+{
+  "name": "Apostle's Blessing",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature you control"
+      }
+    ],
+    "effects": [
+      {
+        "chooseEffect": [
+          {
+            "text": "Protection from artifacts",
+            "effects": [
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "target",
+                "protectionFromTypes": [
+                  "artifact"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Protection from the color of your choice",
+            "effects": [
+              {
+                "chooseColor": true
+              },
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "target",
+                "protectionFromChosenColor": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target artifact or creature you control gains protection from artifacts or from the color of your choice until end of turn."
+  }
+}

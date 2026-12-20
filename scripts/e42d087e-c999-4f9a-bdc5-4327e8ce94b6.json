@@ -1,0 +1,28 @@
+{
+  "name": "Numbing Dose",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Doesn't untap"
+        ]
+      },
+      "text": "Enchanted permanent doesn't untap during its controller's untap step."
+    },
+    {
+      "trigger": "enchantedControllersUpkeep",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of the upkeep of enchanted permanent's controller, that player loses 1 life."
+    }
+  ]
+}

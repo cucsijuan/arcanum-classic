@@ -1,0 +1,39 @@
+{
+  "name": "Postmortem Lunge",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "manaValueIsX": true
+        },
+        "text": "target creature card with mana value X from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "become": "enteredThisWay",
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      },
+      {
+        "atNextEndStepAbout": "enteredThisWay",
+        "effects": [
+          {
+            "exile": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature card with mana value X from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Brutalizer Exarch",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Search your library for a creature card, reveal it, then shuffle and put that card on top.",
+          "effects": [
+            {
+              "search": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "to": "top",
+              "reveal": true
+            }
+          ]
+        },
+        {
+          "text": "Put target noncreature permanent on the bottom of its owner's library.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "not": [
+                  "creature"
+                ]
+              },
+              "text": "target noncreature permanent"
+            }
+          ],
+          "effects": [
+            {
+              "toLibrary": "target",
+              "bottom": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —\n• Search your library for a creature card, reveal it, then shuffle and put that card on top.\n• Put target noncreature permanent on the bottom of its owner's library."
+    }
+  ]
+}

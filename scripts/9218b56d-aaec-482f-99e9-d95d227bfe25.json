@@ -1,0 +1,44 @@
+{
+  "name": "Sheoldred, Whispering One",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "At the beginning of your upkeep, return target creature card from your graveyard to the battlefield."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice."
+    }
+  ]
+}

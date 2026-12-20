@@ -1,0 +1,48 @@
+{
+  "name": "Conversion Chamber",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "{2}, {T}: Exile target artifact card from a graveyard. Put a charge counter on this artifact."
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:1:charge",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Phyrexian Golem",
+            "types": "Artifact Creature — Phyrexian Golem",
+            "power": 3,
+            "toughness": 3,
+            "colors": [],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "{2}, {T}, Remove a charge counter from this artifact: Create a 3/3 colorless Phyrexian Golem artifact creature token."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Shrine of Limitless Power",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a black spell, put a charge counter on this artifact."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "B"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a black spell, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{4}, {T}, sacrifice",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "discard": {
+            "counters": "charge"
+          },
+          "who": "target"
+        }
+      ],
+      "text": "{4}, {T}, Sacrifice this artifact: Target player discards a card for each charge counter on this artifact."
+    }
+  ]
+}

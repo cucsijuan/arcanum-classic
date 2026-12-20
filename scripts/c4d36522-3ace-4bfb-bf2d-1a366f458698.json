@@ -1,0 +1,47 @@
+{
+  "name": "Suture Priest",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature you control enters, you may gain 1 life."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "may": "Have that player lose 1 life?",
+          "effects": [
+            {
+              "loseLife": 1,
+              "who": "triggeredController"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature an opponent controls enters, you may have that player lose 1 life."
+    }
+  ]
+}

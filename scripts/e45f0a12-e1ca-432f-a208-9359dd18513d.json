@@ -1,0 +1,23 @@
+{
+  "name": "Rage Extractor",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "phyrexianManaInCost": true
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "manaValue": "triggered"
+          },
+          "to": "target"
+        }
+      ],
+      "text": "Whenever you cast a spell with {P} in its mana cost, this artifact deals damage equal to that spell's mana value to any target."
+    }
+  ]
+}

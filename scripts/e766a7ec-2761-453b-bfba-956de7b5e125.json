@@ -1,0 +1,40 @@
+{
+  "name": "Chancellor of the Spires",
+  "openingHandReveal": {
+    "trigger": "eachUpkeep",
+    "effects": [
+      {
+        "mill": 7,
+        "who": "opponents"
+      }
+    ],
+    "text": "You may reveal this card from your opening hand. If you do, at the beginning of the first upkeep, each opponent mills seven cards."
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyard": {},
+          "card": "target",
+          "free": true,
+          "noExile": true
+        }
+      ],
+      "text": "When this creature enters, you may cast target instant or sorcery card from an opponent's graveyard without paying its mana cost."
+    }
+  ]
+}

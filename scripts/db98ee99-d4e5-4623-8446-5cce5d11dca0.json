@@ -1,0 +1,27 @@
+{
+  "name": "Impaler Shrike",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Sacrifice this creature to draw three cards?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "draw": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may sacrifice it. If you do, draw three cards."
+    }
+  ]
+}

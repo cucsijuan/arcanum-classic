@@ -1,0 +1,49 @@
+{
+  "name": "Trigon of Infestation",
+  "entersWithCounters": 3,
+  "entersWithCounterKind": "charge",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "This artifact enters with three charge counters on it."
+    },
+    {
+      "cost": "{G}{G}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{G}{G}, {T}: Put a charge counter on this artifact."
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:1:charge",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Phyrexian Insect",
+            "types": "Creature — Phyrexian Insect",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Infect"
+            ]
+          }
+        }
+      ],
+      "text": "{2}, {T}, Remove a charge counter from this artifact: Create a 1/1 green Phyrexian Insect creature token with infect."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Gremlin Mine",
+  "abilities": [
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 4,
+          "to": "target"
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice this artifact: It deals 4 damage to target artifact creature."
+    },
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact"
+        }
+      ],
+      "effects": [
+        {
+          "removeUpToCounters": 4,
+          "from": "target",
+          "kind": "charge"
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice this artifact: Remove up to four charge counters from target noncreature artifact."
+    }
+  ]
+}

@@ -199,6 +199,8 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   they are not sold: they are listed in `career/career.json` as `giftDecks` (see *Career*), one entry per file.
   Intro Packs (a 41-card deck sold with a booster) are `decks/<code>-theme-<name>.txt` like theme decks. List each one in the career
   precons with `"boosters": 1, "boosterSet": "<code>"` and its retail price, so the store sells the deck with its booster.
+  Event Decks (a 60-card deck with a 15-card sideboard, sold alone) are `decks/<code>-theme-<name>.txt` with a `Sideboard` section, listed
+  in the career precons with their retail price and no booster.
 
 ## 7. Draft ratings
 

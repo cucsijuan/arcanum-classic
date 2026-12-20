@@ -1,0 +1,26 @@
+{
+  "name": "Isolation Cell",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "playerMayPay": 2,
+          "who": "triggeredPlayer",
+          "ifNot": [
+            {
+              "loseLife": 2,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent casts a creature spell, that player loses 2 life unless they pay {2}."
+    }
+  ]
+}

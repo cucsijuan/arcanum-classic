@@ -1,0 +1,52 @@
+{
+  "name": "Karn Liberated",
+  "abilities": [
+    {
+      "cost": "+4",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileFromOwnHand": 1,
+          "who": "target",
+          "linked": true
+        }
+      ],
+      "text": "+4: Target player exiles a card from their hand."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "−3: Exile target permanent."
+    },
+    {
+      "cost": "-14",
+      "effects": [
+        {
+          "restartGame": true,
+          "keepExiledWithSource": {
+            "types": [
+              "artifact",
+              "battle",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker"
+            ],
+            "notSubtype": "Aura"
+          }
+        }
+      ],
+      "text": "−14: Restart the game, leaving in exile all non-Aura permanent cards exiled with Karn. Then put those cards onto the battlefield under your control."
+    }
+  ]
+}

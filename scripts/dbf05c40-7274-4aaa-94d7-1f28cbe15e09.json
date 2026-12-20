@@ -1,0 +1,25 @@
+{
+  "name": "Omen Machine",
+  "playersCantDraw": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Players can't draw cards."
+    },
+    {
+      "trigger": "eachDrawStep",
+      "effects": [
+        {
+          "exileTopLandOrCastFree": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each player's draw step, that player exiles the top card of their library. If it's a land card, the player puts it onto the battlefield. Otherwise, the player casts it without paying its mana cost if able."
+    }
+  ]
+}

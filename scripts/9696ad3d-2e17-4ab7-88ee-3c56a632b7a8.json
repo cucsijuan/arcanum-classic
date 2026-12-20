@@ -1,0 +1,51 @@
+{
+  "name": "Shrine of Loyal Legions",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a white spell, put a charge counter on this artifact."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "W"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a white spell, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{3}, {T}, sacrifice",
+      "effects": [
+        {
+          "tokens": {
+            "counters": "charge"
+          },
+          "token": {
+            "name": "Phyrexian Myr",
+            "types": "Artifact Creature — Phyrexian Myr",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "keywords": []
+          }
+        }
+      ],
+      "text": "{3}, {T}, Sacrifice this artifact: Create a 1/1 colorless Phyrexian Myr artifact creature token for each charge counter on this artifact."
+    }
+  ]
+}

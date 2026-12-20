@@ -1,0 +1,46 @@
+{
+  "name": "Shrine of Piercing Vision",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a blue spell, put a charge counter on this artifact."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "charge",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep and whenever you cast a blue spell, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{T}, sacrifice",
+      "effects": [
+        {
+          "lookAtTop": {
+            "counters": "charge"
+          },
+          "take": 1,
+          "required": true,
+          "rest": "bottomAnyOrder"
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Look at the top X cards of your library, where X is the number of charge counters on this artifact. Put one of those cards into your hand and the rest on the bottom of your library in any order."
+    }
+  ]
+}

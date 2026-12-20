@@ -1,0 +1,35 @@
+{
+  "name": "Ichor Explosion",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          {
+            "quantity": "sacrificedPower",
+            "times": -1
+          },
+          {
+            "quantity": "sacrificedPower",
+            "times": -1
+          }
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        }
+      }
+    ],
+    "text": "As an additional cost to cast this spell, sacrifice a creature.\nAll creatures get -X/-X until end of turn, where X is the sacrificed creature's power."
+  }
+}

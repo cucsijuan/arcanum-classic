@@ -1,0 +1,95 @@
+{
+  "name": "Golem Artisan",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{2}: Target artifact creature gets +1/+1 until end of turn."
+    },
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Flying",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Flying"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Trample",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Trample"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Haste",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "target",
+                  "keywords": [
+                    "Haste"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}: Target artifact creature gains your choice of flying, trample, or haste until end of turn."
+    }
+  ]
+}
