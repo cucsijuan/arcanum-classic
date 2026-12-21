@@ -1,0 +1,37 @@
+{
+  "name": "Pardic Dragon",
+  "abilities": [
+    {
+      "cost": "{R}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{R}: This creature gets +1/+0 until end of turn."
+    },
+    {
+      "trigger": "opponentCastsSpell",
+      "whileSuspended": true,
+      "effects": [
+        {
+          "may": "Put a time counter on Pardic Dragon?",
+          "who": "triggeredPlayer",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "time",
+              "what": "self",
+              "by": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, if this card is suspended, that player may put a time counter on this card."
+    }
+  ]
+}

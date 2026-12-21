@@ -1,0 +1,73 @@
+{
+  "name": "Cytoplast Root-Kin",
+  "entersWithCounters": 4,
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "if": {
+        "counters": 1
+      },
+      "effects": [
+        {
+          "may": "Move a +1/+1 counter from this creature onto the creature that entered?",
+          "effects": [
+            {
+              "moveCounter": {
+                "kind": "+1/+1",
+                "from": "self",
+                "to": "triggered"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Graft 4 (This creature enters with four +1/+1 counters on it. Whenever another creature enters, you may move a +1/+1 counter from this creature onto it.)"
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "other": true,
+              "controller": "you",
+              "hasCounters": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on each other creature you control with a +1/+1 counter on it."
+    },
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "moveCounter": {
+            "kind": "+1/+1",
+            "from": "target",
+            "to": "self"
+          }
+        }
+      ],
+      "text": "{2}: Move a +1/+1 counter from target creature you control onto this creature."
+    }
+  ]
+}

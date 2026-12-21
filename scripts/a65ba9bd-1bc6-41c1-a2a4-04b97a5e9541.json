@@ -1,0 +1,60 @@
+{
+  "name": "Helium Squirter",
+  "entersWithCounters": 3,
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "if": {
+        "counters": 1
+      },
+      "effects": [
+        {
+          "may": "Move a +1/+1 counter from this creature onto the creature that entered?",
+          "effects": [
+            {
+              "moveCounter": {
+                "kind": "+1/+1",
+                "from": "self",
+                "to": "triggered"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Graft 3 (This creature enters with three +1/+1 counters on it. Whenever another creature enters, you may move a +1/+1 counter from this creature onto it.)"
+    },
+    {
+      "cost": "{1}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "hasCounterKind": "+1/+1"
+          },
+          "text": "target creature with a +1/+1 counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{1}: Target creature with a +1/+1 counter on it gains flying until end of turn."
+    }
+  ]
+}

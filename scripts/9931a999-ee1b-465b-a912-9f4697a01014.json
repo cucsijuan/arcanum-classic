@@ -1,0 +1,34 @@
+{
+  "name": "Pyromancer's Swath",
+  "damageBonus": {
+    "sources": {
+      "types": [
+        "instant",
+        "sorcery"
+      ],
+      "controller": "you"
+    },
+    "amount": 2
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "If an instant or sorcery source you control would deal damage to a permanent or player, it deals that much damage plus 2 to that permanent or player instead."
+    },
+    {
+      "trigger": "eachEndStep",
+      "effects": [
+        {
+          "discardHand": "you"
+        }
+      ],
+      "text": "At the beginning of each end step, discard your hand."
+    }
+  ]
+}

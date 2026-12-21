@@ -1,0 +1,42 @@
+{
+  "name": "Sporoloth Ancient",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "spore",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a spore counter on this creature."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "grants": [
+          {
+            "cost": "removeCounters:2:spore",
+            "effects": [
+              {
+                "tokens": 1,
+                "token": {
+                  "name": "Saproling",
+                  "types": "Creature — Saproling",
+                  "colors": [
+                    "G"
+                  ],
+                  "power": 1,
+                  "toughness": 1
+                }
+              }
+            ],
+            "text": "Remove two spore counters from this creature: Create a 1/1 green Saproling creature token."
+          }
+        ]
+      },
+      "text": "Creatures you control have \"Remove two spore counters from this creature: Create a 1/1 green Saproling creature token.\""
+    }
+  ]
+}

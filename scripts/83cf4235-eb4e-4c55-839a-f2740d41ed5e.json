@@ -1,0 +1,39 @@
+{
+  "name": "Pestermite",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "may": "Tap or untap target permanent?",
+          "effects": [
+            {
+              "chooseEffect": [
+                {
+                  "text": "Tap it",
+                  "effects": [
+                    {
+                      "tap": "target"
+                    }
+                  ]
+                },
+                {
+                  "text": "Untap it",
+                  "effects": [
+                    {
+                      "untap": "target"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may tap or untap target permanent."
+    }
+  ]
+}

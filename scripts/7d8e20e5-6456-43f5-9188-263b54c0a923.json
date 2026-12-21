@@ -1,0 +1,30 @@
+{
+  "name": "Carnage Gladiator",
+  "abilities": [
+    {
+      "trigger": "creatureBlocks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever a creature blocks, that creature's controller loses 1 life."
+    },
+    {
+      "cost": "{1}{B}{R}",
+      "effects": [
+        {
+          "regenerate": "self"
+        }
+      ],
+      "text": "{1}{B}{R}: Regenerate this creature."
+    }
+  ]
+}

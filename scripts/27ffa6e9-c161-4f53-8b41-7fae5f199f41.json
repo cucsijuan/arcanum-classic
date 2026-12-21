@@ -1,0 +1,35 @@
+{
+  "name": "Kataki, War's Wage",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "artifact"
+          ],
+          "controller": "any"
+        },
+        "grants": [
+          {
+            "trigger": "upkeep",
+            "effects": [
+              {
+                "mayPay": "Pay {1}?",
+                "mana": "{1}",
+                "effects": [],
+                "else": [
+                  {
+                    "sacrificeIt": "self"
+                  }
+                ]
+              }
+            ],
+            "text": "At the beginning of your upkeep, sacrifice this artifact unless you pay {1}."
+          }
+        ]
+      },
+      "text": "All artifacts have \"At the beginning of your upkeep, sacrifice this artifact unless you pay {1}.\""
+    }
+  ]
+}

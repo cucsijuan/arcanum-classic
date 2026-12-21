@@ -1,0 +1,51 @@
+{
+  "name": "Izzet Charm",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Counter target noncreature spell unless its controller pays {2}.",
+        "targets": [
+          {
+            "kind": "spell",
+            "filter": {
+              "not": [
+                "creature"
+              ]
+            },
+            "text": "target noncreature spell"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target",
+            "unlessPays": "{2}"
+          }
+        ]
+      },
+      {
+        "text": "Izzet Charm deals 2 damage to target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": 2,
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Draw two cards, then discard two cards.",
+        "effects": [
+          {
+            "draw": 2
+          },
+          {
+            "discard": 2
+          }
+        ]
+      }
+    ]
+  }
+}

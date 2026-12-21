@@ -1,0 +1,30 @@
+{
+  "name": "Arachnus Web",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "cantActivate": true
+      },
+      "text": "Enchanted creature can't attack or block, and its activated abilities can't be activated."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "attachedIs": {
+          "minPower": 4
+        }
+      },
+      "effects": [
+        {
+          "destroy": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, if enchanted creature's power is 4 or greater, destroy this Aura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Dynacharge",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Target creature you control gets +2/+0 until end of turn."
+  },
+  "overload": "{2}{R}",
+  "overloaded": {
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      }
+    ],
+    "text": "Each creature you control gets +2/+0 until end of turn."
+  }
+}

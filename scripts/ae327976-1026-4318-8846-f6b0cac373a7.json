@@ -1,0 +1,25 @@
+{
+  "name": "Death Rattle",
+  "delve": true,
+  "spell": {
+    "effects": [
+      {
+        "destroy": "target",
+        "noRegeneration": true
+      }
+    ],
+    "text": "Destroy target nongreen creature. It can't be regenerated.",
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "notColors": [
+            "G"
+          ]
+        },
+        "text": "target nongreen creature"
+      }
+    ]
+  }
+}

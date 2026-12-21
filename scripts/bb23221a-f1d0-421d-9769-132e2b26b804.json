@@ -1,0 +1,48 @@
+{
+  "name": "Waxmane Baku",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Spirit"
+          },
+          {
+            "subtype": "Arcane"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Put a ki counter on this creature?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "ki"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a Spirit or Arcane spell, you may put a ki counter on this creature."
+    },
+    {
+      "cost": "{1}, removeCounters:X:ki",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "countOf": "X",
+          "text": "X target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "eachTarget"
+        }
+      ],
+      "text": "{1}, Remove X ki counters from this creature: Tap X target creatures."
+    }
+  ]
+}

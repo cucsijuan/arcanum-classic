@@ -1,0 +1,57 @@
+{
+  "name": "Glint Hawk Idol",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Have this artifact become a 2/2 Bird artifact creature with flying until end of turn?",
+          "effects": [
+            {
+              "become": "self",
+              "power": 2,
+              "toughness": 2,
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Bird"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another artifact you control enters, you may have this artifact become a 2/2 Bird artifact creature with flying until end of turn."
+    },
+    {
+      "cost": "{W}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 2,
+          "toughness": 2,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Bird"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{W}: This artifact becomes a 2/2 Bird artifact creature with flying until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Hikari, Twilight Guardian",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Spirit"
+          },
+          {
+            "subtype": "Arcane"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Exile Hikari and return it at the beginning of the next end step?",
+          "effects": [
+            {
+              "flicker": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a Spirit or Arcane spell, you may exile Hikari. If you do, return it to the battlefield under its owner's control at the beginning of the next end step."
+    }
+  ]
+}

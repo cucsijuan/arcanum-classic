@@ -1,0 +1,40 @@
+{
+  "name": "Vengeful Rebirth",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "text": "target card from your graveyard"
+      },
+      "any"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "not": [
+              "land"
+            ]
+          }
+        },
+        "then": [
+          {
+            "damage": {
+              "manaValue": "target"
+            },
+            "to": "target2"
+          }
+        ]
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return target card from your graveyard to your hand. If you return a nonland card to your hand this way, Vengeful Rebirth deals damage equal to that card's mana value to any target.\nExile Vengeful Rebirth."
+  }
+}

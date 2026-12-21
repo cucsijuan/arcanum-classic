@@ -1,0 +1,29 @@
+{
+  "name": "Devouring Greed",
+  "additionalSacrificeAny": {
+    "subtype": "Spirit"
+  },
+  "sacrificeAnyNoReduction": true,
+  "xIsSacrificeCount": true,
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "loseLife": {
+          "sum": [
+            2,
+            "X",
+            "X"
+          ]
+        },
+        "who": "target"
+      },
+      {
+        "gainLife": "lifeLostThisWay"
+      }
+    ],
+    "text": "As an additional cost to cast this spell, you may sacrifice any number of Spirits.\nTarget player loses 2 life plus 2 life for each Spirit sacrificed this way. You gain that much life."
+  }
+}

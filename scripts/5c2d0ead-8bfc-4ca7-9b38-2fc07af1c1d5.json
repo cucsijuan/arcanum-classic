@@ -1,0 +1,27 @@
+{
+  "name": "Yosei, the Morning Star",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targets": [
+        "player",
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "upTo": 5,
+          "controlledByPlayerTarget": "target",
+          "text": "up to five target permanents that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "skipNextUntapStep": "target"
+        },
+        {
+          "tap": "eachTarget"
+        }
+      ],
+      "text": "When Yosei dies, target player skips their next untap step. Tap up to five target permanents that player controls."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Test of Faith",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "preventDamage": true,
+        "to": "target",
+        "next": 3,
+        "immediately": true,
+        "whenPrevented": [
+          {
+            "counters": "triggerAmount",
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Prevent the next 3 damage that would be dealt to target creature this turn. For each 1 damage prevented this way, put a +1/+1 counter on that creature."
+  }
+}

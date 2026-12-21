@@ -1,0 +1,36 @@
+{
+  "name": "Thornscape Battlemage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "kickedWith": 1
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": "target"
+        }
+      ],
+      "text": "When this creature enters, if it was kicked with its {R} kicker, it deals 2 damage to any target."
+    },
+    {
+      "trigger": "enters",
+      "if": {
+        "kickedWith": 2
+      },
+      "targets": [
+        "artifact"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, if it was kicked with its {W} kicker, destroy target artifact."
+    }
+  ]
+}

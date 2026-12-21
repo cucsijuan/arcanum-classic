@@ -1,0 +1,34 @@
+{
+  "name": "Falkenrath Aristocrat",
+  "abilities": [
+    {
+      "cost": "sacrificeAny:creature",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "if": {
+            "sacrificed": {
+              "subtype": "Human"
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Sacrifice a creature: This creature gains indestructible until end of turn. If the sacrificed creature was a Human, put a +1/+1 counter on this creature."
+    }
+  ]
+}

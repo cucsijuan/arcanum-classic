@@ -1,0 +1,27 @@
+{
+  "name": "Phthisis",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "loseLife": {
+          "sum": [
+            {
+              "power": "target"
+            },
+            {
+              "toughness": "target"
+            }
+          ]
+        },
+        "who": "targetController"
+      }
+    ],
+    "text": "Destroy target creature. Its controller loses life equal to its power plus its toughness."
+  }
+}

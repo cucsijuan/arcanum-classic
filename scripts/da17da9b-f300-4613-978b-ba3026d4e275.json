@@ -1,0 +1,30 @@
+{
+  "name": "Evil Twin",
+  "entersAsCopy": {
+    "types": [
+      "creature"
+    ],
+    "controller": "any"
+  },
+  "entersAsCopyAddAbilities": [
+    {
+      "cost": "{U}{B}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "namedLikeSource": true
+          },
+          "text": "target creature with the same name as this creature"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{U}{B}, {T}: Destroy target creature with the same name as this creature."
+    }
+  ]
+}

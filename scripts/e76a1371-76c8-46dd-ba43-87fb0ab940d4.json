@@ -1,0 +1,65 @@
+{
+  "name": "Pallid Mycoderm",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "spore",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a spore counter on this creature."
+    },
+    {
+      "cost": "removeCounters:3:spore",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Saproling",
+            "types": "Creature — Saproling",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Remove three spore counters from this creature: Create a 1/1 green Saproling creature token."
+    },
+    {
+      "cost": "sacrificeAny:creature",
+      "sacrificeFilter": {
+        "subtype": "Saproling"
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "anyOf": [
+                {
+                  "subtype": "Fungus"
+                },
+                {
+                  "subtype": "Saproling"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "text": "Sacrifice a Saproling: Each creature you control that's a Fungus or a Saproling gets +1/+1 until end of turn."
+    }
+  ]
+}

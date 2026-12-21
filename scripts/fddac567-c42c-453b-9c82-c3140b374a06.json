@@ -1,0 +1,33 @@
+{
+  "name": "Vedalken Shackles",
+  "mayNotUntap": true,
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "filter": {
+            "maxPowerFrom": {
+              "count": {
+                "types": [
+                  "land"
+                ],
+                "subtype": "Island",
+                "controller": "you"
+              }
+            }
+          },
+          "text": "target creature with power less than or equal to the number of Islands you control"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "whileSourceTapped": true
+        }
+      ],
+      "text": "{2}, {T}: Gain control of target creature with power less than or equal to the number of Islands you control for as long as this artifact remains tapped."
+    }
+  ]
+}

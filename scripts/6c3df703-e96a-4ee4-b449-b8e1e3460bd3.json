@@ -1,0 +1,51 @@
+{
+  "name": "Obzedat, Ghost Council",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "target"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "When Obzedat enters, target opponent loses 2 life and you gain 2 life."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "may": "Exile Obzedat? It returns at the beginning of your next upkeep.",
+          "effects": [
+            {
+              "exile": "self"
+            },
+            {
+              "atNextUpkeep": {
+                "effects": [
+                  {
+                    "reanimate": "triggered",
+                    "ownerControl": true,
+                    "keywords": [
+                      "Haste"
+                    ]
+                  }
+                ],
+                "text": "Return Obzedat to the battlefield under its owner's control. It gains haste."
+              },
+              "yours": true,
+              "about": "exiled"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may exile Obzedat. If you do, return it to the battlefield under its owner's control at the beginning of your next upkeep. It gains haste."
+    }
+  ]
+}

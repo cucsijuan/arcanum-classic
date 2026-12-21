@@ -1,0 +1,70 @@
+{
+  "name": "Elspeth, Knight-Errant",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "+1: Create a 1/1 white Soldier creature token."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            3,
+            3
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "+1: Target creature gets +3/+3 and gains flying until end of turn."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Elspeth, Knight-Errant emblem",
+          "abilities": [
+            {
+              "static": {
+                "affects": "permanents:you",
+                "filter": {
+                  "types": [
+                    "artifact",
+                    "creature",
+                    "enchantment",
+                    "land"
+                  ]
+                },
+                "keywords": [
+                  "Indestructible"
+                ]
+              },
+              "text": "Artifacts, creatures, enchantments, and lands you control have indestructible."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"Artifacts, creatures, enchantments, and lands you control have indestructible.\""
+    }
+  ]
+}

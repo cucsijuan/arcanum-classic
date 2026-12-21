@@ -1,0 +1,37 @@
+{
+  "name": "Vanish into Memory",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "draw": {
+          "power": "target"
+        }
+      },
+      {
+        "atNextUpkeep": {
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "ownerControl": true
+            },
+            {
+              "discard": {
+                "toughness": "enteredThisWay"
+              }
+            }
+          ],
+          "text": "Return that card to the battlefield under its owner's control. If you do, discard cards equal to that creature's toughness."
+        },
+        "yours": true,
+        "about": "exiled"
+      }
+    ],
+    "text": "Exile target creature. You draw cards equal to that creature's power. At the beginning of your next upkeep, return that card to the battlefield under its owner's control. If you do, discard cards equal to that creature's toughness."
+  }
+}

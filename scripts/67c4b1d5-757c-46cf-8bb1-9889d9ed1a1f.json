@@ -1,0 +1,40 @@
+{
+  "name": "Slaughter Pact",
+  "spell": {
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "atNextUpkeep": {
+          "effects": [
+            {
+              "mayPay": "Pay {2}{B}? (If you don't, you lose the game.)",
+              "mana": "{2}{B}",
+              "effects": [],
+              "else": [
+                {
+                  "loseGame": true
+                }
+              ]
+            }
+          ],
+          "text": "At the beginning of your next upkeep, pay {2}{B}. If you don't, you lose the game."
+        },
+        "yours": true
+      }
+    ],
+    "text": "Destroy target nonblack creature.\nAt the beginning of your next upkeep, pay {2}{B}. If you don't, you lose the game.",
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "notColors": [
+            "B"
+          ]
+        },
+        "text": "target nonblack creature"
+      }
+    ]
+  }
+}

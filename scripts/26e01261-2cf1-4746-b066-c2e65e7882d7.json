@@ -1,0 +1,30 @@
+{
+  "name": "Erratic Mutation",
+  "spell": {
+    "effects": [
+      {
+        "revealUntil": {
+          "not": [
+            "land"
+          ]
+        },
+        "to": "library",
+        "rest": "bottomAnyOrder"
+      },
+      {
+        "pump": [
+          "foundManaValue",
+          {
+            "quantity": "foundManaValue",
+            "times": -1
+          }
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Choose target creature. Reveal cards from the top of your library until you reveal a nonland card. That creature gets +X/-X until end of turn, where X is that card's mana value. Put all cards revealed this way on the bottom of your library in any order.",
+    "targets": [
+      "creature"
+    ]
+  }
+}

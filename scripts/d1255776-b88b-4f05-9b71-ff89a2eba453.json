@@ -1,0 +1,39 @@
+{
+  "name": "Goblin Assault",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Goblin",
+            "types": "Creature — Goblin",
+            "colors": [
+              "R"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, create a 1/1 red Goblin creature token with haste."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "subtype": "Goblin",
+        "filter": {
+          "controller": "any"
+        },
+        "keywords": [
+          "Attacks each combat if able"
+        ]
+      },
+      "text": "Goblin creatures attack each combat if able."
+    }
+  ]
+}

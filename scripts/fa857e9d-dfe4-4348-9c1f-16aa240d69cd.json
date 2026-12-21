@@ -1,0 +1,31 @@
+{
+  "name": "Extirpate",
+  "spell": {
+    "effects": [
+      {
+        "namesakesOfTargetGraveyardCard": true,
+        "all": true
+      }
+    ],
+    "text": "Choose target card in a graveyard other than a basic land card. Search its owner's graveyard, hand, and library for all cards with the same name as that card and exile them. Then that player shuffles.",
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "not": [
+                "land"
+              ]
+            },
+            {
+              "notSupertype": "basic"
+            }
+          ]
+        },
+        "text": "target card in a graveyard other than a basic land card"
+      }
+    ]
+  }
+}

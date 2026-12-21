@@ -1,0 +1,35 @@
+{
+  "name": "Horobi's Whisper",
+  "splice": "{0}",
+  "spliceExtra": {
+    "exileGraveyard": 4
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "filter": {
+          "notColors": [
+            "B"
+          ]
+        },
+        "text": "target nonblack creature"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "subtype": "Swamp"
+          }
+        },
+        "then": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "If you control a Swamp, destroy target nonblack creature."
+  }
+}

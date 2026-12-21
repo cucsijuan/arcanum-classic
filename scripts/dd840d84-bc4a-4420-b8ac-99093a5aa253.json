@@ -1,0 +1,39 @@
+{
+  "name": "Sporesower Thallid",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "spore",
+          "what": {
+            "each": {
+              "subtype": "Fungus",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a spore counter on each Fungus you control."
+    },
+    {
+      "cost": "removeCounters:3:spore",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Saproling",
+            "types": "Creature — Saproling",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "Remove three spore counters from this creature: Create a 1/1 green Saproling creature token."
+    }
+  ]
+}

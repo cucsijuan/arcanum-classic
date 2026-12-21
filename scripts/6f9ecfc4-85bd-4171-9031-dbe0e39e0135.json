@@ -1,0 +1,80 @@
+{
+  "name": "Profane Command",
+  "spell": {
+    "chooseCount": 2,
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Target player loses X life.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "loseLife": "X",
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target creature card with mana value X or less from your graveyard to the battlefield.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "maxManaValueX": true
+            },
+            "text": "target creature card with mana value X or less from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target creature gets -X/-X until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              "-X",
+              "-X"
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "text": "Up to X target creatures gain fear until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "upTo": "X",
+            "text": "up to X target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "eachTarget",
+            "keywords": [
+              "Fear"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

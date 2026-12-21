@@ -1,0 +1,37 @@
+{
+  "name": "Oblivion Ring",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "other": true
+          },
+          "text": "another target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "When this enchantment enters, exile another target nonland permanent."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        }
+      ],
+      "text": "When this enchantment leaves the battlefield, return the exiled card to the battlefield under its owner's control."
+    }
+  ]
+}

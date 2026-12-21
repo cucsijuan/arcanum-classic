@@ -1,0 +1,31 @@
+{
+  "name": "Vendilion Clique",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "discardChosen": "target",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "optional": true,
+          "lookOnly": true,
+          "bottomInstead": true,
+          "then": [
+            {
+              "draw": 1,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When Vendilion Clique enters, look at target player's hand. You may choose a nonland card from it. If you do, that player reveals the chosen card, puts it on the bottom of their library, then draws a card."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Fury Charm",
+  "spell": {
+    "modes": [
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target creature gets +1/+1 and gains trample until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Remove two time counters from target permanent or suspended card.",
+        "targets": [
+          {
+            "kind": "permanentOrSuspendedCard",
+            "controller": "any",
+            "text": "target permanent or suspended card"
+          }
+        ],
+        "effects": [
+          {
+            "removeCounters": 2,
+            "kind": "time",
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose one —"
+  }
+}

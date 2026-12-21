@@ -1,0 +1,36 @@
+{
+  "name": "Aethermage's Touch",
+  "spell": {
+    "effects": [
+      {
+        "lookAtTop": 4,
+        "revealAll": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "take": 1,
+        "to": "battlefield",
+        "rest": "bottom",
+        "restAnyOrder": true
+      },
+      {
+        "become": "enteredThisWay",
+        "permanent": true,
+        "abilities": [
+          {
+            "trigger": "endStep",
+            "effects": [
+              {
+                "bounce": "self"
+              }
+            ],
+            "text": "At the beginning of your end step, return this creature to its owner's hand."
+          }
+        ]
+      }
+    ],
+    "text": "Reveal the top four cards of your library. You may put a creature card from among them onto the battlefield. It gains \"At the beginning of your end step, return this creature to its owner's hand.\" Then put the rest of the cards revealed this way on the bottom of your library in any order."
+  }
+}

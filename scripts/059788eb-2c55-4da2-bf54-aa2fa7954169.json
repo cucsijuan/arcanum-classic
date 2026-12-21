@@ -1,0 +1,50 @@
+{
+  "name": "Inner-Flame Igniter",
+  "abilities": [
+    {
+      "cost": "{2}{R}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "if": {
+            "resolvedThisTurn": 3,
+            "exactly": true
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              },
+              "keywords": [
+                "First strike"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}{R}: Creatures you control get +1/+0 until end of turn. If this is the third time this ability has resolved this turn, creatures you control gain first strike until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Warren Weirding",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "sacrifice": 1,
+        "who": "target"
+      },
+      {
+        "if": {
+          "sacrificed": {
+            "subtype": "Goblin"
+          }
+        },
+        "then": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Goblin Rogue",
+              "types": "Creature — Goblin Rogue",
+              "colors": [
+                "B"
+              ],
+              "power": 1,
+              "toughness": 1
+            },
+            "for": "target"
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "created",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target player sacrifices a creature of their choice. If a Goblin is sacrificed this way, that player creates two 1/1 black Goblin Rogue creature tokens, and those tokens gain haste until end of turn."
+  }
+}

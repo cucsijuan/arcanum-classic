@@ -1,0 +1,48 @@
+{
+  "name": "Blinding Beam",
+  "entwine": "{1}",
+  "spell": {
+    "text": "Choose one —",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Tap two target creatures.",
+        "targets": [
+          {
+            "kind": "creature",
+            "text": "target creature"
+          },
+          {
+            "kind": "creature",
+            "text": "another target creature"
+          }
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "tap": "eachTarget"
+          }
+        ]
+      },
+      {
+        "text": "Creatures don't untap during target player's next untap step.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "skipNextUntap": {
+              "each": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "controlledBy": "target"
+            },
+            "player": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

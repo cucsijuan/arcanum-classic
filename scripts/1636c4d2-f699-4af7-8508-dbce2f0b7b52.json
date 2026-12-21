@@ -1,0 +1,41 @@
+{
+  "name": "Countryside Crusher",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "revealTop": {
+            "types": [
+              "land"
+            ]
+          },
+          "effects": [
+            {
+              "toGraveyard": "found"
+            },
+            {
+              "repeatProcess": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, reveal the top card of your library. If it's a land card, put it into your graveyard and repeat this process."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a land card is put into your graveyard from anywhere, put a +1/+1 counter on this creature."
+    }
+  ]
+}

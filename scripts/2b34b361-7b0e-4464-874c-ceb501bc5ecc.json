@@ -1,0 +1,30 @@
+{
+  "name": "Careful Consideration",
+  "spell": {
+    "effects": [
+      {
+        "draw": 4,
+        "who": "target"
+      },
+      {
+        "if": "castDuringMainPhase",
+        "then": [
+          {
+            "discard": 2,
+            "who": "target"
+          }
+        ],
+        "else": [
+          {
+            "discard": 3,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player draws four cards, then discards three cards. If you cast this spell during your main phase, instead that player draws four cards, then discards two cards.",
+    "targets": [
+      "player"
+    ]
+  }
+}

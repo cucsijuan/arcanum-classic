@@ -1,0 +1,34 @@
+{
+  "name": "Marsh Flitter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Goblin Rogue",
+            "types": "Creature — Goblin Rogue",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 black Goblin Rogue creature tokens."
+    },
+    {
+      "cost": "sacrificeAny:Goblin",
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 3
+        }
+      ],
+      "text": "Sacrifice a Goblin: This creature has base power and toughness 3/3 until end of turn."
+    }
+  ]
+}

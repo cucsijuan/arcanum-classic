@@ -1,0 +1,33 @@
+{
+  "name": "Emrakul, the Aeons Torn",
+  "uncounterable": true,
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "extraTurn": true
+        }
+      ],
+      "text": "When you cast this spell, take an extra turn after this one."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Protection from spells that are one or more colors"
+        ]
+      },
+      "text": "Protection from spells that are one or more colors"
+    },
+    {
+      "trigger": "thisPutIntoGraveyard",
+      "effects": [
+        {
+          "shuffleGraveyard": "sourceOwner"
+        }
+      ],
+      "text": "When Emrakul is put into a graveyard from anywhere, its owner shuffles their graveyard into their library."
+    }
+  ]
+}

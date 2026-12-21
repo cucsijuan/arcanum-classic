@@ -1,0 +1,34 @@
+{
+  "name": "Blades of Velis Vel",
+  "spell": {
+    "targetRule": "allDifferent",
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "eachTarget"
+      },
+      {
+        "become": "eachTarget",
+        "everyCreatureType": true
+      }
+    ],
+    "text": "Up to two target creatures each get +2/+0 and gain all creature types until end of turn."
+  }
+}

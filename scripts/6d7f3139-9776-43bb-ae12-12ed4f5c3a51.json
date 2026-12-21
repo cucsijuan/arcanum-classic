@@ -1,0 +1,43 @@
+{
+  "name": "Novijen Sages",
+  "entersWithCounters": 4,
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true,
+        "controller": "any"
+      },
+      "if": {
+        "counters": 1
+      },
+      "effects": [
+        {
+          "may": "Move a +1/+1 counter from this creature onto the creature that entered?",
+          "effects": [
+            {
+              "moveCounter": {
+                "kind": "+1/+1",
+                "from": "self",
+                "to": "triggered"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Graft 4 (This creature enters with four +1/+1 counters on it. Whenever another creature enters, you may move a +1/+1 counter from this creature onto it.)"
+    },
+    {
+      "cost": "{1}, removeCountersFromAmong:2:creature:+1/+1",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}, Remove two +1/+1 counters from among creatures you control: Draw a card."
+    }
+  ]
+}

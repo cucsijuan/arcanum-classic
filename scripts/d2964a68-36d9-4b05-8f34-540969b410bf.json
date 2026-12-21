@@ -1,0 +1,41 @@
+{
+  "name": "Auntie's Snitch",
+  "prowl": "{1}{B}",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "fromGraveyard": true,
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "subtype": "Goblin"
+          },
+          {
+            "subtype": "Rogue"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Return this card from your graveyard to your hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Goblin or Rogue you control deals combat damage to a player, if this card is in your graveyard, you may return this card to your hand."
+    }
+  ]
+}

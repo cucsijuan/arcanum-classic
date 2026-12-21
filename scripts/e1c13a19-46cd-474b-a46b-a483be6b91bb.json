@@ -1,0 +1,42 @@
+{
+  "name": "Cloudgoat Ranger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Kithkin Soldier",
+            "types": "Creature — Kithkin Soldier",
+            "colors": [
+              "W"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When this creature enters, create three 1/1 white Kithkin Soldier creature tokens."
+    },
+    {
+      "cost": "tapPermanents:3:permanent",
+      "tapFilter": {
+        "subtype": "Kithkin"
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Tap three untapped Kithkin you control: This creature gets +2/+0 and gains flying until end of turn."
+    }
+  ]
+}

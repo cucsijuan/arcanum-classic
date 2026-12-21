@@ -1,0 +1,51 @@
+{
+  "name": "Shrewd Hatchling",
+  "entersWithCounters": 4,
+  "entersWithCounterKind": "-1/-1",
+  "abilities": [
+    {
+      "cost": "{U/R}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "cantBlockSourceThisTurn": "target"
+        }
+      ],
+      "text": "{U/R}: Target creature can't block this creature this turn."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "self",
+          "kind": "-1/-1"
+        }
+      ],
+      "text": "Whenever you cast a blue spell, remove a -1/-1 counter from this creature."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "R"
+        ]
+      },
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "self",
+          "kind": "-1/-1"
+        }
+      ],
+      "text": "Whenever you cast a red spell, remove a -1/-1 counter from this creature."
+    }
+  ]
+}

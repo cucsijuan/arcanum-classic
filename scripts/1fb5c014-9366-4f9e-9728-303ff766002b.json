@@ -1,0 +1,30 @@
+{
+  "name": "Extractor Demon",
+  "abilities": [
+    {
+      "trigger": "creatureLeaves",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "other": true
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "may": "Have target player mill two cards?",
+          "effects": [
+            {
+              "mill": 2,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature leaves the battlefield, you may have target player mill two cards."
+    }
+  ]
+}

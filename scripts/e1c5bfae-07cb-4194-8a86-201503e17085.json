@@ -1,0 +1,40 @@
+{
+  "name": "Pit Keeper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "graveyard": 4,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "optional": true,
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if you have four or more creature cards in your graveyard, you may return target creature card from your graveyard to your hand."
+    }
+  ]
+}

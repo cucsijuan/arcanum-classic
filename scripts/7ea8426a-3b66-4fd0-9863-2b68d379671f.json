@@ -1,0 +1,40 @@
+{
+  "name": "Soulbright Flamekin",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        },
+        {
+          "if": {
+            "resolvedThisTurn": 3,
+            "exactly": true
+          },
+          "then": [
+            {
+              "may": "Add {R}{R}{R}{R}{R}{R}{R}{R}?",
+              "effects": [
+                {
+                  "addMana": "{R}{R}{R}{R}{R}{R}{R}{R}"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}: Target creature gains trample until end of turn. If this is the third time this ability has resolved this turn, you may add {R}{R}{R}{R}{R}{R}{R}{R}."
+    }
+  ]
+}

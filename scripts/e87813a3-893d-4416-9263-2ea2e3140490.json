@@ -1,0 +1,43 @@
+{
+  "name": "Surrakar Spellblade",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Put a charge counter on this creature?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "charge"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, you may put a charge counter on this creature."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Draw a card for each charge counter on this creature?",
+          "effects": [
+            {
+              "draw": {
+                "counters": "charge"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may draw X cards, where X is the number of charge counters on it."
+    }
+  ]
+}

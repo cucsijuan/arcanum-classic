@@ -1,0 +1,35 @@
+{
+  "name": "Masked Admirers",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this creature enters, draw a card."
+    },
+    {
+      "trigger": "castSpell",
+      "fromGraveyard": true,
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {G}{G} to return this card to your hand?",
+          "mana": "{G}{G}",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a creature spell, you may pay {G}{G}. If you do, return this card from your graveyard to your hand."
+    }
+  ]
+}

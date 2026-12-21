@@ -1,0 +1,56 @@
+{
+  "name": "Skeletal Vampire",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Bat",
+            "types": "Creature — Bat",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 black Bat creature tokens with flying."
+    },
+    {
+      "cost": "{3}{B}{B}, sacrificeAny:Bat",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Bat",
+            "types": "Creature — Bat",
+            "colors": [
+              "B"
+            ],
+            "power": 1,
+            "toughness": 1,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{3}{B}{B}, Sacrifice a Bat: Create two 1/1 black Bat creature tokens with flying."
+    },
+    {
+      "cost": "sacrificeAny:Bat",
+      "effects": [
+        {
+          "regenerate": "self"
+        }
+      ],
+      "text": "Sacrifice a Bat: Regenerate this creature."
+    }
+  ]
+}

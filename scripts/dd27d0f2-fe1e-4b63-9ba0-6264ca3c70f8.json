@@ -1,0 +1,56 @@
+{
+  "name": "Olivia Voldaren",
+  "abilities": [
+    {
+      "cost": "{1}{R}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        },
+        {
+          "become": "target",
+          "permanent": true,
+          "addSubtypes": [
+            "Vampire"
+          ]
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "{1}{R}: Olivia Voldaren deals 1 damage to another target creature. That creature becomes a Vampire in addition to its other types. Put a +1/+1 counter on Olivia Voldaren."
+    },
+    {
+      "cost": "{3}{B}{B}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Vampire"
+          },
+          "text": "target Vampire"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "whileYouControl": true
+        }
+      ],
+      "text": "{3}{B}{B}: Gain control of target Vampire for as long as you control Olivia Voldaren."
+    }
+  ]
+}

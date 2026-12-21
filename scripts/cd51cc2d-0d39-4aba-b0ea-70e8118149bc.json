@@ -1,0 +1,78 @@
+{
+  "name": "Figure of Destiny",
+  "abilities": [
+    {
+      "cost": "{R/W}",
+      "effects": [
+        {
+          "become": "self",
+          "permanent": true,
+          "setSubtypes": [
+            "Kithkin",
+            "Spirit"
+          ],
+          "power": 2,
+          "toughness": 2
+        }
+      ],
+      "text": "{R/W}: This creature becomes a Kithkin Spirit with base power and toughness 2/2."
+    },
+    {
+      "cost": "{R/W}{R/W}{R/W}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Spirit"
+            }
+          },
+          "then": [
+            {
+              "become": "self",
+              "permanent": true,
+              "setSubtypes": [
+                "Kithkin",
+                "Spirit",
+                "Warrior"
+              ],
+              "power": 4,
+              "toughness": 4
+            }
+          ]
+        }
+      ],
+      "text": "{R/W}{R/W}{R/W}: If this creature is a Spirit, it becomes a Kithkin Spirit Warrior with base power and toughness 4/4."
+    },
+    {
+      "cost": "{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Warrior"
+            }
+          },
+          "then": [
+            {
+              "become": "self",
+              "permanent": true,
+              "setSubtypes": [
+                "Kithkin",
+                "Spirit",
+                "Warrior",
+                "Avatar"
+              ],
+              "power": 8,
+              "toughness": 8,
+              "keywords": [
+                "Flying",
+                "First strike"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}: If this creature is a Warrior, it becomes a Kithkin Spirit Warrior Avatar with base power and toughness 8/8, flying, and first strike."
+    }
+  ]
+}

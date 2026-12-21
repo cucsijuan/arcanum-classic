@@ -1,0 +1,51 @@
+{
+  "name": "Knight of the Reliquary",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "graveyard": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          {
+            "graveyard": {
+              "types": [
+                "land"
+              ]
+            }
+          }
+        ]
+      },
+      "text": "This creature gets +1/+1 for each land card in your graveyard."
+    },
+    {
+      "cost": "{T}, sacrificeAny:land",
+      "sacrificeFilter": {
+        "anyOf": [
+          {
+            "subtype": "Forest"
+          },
+          {
+            "subtype": "Plains"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ]
+          },
+          "to": "battlefield"
+        }
+      ],
+      "text": "{T}, Sacrifice a Forest or Plains: Search your library for a land card, put it onto the battlefield, then shuffle."
+    }
+  ]
+}

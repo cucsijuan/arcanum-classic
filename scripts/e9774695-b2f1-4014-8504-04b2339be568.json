@@ -1,0 +1,28 @@
+{
+  "name": "Molten Rain",
+  "spell": {
+    "targets": [
+      "land"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "notSupertype": "basic"
+          }
+        },
+        "then": [
+          {
+            "damage": 2,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target land. If that land was nonbasic, Molten Rain deals 2 damage to the land's controller."
+  }
+}

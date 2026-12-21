@@ -1,0 +1,51 @@
+{
+  "name": "Mortarpod",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Phyrexian Germ",
+            "types": "Creature — Phyrexian Germ",
+            "colors": [
+              "B"
+            ],
+            "power": 0,
+            "toughness": 0
+          }
+        },
+        {
+          "attach": "created"
+        }
+      ],
+      "text": "Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)"
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          1
+        ],
+        "grants": [
+          {
+            "cost": "sacrifice",
+            "targets": [
+              "any"
+            ],
+            "effects": [
+              {
+                "damage": 1,
+                "to": "target"
+              }
+            ],
+            "text": "Sacrifice this creature: This creature deals 1 damage to any target."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +0/+1 and has \"Sacrifice this creature: This creature deals 1 damage to any target.\""
+    }
+  ]
+}

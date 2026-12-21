@@ -1,0 +1,32 @@
+{
+  "name": "Tidehollow Sculler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discardChosen": "target",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "exileInstead": true
+        }
+      ],
+      "text": "When this creature enters, target opponent reveals their hand and you choose a nonland card from it. Exile that card."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnExiledWithThis": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return the exiled card to its owner's hand."
+    }
+  ]
+}

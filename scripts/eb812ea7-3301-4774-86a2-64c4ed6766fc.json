@@ -1,0 +1,28 @@
+{
+  "name": "Thundercloud Shaman",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "subtype": "Giant",
+              "controller": "you"
+            }
+          },
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "notSubtype": "Giant"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, it deals damage equal to the number of Giants you control to each non-Giant creature."
+    }
+  ]
+}

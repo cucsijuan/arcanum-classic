@@ -1,0 +1,49 @@
+{
+  "name": "Verdeloth the Ancient",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "any",
+          "anyOf": [
+            {
+              "subtype": "Saproling"
+            },
+            {
+              "subtype": "Treefolk",
+              "other": true
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Saproling creatures and other Treefolk creatures get +1/+1."
+    },
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "effects": [
+        {
+          "tokens": "X",
+          "token": {
+            "name": "Saproling",
+            "types": "Creature — Saproling",
+            "colors": [
+              "G"
+            ],
+            "power": 1,
+            "toughness": 1
+          }
+        }
+      ],
+      "text": "When Verdeloth enters, if it was kicked, create X 1/1 green Saproling creature tokens."
+    }
+  ]
+}

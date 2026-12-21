@@ -1,0 +1,78 @@
+{
+  "name": "Voice of Resurgence",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "when": "yourTurn",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "colors": [
+              "G",
+              "W"
+            ],
+            "power": 0,
+            "toughness": 0,
+            "powerFrom": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "toughnessFrom": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "text": "This token's power and toughness are each equal to the number of creatures you control."
+          }
+        }
+      ],
+      "text": "Whenever an opponent casts a spell during your turn, create a green and white Elemental creature token with \"This token's power and toughness are each equal to the number of creatures you control.\""
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "colors": [
+              "G",
+              "W"
+            ],
+            "power": 0,
+            "toughness": 0,
+            "powerFrom": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "toughnessFrom": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "text": "This token's power and toughness are each equal to the number of creatures you control."
+          }
+        }
+      ],
+      "text": "When this creature dies, create a green and white Elemental creature token with \"This token's power and toughness are each equal to the number of creatures you control.\""
+    }
+  ]
+}

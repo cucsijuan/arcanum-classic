@@ -1,0 +1,39 @@
+{
+  "name": "Mad Auntie",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Goblin",
+          "other": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Goblin creatures you control get +1/+1."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Goblin",
+            "other": true
+          },
+          "text": "another target Goblin"
+        }
+      ],
+      "effects": [
+        {
+          "regenerate": "target"
+        }
+      ],
+      "text": "{T}: Regenerate another target Goblin."
+    }
+  ]
+}

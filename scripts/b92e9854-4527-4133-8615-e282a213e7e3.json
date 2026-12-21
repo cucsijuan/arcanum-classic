@@ -1,0 +1,32 @@
+{
+  "name": "Glimmervoid",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "not": {
+          "control": {
+            "types": [
+              "artifact"
+            ]
+          }
+        }
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, if you control no artifacts, sacrifice this land."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    }
+  ]
+}

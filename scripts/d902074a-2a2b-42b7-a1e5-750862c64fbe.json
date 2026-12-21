@@ -1,0 +1,75 @@
+{
+  "name": "Sarkhan Vol",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "+1: Creatures you control get +1/+1 and gain haste until end of turn."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "−2: Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "tokens": 5,
+          "token": {
+            "name": "Dragon",
+            "types": "Creature — Dragon",
+            "colors": [
+              "R"
+            ],
+            "power": 4,
+            "toughness": 4,
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "−6: Create five 4/4 red Dragon creature tokens with flying."
+    }
+  ]
+}
