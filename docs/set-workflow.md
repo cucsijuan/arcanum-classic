@@ -325,6 +325,19 @@ absolute path in place of `ARCANUM_SMOKE_SET`. The games then use those cards; a
 
 ## 10. Release
 
+Before the release, translate the module's new texts: the questions and target texts of the new scripts (`may`, `mayPay`,
+`mayPayX`, `opponentChooses`, `temptingOffer`, `label`, and the `text` of `targets`, `aura`, `chooseEffect`, `options` and
+`drawInstead`), the booster descriptions in `sets/<code>.json`, the formats and the career texts. Run the game repository's
+tool with the module (`MODULE` is its absolute path):
+
+```sh
+(cd "$ENGINE" && dotnet run --project tools/ExtractTexts -- --module "$MODULE")   # fills locale/module.pot and locale/*.po
+```
+
+Fill the empty entries of `locale/es.po`, reusing the wording of similar entries already in the file. Then run the same
+command with `--check`, which fails while an offered language has texts left. The module's release workflow runs that check.
+See the game's `docs/localization.md`.
+
 Run `python3 tools/mart_prices.py` before each release. It rewrites `career/mart.json.gz`, the printings and real-world prices
 the online singles market (CardMart) lists. It keeps the card data source's paper, English, non-digital printings of cards
 legal in the formats `sources.json` includes, and skips token-like set types. Prices are frozen per run, so every player and

@@ -36,6 +36,11 @@ jobs:
         with:
           dotnet-version: '8.0.x'
 
+      # Every text of the module translated, in the languages players are offered.
+      - name: Check the translations
+        working-directory: game
+        run: dotnet run --project tools/ExtractTexts -- --module "$GITHUB_WORKSPACE" --check
+
       # The zip brings the card data already made from the source (card-data.bin at the module's
       # root), so the game has nothing to download or prepare after installing it.
       - name: Build the zip
