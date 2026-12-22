@@ -1,0 +1,57 @@
+{
+  "name": "Temur Charm",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Target creature you control gets +1/+1 until end of turn. It fights target creature you don't control.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target"
+          },
+          {
+            "fight": "target",
+            "with": "target2"
+          }
+        ],
+        "targets": [
+          "creature:you",
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "text": "target creature you don't control"
+          }
+        ]
+      },
+      {
+        "text": "Counter target spell unless its controller pays {3}.",
+        "effects": [
+          {
+            "counter": "target",
+            "unlessPays": "{3}"
+          }
+        ],
+        "targets": [
+          "spell"
+        ]
+      },
+      {
+        "text": "Creatures with power 3 or less can't block this turn.",
+        "effects": [
+          {
+            "cantBlockThisTurn": {
+              "types": [
+                "creature"
+              ],
+              "maxPower": 3
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

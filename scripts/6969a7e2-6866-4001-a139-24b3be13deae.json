@@ -1,0 +1,35 @@
+{
+  "name": "Alesha, Who Smiles at Death",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxPower": 2
+          },
+          "text": "target creature card with power 2 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {W/B}{W/B} to return that card to the battlefield tapped and attacking?",
+          "mana": "{W/B}{W/B}",
+          "effects": [
+            {
+              "reanimate": "target",
+              "tapped": true,
+              "attacking": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Alesha attacks, you may pay {W/B}{W/B}. If you do, return target creature card with power 2 or less from your graveyard to the battlefield tapped and attacking."
+    }
+  ]
+}

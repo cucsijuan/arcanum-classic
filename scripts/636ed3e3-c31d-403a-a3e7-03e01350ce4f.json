@@ -1,0 +1,51 @@
+{
+  "name": "Mardu Woe-Reaper",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Warrior"
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exile that card? (If you do, you gain 1 life.)",
+          "effects": [
+            {
+              "exile": "target"
+            },
+            {
+              "if": {
+                "atLeast": {
+                  "exiled": {}
+                },
+                "value": 1
+              },
+              "then": [
+                {
+                  "gainLife": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Warrior you control enters, you may exile target creature card from a graveyard. If you do, you gain 1 life."
+    }
+  ]
+}

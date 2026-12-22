@@ -1,0 +1,76 @@
+{
+  "name": "Dromoka's Command",
+  "spell": {
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Prevent all damage target instant or sorcery spell would deal this turn.",
+        "effects": [
+          {
+            "preventDamage": true,
+            "dealtBy": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "spell",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "text": "target instant or sorcery spell"
+          }
+        ]
+      },
+      {
+        "text": "Target player sacrifices an enchantment of their choice.",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "who": "target",
+            "filter": {
+              "types": [
+                "enchantment"
+              ]
+            }
+          }
+        ],
+        "targets": [
+          "player"
+        ]
+      },
+      {
+        "text": "Put a +1/+1 counter on target creature.",
+        "effects": [
+          {
+            "counters": 1,
+            "what": "target"
+          }
+        ],
+        "targets": [
+          "creature"
+        ]
+      },
+      {
+        "text": "Target creature you control fights target creature you don't control.",
+        "effects": [
+          {
+            "fight": "target",
+            "with": "target2"
+          }
+        ],
+        "targets": [
+          "creature:you",
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "text": "target creature you don't control"
+          }
+        ]
+      }
+    ],
+    "chooseCount": 2
+  }
+}

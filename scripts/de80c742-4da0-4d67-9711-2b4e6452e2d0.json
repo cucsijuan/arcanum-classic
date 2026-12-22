@@ -1,0 +1,30 @@
+{
+  "name": "Pristine Skywise",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "untap": "self"
+        },
+        {
+          "chooseColor": true
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "protectionFromChosenColor": true
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, untap this creature. It gains protection from the color of your choice until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Quiet Contemplation",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1} to tap the target creature? It doesn't untap during its controller's next untap step.",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tap": "target"
+            },
+            {
+              "skipNextUntap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may pay {1}. If you do, tap target creature an opponent controls and it doesn't untap during its controller's next untap step."
+    }
+  ]
+}

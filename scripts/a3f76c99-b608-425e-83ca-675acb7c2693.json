@@ -1,0 +1,39 @@
+{
+  "name": "Hooded Assassin",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on this creature.",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        },
+        {
+          "text": "Destroy target creature that was dealt damage this turn.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "any",
+              "filter": {
+                "damagedThisTurn": true
+              },
+              "text": "target creature that was dealt damage this turn"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one — • Put a +1/+1 counter on this creature. • Destroy target creature that was dealt damage this turn."
+    }
+  ]
+}

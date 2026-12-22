@@ -1,0 +1,34 @@
+{
+  "name": "Grim Contest",
+  "spell": {
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "damage": {
+              "toughness": "target"
+            },
+            "from": "target",
+            "to": "target2"
+          },
+          {
+            "damage": {
+              "toughness": "target2"
+            },
+            "from": "target2",
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Choose target creature you control and target creature an opponent controls. Each of those creatures deals damage equal to its toughness to the other.",
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      }
+    ]
+  }
+}

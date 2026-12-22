@@ -1,0 +1,29 @@
+{
+  "name": "Channel Harm",
+  "spell": {
+    "effects": [
+      {
+        "preventDamage": "toYou",
+        "toYourPermanents": true,
+        "fromOthers": true,
+        "immediately": true,
+        "whenPrevented": [
+          {
+            "may": "Have Channel Harm deal the prevented damage to the target creature?",
+            "effects": [
+              {
+                "damage": "triggerAmount",
+                "to": "target"
+              }
+            ]
+          }
+        ],
+        "whenPreventedText": "If damage is prevented this way, you may have Channel Harm deal that much damage to target creature."
+      }
+    ],
+    "text": "Prevent all damage that would be dealt to you and permanents you control this turn by sources you don't control. If damage is prevented this way, you may have Channel Harm deal that much damage to target creature.",
+    "targets": [
+      "creature"
+    ]
+  }
+}

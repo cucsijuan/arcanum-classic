@@ -1,0 +1,38 @@
+{
+  "name": "Living Lore",
+  "asEntersExileFromGraveyard": {
+    "filter": {
+      "types": [
+        "instant",
+        "sorcery"
+      ]
+    },
+    "oneFromYourGraveyard": true
+  },
+  "powerFrom": "manaValueExiledWithSource",
+  "toughnessFrom": "manaValueExiledWithSource",
+  "abilities": [
+    {
+      "trigger": "dealsCombatDamage",
+      "effects": [
+        {
+          "may": "Sacrifice Living Lore to cast the exiled card without paying its mana cost?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "castOneExiledWithThisFree": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage, you may sacrifice it. If you do, you may cast the exiled card without paying its mana cost."
+    }
+  ]
+}

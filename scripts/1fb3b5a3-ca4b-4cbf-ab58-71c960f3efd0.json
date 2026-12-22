@@ -1,0 +1,28 @@
+{
+  "name": "Silumgar's Scorn",
+  "mayRevealFromHand": {
+    "subtype": "Dragon"
+  },
+  "spell": {
+    "effects": [
+      {
+        "if": "revealedOrControlledAsCast",
+        "then": [
+          {
+            "counter": "target"
+          }
+        ],
+        "else": [
+          {
+            "counter": "target",
+            "unlessPays": "{1}"
+          }
+        ]
+      }
+    ],
+    "text": "Counter target spell unless its controller pays {1}. If you revealed a Dragon card or controlled a Dragon as you cast this spell, counter that spell instead.",
+    "targets": [
+      "spell"
+    ]
+  }
+}

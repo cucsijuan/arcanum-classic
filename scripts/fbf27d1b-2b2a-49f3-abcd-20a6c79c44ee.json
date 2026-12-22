@@ -1,0 +1,31 @@
+{
+  "name": "Foul-Tongue Invocation",
+  "mayRevealFromHand": {
+    "subtype": "Dragon"
+  },
+  "spell": {
+    "effects": [
+      {
+        "sacrifice": 1,
+        "who": "target",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "if": "revealedOrControlledAsCast",
+        "then": [
+          {
+            "gainLife": 4
+          }
+        ]
+      }
+    ],
+    "text": "Target player sacrifices a creature of their choice. If you revealed a Dragon card or controlled a Dragon as you cast this spell, you gain 4 life.",
+    "targets": [
+      "player"
+    ]
+  }
+}

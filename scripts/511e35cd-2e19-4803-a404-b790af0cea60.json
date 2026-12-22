@@ -1,0 +1,35 @@
+{
+  "name": "Kheru Bloodsucker",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "minToughness": 4
+      },
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever a creature you control with toughness 4 or greater dies, each opponent loses 2 life and you gain 2 life."
+    },
+    {
+      "cost": "{2}{B}, sacrifice:creature",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "{2}{B}, Sacrifice another creature: Put a +1/+1 counter on this creature."
+    }
+  ]
+}

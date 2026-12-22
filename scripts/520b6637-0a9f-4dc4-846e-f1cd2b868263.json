@@ -1,0 +1,36 @@
+{
+  "name": "Will of the Naga",
+  "delve": true,
+  "alternativeCost": {
+    "cost": "{U}",
+    "if": {
+      "opponentHadEnter": [
+        "creature"
+      ],
+      "matching": {
+        "colors": [
+          "G"
+        ]
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "upTo": 2,
+        "text": "up to two target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "skipNextUntap": "eachTarget"
+      }
+    ],
+    "text": "Tap up to two target creatures. Those creatures don't untap during their controller's next untap step."
+  }
+}

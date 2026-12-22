@@ -1,0 +1,30 @@
+{
+  "name": "Secret Plans",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "faceDown": true
+        },
+        "pump": [
+          0,
+          1
+        ]
+      },
+      "text": "Face-down creatures you control get +0/+1."
+    },
+    {
+      "trigger": "yourPermanentTurnedFaceUp",
+      "filter": {
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a permanent you control is turned face up, draw a card."
+    }
+  ]
+}

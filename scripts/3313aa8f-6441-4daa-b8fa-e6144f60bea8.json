@@ -1,0 +1,30 @@
+{
+  "name": "Sarkhan's Rage",
+  "spell": {
+    "effects": [
+      {
+        "damage": 5,
+        "to": "target"
+      },
+      {
+        "if": {
+          "not": {
+            "control": {
+              "subtype": "Dragon"
+            }
+          }
+        },
+        "then": [
+          {
+            "damage": 2,
+            "to": "you"
+          }
+        ]
+      }
+    ],
+    "text": "Sarkhan's Rage deals 5 damage to any target. If you control no Dragons, Sarkhan's Rage deals 2 damage to you.",
+    "targets": [
+      "any"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Silumgar, the Drifting Death",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Dragon"
+      },
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "defendingPlayer"
+          }
+        }
+      ],
+      "text": "Whenever a Dragon you control attacks, creatures defending player controls get -1/-1 until end of turn."
+    }
+  ]
+}

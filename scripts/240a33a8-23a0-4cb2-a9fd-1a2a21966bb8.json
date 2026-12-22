@@ -1,0 +1,44 @@
+{
+  "name": "Monastery Siege",
+  "chooseOnEnter": "option",
+  "enterOptions": [
+    "Khans",
+    "Dragons"
+  ],
+  "abilities": [
+    {
+      "trigger": "eachDrawStep",
+      "when": {
+        "all": [
+          "triggeredPlayerIsYou",
+          {
+            "chosenOption": "Khans"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "Khans — At the beginning of your draw step, draw an additional card, then discard a card."
+    },
+    {
+      "targetingCostIncrease": {
+        "filter": {
+          "controller": "you"
+        },
+        "amount": 2,
+        "spells": true,
+        "orYou": true,
+        "while": {
+          "chosenOption": "Dragons"
+        }
+      },
+      "text": "Dragons — Spells your opponents cast that target you or a permanent you control cost {2} more to cast."
+    }
+  ]
+}

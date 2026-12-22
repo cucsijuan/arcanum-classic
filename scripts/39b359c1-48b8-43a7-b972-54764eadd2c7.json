@@ -1,0 +1,40 @@
+{
+  "name": "Jeskai Infiltrator",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't be blocked"
+        ],
+        "while": {
+          "not": {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          }
+        }
+      },
+      "text": "This creature can't be blocked as long as you control no other creatures."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "exile": "self"
+        },
+        {
+          "exileTopOfLibrary": 1,
+          "faceDown": true
+        },
+        {
+          "manifestCards": "exiled"
+        }
+      ],
+      "text": "When this creature deals combat damage to a player, exile it and the top card of your library in a face-down pile, shuffle that pile, then manifest those cards."
+    }
+  ]
+}

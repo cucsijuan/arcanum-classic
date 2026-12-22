@@ -1,0 +1,61 @@
+{
+  "name": "Atarka's Command",
+  "spell": {
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Your opponents can't gain life this turn.",
+        "effects": [
+          {
+            "opponentsCantGainLifeThisTurn": true
+          }
+        ]
+      },
+      {
+        "text": "Atarka's Command deals 3 damage to each opponent.",
+        "effects": [
+          {
+            "damage": 3,
+            "to": "opponents"
+          }
+        ]
+      },
+      {
+        "text": "You may put a land card from your hand onto the battlefield.",
+        "effects": [
+          {
+            "putFromHand": {
+              "types": [
+                "land"
+              ]
+            },
+            "one": true
+          }
+        ]
+      },
+      {
+        "text": "Creatures you control get +1/+1 and gain reach until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Reach"
+            ]
+          }
+        ]
+      }
+    ],
+    "chooseCount": 2
+  }
+}

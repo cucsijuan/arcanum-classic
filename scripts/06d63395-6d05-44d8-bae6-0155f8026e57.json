@@ -1,0 +1,45 @@
+{
+  "name": "Deadly Wanderings",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "while": {
+          "all": [
+            {
+              "atLeast": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "count": {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                },
+                "value": 2
+              }
+            }
+          ]
+        },
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Deathtouch",
+          "Lifelink"
+        ]
+      },
+      "text": "As long as you control exactly one creature, that creature gets +2/+0 and has deathtouch and lifelink."
+    }
+  ]
+}

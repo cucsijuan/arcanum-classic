@@ -1,0 +1,45 @@
+{
+  "name": "Display of Dominance",
+  "spell": {
+    "text": "Choose one —",
+    "modes": [
+      {
+        "text": "Destroy target blue or black noncreature permanent.",
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "colors": [
+                "U",
+                "B"
+              ],
+              "not": [
+                "creature"
+              ]
+            },
+            "text": "target blue or black noncreature permanent"
+          }
+        ]
+      },
+      {
+        "text": "Permanents you control can't be the targets of blue or black spells your opponents control this turn.",
+        "effects": [
+          {
+            "yourPermanentsUntargetableBySpells": {
+              "colors": [
+                "U",
+                "B"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Draconic Roar",
+  "mayRevealFromHand": {
+    "subtype": "Dragon"
+  },
+  "spell": {
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "if": "revealedOrControlledAsCast",
+        "then": [
+          {
+            "damage": 3,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Draconic Roar deals 3 damage to target creature. If you revealed a Dragon card or controlled a Dragon as you cast this spell, Draconic Roar deals 3 damage to that creature's controller.",
+    "targets": [
+      "creature"
+    ]
+  }
+}

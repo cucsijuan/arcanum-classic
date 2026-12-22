@@ -1,0 +1,37 @@
+{
+  "name": "Skywise Teachings",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}{U}?",
+          "mana": "{1}{U}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Djinn Monk",
+                "types": "Creature — Djinn Monk",
+                "colors": [
+                  "U"
+                ],
+                "power": 2,
+                "toughness": 2,
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may pay {1}{U}. If you do, create a 2/2 blue Djinn Monk creature token with flying."
+    }
+  ]
+}

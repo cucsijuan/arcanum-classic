@@ -1,0 +1,55 @@
+{
+  "name": "Myth Realized",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "lore",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, put a lore counter on this enchantment."
+    },
+    {
+      "cost": "{2}{W}",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "lore",
+          "what": "self"
+        }
+      ],
+      "text": "{2}{W}: Put a lore counter on this enchantment."
+    },
+    {
+      "cost": "{W}",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Monk",
+            "Avatar"
+          ],
+          "continuous": true,
+          "powerFrom": {
+            "counters": "lore"
+          },
+          "toughnessFrom": {
+            "counters": "lore"
+          }
+        }
+      ],
+      "text": "{W}: Until end of turn, this enchantment becomes a Monk Avatar creature in addition to its other types and gains \"This creature's power and toughness are each equal to the number of lore counters on it.\""
+    }
+  ]
+}

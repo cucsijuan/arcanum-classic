@@ -1,0 +1,36 @@
+{
+  "name": "Swift Warkite",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "one": true,
+          "orGraveyard": true
+        },
+        {
+          "become": "enteredThisWay",
+          "keywords": [
+            "Haste"
+          ],
+          "permanent": true
+        },
+        {
+          "atNextEndStepAbout": "enteredThisWay",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may put a creature card with mana value 3 or less from your hand or graveyard onto the battlefield. That creature gains haste. Return it to your hand at the beginning of the next end step."
+    }
+  ]
+}

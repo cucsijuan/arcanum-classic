@@ -1,0 +1,44 @@
+{
+  "name": "Yasova Dragonclaw",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "lesserPower": true
+          },
+          "text": "target creature an opponent controls with power less than Yasova Dragonclaw's power"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1}{U/R}{U/R} to gain control of the target creature until end of turn?",
+          "mana": "{1}{U/R}{U/R}",
+          "effects": [
+            {
+              "gainControl": "target",
+              "untilEndOfTurn": true
+            },
+            {
+              "untap": "target"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {1}{U/R}{U/R}. If you do, gain control of target creature an opponent controls with power less than Yasova Dragonclaw's power until end of turn, untap that creature, and it gains haste until end of turn."
+    }
+  ]
+}

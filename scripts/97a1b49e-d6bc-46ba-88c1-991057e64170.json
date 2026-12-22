@@ -1,0 +1,36 @@
+{
+  "name": "Sage-Eye Avengers",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "if": {
+            "lessThan": [
+              {
+                "power": "target"
+              },
+              {
+                "power": "self"
+              }
+            ]
+          },
+          "then": [
+            {
+              "may": "Return that creature to its owner's hand?",
+              "effects": [
+                {
+                  "bounce": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may return target creature to its owner's hand if its power is less than this creature's power."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Dragonlord Kolaghan",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other creatures you control have haste."
+    },
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        ],
+        "sharesNameWithItsControllersGraveyard": true
+      },
+      "effects": [
+        {
+          "loseLife": 10,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent casts a creature or planeswalker spell with the same name as a card in their graveyard, that player loses 10 life."
+    }
+  ]
+}

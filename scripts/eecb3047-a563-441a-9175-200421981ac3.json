@@ -1,0 +1,64 @@
+{
+  "name": "Ugin, the Spirit Dragon",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "+2: Ugin deals 3 damage to any target."
+    },
+    {
+      "cost": "-X",
+      "effects": [
+        {
+          "exile": {
+            "each": {
+              "controller": "any",
+              "maxManaValueX": true,
+              "colors": [
+                "W",
+                "U",
+                "B",
+                "R",
+                "G"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "−X: Exile each permanent with mana value X or less that's one or more colors."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "gainLife": 7
+        },
+        {
+          "draw": 7
+        },
+        {
+          "putFromHand": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "upTo": 7
+        }
+      ],
+      "text": "−10: You gain 7 life, draw seven cards, then put up to seven permanent cards from your hand onto the battlefield."
+    }
+  ]
+}

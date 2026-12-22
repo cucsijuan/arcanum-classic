@@ -1,0 +1,32 @@
+{
+  "name": "Diplomacy of the Wastes",
+  "spell": {
+    "effects": [
+      {
+        "discardChosen": "target",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        }
+      },
+      {
+        "if": {
+          "control": {
+            "subtype": "Warrior"
+          }
+        },
+        "then": [
+          {
+            "loseLife": 2,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals their hand. You choose a nonland card from it. That player discards that card. If you control a Warrior, that player loses 2 life.",
+    "targets": [
+      "opponent"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Ruthless Instincts",
+  "spell": {
+    "text": "Choose one — • Target nonattacking creature gains reach and deathtouch until end of turn. Untap it. • Target attacking creature gets +2/+2 and gains trample until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target nonattacking creature gains reach and deathtouch until end of turn. Untap it.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "attacking": false
+            },
+            "text": "target nonattacking creature"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Reach",
+              "Deathtouch"
+            ]
+          },
+          {
+            "untap": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target attacking creature gets +2/+2 and gains trample until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "attacking": true
+            },
+            "text": "target attacking creature"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

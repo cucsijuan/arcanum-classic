@@ -203,6 +203,7 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   precons with `"boosters": 1, "boosterSet": "<code>"` and its retail price, so the store sells the deck with its booster.
   Event Decks (a 60-card deck with a 15-card sideboard, sold alone) are `decks/<code>-theme-<name>.txt` with a `Sideboard` section, listed
   in the career precons with their retail price and no booster.
+  The MTGJSON lists of Intro Packs and Event Decks can name older cards from outside the set. Those cards need scripts too.
 
 ## 7. Draft ratings
 

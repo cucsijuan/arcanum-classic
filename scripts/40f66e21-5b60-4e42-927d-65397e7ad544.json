@@ -1,0 +1,52 @@
+{
+  "name": "Citadel Siege",
+  "chooseOnEnter": "option",
+  "enterOptions": [
+    "Khans",
+    "Dragons"
+  ],
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "when": {
+        "chosenOption": "Khans"
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "Khans — At the beginning of combat on your turn, put two +1/+1 counters on target creature you control."
+    },
+    {
+      "trigger": "eachBeginCombat",
+      "when": {
+        "all": [
+          {
+            "not": "yourTurn"
+          },
+          {
+            "chosenOption": "Dragons"
+          }
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Dragons — At the beginning of combat on each opponent's turn, tap target creature that player controls."
+    }
+  ]
+}

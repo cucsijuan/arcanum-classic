@@ -1,0 +1,29 @@
+{
+  "name": "Gravepurge",
+  "spell": {
+    "effects": [
+      {
+        "toLibrary": "eachTarget",
+        "top": true
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Put any number of target creature cards from your graveyard on top of your library. Draw a card.",
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "anyNumber": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "any number of target creature cards from your graveyard"
+      }
+    ],
+    "targetRule": "allDifferent"
+  }
+}

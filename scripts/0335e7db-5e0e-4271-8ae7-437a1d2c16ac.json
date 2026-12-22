@@ -1,0 +1,34 @@
+{
+  "name": "Torrent Elemental",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "tap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "defendingPlayer"
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks, tap all creatures defending player controls."
+    },
+    {
+      "cost": "{3}{B/G}{B/G}",
+      "fromExile": true,
+      "sorcery": true,
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true
+        }
+      ],
+      "text": "{3}{B/G}{B/G}: Put this card from exile onto the battlefield tapped. Activate only as a sorcery."
+    }
+  ]
+}

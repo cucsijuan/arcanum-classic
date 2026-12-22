@@ -1,0 +1,49 @@
+{
+  "name": "Polis Crusher",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "protectionFromTypes": [
+          "enchantment"
+        ]
+      },
+      "text": "Protection from enchantments"
+    },
+    {
+      "cost": "{4}{R}{G}",
+      "effects": [
+        {
+          "monstrosity": 3
+        }
+      ],
+      "text": "{4}{R}{G}: Monstrosity 3."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "sourceIs": {
+          "monstrous": true
+        }
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controlledByTriggeredPlayer": true,
+          "filter": {
+            "types": [
+              "enchantment"
+            ]
+          },
+          "text": "target enchantment that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, if this creature is monstrous, destroy target enchantment that player controls."
+    }
+  ]
+}

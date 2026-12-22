@@ -1,0 +1,36 @@
+{
+  "name": "Descent of the Dragons",
+  "spell": {
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "tokens": 1,
+        "for": "eachDestroyedController",
+        "token": {
+          "name": "Dragon",
+          "types": "Creature — Dragon",
+          "colors": [
+            "R"
+          ],
+          "power": 4,
+          "toughness": 4,
+          "keywords": [
+            "Flying"
+          ]
+        }
+      }
+    ],
+    "text": "Destroy any number of target creatures. For each creature destroyed this way, its controller creates a 4/4 red Dragon creature token with flying.",
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of target creatures"
+      }
+    ],
+    "targetRule": "allDifferent"
+  }
+}

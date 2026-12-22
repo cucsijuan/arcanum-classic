@@ -1,0 +1,33 @@
+{
+  "name": "Stubborn Denial",
+  "spell": {
+    "effects": [
+      {
+        "if": "ferocious",
+        "then": [
+          {
+            "counter": "target"
+          }
+        ],
+        "else": [
+          {
+            "counter": "target",
+            "unlessPays": "{1}"
+          }
+        ]
+      }
+    ],
+    "text": "Counter target noncreature spell unless its controller pays {1}. Ferocious — If you control a creature with power 4 or greater, counter that spell instead.",
+    "targets": [
+      {
+        "kind": "spell",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell"
+      }
+    ]
+  }
+}

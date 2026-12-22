@@ -1,0 +1,69 @@
+{
+  "name": "Mob Rule",
+  "spell": {
+    "text": "Choose one — • Gain control of all creatures with power 4 or greater until end of turn. Untap those creatures. They gain haste until end of turn. • Gain control of all creatures with power 3 or less until end of turn. Untap those creatures. They gain haste until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Gain control of all creatures with power 4 or greater until end of turn. Untap those creatures. They gain haste until end of turn.",
+        "effects": [
+          {
+            "gainControl": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "minPower": 4
+              }
+            },
+            "untilEndOfTurn": true
+          },
+          {
+            "untap": "lastControlled"
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "lastControlled",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Gain control of all creatures with power 3 or less until end of turn. Untap those creatures. They gain haste until end of turn.",
+        "effects": [
+          {
+            "gainControl": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "maxPower": 3
+              }
+            },
+            "untilEndOfTurn": true
+          },
+          {
+            "untap": "lastControlled"
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "lastControlled",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

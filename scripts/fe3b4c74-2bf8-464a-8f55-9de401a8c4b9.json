@@ -1,0 +1,40 @@
+{
+  "name": "Volcanic Vision",
+  "spell": {
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "damage": {
+          "manaValue": "target"
+        },
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent"
+          }
+        }
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return target instant or sorcery card from your graveyard to your hand. Volcanic Vision deals damage equal to that card's mana value to each creature your opponents control. Exile Volcanic Vision.",
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "text": "target instant or sorcery card from your graveyard"
+      }
+    ]
+  }
+}

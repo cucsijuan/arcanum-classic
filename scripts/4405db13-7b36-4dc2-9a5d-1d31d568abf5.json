@@ -1,0 +1,53 @@
+{
+  "name": "Ojutai Exemplars",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Tap target creature.",
+          "effects": [
+            {
+              "tap": "target"
+            }
+          ],
+          "targets": [
+            "creature"
+          ]
+        },
+        {
+          "text": "This creature gains first strike and lifelink until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "self",
+              "keywords": [
+                "First strike",
+                "Lifelink"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Exile this creature, then return it to the battlefield tapped under its owner's control.",
+          "effects": [
+            {
+              "blink": "self",
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, choose one — • Tap target creature. • This creature gains first strike and lifelink until end of turn. • Exile this creature, then return it to the battlefield tapped under its owner's control."
+    }
+  ]
+}

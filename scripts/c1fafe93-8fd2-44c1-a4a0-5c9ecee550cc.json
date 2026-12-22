@@ -1,0 +1,65 @@
+{
+  "name": "Ojutai's Command",
+  "spell": {
+    "text": "Choose two —",
+    "modes": [
+      {
+        "text": "Return target creature card with mana value 2 or less from your graveyard to the battlefield.",
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "maxManaValue": 2
+            },
+            "text": "target creature card with mana value 2 or less from your graveyard"
+          }
+        ]
+      },
+      {
+        "text": "You gain 4 life.",
+        "effects": [
+          {
+            "gainLife": 4
+          }
+        ]
+      },
+      {
+        "text": "Counter target creature spell.",
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "spell",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature spell"
+          }
+        ]
+      },
+      {
+        "text": "Draw a card.",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "chooseCount": 2
+  }
+}

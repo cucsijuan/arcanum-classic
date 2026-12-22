@@ -1,0 +1,39 @@
+{
+  "name": "Raiders' Spoils",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Creatures you control get +1/+0."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Warrior"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay 1 life to draw a card?",
+          "cost": {
+            "life": 1
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Warrior you control deals combat damage to a player, you may pay 1 life. If you do, draw a card."
+    }
+  ]
+}

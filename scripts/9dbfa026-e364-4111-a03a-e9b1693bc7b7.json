@@ -1,0 +1,41 @@
+{
+  "name": "Rite of Undoing",
+  "delve": true,
+  "spell": {
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "bounce": "target"
+          },
+          {
+            "bounce": "target2"
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent you control and target nonland permanent you don't control to their owners' hands.",
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent you control"
+      },
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent you don't control"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Zephyr Scribe",
+  "abilities": [
+    {
+      "cost": "{U}, {T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "{U}, {T}: Draw a card, then discard a card."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, untap this creature."
+    }
+  ]
+}

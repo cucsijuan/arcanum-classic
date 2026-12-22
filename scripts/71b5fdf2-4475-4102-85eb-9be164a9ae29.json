@@ -1,0 +1,39 @@
+{
+  "name": "Deathbringer Regent",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "when": {
+        "all": [
+          "castFromHand",
+          {
+            "atLeast": {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "other": true
+              }
+            },
+            "value": 5
+          }
+        ]
+      },
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, if you cast it from your hand and there are five or more other creatures on the battlefield, destroy all other creatures."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Silumgar Assassin",
+  "cantBeBlockedBy": {
+    "greaterPower": true
+  },
+  "abilities": [
+    {
+      "trigger": "turnedFaceUp",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "maxPower": 3
+          },
+          "text": "target creature with power 3 or less an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature is turned face up, destroy target creature with power 3 or less an opponent controls."
+    }
+  ]
+}

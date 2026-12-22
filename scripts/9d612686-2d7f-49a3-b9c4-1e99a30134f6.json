@@ -1,0 +1,31 @@
+{
+  "name": "Rally the Ancestors",
+  "spell": {
+    "effects": [
+      {
+        "reanimateAll": {
+          "types": [
+            "creature"
+          ],
+          "maxManaValueX": true
+        }
+      },
+      {
+        "atNextUpkeep": {
+          "effects": [
+            {
+              "exile": "batch"
+            }
+          ],
+          "text": "At the beginning of your next upkeep, exile those creatures."
+        },
+        "yours": true,
+        "aboutAll": "enteredThisWay"
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return each creature card with mana value X or less from your graveyard to the battlefield. Exile those creatures at the beginning of your next upkeep. Exile Rally the Ancestors."
+  }
+}

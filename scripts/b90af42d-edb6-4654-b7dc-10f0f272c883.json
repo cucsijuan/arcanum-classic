@@ -1,0 +1,38 @@
+{
+  "name": "Elite Scaleguard",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "bolster": 2
+        }
+      ],
+      "text": "When this creature enters, bolster 2."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "+1/+1"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever a creature you control with a +1/+1 counter on it attacks, tap target creature defending player controls."
+    }
+  ]
+}

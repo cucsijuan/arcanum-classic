@@ -1,0 +1,35 @@
+{
+  "name": "Stormrider Rig",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Attach this Equipment to it?",
+          "effects": [
+            {
+              "attach": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control enters, you may attach this Equipment to it."
+    }
+  ]
+}

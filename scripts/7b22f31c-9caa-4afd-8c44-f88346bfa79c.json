@@ -1,0 +1,35 @@
+{
+  "name": "Shu Yun, the Silent Tempest",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {R/W}{R/W} to give the target creature double strike until end of turn?",
+          "mana": "{R/W}{R/W}",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Double strike"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may pay {R/W}{R/W}. If you do, target creature gains double strike until end of turn."
+    }
+  ]
+}

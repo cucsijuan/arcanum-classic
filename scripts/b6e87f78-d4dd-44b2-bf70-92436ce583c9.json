@@ -1,0 +1,37 @@
+{
+  "name": "Fearsome Awakening",
+  "spell": {
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Dragon"
+          }
+        },
+        "then": [
+          {
+            "counters": 2,
+            "what": "enteredThisWay"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature card from your graveyard to the battlefield. If it's a Dragon, put two +1/+1 counters on it.",
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      }
+    ]
+  }
+}

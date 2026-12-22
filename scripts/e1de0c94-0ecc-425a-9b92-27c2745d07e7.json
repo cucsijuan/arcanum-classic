@@ -1,0 +1,58 @@
+{
+  "name": "Narset Transcendent",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "lookAtTop": 1,
+          "take": 1,
+          "reveal": true,
+          "rest": "top",
+          "filter": {
+            "not": [
+              "creature",
+              "land"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Look at the top card of your library. If it's a noncreature, nonland card, you may reveal it and put it into your hand."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "whenYouNextCastThisTurn": {
+            "spells": {
+              "types": [
+                "instant",
+                "sorcery"
+              ],
+              "castFromHand": true
+            },
+            "effects": [
+              {
+                "gainsRebound": "triggered"
+              }
+            ],
+            "text": "When you next cast an instant or sorcery spell from your hand this turn, it gains rebound."
+          }
+        }
+      ],
+      "text": "−2: When you next cast an instant or sorcery spell from your hand this turn, it gains rebound."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "emblem": "Narset Transcendent emblem",
+          "opponentsCantCastNoncreatureSpells": true,
+          "emblemText": "Your opponents can't cast noncreature spells.",
+          "abilities": []
+        }
+      ],
+      "text": "−9: You get an emblem with \"Your opponents can't cast noncreature spells.\""
+    }
+  ]
+}

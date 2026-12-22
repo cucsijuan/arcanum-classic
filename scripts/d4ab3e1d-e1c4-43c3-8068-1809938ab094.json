@@ -1,0 +1,26 @@
+{
+  "name": "Friendly Fire",
+  "spell": {
+    "effects": [
+      {
+        "revealRandomFromHand": "targetController"
+      },
+      {
+        "simultaneously": [
+          {
+            "damage": "foundManaValue",
+            "to": "target"
+          },
+          {
+            "damage": "foundManaValue",
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature's controller reveals a card at random from their hand. Friendly Fire deals damage to that creature and that player equal to the revealed card's mana value.",
+    "targets": [
+      "creature"
+    ]
+  }
+}
