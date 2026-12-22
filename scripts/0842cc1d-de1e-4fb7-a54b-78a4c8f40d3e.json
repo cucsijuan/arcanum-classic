@@ -1,0 +1,36 @@
+{
+  "name": "Death Frenzy",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          -2,
+          -2
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        }
+      },
+      {
+        "wheneverCreatureDiesThisTurn": [
+          {
+            "gainLife": 1
+          }
+        ],
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "any"
+        },
+        "text": "Whenever a creature dies this turn, you gain 1 life."
+      }
+    ],
+    "text": "All creatures get -2/-2 until end of turn. Whenever a creature dies this turn, you gain 1 life."
+  }
+}

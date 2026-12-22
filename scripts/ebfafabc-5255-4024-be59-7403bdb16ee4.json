@@ -1,0 +1,33 @@
+{
+  "name": "Anafenza, the Foremost",
+  "exiledInsteadOfGraveyard": {
+    "types": [
+      "creature"
+    ],
+    "token": false,
+    "ownedByOpponent": true
+  },
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true,
+            "tapped": true
+          },
+          "text": "another target tapped creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever Anafenza attacks, put a +1/+1 counter on another target tapped creature you control."
+    }
+  ]
+}

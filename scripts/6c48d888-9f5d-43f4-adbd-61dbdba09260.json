@@ -1,0 +1,39 @@
+{
+  "name": "Zurgo Helmsmasher",
+  "keywords": [
+    "Attacks each combat if able"
+  ],
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Indestructible"
+        ],
+        "while": "yourTurn"
+      },
+      "text": "During your turn, Zurgo has indestructible."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "damagedBySource": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature dealt damage by Zurgo this turn dies, put a +1/+1 counter on Zurgo."
+    }
+  ]
+}

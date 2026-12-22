@@ -1,0 +1,73 @@
+{
+  "name": "Sarkhan, the Dragonspeaker",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "become": "self",
+          "setTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Dragon"
+          ],
+          "setColors": [
+            "R"
+          ],
+          "power": 4,
+          "toughness": 4,
+          "keywords": [
+            "Flying",
+            "Indestructible",
+            "Haste"
+          ]
+        }
+      ],
+      "text": "+1: Until end of turn, Sarkhan becomes a legendary 4/4 red Dragon creature with flying, indestructible, and haste. (He doesn't lose loyalty while he's not a planeswalker.)"
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": 4,
+          "to": "target"
+        }
+      ],
+      "text": "−3: Sarkhan deals 4 damage to target creature."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Sarkhan, the Dragonspeaker emblem",
+          "abilities": [
+            {
+              "trigger": "eachDrawStep",
+              "when": "triggeredPlayerIsYou",
+              "effects": [
+                {
+                  "draw": 2
+                }
+              ],
+              "text": "At the beginning of your draw step, draw two additional cards."
+            },
+            {
+              "trigger": "endStep",
+              "effects": [
+                {
+                  "discardHand": "you"
+                }
+              ],
+              "text": "At the beginning of your end step, discard your hand."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"At the beginning of your draw step, draw two additional cards\" and \"At the beginning of your end step, discard your hand.\""
+    }
+  ]
+}

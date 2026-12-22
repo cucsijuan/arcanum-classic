@@ -1,0 +1,29 @@
+{
+  "name": "Suspension Field",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Exile that creature until this enchantment leaves the battlefield?",
+          "effects": [
+            {
+              "exileUntilLeaves": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this enchantment enters, you may exile target creature with toughness 3 or greater until this enchantment leaves the battlefield.",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "minToughness": 3
+          },
+          "text": "target creature with toughness 3 or greater"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Rotfeaster Maggot",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "gainLife": {
+            "toughness": "target"
+          }
+        }
+      ],
+      "text": "When this creature enters, exile target creature card from a graveyard. You gain life equal to that card's toughness.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Armament Corps",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "distributeCounters": 2
+        }
+      ],
+      "text": "When this creature enters, distribute two +1/+1 counters among one or two target creatures you control.",
+      "targetRule": "allDifferent",
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

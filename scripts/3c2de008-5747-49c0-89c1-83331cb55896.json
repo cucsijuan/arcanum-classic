@@ -1,0 +1,34 @@
+{
+  "name": "Silence the Believers",
+  "extraTargetCost": "{2}{B}",
+  "spell": {
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "exile": {
+              "each": {
+                "subtype": "Aura",
+                "controller": "any"
+              },
+              "attachedTo": "eachTarget"
+            }
+          },
+          {
+            "exile": "eachTarget"
+          }
+        ]
+      }
+    ],
+    "text": "Strive — This spell costs {2}{B} more to cast for each target beyond the first.\nExile any number of target creatures and all Auras attached to them.",
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of target creatures"
+      }
+    ],
+    "targetRule": "allDifferent"
+  }
+}

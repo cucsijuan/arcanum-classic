@@ -1,0 +1,28 @@
+{
+  "name": "Timely Hordemate",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Raid — When this creature enters, if you attacked this turn, return target creature card with mana value 2 or less from your graveyard to the battlefield.",
+      "if": "raid",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 2
+          },
+          "text": "target creature card with mana value 2 or less from your graveyard"
+        }
+      ]
+    }
+  ]
+}

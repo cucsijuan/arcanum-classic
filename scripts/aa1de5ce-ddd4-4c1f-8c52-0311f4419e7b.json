@@ -1,0 +1,52 @@
+{
+  "name": "Mardu Ascendancy",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Goblin",
+            "types": "Creature — Goblin",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          },
+          "tapped": true,
+          "attackingChosenDefender": true
+        }
+      ],
+      "text": "Whenever a nontoken creature you control attacks, create a 1/1 red Goblin creature token that's tapped and attacking."
+    },
+    {
+      "cost": "sacrifice",
+      "effects": [
+        {
+          "pump": [
+            0,
+            3
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Sacrifice this enchantment: Creatures you control get +0/+3 until end of turn."
+    }
+  ]
+}

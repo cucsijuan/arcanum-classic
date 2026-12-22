@@ -1,0 +1,48 @@
+{
+  "name": "Sidisi, Brood Tyrant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3
+        }
+      ],
+      "text": "Whenever Sidisi enters or attacks, mill three cards."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mill": 3
+        }
+      ],
+      "text": "Whenever Sidisi enters or attacks, mill three cards."
+    },
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "batched": true,
+      "fromZone": "library",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever one or more creature cards are put into your graveyard from your library, create a 2/2 black Zombie creature token."
+    }
+  ]
+}

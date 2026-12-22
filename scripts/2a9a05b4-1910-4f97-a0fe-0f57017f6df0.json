@@ -1,0 +1,59 @@
+{
+  "name": "Jeskai Charm",
+  "spell": {
+    "text": "Choose one — • Put target creature on top of its owner's library. • Jeskai Charm deals 4 damage to target opponent or planeswalker. • Creatures you control get +1/+1 and gain lifelink until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Put target creature on top of its owner's library.",
+        "effects": [
+          {
+            "toLibrary": "target",
+            "top": true
+          }
+        ],
+        "targets": [
+          "creature"
+        ]
+      },
+      {
+        "text": "Jeskai Charm deals 4 damage to target opponent or planeswalker.",
+        "effects": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "playerOrPlaneswalker",
+            "playerOpponent": true,
+            "text": "target opponent or planeswalker"
+          }
+        ]
+      },
+      {
+        "text": "Creatures you control get +1/+1 and gain lifelink until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

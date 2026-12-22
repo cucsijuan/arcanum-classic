@@ -1,0 +1,79 @@
+{
+  "name": "Sorin, Solemn Visitor",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Lifelink"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Until your next turn, creatures you control get +1/+0 and gain lifelink."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "−2: Create a 2/2 black Vampire creature token with flying."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Sorin, Solemn Visitor emblem",
+          "abilities": [
+            {
+              "trigger": "eachUpkeep",
+              "when": {
+                "not": "yourTurn"
+              },
+              "effects": [
+                {
+                  "sacrifice": 1,
+                  "who": "triggeredPlayer",
+                  "filter": {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                }
+              ],
+              "text": "At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice.\""
+    }
+  ]
+}

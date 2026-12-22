@@ -1,0 +1,32 @@
+{
+  "name": "Barrage of Boulders",
+  "spell": {
+    "effects": [
+      {
+        "damage": 1,
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent"
+          }
+        }
+      },
+      {
+        "if": "ferocious",
+        "then": [
+          {
+            "cantBlockThisTurn": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Barrage of Boulders deals 1 damage to each creature you don't control.\nFerocious — If you control a creature with power 4 or greater, creatures can't block this turn."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Mardu Charm",
+  "spell": {
+    "text": "Choose one — • Mardu Charm deals 4 damage to target creature. • Create two 1/1 white Warrior creature tokens. They gain first strike until end of turn. • Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Mardu Charm deals 4 damage to target creature.",
+        "effects": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ],
+        "targets": [
+          "creature"
+        ]
+      },
+      {
+        "text": "Create two 1/1 white Warrior creature tokens. They gain first strike until end of turn.",
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Warrior",
+              "types": "Creature — Warrior",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ]
+            }
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "created",
+            "keywords": [
+              "First strike"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.",
+        "effects": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "not": [
+                "creature",
+                "land"
+              ]
+            }
+          }
+        ],
+        "targets": [
+          "opponent"
+        ]
+      }
+    ]
+  }
+}

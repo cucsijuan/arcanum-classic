@@ -1,0 +1,53 @@
+{
+  "name": "Kheru Lich Lord",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Pay {2}{B} to return a creature card at random from your graveyard to the battlefield?",
+          "mana": "{2}{B}",
+          "effects": [
+            {
+              "reanimateRandom": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "exileIfLeaves": true
+            },
+            {
+              "become": "enteredThisWay",
+              "keywords": [
+                "Flying",
+                "Trample",
+                "Haste"
+              ],
+              "permanent": true
+            },
+            {
+              "if": {
+                "atLeast": "enteredThisWay",
+                "value": 1
+              },
+              "then": [
+                {
+                  "atNextEndStepOf": "you",
+                  "about": "enteredThisWay",
+                  "effects": [
+                    {
+                      "exile": "triggered"
+                    }
+                  ],
+                  "text": "At the beginning of your next end step, exile that card."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may pay {2}{B}. If you do, return a creature card at random from your graveyard to the battlefield. It gains flying, trample, and haste. Exile that card at the beginning of your next end step. If it would leave the battlefield, exile it instead of putting it anywhere else."
+    }
+  ]
+}

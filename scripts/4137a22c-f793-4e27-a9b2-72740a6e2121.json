@@ -1,0 +1,53 @@
+{
+  "name": "Abzan Charm",
+  "spell": {
+    "text": "Choose one — • Exile target creature with power 3 or greater. • You draw two cards and you lose 2 life. • Distribute two +1/+1 counters among one or two target creatures.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Exile target creature with power 3 or greater.",
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "minPower": 3
+            },
+            "text": "target creature with power 3 or greater"
+          }
+        ]
+      },
+      {
+        "text": "You draw two cards and you lose 2 life.",
+        "effects": [
+          {
+            "draw": 2
+          },
+          {
+            "loseLife": 2
+          }
+        ]
+      },
+      {
+        "text": "Distribute two +1/+1 counters among one or two target creatures.",
+        "effects": [
+          {
+            "distributeCounters": 2
+          }
+        ],
+        "targets": [
+          "creature",
+          {
+            "kind": "creature",
+            "optional": true
+          }
+        ],
+        "targetRule": "allDifferent"
+      }
+    ]
+  }
+}
