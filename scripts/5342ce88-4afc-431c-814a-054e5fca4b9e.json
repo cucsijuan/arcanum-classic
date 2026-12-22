@@ -1,0 +1,27 @@
+{
+  "name": "Warden of the Eye",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, return target noncreature, nonland card from your graveyard to your hand.",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "creature",
+              "land"
+            ]
+          },
+          "text": "target noncreature, nonland card from your graveyard"
+        }
+      ]
+    }
+  ]
+}

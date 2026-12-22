@@ -1,0 +1,57 @@
+{
+  "name": "Sultai Charm",
+  "spell": {
+    "text": "Choose one — • Destroy target monocolored creature. • Destroy target artifact or enchantment. • Draw two cards, then discard a card.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target monocolored creature.",
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "creature",
+            "filter": {
+              "monocolored": true
+            },
+            "text": "target monocolored creature"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target artifact or enchantment.",
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            },
+            "text": "target artifact or enchantment"
+          }
+        ]
+      },
+      {
+        "text": "Draw two cards, then discard a card.",
+        "effects": [
+          {
+            "draw": 2
+          },
+          {
+            "discard": 1
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Icy Blast",
+  "spell": {
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "if": "ferocious",
+        "then": [
+          {
+            "skipNextUntap": "eachTarget"
+          }
+        ]
+      }
+    ],
+    "text": "Tap X target creatures.\nFerocious — If you control a creature with power 4 or greater, those creatures don't untap during their controllers' next untap steps.",
+    "targets": [
+      {
+        "kind": "creature",
+        "countOf": "X",
+        "text": "X target creatures"
+      }
+    ]
+  }
+}

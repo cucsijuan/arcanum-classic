@@ -1,0 +1,68 @@
+{
+  "name": "Spirit Bonds",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {W} to create a 1/1 white Spirit creature token with flying?",
+          "mana": "{W}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Spirit",
+                "types": "Creature — Spirit",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "W"
+                ],
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken creature you control enters, you may pay {W}. If you do, create a 1/1 white Spirit creature token with flying."
+    },
+    {
+      "cost": "{1}{W}, sacrificeAny:creature",
+      "sacrificeFilter": {
+        "subtype": "Spirit"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "notSubtype": "Spirit"
+          },
+          "text": "target non-Spirit creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "{1}{W}, Sacrifice a Spirit: Target non-Spirit creature gains indestructible until end of turn."
+    }
+  ]
+}

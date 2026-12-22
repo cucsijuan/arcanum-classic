@@ -175,7 +175,7 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
      A card's score is its win rate in the archetype, plus a synergy bonus for how much more the archetype's stronger players
      play it than the neighboring two-color archetypes that share a color with it. Cards that the neighbors play much more are
      left out. A creature type that the archetype's decks play heavily is its tribe: its creatures and the cards naming it get a bonus.
-  A set without 17Lands public data (m19, ori, m10) gets its decks from a ratings file made by hand (a JSON object of card name
+  A set without 17Lands public data (m19, ori, m10; step 7 comes first, since an old set can have public data after all) gets its decks from a ratings file made by hand (a JSON object of card name
   to rating, from draftsim.com pick orders for m19 and ori; m10 uses an expert review's per-color pick order), passed with
   `--ratings <json> --archetypes WU,UB,... --source <text>`. Its theme file, `tools/themes/<code>.json` (archetype -> note, card text
   regex and creature types, from the set's two-color signpost cards; m10 has none, so its themes follow each color pair's shared
@@ -213,7 +213,9 @@ best source the set has, in this order:
 1. **Public statistics.** For a set that can be drafted, run `tools/draft_ratings.py <code> [format]` (format default
    PremierDraft). It downloads the set's public game and draft datasets into `~/.cache/arcanum/17lands` and writes
    `ratings/<code>.json`, which ships with the module. Try it first, also with the TradDraft format
-   (`tools/draft_ratings.py <code> TradDraft`) when the set's game data is only published in that one. Statistics always win:
+   (`tools/draft_ratings.py <code> TradDraft`) when the set's game data is only published in that one. Always try it first even
+   for an old set: sets re-released for drafting on a digital client can have public data (ktk did, and `draft_ratings.py` worked
+   for it). Statistics always win:
    replace a pick order with them when the set's data is published.
 2. **A pick order**, only when one is known good. A set with no public dataset (the download fails and no
    `ratings/<code>.json` is written) can use a pick order: Draftsim's pick order page for that set, or a community pick order
@@ -318,12 +320,26 @@ ARCANUM_MODULE_PATH=$PWD ARCANUM_SMOKE_SET=<code> ARCANUM_SMOKE_GAMES=500 ARCANU
 ```
 
 `ARCANUM_MODULE_PATH` must be absolute. Fix every error it reports; its list of cards never cast shows what the decks never reach.
-A game still running after 30 s is reported with its turn, its event count and its last 12 events, which shows where it stalls.
+The decks have two colors; run it again with `ARCANUM_SMOKE_COLORS=3` for a set of three-color cards (the cards of that many colors go
+in first). A game still running after 30 s is reported with its turn, its event count and its last 12 events, which shows where it stalls.
 
 To soak a reprint list's cards instead of a set's, write the card names to a file, one per line, and set `ARCANUM_SMOKE_CARDS` to its
 absolute path in place of `ARCANUM_SMOKE_SET`. The games then use those cards; a name the card data doesn't have is skipped.
 
 ## 10. Release
+
+Before the release, translate the module's new texts: the questions and target texts of the new scripts (`may`, `mayPay`,
+`mayPayX`, `opponentChooses`, `temptingOffer`, `label`, and the `text` of `targets`, `aura`, `chooseEffect`, `options` and
+`drawInstead`), the booster descriptions in `sets/<code>.json`, the formats and the career texts. Run the game repository's
+tool with the module (`MODULE` is its absolute path):
+
+```sh
+(cd "$ENGINE" && dotnet run --project tools/ExtractTexts -- --module "$MODULE")   # fills locale/module.pot and locale/*.po
+```
+
+Fill the empty entries of `locale/es.po`, reusing the wording of similar entries already in the file. Then run the same
+command with `--check`, which fails while an offered language has texts left. The module's release workflow runs that check.
+See the game's `docs/localization.md`.
 
 Run `python3 tools/mart_prices.py` before each release. It rewrites `career/mart.json.gz`, the printings and real-world prices
 the online singles market (CardMart) lists. It keeps the card data source's paper, English, non-digital printings of cards

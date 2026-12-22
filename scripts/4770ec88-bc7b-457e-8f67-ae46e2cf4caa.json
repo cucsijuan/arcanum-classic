@@ -1,0 +1,30 @@
+{
+  "name": "Force Away",
+  "spell": {
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "if": "ferocious",
+        "then": [
+          {
+            "may": "Draw a card, then discard a card?",
+            "effects": [
+              {
+                "draw": 1
+              },
+              {
+                "discard": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand.\nFerocious — If you control a creature with power 4 or greater, you may draw a card. If you do, discard a card.",
+    "targets": [
+      "creature"
+    ]
+  }
+}

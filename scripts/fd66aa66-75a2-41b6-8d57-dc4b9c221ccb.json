@@ -1,0 +1,34 @@
+{
+  "name": "Spear of Heliod",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control get +1/+1."
+    },
+    {
+      "cost": "{1}{W}{W}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "dealtDamageToYouThisTurn": true
+          },
+          "text": "target creature that dealt damage to you this turn"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{1}{W}{W}, {T}: Destroy target creature that dealt damage to you this turn."
+    }
+  ]
+}

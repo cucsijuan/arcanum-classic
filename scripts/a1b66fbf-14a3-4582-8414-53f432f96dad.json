@@ -1,0 +1,36 @@
+{
+  "name": "Eternal Thirst",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Lifelink"
+        ],
+        "grants": [
+          {
+            "trigger": "creatureDies",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            },
+            "effects": [
+              {
+                "counters": 1,
+                "what": "self"
+              }
+            ],
+            "text": "Whenever a creature an opponent controls dies, put a +1/+1 counter on this creature."
+          }
+        ]
+      },
+      "text": "Enchanted creature has lifelink and \"Whenever a creature an opponent controls dies, put a +1/+1 counter on this creature.\""
+    }
+  ]
+}

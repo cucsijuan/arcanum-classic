@@ -1,9 +1,10 @@
 name: Release
 
+# A tag like 0.2.0-dev.1 (no "v") publishes a development release: a pre-release, built with the game's develop branch.
 # Pushing a tag like v0.1.0 publishes a release with the module zip, ready for Extras → "Install module from zip…".
 on:
   push:
-    tags: ['v*']
+    tags: ['v*', '[0-9]*-dev.*']
 
 permissions:
   contents: write
@@ -13,11 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the commits since the last release are a development release's notes
 
       - name: Check the version
         run: |
           version=$(jq -r .version manifest.json)
-          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+          case "$version" in *-dev.*) tag="$version" ;; *) tag="v$version" ;; esac
+          if [ "$tag" != "$GITHUB_REF_NAME" ]; then
             echo "manifest.json says $version but the tag is $GITHUB_REF_NAME" >&2
             exit 1
           fi
@@ -25,11 +29,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: cucsijuan/arcanum
+          ref: ${{ contains(github.ref_name, '-dev.') && 'develop' || 'main' }}
           path: game
 
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
+
+      # Every text of the module translated, in the languages players are offered.
+      - name: Check the translations
+        working-directory: game
+        run: dotnet run --project tools/ExtractTexts -- --module "$GITHUB_WORKSPACE" --check
 
       # The zip brings the card data already made from the source (card-data.bin at the module's
       # root), so the game has nothing to download or prepare after installing it.
@@ -45,6 +55,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          case "$GITHUB_REF_NAME" in
+            *-dev.*)
+              last=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)
+              { echo "Development version, for development versions of the game."; echo; echo "## What's new"
+                git log --no-merges --format='- %s' ${last:+"$last..HEAD"} | grep -v '^- Version [0-9]' || true; } > notes.md
+              gh release create "$GITHUB_REF_NAME" "arcanum-classic-$GITHUB_REF_NAME.zip" --title "Classic $GITHUB_REF_NAME" --prerelease --latest=false --notes-file notes.md
+              exit 0 ;;
+          esac
           gh release create "$GITHUB_REF_NAME" "arcanum-classic-$GITHUB_REF_NAME.zip" \
             --title "Classic $GITHUB_REF_NAME" \
             --notes "Install: download arcanum-classic-$GITHUB_REF_NAME.zip, then in Arcanum open Extras → Install module from zip… and choose it. The card data comes in the zip; card pictures are downloaded when first shown."
