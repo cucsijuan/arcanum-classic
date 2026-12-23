@@ -1,0 +1,26 @@
+{
+  "name": "Thraben Sentry // Thraben Militia",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Transform this creature?",
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature you control dies, you may transform this creature."
+    }
+  ]
+}

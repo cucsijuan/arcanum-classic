@@ -1,0 +1,43 @@
+{
+  "name": "Gather the Townsfolk",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "not": {
+            "life": 6
+          }
+        },
+        "then": [
+          {
+            "tokens": 5,
+            "token": {
+              "name": "Human",
+              "types": "Creature — Human",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ]
+            }
+          }
+        ],
+        "else": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Human",
+              "types": "Creature — Human",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Create two 1/1 white Human creature tokens.\nFateful hour — If you have 5 or less life, create five of those tokens instead."
+  }
+}

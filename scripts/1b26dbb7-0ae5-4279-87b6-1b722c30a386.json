@@ -1,0 +1,28 @@
+{
+  "name": "Wooden Stake",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +1/+0."
+    },
+    {
+      "trigger": "equippedBlocksOrBlocked",
+      "filter": {
+        "subtype": "Vampire"
+      },
+      "effects": [
+        {
+          "destroy": "triggered",
+          "noRegeneration": true
+        }
+      ],
+      "text": "Whenever equipped creature blocks or becomes blocked by a Vampire, destroy that creature. It can't be regenerated."
+    }
+  ]
+}

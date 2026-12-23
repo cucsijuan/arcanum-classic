@@ -1,0 +1,22 @@
+{
+  "name": "Curse of Thirst",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "enchantedPlayersTurn",
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "subtype": "Curse",
+              "controller": "any",
+              "attachedToEnchantedPlayer": true
+            }
+          },
+          "to": "activePlayer"
+        }
+      ],
+      "text": "At the beginning of enchanted player's upkeep, this Aura deals damage to that player equal to the number of Curses attached to them."
+    }
+  ]
+}

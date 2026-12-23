@@ -1,0 +1,48 @@
+{
+  "name": "Ravenous Demon // Archdemon of Greed",
+  "abilities": [
+    {
+      "cost": "sacrificeAny:Human",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Sacrifice a Human: Transform this creature. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "subtype": "Human"
+            }
+          },
+          {
+            "if": {
+              "not": {
+                "atLeast": "sacrificedThisWay",
+                "value": 1
+              }
+            },
+            "then": [
+              {
+                "tap": "self"
+              },
+              {
+                "damage": 9,
+                "to": "you"
+              }
+            ]
+          }
+        ],
+        "text": "At the beginning of your upkeep, sacrifice a Human. If you can't, tap this creature and it deals 9 damage to you."
+      }
+    ]
+  }
+}

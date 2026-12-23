@@ -1,0 +1,34 @@
+{
+  "name": "Elder Cathar",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Human"
+            }
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "target"
+            }
+          ],
+          "else": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, put a +1/+1 counter on target creature you control. If that creature is a Human, put two +1/+1 counters on it instead."
+    }
+  ]
+}

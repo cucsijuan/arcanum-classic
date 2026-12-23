@@ -1,0 +1,35 @@
+{
+  "name": "Ratchet Bomb",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{T}: Put a charge counter on this artifact."
+    },
+    {
+      "cost": "{T}, sacrifice",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "not": [
+                "land"
+              ],
+              "controller": "any"
+            }
+          },
+          "manaValueIs": {
+            "counters": "charge"
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Destroy each nonland permanent with mana value equal to the number of charge counters on this artifact."
+    }
+  ]
+}

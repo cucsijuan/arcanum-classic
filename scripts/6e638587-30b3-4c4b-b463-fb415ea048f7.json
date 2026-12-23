@@ -1,0 +1,86 @@
+{
+  "name": "Mayor of Avabruck // Howlpack Alpha",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Human",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Human creatures you control get +1/+1."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "other": true,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Werewolf"
+              },
+              {
+                "subtype": "Wolf"
+              }
+            ]
+          },
+          "pump": [
+            1,
+            1
+          ]
+        },
+        "text": "Each other creature you control that's a Werewolf or a Wolf gets +1/+1."
+      },
+      {
+        "trigger": "endStep",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Wolf",
+              "types": "Creature — Wolf",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "G"
+              ]
+            }
+          }
+        ],
+        "text": "At the beginning of your end step, create a 2/2 green Wolf creature token."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

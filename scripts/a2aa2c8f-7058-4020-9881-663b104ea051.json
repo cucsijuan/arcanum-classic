@@ -1,0 +1,40 @@
+{
+  "name": "Grimgrin, Corpse-Born",
+  "entersTapped": true,
+  "doesntUntap": true,
+  "abilities": [
+    {
+      "cost": "sacrifice:creature",
+      "effects": [
+        {
+          "untap": "self"
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Sacrifice another creature: Untap Grimgrin and put a +1/+1 counter on it."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever Grimgrin attacks, destroy target creature defending player controls, then put a +1/+1 counter on Grimgrin."
+    }
+  ]
+}

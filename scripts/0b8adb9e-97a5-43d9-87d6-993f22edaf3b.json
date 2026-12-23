@@ -1,0 +1,40 @@
+{
+  "name": "Gutter Grime",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "slime"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ooze",
+            "types": "Creature — Ooze",
+            "colors": [
+              "G"
+            ],
+            "powerFrom": {
+              "countersOnCreator": "slime"
+            },
+            "toughnessFrom": {
+              "countersOnCreator": "slime"
+            },
+            "text": "This token's power and toughness are each equal to the number of slime counters on Gutter Grime."
+          }
+        }
+      ],
+      "text": "Whenever a nontoken creature you control dies, put a slime counter on this enchantment, then create a green Ooze creature token with \"This token's power and toughness are each equal to the number of slime counters on Gutter Grime.\""
+    }
+  ]
+}

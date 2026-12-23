@@ -1,0 +1,49 @@
+{
+  "name": "Soul Seizer // Ghastly Haunting",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Transform it and attach it to that creature?",
+          "effects": [
+            {
+              "transform": "self"
+            },
+            {
+              "if": "transformed",
+              "then": [
+                {
+                  "attach": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature deals combat damage to a player, you may transform it. If you do, attach it to target creature that player controls."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "enchanted",
+          "pump": [
+            0,
+            0
+          ],
+          "givesControl": true
+        },
+        "text": "You control enchanted creature."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Abattoir Ghoul",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "damagedBySource": true
+      },
+      "effects": [
+        {
+          "gainLife": "triggeredToughness"
+        }
+      ],
+      "text": "Whenever a creature dealt damage by this creature this turn dies, you gain life equal to that creature's toughness."
+    }
+  ]
+}

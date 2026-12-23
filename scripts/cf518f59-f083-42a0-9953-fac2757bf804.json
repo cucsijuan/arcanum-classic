@@ -1,0 +1,52 @@
+{
+  "name": "Kruin Outlaw // Terror of Kruin Pass",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "permanents",
+          "filter": {
+            "subtype": "Werewolf",
+            "controller": "you"
+          },
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Menace"
+          ]
+        },
+        "text": "Werewolves you control have menace."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

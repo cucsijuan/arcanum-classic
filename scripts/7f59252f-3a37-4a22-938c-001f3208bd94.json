@@ -1,0 +1,63 @@
+{
+  "name": "Wolfbitten Captive // Krallenhorde Killer",
+  "abilities": [
+    {
+      "cost": "{1}{G}",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{1}{G}: This creature gets +2/+2 until end of turn. Activate only once each turn."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{3}{G}",
+        "oncePerTurn": true,
+        "effects": [
+          {
+            "pump": [
+              4,
+              4
+            ],
+            "what": "self"
+          }
+        ],
+        "text": "{3}{G}: This creature gets +4/+4 until end of turn. Activate only once each turn."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

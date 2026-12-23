@@ -1,0 +1,26 @@
+{
+  "name": "Gruesome Discovery",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": "morbid",
+        "then": [
+          {
+            "discardChosen": "target",
+            "count": 2
+          }
+        ],
+        "else": [
+          {
+            "discard": 2,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player discards two cards.\nMorbid — If a creature died this turn, instead that player reveals their hand, you choose two cards from it, then that player discards those cards."
+  }
+}

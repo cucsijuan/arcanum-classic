@@ -1,0 +1,39 @@
+{
+  "name": "Memory's Journey",
+  "spell": {
+    "targets": [
+      "player",
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "optional": true,
+        "ownedByTarget": "target",
+        "text": "up to three target cards from their graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "optional": true,
+        "ownedByTarget": "target",
+        "text": "up to three target cards from their graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "optional": true,
+        "ownedByTarget": "target",
+        "text": "up to three target cards from their graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "shuffleIntoLibrary": "eachTarget2"
+      },
+      {
+        "shuffle": "target"
+      }
+    ],
+    "text": "Target player shuffles up to three target cards from their graveyard into their library."
+  }
+}

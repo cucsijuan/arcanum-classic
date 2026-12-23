@@ -1,0 +1,48 @@
+{
+  "name": "Faith's Shield",
+  "spell": {
+    "targets": [
+      "permanent:you"
+    ],
+    "effects": [
+      {
+        "chooseColor": true
+      },
+      {
+        "if": {
+          "not": {
+            "life": 6
+          }
+        },
+        "then": [
+          {
+            "youGainProtectionFromChosenColor": true
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "controller": "you"
+              }
+            },
+            "protectionFromChosenColor": true
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "protectionFromChosenColor": true
+          }
+        ]
+      }
+    ],
+    "text": "Target permanent you control gains protection from the color of your choice until end of turn.\nFateful hour — If you have 5 or less life, instead you and each permanent you control gain protection from the color of your choice until end of turn."
+  }
+}

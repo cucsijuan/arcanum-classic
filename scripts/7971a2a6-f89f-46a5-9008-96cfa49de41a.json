@@ -1,0 +1,22 @@
+{
+  "name": "Curse of Stalked Prey",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "when": "triggeredPlayerIsEnchanted",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature deals combat damage to enchanted player, put a +1/+1 counter on that creature."
+    }
+  ]
+}

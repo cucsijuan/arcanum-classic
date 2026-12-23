@@ -1,0 +1,41 @@
+{
+  "name": "Chalice of Life // Chalice of Death",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "if": {
+            "lifeAboveStarting": 10
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: You gain 1 life. Then if you have at least 10 life more than your starting life total, transform this artifact."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "loseLife": 5,
+            "who": "target"
+          }
+        ],
+        "text": "{T}: Target player loses 5 life."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Death's Caress",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Human"
+          }
+        },
+        "then": [
+          {
+            "destroy": "target"
+          },
+          {
+            "gainLife": {
+              "toughness": "target"
+            }
+          }
+        ],
+        "else": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target creature. If that creature was a Human, you gain life equal to its toughness."
+  }
+}
