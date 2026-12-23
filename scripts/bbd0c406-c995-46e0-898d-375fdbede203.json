@@ -1,0 +1,30 @@
+{
+  "name": "Semblance Anvil",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromHand": 1,
+          "upTo": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "linked": true
+        }
+      ],
+      "text": "Imprint — When this artifact enters, you may exile a nonland card from your hand."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "sharesCardTypeWithExiledWithSource": true
+        },
+        "amount": 2
+      },
+      "text": "Spells you cast that share a card type with the exiled card cost {2} less to cast."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Sylvok Lifestaff",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +1/+0."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "Whenever equipped creature dies, you gain 3 life."
+    }
+  ]
+}

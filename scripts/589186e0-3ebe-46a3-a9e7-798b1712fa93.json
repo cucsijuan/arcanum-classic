@@ -1,0 +1,93 @@
+{
+  "name": "Koth of the Hammer",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "any",
+          "filter": {
+            "subtype": "Mountain"
+          },
+          "text": "target Mountain"
+        }
+      ],
+      "effects": [
+        {
+          "untap": "target"
+        },
+        {
+          "become": "target",
+          "power": 4,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ],
+          "setColors": [
+            "R"
+          ]
+        }
+      ],
+      "text": "+1: Untap target Mountain. It becomes a 4/4 red Elemental creature until end of turn. It's still a land."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "addMana": "{R}",
+          "times": {
+            "count": {
+              "subtype": "Mountain",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "−2: Add {R} for each Mountain you control."
+    },
+    {
+      "cost": "-5",
+      "effects": [
+        {
+          "emblem": "Koth of the Hammer emblem",
+          "abilities": [
+            {
+              "static": {
+                "affects": "permanents",
+                "filter": {
+                  "subtype": "Mountain",
+                  "controller": "you"
+                },
+                "pump": [
+                  0,
+                  0
+                ],
+                "grants": [
+                  {
+                    "cost": "{T}",
+                    "targets": [
+                      "any"
+                    ],
+                    "effects": [
+                      {
+                        "damage": 1,
+                        "to": "target"
+                      }
+                    ],
+                    "text": "{T}: This land deals 1 damage to any target."
+                  }
+                ]
+              },
+              "text": "Mountains you control have \"{T}: This land deals 1 damage to any target.\""
+            }
+          ]
+        }
+      ],
+      "text": "−5: You get an emblem with \"Mountains you control have '{T}: This land deals 1 damage to any target.'\""
+    }
+  ]
+}

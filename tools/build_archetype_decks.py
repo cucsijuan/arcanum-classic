@@ -4,7 +4,7 @@
 Builds a 60-card deck for each archetype of a set, from how the set's cards did in that archetype.
 
 Usage: tools/build_archetype_decks.py <card-file.jsonl.gz> <support.tsv> <set code> [--stats <archetypes.json>]
-       [--ratings <ratings.json> --archetypes WU,UB,... --source <text>] [--min-share 0.03] [--dry-run]
+       [--ratings <ratings.json> --archetypes WU,UB,... --source <text>] [--max-color N] [--max-colorless N] [--min-share 0.03] [--dry-run]
 
 Data, one of:
 - --stats (default ~/.cache/arcanum/17lands/archetypes.<set>.json, made by tools/archetype_stats.py from the 17Lands
@@ -14,6 +14,8 @@ Data, one of:
   and the deck's curve, creature count and land count follow those decks.
 - --ratings: a JSON object card name -> rating (any scale, higher is better) for sets without game data, with
   --archetypes naming the color combinations and --source naming where the ratings come from; the curve and creature count then follow DEFAULT_CURVE.
+- --max-color / --max-colorless: the most copies of one color's cards and of colorless ones, so that a deck of a color
+  pair really plays both colors (ratings alone may favor one). No limit by default.
 Only cards the engine fully supports (support.tsv from tools/SupportDump) with a printing in the set are used; every line
 names that printing. Sweepers stay out of creature decks. Nonland cards get four copies (two for legendary ones), the strongest first, as the curve allows;
 the set's lands that make two of the archetype's colors get four copies when the stronger players play them. Basic lands
@@ -177,8 +179,19 @@ def makes(card):
     return out
 
 
-def build(colors, scored, cards, curve, creature_share, nonland, lands_in):
+def build(colors, scored, cards, curve, creature_share, nonland, lands_in, max_color=None, max_colorless=None):
     """scored: [(score, name)] best first. Returns [(count, name)] for the spells and the lands."""
+    kinds = {}      # copies picked of each color alone ("W", ...) and without colored mana ("")
+
+    def fits(name, n):
+        """Whether n more copies keep each color and the colorless cards within their limits (a card of both colors always fits)."""
+        kind = "".join(c for c, k in pips(cards[name]).items() if k)
+        limit = max_colorless if kind == "" else max_color if len(kind) == 1 else None
+        if limit is not None and kinds.get(kind, 0) + n > limit:
+            return False
+        kinds[kind] = kinds.get(kind, 0) + n
+        return True
+
     targets = {b: curve.get(b, 0) * nonland for b in range(1, 7)}
     used = {b: 0 for b in range(1, 7)}
     creatures_target = round(creature_share * nonland)
@@ -198,6 +211,8 @@ def build(colors, scored, cards, curve, creature_share, nonland, lands_in):
             continue
         if is_creature and creatures + n > creatures_target + CREATURE_SLACK:
             continue
+        if not fits(name, n):
+            continue
         picks.append((n, name))
         total += n
         used[b] += n
@@ -209,6 +224,8 @@ def build(colors, scored, cards, curve, creature_share, nonland, lands_in):
         if any(p[1] == name for p in picks):
             continue
         n = min(2 if "Legendary" in cards[name]["type_line"] else 4, nonland - total)
+        if not fits(name, n):
+            continue
         picks.append((n, name))
         total += n
     return picks
@@ -217,7 +234,7 @@ def build(colors, scored, cards, curve, creature_share, nonland, lands_in):
 def main():
     args = sys.argv[1:]
     opts = {}
-    for key in ("--stats", "--ratings", "--archetypes", "--min-share", "--source", "--themes"):
+    for key in ("--stats", "--ratings", "--archetypes", "--min-share", "--source", "--themes", "--max-color", "--max-colorless"):
         if key in args:
             i = args.index(key)
             opts[key] = args[i + 1]
@@ -328,7 +345,8 @@ def main():
             spells.append((score, name))
         spells.sort(key=lambda x: -x[0])
         duals.sort(key=lambda x: -x[0])
-        picks = build(colors, spells, cards, curve, creature_share, nonland, None)
+        picks = build(colors, spells, cards, curve, creature_share, nonland, None,
+                      *(int(opts[k]) if k in opts else None for k in ("--max-color", "--max-colorless")))
         land_count = 60 - sum(n for n, _ in picks)
         lands = [(4, name) for _, name in duals[:max(0, min(len(duals), (land_count - 8) // 4))]]
         weights = {c: 0 for c in colors}

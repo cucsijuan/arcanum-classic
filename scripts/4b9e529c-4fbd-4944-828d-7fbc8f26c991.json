@@ -1,0 +1,36 @@
+{
+  "name": "Sphinx-Bone Wand",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "may": "Put a charge counter on it?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "charge"
+            },
+            {
+              "damage": {
+                "counters": "charge"
+              },
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, you may put a charge counter on this artifact. If you do, this artifact deals damage equal to the number of charge counters on it to any target."
+    }
+  ]
+}

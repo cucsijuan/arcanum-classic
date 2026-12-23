@@ -132,7 +132,7 @@ mythics, or a share with an alternate-treatment rare, or with a land of a specia
 It re-weights the slot shares from the public collation data, and solves for the slot share that gives the published booster-wide
 figure. The booster's `description` says which of these odds were derived this way, and gives the published figure each one was solved from.
 
-A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. A ripple foil printing is marked the same way. Other special foils (such as facet or double rainbow) are shown as traditional foils.
+A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. A ripple foil printing and a galaxy foil printing are marked the same way. Other special foils (such as facet or double rainbow) are shown as traditional foils.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that
 sheet). A slot with `"pair": true` gives both cards of one pair per pick, so its `"count"` is the number of pairs and the slot holds
@@ -177,7 +177,7 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
      left out. A creature type that the archetype's decks play heavily is its tribe: its creatures and the cards naming it get a bonus.
   A set without 17Lands public data (m19, ori, m10; step 7 comes first, since an old set can have public data after all) gets its decks from a ratings file made by hand (a JSON object of card name
   to rating, from draftsim.com pick orders for m19 and ori; m10 uses an expert review's per-color pick order), passed with
-  `--ratings <json> --archetypes WU,UB,... --source <text>`. Its theme file, `tools/themes/<code>.json` (archetype -> note, card text
+  `--ratings <json> --archetypes WU,UB,... --source <text>`. `--max-color N --max-colorless N` of `tools/build_archetype_decks.py` limit the copies of one color's cards and of colorless cards, so a pair's deck really plays both colors (16 and 10 were used for som, mbs and roe). For a set without public data or pick order, the ratings can come from the bot-draft grades in `ratings/<code>.json`, ranked by win rate (shrunk toward the mean for cards with few games). Its theme file, `tools/themes/<code>.json` (archetype -> note, card text
   regex and creature types, from the set's two-color signpost cards; m10 has none, so its themes follow each color pair's shared
   mechanics), is passed with `--themes <json>`. Cards matching a theme get a bonus, and the deck header prints the theme's note.
   A stats file may carry a `source` field, which the deck header names instead of the 17Lands line. fra's `archetypes.fra.json` is made

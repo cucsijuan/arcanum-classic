@@ -1,0 +1,40 @@
+{
+  "name": "Clone Shell",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTopExileOneFaceDown": 4,
+          "of": "you",
+          "restAnyOrder": true,
+          "noPlay": true
+        }
+      ],
+      "text": "Imprint — When this creature enters, look at the top four cards of your library, exile one face down, then put the rest on the bottom of your library in any order."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "turnExiledFaceUp": "exiledWithThis"
+        },
+        {
+          "if": {
+            "foundHas": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "reanimate": "found"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, turn the exiled card face up. If it's a creature card, put it onto the battlefield under your control."
+    }
+  ]
+}

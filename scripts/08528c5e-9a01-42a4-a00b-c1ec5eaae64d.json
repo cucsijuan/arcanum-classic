@@ -1,0 +1,27 @@
+{
+  "name": "Renegade Doppelganger",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Have it become a copy of that creature until end of turn?",
+          "effects": [
+            {
+              "becomeCopy": "self",
+              "target": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature you control enters, you may have this creature become a copy of that creature until end of turn."
+    }
+  ]
+}

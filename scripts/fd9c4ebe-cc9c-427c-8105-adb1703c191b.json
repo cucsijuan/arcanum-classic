@@ -1,0 +1,28 @@
+{
+  "name": "Mirrorworks",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you",
+        "other": true,
+        "token": false
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2} to create a copy of that artifact?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "copy": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken artifact you control enters, you may pay {2}. If you do, create a token that's a copy of that artifact."
+    }
+  ]
+}

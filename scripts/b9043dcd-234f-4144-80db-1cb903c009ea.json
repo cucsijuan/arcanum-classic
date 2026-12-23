@@ -1,0 +1,39 @@
+{
+  "name": "Myr Turbine",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Myr",
+            "types": "Artifact Creature — Myr",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "{T}: Create a 1/1 colorless Myr artifact creature token."
+    },
+    {
+      "cost": "{T}, tapPermanents:5:creature",
+      "tapFilter": {
+        "subtype": "Myr"
+      },
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Myr"
+          },
+          "to": "battlefield"
+        }
+      ],
+      "text": "{T}, Tap five untapped Myr you control: Search your library for a Myr creature card, put it onto the battlefield, then shuffle."
+    }
+  ]
+}

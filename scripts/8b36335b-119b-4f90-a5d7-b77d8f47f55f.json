@@ -1,0 +1,26 @@
+{
+  "name": "Soul Parry",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "text": "one or two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "one or two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "preventDamage": true,
+        "dealtBy": "eachTarget"
+      }
+    ],
+    "text": "Prevent all damage one or two target creatures would deal this turn."
+  }
+}

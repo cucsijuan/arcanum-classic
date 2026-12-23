@@ -1,0 +1,31 @@
+{
+  "name": "Induce Despair",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          {
+            "quantity": "revealedForCostManaValue",
+            "times": -1
+          },
+          {
+            "quantity": "revealedForCostManaValue",
+            "times": -1
+          }
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Target creature gets -X/-X until end of turn, where X is the revealed card's mana value."
+  },
+  "additionalCost": {
+    "revealFromHand": {
+      "types": [
+        "creature"
+      ]
+    }
+  }
+}

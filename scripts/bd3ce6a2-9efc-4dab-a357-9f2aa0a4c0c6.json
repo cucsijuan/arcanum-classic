@@ -1,0 +1,25 @@
+{
+  "name": "Flesh Allergy",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "loseLife": "creaturesDiedThisTurn",
+        "who": "targetController"
+      }
+    ],
+    "text": "Destroy target creature. Its controller loses life equal to the number of creatures that died this turn."
+  },
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "creature"
+      ]
+    }
+  }
+}

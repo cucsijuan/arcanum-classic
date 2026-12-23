@@ -1,0 +1,62 @@
+{
+  "name": "Venser, the Sojourner",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "ownedByYou": true
+          },
+          "text": "target permanent you own"
+        }
+      ],
+      "effects": [
+        {
+          "flicker": "target",
+          "yours": true
+        }
+      ],
+      "text": "+2: Exile target permanent you own. Return it to the battlefield under your control at the beginning of the next end step."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "cantBeBlockedThisTurn": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        }
+      ],
+      "text": "−1: Creatures can't be blocked this turn."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Venser, the Sojourner emblem",
+          "abilities": [
+            {
+              "trigger": "castSpell",
+              "targets": [
+                "permanent"
+              ],
+              "effects": [
+                {
+                  "exile": "target"
+                }
+              ],
+              "text": "Whenever you cast a spell, exile target permanent."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"Whenever you cast a spell, exile target permanent.\""
+    }
+  ]
+}

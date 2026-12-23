@@ -1,0 +1,24 @@
+{
+  "name": "Turn to Slag",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 5,
+        "to": "target"
+      },
+      {
+        "destroy": {
+          "each": {
+            "subtype": "Equipment",
+            "controller": "any"
+          },
+          "attachedTo": "target"
+        }
+      }
+    ],
+    "text": "Turn to Slag deals 5 damage to target creature. Destroy all Equipment attached to that creature."
+  }
+}

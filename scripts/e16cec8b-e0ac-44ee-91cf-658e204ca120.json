@@ -1,0 +1,29 @@
+{
+  "name": "Embersmith",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1} to deal 1 damage?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "damage": 1,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, you may pay {1}. If you do, this creature deals 1 damage to any target."
+    }
+  ]
+}

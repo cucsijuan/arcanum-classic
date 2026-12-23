@@ -1,0 +1,36 @@
+{
+  "name": "Quicksilver Geyser",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "optional": true,
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "up to two target nonland permanents"
+      },
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "optional": true,
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "up to two target nonland permanents"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "bounce": "eachTarget"
+      }
+    ],
+    "text": "Return up to two target nonland permanents to their owners' hands."
+  }
+}

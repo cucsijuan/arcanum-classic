@@ -1,0 +1,24 @@
+{
+  "name": "Arrogant Bloodlord",
+  "abilities": [
+    {
+      "trigger": "blocksOrBlockedBy",
+      "filter": {
+        "maxPower": 1
+      },
+      "effects": [
+        {
+          "atEndOfCombat": true,
+          "about": "self",
+          "effects": [
+            {
+              "destroy": "triggered"
+            }
+          ],
+          "text": "Destroy this creature at end of combat."
+        }
+      ],
+      "text": "Whenever this creature blocks or becomes blocked by a creature with power 1 or less, destroy this creature at end of combat."
+    }
+  ]
+}

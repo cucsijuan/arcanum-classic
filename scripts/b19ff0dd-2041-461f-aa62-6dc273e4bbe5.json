@@ -1,0 +1,56 @@
+{
+  "name": "Lighthouse Chronologist",
+  "abilities": [
+    {
+      "cost": "{U}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {U}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 4,
+          "kind": "level",
+          "atMost": 6
+        },
+        "setPower": 2,
+        "setToughness": 4
+      },
+      "text": "LEVEL 4-6: 2/4"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 7,
+          "kind": "level"
+        },
+        "setPower": 3,
+        "setToughness": 5,
+        "grants": [
+          {
+            "trigger": "eachEndStep",
+            "if": {
+              "not": "yourTurn"
+            },
+            "effects": [
+              {
+                "extraTurn": true
+              }
+            ],
+            "text": "At the beginning of each end step, if it's not your turn, take an extra turn after this one."
+          }
+        ]
+      },
+      "text": "LEVEL 7+: 3/5; At the beginning of each end step, if it's not your turn, take an extra turn after this one."
+    }
+  ]
+}

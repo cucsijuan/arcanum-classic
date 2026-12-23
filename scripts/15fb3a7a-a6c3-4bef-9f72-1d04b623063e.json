@@ -1,0 +1,46 @@
+{
+  "name": "Molten-Tail Masticore",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "discard": 1
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice this creature unless you discard a card."
+    },
+    {
+      "cost": "{4}, exileGraveyardCards:1:creature",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 4,
+          "to": "target"
+        }
+      ],
+      "text": "{4}, Exile a creature card from your graveyard: This creature deals 4 damage to any target."
+    },
+    {
+      "cost": "{2}",
+      "effects": [
+        {
+          "regenerate": "self"
+        }
+      ],
+      "text": "{2}: Regenerate this creature."
+    }
+  ]
+}

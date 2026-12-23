@@ -1,0 +1,31 @@
+{
+  "name": "Volition Reins",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "target": "attached",
+        "is": {
+          "tapped": true
+        }
+      },
+      "effects": [
+        {
+          "untap": "attached"
+        }
+      ],
+      "text": "When this Aura enters, if enchanted permanent is tapped, untap it."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "givesControl": true
+      },
+      "text": "You control enchanted permanent."
+    }
+  ]
+}

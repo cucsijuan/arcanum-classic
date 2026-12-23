@@ -1,0 +1,78 @@
+{
+  "name": "Guul Draz Assassin",
+  "abilities": [
+    {
+      "cost": "{1}{B}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}{B}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 2,
+          "kind": "level",
+          "atMost": 3
+        },
+        "setPower": 2,
+        "setToughness": 2,
+        "grants": [
+          {
+            "cost": "{B}, {T}",
+            "targets": [
+              "creature"
+            ],
+            "effects": [
+              {
+                "pump": [
+                  -2,
+                  -2
+                ],
+                "what": "target"
+              }
+            ],
+            "text": "{B}, {T}: Target creature gets -2/-2 until end of turn."
+          }
+        ]
+      },
+      "text": "LEVEL 2-3: 2/2; {B}, {T}: Target creature gets -2/-2 until end of turn."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 4,
+          "kind": "level"
+        },
+        "setPower": 4,
+        "setToughness": 4,
+        "grants": [
+          {
+            "cost": "{B}, {T}",
+            "targets": [
+              "creature"
+            ],
+            "effects": [
+              {
+                "pump": [
+                  -4,
+                  -4
+                ],
+                "what": "target"
+              }
+            ],
+            "text": "{B}, {T}: Target creature gets -4/-4 until end of turn."
+          }
+        ]
+      },
+      "text": "LEVEL 4+: 4/4; {B}, {T}: Target creature gets -4/-4 until end of turn."
+    }
+  ]
+}

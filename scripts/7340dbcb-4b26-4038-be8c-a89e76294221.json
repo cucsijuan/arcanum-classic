@@ -1,0 +1,58 @@
+{
+  "name": "Gideon Jura",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "attacksSourceNextTurn": "target"
+        }
+      ],
+      "text": "+2: During target opponent's next turn, creatures that player controls attack Gideon Jura if able."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−2: Destroy target tapped creature."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "become": "self",
+          "power": 6,
+          "toughness": 6,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Human",
+            "Soldier"
+          ]
+        },
+        {
+          "preventDamage": true,
+          "to": "self"
+        }
+      ],
+      "text": "0: Until end of turn, Gideon Jura becomes a 6/6 Human Soldier creature that's still a planeswalker. Prevent all damage that would be dealt to him this turn."
+    }
+  ]
+}

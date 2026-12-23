@@ -1,0 +1,49 @@
+{
+  "name": "Ezuri, Renegade Leader",
+  "abilities": [
+    {
+      "cost": "{G}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "Elf",
+            "other": true
+          },
+          "text": "another target Elf"
+        }
+      ],
+      "effects": [
+        {
+          "regenerate": "target"
+        }
+      ],
+      "text": "{G}: Regenerate another target Elf."
+    },
+    {
+      "cost": "{2}{G}{G}{G}",
+      "effects": [
+        {
+          "pump": [
+            3,
+            3
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Elf",
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{2}{G}{G}{G}: Elf creatures you control get +3/+3 and gain trample until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Kargan Dragonlord",
+  "abilities": [
+    {
+      "cost": "{R}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {R}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 4,
+          "kind": "level",
+          "atMost": 7
+        },
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "LEVEL 4-7: 4/4, Flying"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 8,
+          "kind": "level"
+        },
+        "setPower": 8,
+        "setToughness": 8,
+        "keywords": [
+          "Flying",
+          "Trample"
+        ],
+        "grants": [
+          {
+            "cost": "{R}",
+            "effects": [
+              {
+                "pump": [
+                  1,
+                  0
+                ],
+                "what": "self"
+              }
+            ],
+            "text": "{R}: This creature gets +1/+0 until end of turn."
+          }
+        ]
+      },
+      "text": "LEVEL 8+: 8/8, Flying, Trample; {R}: This creature gets +1/+0 until end of turn."
+    }
+  ]
+}

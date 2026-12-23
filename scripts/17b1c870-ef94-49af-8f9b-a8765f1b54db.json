@@ -1,0 +1,31 @@
+{
+  "name": "Trigon of Mending",
+  "abilities": [
+    {
+      "cost": "{W}{W}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{W}{W}, {T}: Put a charge counter on this artifact."
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:1:charge",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "gainLife": 3,
+          "who": "target"
+        }
+      ],
+      "text": "{2}, {T}, Remove a charge counter from this artifact: Target player gains 3 life."
+    }
+  ],
+  "entersWithCounters": 3,
+  "entersWithCounterKind": "charge"
+}

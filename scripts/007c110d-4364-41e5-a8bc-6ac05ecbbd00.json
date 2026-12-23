@@ -1,0 +1,35 @@
+{
+  "name": "Thopter Assembly",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "not": {
+          "control": {
+            "subtype": "Thopter",
+            "other": true
+          }
+        }
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        },
+        {
+          "tokens": 5,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, if you control no Thopters other than this creature, return this creature to its owner's hand and create five 1/1 colorless Thopter artifact creature tokens with flying."
+    }
+  ]
+}

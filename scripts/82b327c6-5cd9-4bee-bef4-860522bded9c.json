@@ -1,0 +1,37 @@
+{
+  "name": "Myr Reservoir",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{C}{C}",
+          "onlyFor": {
+            "subtype": "Myr"
+          },
+          "abilitiesToo": true
+        }
+      ],
+      "text": "{T}: Add {C}{C}. Spend this mana only to cast Myr spells or activate abilities of Myr."
+    },
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Myr"
+          },
+          "text": "target Myr card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{3}, {T}: Return target Myr card from your graveyard to your hand."
+    }
+  ]
+}

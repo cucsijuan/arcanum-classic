@@ -1,0 +1,25 @@
+{
+  "name": "Fulgent Distraction",
+  "spell": {
+    "targets": [
+      "creature",
+      "creature"
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "unattach": {
+          "each": {
+            "subtype": "Equipment",
+            "controller": "any"
+          },
+          "attachedTo": "eachTarget"
+        }
+      }
+    ],
+    "text": "Choose two target creatures. Tap those creatures, then unattach all Equipment from them."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Caravan Escort",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {2}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 4
+        },
+        "setPower": 2,
+        "setToughness": 2
+      },
+      "text": "LEVEL 1-4: 2/2"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        },
+        "setPower": 5,
+        "setToughness": 5,
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "LEVEL 5+: 5/5, First strike"
+    }
+  ]
+}

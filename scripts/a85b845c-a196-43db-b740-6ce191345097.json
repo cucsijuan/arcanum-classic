@@ -1,0 +1,45 @@
+{
+  "name": "Liege of the Tangle",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target lands you control"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Put an awakening counter on each of them?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "awakening",
+              "what": "eachTarget"
+            },
+            {
+              "become": "eachTarget",
+              "power": 8,
+              "toughness": 8,
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Elemental"
+              ],
+              "setColors": [
+                "G"
+              ],
+              "whileCounter": "awakening"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may choose any number of target lands you control and put an awakening counter on each of them. Each of those lands is an 8/8 green Elemental creature for as long as it has an awakening counter on it. They're still lands."
+    }
+  ]
+}

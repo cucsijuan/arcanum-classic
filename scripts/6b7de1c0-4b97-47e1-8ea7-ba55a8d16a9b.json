@@ -1,0 +1,31 @@
+{
+  "name": "Grindclock",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{T}: Put a charge counter on this artifact."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": {
+            "counters": "charge"
+          },
+          "who": "target"
+        }
+      ],
+      "text": "{T}: Target player mills X cards, where X is the number of charge counters on this artifact."
+    }
+  ]
+}

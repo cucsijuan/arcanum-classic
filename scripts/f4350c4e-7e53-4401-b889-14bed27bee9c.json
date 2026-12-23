@@ -1,0 +1,36 @@
+{
+  "name": "Grafted Exoskeleton",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Infect"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has infect."
+    },
+    {
+      "trigger": "becomesUnattached",
+      "effects": [
+        {
+          "if": {
+            "triggered": {
+              "controller": "you"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Equipment becomes unattached from a permanent, sacrifice that permanent."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Joraga Treespeaker",
+  "abilities": [
+    {
+      "cost": "{1}{G}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}{G}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 4
+        },
+        "setPower": 1,
+        "setToughness": 2,
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addMana": "{G}{G}"
+              }
+            ],
+            "text": "{T}: Add {G}{G}."
+          }
+        ]
+      },
+      "text": "LEVEL 1-4: 1/2; {T}: Add {G}{G}."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        },
+        "setPower": 1,
+        "setToughness": 4
+      },
+      "text": "LEVEL 5+: 1/4"
+    },
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "subtype": "Elf",
+          "controller": "you"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addMana": "{G}{G}"
+              }
+            ],
+            "text": "{T}: Add {G}{G}."
+          }
+        ],
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        }
+      },
+      "text": "LEVEL 5+: Elves you control have \"{T}: Add {G}{G}.\""
+    }
+  ]
+}

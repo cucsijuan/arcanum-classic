@@ -1,0 +1,48 @@
+{
+  "name": "Skywatcher Adept",
+  "abilities": [
+    {
+      "cost": "{3}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {3}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 2
+        },
+        "setPower": 2,
+        "setToughness": 2,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "LEVEL 1-2: 2/2, Flying"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "level"
+        },
+        "setPower": 4,
+        "setToughness": 2,
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "LEVEL 3+: 4/2, Flying"
+    }
+  ]
+}

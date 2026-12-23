@@ -1,0 +1,22 @@
+{
+  "name": "Contaminated Ground",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "setLandType": "Swamp"
+      },
+      "text": "Enchanted land is a Swamp."
+    },
+    {
+      "trigger": "attachedBecomesTapped",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever enchanted land becomes tapped, its controller loses 2 life."
+    }
+  ]
+}

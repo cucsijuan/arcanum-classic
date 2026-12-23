@@ -1,0 +1,29 @@
+{
+  "name": "Frantic Salvage",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "optional": true,
+        "anyNumber": true,
+        "text": "any number of target artifact cards from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "toLibrary": "eachTarget",
+        "top": true
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Put any number of target artifact cards from your graveyard on top of your library.\nDraw a card."
+  }
+}

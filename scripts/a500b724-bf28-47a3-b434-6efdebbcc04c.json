@@ -1,0 +1,44 @@
+{
+  "name": "Strata Scythe",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "searchExileWithThis": {
+            "types": [
+              "land"
+            ]
+          }
+        }
+      ],
+      "text": "Imprint — When this Equipment enters, search your library for a land card, exile it, then shuffle."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "controller": "any",
+              "sameNameAsExiledWithSource": true
+            }
+          },
+          {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "controller": "any",
+              "sameNameAsExiledWithSource": true
+            }
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+1 for each land on the battlefield with the same name as the exiled card."
+    }
+  ]
+}

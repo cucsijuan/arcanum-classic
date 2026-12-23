@@ -1,0 +1,39 @@
+{
+  "name": "Unified Will",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "if": {
+          "lessThan": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          ]
+        },
+        "then": [
+          {
+            "counter": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Counter target spell if you control more creatures than that spell's controller."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Grand Architect",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "U"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other blue creatures you control get +1/+1."
+    },
+    {
+      "cost": "{U}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "allTypes": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "setColors": [
+            "U"
+          ]
+        }
+      ],
+      "text": "{U}: Target artifact creature becomes blue until end of turn."
+    },
+    {
+      "cost": "tapPermanents:1:creature",
+      "tapFilter": {
+        "types": [
+          "creature"
+        ],
+        "colors": [
+          "U"
+        ]
+      },
+      "effects": [
+        {
+          "addMana": "{C}{C}",
+          "onlyFor": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "abilitiesToo": true
+        }
+      ],
+      "text": "Tap an untapped blue creature you control: Add {C}{C}. Spend this mana only to cast artifact spells or activate abilities of artifacts."
+    }
+  ]
+}

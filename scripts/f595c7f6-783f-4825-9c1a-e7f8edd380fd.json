@@ -1,0 +1,38 @@
+{
+  "name": "Hand of the Praetors",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "keyword": "Infect"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other creatures you control with infect get +1/+1."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "keyword": "Infect"
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "poison": 1,
+          "who": "target"
+        }
+      ],
+      "text": "Whenever you cast a creature spell with infect, target player gets a poison counter."
+    }
+  ]
+}

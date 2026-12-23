@@ -1,0 +1,28 @@
+{
+  "name": "Furnace Celebration",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "other": true,
+        "controller": "any"
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {2} to deal 2 damage?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "damage": 2,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice another permanent, you may pay {2}. If you do, this enchantment deals 2 damage to any target."
+    }
+  ]
+}

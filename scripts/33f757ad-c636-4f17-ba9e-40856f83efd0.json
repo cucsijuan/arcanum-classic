@@ -1,0 +1,28 @@
+{
+  "name": "Gravity Well",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "keyword": "Flying"
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "triggered",
+          "loseKeywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever a creature with flying attacks, it loses flying until end of turn."
+    }
+  ]
+}
