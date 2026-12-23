@@ -132,7 +132,7 @@ mythics, or a share with an alternate-treatment rare, or with a land of a specia
 It re-weights the slot shares from the public collation data, and solves for the slot share that gives the published booster-wide
 figure. The booster's `description` says which of these odds were derived this way, and gives the published figure each one was solved from.
 
-A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. A ripple foil printing and a galaxy foil printing are marked the same way. Other special foils (such as facet or double rainbow) are shown as traditional foils.
+A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. Every special foil listed in the game's `SpecialFoils.cs` is marked the same way, by its own promo kind in `promo_types`. A new treatment has to be added there (see `docs/engine-map.md`, Special foils). One that isn't there shows as a traditional foil.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that
 sheet). A slot with `"pair": true` gives both cards of one pair per pick, so its `"count"` is the number of pairs and the slot holds
