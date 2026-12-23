@@ -1,0 +1,30 @@
+{
+  "name": "Zulaport Duelist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -2,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "mill": 2,
+          "who": "targetController"
+        }
+      ],
+      "text": "When this creature enters, up to one target creature gets -2/-0 until end of turn. Its controller mills two cards."
+    }
+  ]
+}

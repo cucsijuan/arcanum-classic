@@ -1,0 +1,39 @@
+{
+  "name": "Murasa Rootgrazer",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic"
+          },
+          "one": true
+        }
+      ],
+      "text": "{T}: You may put a basic land card from your hand onto the battlefield."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "you",
+          "filter": {
+            "supertype": "basic"
+          },
+          "text": "target basic land you control"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{T}: Return target basic land you control to its owner's hand."
+    }
+  ]
+}

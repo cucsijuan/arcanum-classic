@@ -1,0 +1,41 @@
+{
+  "name": "Swarm Shambler",
+  "entersWithCounters": 1,
+  "abilities": [
+    {
+      "trigger": "permanentBecomesTargetOfOpponentSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "+1/+1"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Insect",
+            "types": "Creature — Insect",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a creature you control with a +1/+1 counter on it becomes the target of a spell an opponent controls, create a 1/1 green Insect creature token."
+    },
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "{1}, {T}: Put a +1/+1 counter on this creature."
+    }
+  ]
+}

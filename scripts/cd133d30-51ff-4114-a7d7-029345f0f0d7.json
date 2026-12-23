@@ -1,0 +1,69 @@
+{
+  "name": "Omnath, Locus of Creation",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When Omnath enters, draw a card."
+    },
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "if": {
+            "resolvedThisTurn": 1,
+            "exactly": true
+          },
+          "then": [
+            {
+              "gainLife": 4
+            }
+          ]
+        },
+        {
+          "if": {
+            "resolvedThisTurn": 2,
+            "exactly": true
+          },
+          "then": [
+            {
+              "addMana": "{R}{G}{W}{U}"
+            }
+          ]
+        },
+        {
+          "if": {
+            "resolvedThisTurn": 3,
+            "exactly": true
+          },
+          "then": [
+            {
+              "simultaneously": [
+                {
+                  "damage": 4,
+                  "to": "opponents"
+                },
+                {
+                  "damage": 4,
+                  "to": {
+                    "each": {
+                      "types": [
+                        "planeswalker"
+                      ],
+                      "controller": "opponent"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you gain 4 life if this is the first time this ability has resolved this turn. If it's the second time, add {R}{G}{W}{U}. If it's the third time, Omnath deals 4 damage to each opponent and each planeswalker you don't control."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Oblivion's Hunger",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "hasCounterKind": "+1/+1"
+          }
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Target creature you control gains indestructible until end of turn. Draw a card if that creature has a +1/+1 counter on it."
+  }
+}

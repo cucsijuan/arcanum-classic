@@ -1,0 +1,53 @@
+{
+  "name": "Thwart the Grave",
+  "costReduction": {
+    "amount": 1,
+    "amountFrom": "partySize"
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "anyOf": [
+            {
+              "subtype": "Cleric"
+            },
+            {
+              "subtype": "Rogue"
+            },
+            {
+              "subtype": "Warrior"
+            },
+            {
+              "subtype": "Wizard"
+            }
+          ]
+        },
+        "text": "up to one target Cleric, Rogue, Warrior, or Wizard creature card from your graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "reanimate": "eachTarget"
+      }
+    ],
+    "text": "Return target creature card and up to one target Cleric, Rogue, Warrior, or Wizard creature card from your graveyard to the battlefield."
+  }
+}

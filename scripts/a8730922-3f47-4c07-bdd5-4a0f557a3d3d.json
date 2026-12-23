@@ -1,0 +1,26 @@
+{
+  "name": "Archpriest of Iona",
+  "powerFrom": "partySize",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": "fullParty",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you have a full party, target creature gets +1/+1 and gains flying until end of turn."
+    }
+  ]
+}

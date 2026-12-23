@@ -1,0 +1,52 @@
+{
+  "name": "Resolute Strike",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "if": {
+          "all": [
+            {
+              "target": "target",
+              "is": {
+                "subtype": "Warrior"
+              }
+            },
+            {
+              "control": {
+                "subtype": "Equipment"
+              }
+            }
+          ]
+        },
+        "then": [
+          {
+            "may": "Attach an Equipment you control to it?",
+            "effects": [
+              {
+                "choose": {
+                  "subtype": "Equipment",
+                  "controller": "you"
+                }
+              },
+              {
+                "attach": "chosen",
+                "to": "target"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets +2/+2 until end of turn. If it's a Warrior, you may attach an Equipment you control to it."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Linvala, Shield of Sea Gate",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": "fullParty",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you have a full party, choose target nonland permanent an opponent controls. Until your next turn, it can't attack or block, and its activated abilities can't be activated."
+    },
+    {
+      "cost": "sacrifice",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Hexproof",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": {
+                    "each": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you"
+                    }
+                  },
+                  "keywords": [
+                    "Hexproof"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Indestructible",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": {
+                    "each": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you"
+                    }
+                  },
+                  "keywords": [
+                    "Indestructible"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Sacrifice Linvala: Choose hexproof or indestructible. Creatures you control gain that ability until end of turn."
+    }
+  ]
+}

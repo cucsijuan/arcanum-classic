@@ -1,0 +1,51 @@
+{
+  "name": "Phylath, World Sculptor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic",
+              "controller": "you"
+            }
+          },
+          "token": {
+            "name": "Plant",
+            "types": "Creature — Plant",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When Phylath enters, create a 0/1 green Plant creature token for each basic land you control."
+    },
+    {
+      "trigger": "landfall",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Plant"
+          },
+          "text": "target Plant you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 4,
+          "what": "target"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, put four +1/+1 counters on target Plant you control."
+    }
+  ]
+}

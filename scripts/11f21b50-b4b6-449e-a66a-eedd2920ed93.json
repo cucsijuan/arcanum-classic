@@ -1,0 +1,47 @@
+{
+  "name": "Squad Commander",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "partySize",
+          "token": {
+            "name": "Kor Warrior",
+            "types": "Creature — Kor Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 1/1 white Kor Warrior creature token for each creature in your party."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": "fullParty",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you have a full party, creatures you control get +1/+0 and gain indestructible until end of turn."
+    }
+  ]
+}

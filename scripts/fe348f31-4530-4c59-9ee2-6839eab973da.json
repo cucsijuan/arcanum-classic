@@ -1,0 +1,29 @@
+{
+  "name": "Orah, Skyclave Hierophant",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "subtype": "Cleric",
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Cleric",
+            "lesserManaValueThanTriggered": true
+          },
+          "text": "target Cleric card with lesser mana value from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Whenever Orah or another Cleric you control dies, return target Cleric card with lesser mana value from your graveyard to the battlefield."
+    }
+  ]
+}

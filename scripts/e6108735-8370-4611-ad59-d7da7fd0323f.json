@@ -1,0 +1,34 @@
+{
+  "name": "Sure-Footed Infiltrator",
+  "abilities": [
+    {
+      "cost": "tapCreatures:1",
+      "tapFilter": {
+        "subtype": "Rogue",
+        "other": true
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "Tap another untapped Rogue you control: This creature can't be blocked this turn."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Mind Carver",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ],
+        "while": {
+          "not": {
+            "opponentGraveyard": 8
+          }
+        }
+      },
+      "text": "Equipped creature gets +1/+0. It gets +3/+1 instead as long as an opponent has eight or more cards in their graveyard."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          1
+        ],
+        "while": {
+          "opponentGraveyard": 8
+        }
+      },
+      "text": "Equipped creature gets +1/+0. It gets +3/+1 instead as long as an opponent has eight or more cards in their graveyard."
+    }
+  ]
+}

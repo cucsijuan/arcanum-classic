@@ -1,0 +1,81 @@
+{
+  "name": "Kargan Intimidator",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "subtype": "Coward",
+          "controller": "any"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "cantBlock": {
+          "subtype": "Warrior"
+        }
+      },
+      "text": "Cowards can't block Warriors."
+    },
+    {
+      "cost": "{1}",
+      "modesOncePerTurn": true,
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "This creature gets +1/+1 until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                1,
+                1
+              ],
+              "what": "self"
+            }
+          ]
+        },
+        {
+          "text": "Target creature becomes a Coward until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "become": "target",
+              "setSubtypes": [
+                "Coward"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Target Warrior gains trample until end of turn.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "subtype": "Warrior"
+              },
+              "text": "target Warrior"
+            }
+          ],
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Trample"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{1}: Choose one that hasn't been chosen this turn —\n• This creature gets +1/+1 until end of turn.\n• Target creature becomes a Coward until end of turn.\n• Target Warrior gains trample until end of turn."
+    }
+  ]
+}

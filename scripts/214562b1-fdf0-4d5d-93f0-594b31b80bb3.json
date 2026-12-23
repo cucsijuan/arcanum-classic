@@ -1,0 +1,35 @@
+{
+  "name": "Shadow Stinger",
+  "abilities": [
+    {
+      "cost": "tapCreatures:1",
+      "tapFilter": {
+        "subtype": "Rogue",
+        "other": true
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "Tap another untapped Rogue you control: This creature gains deathtouch until end of turn."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mill": 3,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, that player mills three cards."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Umara Wizard // Umara Skyfalls",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          {
+            "subtype": "Wizard"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant, sorcery, or Wizard spell, this creature gains flying until end of turn."
+    }
+  ],
+  "back": {
+    "entersTapped": true
+  }
+}

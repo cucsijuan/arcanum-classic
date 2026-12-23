@@ -1,0 +1,35 @@
+{
+  "name": "Windrider Wizard",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          {
+            "subtype": "Wizard"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant, sorcery, or Wizard spell, you may draw a card. If you do, discard a card."
+    }
+  ]
+}

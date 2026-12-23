@@ -1,0 +1,66 @@
+{
+  "name": "Nimble Trapfinder",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ],
+        "while": {
+          "enteredThisTurn": {
+            "anyOf": [
+              {
+                "subtype": "Cleric"
+              },
+              {
+                "subtype": "Rogue"
+              },
+              {
+                "subtype": "Warrior"
+              },
+              {
+                "subtype": "Wizard"
+              }
+            ],
+            "controller": "you",
+            "other": true
+          }
+        }
+      },
+      "text": "This creature can't be blocked if you had another Cleric, Rogue, Warrior, or Wizard enter the battlefield under your control this turn."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": "fullParty",
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "abilities": [
+            {
+              "trigger": "combatDamageToPlayer",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ],
+              "text": "Whenever this creature deals combat damage to a player, draw a card."
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you have a full party, creatures you control gain \"Whenever this creature deals combat damage to a player, draw a card\" until end of turn."
+    }
+  ]
+}

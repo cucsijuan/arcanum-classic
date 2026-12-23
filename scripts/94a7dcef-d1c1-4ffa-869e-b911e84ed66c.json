@@ -1,0 +1,37 @@
+{
+  "name": "Oran-Rief Ooze",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on target creature you control."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "attacking": true,
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "hasCounterKind": "+1/+1"
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks, put a +1/+1 counter on each attacking creature with a +1/+1 counter on it."
+    }
+  ]
+}

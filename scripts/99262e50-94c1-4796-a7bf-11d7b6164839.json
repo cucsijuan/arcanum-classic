@@ -1,0 +1,25 @@
+{
+  "name": "Paired Tactician",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": {
+        "atLeast": {
+          "attacking": {
+            "subtype": "Warrior",
+            "controller": "you",
+            "other": true
+          }
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature and at least one other Warrior attack, put a +1/+1 counter on this creature."
+    }
+  ]
+}

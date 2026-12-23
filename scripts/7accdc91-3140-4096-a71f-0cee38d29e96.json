@@ -1,0 +1,65 @@
+{
+  "name": "Master of Winds",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "When this creature enters, draw two cards, then discard a card."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          {
+            "subtype": "Wizard"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Change its base power and toughness?",
+          "effects": [
+            {
+              "chooseEffect": [
+                {
+                  "text": "4/1",
+                  "effects": [
+                    {
+                      "become": "self",
+                      "power": 4,
+                      "toughness": 1
+                    }
+                  ]
+                },
+                {
+                  "text": "1/4",
+                  "effects": [
+                    {
+                      "become": "self",
+                      "power": 1,
+                      "toughness": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant, sorcery, or Wizard spell, you may have this creature's base power and toughness become 4/1 or 1/4 until end of turn."
+    }
+  ]
+}

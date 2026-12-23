@@ -1,0 +1,42 @@
+{
+  "name": "Myriad Construct",
+  "entersWithCounters": {
+    "count": {
+      "types": [
+        "land"
+      ],
+      "notSupertype": "basic",
+      "controller": "opponent"
+    }
+  },
+  "entersWithCountersIf": "kicked",
+  "abilities": [
+    {
+      "trigger": "becomesTargetOfSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "self": true
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "tokens": {
+            "power": "self"
+          },
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "When this creature becomes the target of a spell, sacrifice it and create a number of 1/1 colorless Construct artifact creature tokens equal to its power."
+    }
+  ]
+}

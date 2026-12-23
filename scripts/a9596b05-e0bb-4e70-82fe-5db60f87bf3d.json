@@ -1,0 +1,28 @@
+{
+  "name": "Vine Gecko",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "kicked": true
+        },
+        "amount": 1,
+        "firstOfTurn": true
+      },
+      "text": "The first kicked spell you cast each turn costs {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "kicked": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a kicked spell, put a +1/+1 counter on this creature."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Skyclave Shade",
+  "entersWithCounters": 2,
+  "entersWithCountersIf": "kicked",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "landfall",
+      "fromGraveyard": true,
+      "if": "yourTurn",
+      "effects": [
+        {
+          "castFromGraveyardThisTurn": "self"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, if this card is in your graveyard and it's your turn, you may cast it from your graveyard this turn."
+    }
+  ]
+}

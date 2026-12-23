@@ -1,0 +1,42 @@
+{
+  "name": "Jace, Mirror Mage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "effects": [
+        {
+          "copy": "self",
+          "notLegendary": true,
+          "setLoyalty": 1
+        }
+      ],
+      "text": "When Jace enters, if Jace was kicked, create a token that's a copy of Jace, except it's not legendary and its starting loyalty is 1."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "+1: Scry 2."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "draw": 1,
+          "reveal": true
+        },
+        {
+          "removeCounters": {
+            "manaValue": "found"
+          },
+          "kind": "loyalty"
+        }
+      ],
+      "text": "0: Draw a card and reveal it. Remove a number of loyalty counters equal to that card's mana value from Jace."
+    }
+  ]
+}

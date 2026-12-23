@@ -1,0 +1,27 @@
+{
+  "name": "Sea Gate Stormcaller",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": "kicked",
+          "then": [
+            {
+              "copyNextInstantOrSorcery": true,
+              "maxManaValue": 2,
+              "copies": 2
+            }
+          ],
+          "else": [
+            {
+              "copyNextInstantOrSorcery": true,
+              "maxManaValue": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, copy the next instant or sorcery spell with mana value 2 or less you cast this turn when you cast it. If this creature was kicked, copy that spell twice instead. You may choose new targets for the copies."
+    }
+  ]
+}

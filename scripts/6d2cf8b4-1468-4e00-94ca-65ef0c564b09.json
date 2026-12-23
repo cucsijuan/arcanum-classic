@@ -1,0 +1,35 @@
+{
+  "name": "Skyclave Pick-Axe",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "attached"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, equipped creature gets +2/+2 until end of turn."
+    }
+  ]
+}

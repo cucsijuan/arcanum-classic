@@ -1,0 +1,43 @@
+{
+  "name": "Dauntless Unity",
+  "spell": {
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "pump": [
+              2,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Creatures you control get +1/+1 until end of turn. If this spell was kicked, those creatures get +2/+1 until end of turn instead."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Anowon, the Ruin Thief",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "subtype": "Rogue",
+          "controller": "you",
+          "other": true,
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Rogues you control get +1/+1."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "sumAmounts": true,
+      "filter": {
+        "subtype": "Rogue",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mill": "triggerAmount",
+          "who": "triggeredPlayer"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more Rogues you control deal combat damage to a player, that player mills a card for each 1 damage dealt to them. If the player mills at least one creature card this way, you draw a card."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Zagras, Thief of Heartbeats",
+  "costReduction": {
+    "amount": 1,
+    "amountFrom": "partySize"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Other creatures you control have deathtouch."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlaneswalker",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "destroy": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a planeswalker, destroy that planeswalker."
+    }
+  ]
+}

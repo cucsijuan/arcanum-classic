@@ -1,0 +1,90 @@
+{
+  "name": "Nahiri, Heir of the Ancients",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Kor Warrior",
+            "types": "Creature — Kor Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        },
+        {
+          "if": {
+            "control": {
+              "subtype": "Equipment"
+            }
+          },
+          "then": [
+            {
+              "may": "Attach an Equipment you control to it?",
+              "effects": [
+                {
+                  "choose": {
+                    "subtype": "Equipment",
+                    "controller": "you"
+                  }
+                },
+                {
+                  "attach": "chosen",
+                  "to": "created"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "+1: Create a 1/1 white Kor Warrior creature token. You may attach an Equipment you control to it."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "lookAtTop": 6,
+          "take": 1,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Warrior"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "reveal": true
+        }
+      ],
+      "text": "−2: Look at the top six cards of your library. You may reveal a Warrior or Equipment card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "creatureOrPlaneswalker",
+          "text": "target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "subtype": "Equipment",
+              "controller": "you"
+            },
+            "times": 2
+          },
+          "to": "target"
+        }
+      ],
+      "text": "−3: Nahiri deals damage to target creature or planeswalker equal to twice the number of Equipment you control."
+    }
+  ]
+}

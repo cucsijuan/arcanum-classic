@@ -1,0 +1,45 @@
+{
+  "name": "Akiri, Fearless Voyager",
+  "abilities": [
+    {
+      "trigger": "youAttackPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "equipped": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you attack a player with one or more equipped creatures, draw a card."
+    },
+    {
+      "cost": "{W}",
+      "effects": [
+        {
+          "unattachFromYourCreature": "Choose an Equipment to unattach from a creature you control, or none",
+          "effects": [
+            {
+              "tap": "found"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "found",
+              "keywords": [
+                "Indestructible"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{W}: You may unattach an Equipment from a creature you control. If you do, tap that creature and it gains indestructible until end of turn."
+    }
+  ]
+}

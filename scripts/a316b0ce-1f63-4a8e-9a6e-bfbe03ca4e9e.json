@@ -1,0 +1,52 @@
+{
+  "name": "Zareth San, the Trickster",
+  "abilities": [
+    {
+      "cost": "{2}{U}{B}, fromHand, returnPermanent:creature",
+      "returnFilter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Rogue",
+        "attacking": true,
+        "unblocked": true
+      },
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true,
+          "attacking": true
+        }
+      ],
+      "text": "{2}{U}{B}, Return an unblocked attacking Rogue you control to its owner's hand: Put this card from your hand onto the battlefield tapped and attacking."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "controlledByTriggeredPlayer": true,
+          "text": "target permanent card from that player's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Put that card onto the battlefield under your control?",
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Zareth San deals combat damage to a player, you may put target permanent card from that player's graveyard onto the battlefield under your control."
+    }
+  ]
+}

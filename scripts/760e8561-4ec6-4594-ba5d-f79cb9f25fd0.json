@@ -1,0 +1,118 @@
+{
+  "name": "Inscription of Ruin",
+  "spell": {
+    "modes": [
+      {
+        "text": "Target opponent discards two cards.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discard": 2,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target creature card with mana value 2 or less from your graveyard to the battlefield.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "maxManaValue": 2
+            },
+            "text": "target creature card with mana value 2 or less from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target creature with mana value 3 or less.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "maxManaValue": 3
+            },
+            "text": "target creature with mana value 3 or less"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "chooseCount": 1,
+    "text": "Choose one.",
+    "whenKicked": {
+      "modes": [
+        {
+          "text": "Target opponent discards two cards.",
+          "targets": [
+            "opponent"
+          ],
+          "effects": [
+            {
+              "discard": 2,
+              "who": "target"
+            }
+          ]
+        },
+        {
+          "text": "Return target creature card with mana value 2 or less from your graveyard to the battlefield.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "maxManaValue": 2
+              },
+              "text": "target creature card with mana value 2 or less from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        },
+        {
+          "text": "Destroy target creature with mana value 3 or less.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "any",
+              "filter": {
+                "maxManaValue": 3
+              },
+              "text": "target creature with mana value 3 or less"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "chooseCount": 3,
+      "upTo": true,
+      "text": "Choose any number."
+    }
+  }
+}

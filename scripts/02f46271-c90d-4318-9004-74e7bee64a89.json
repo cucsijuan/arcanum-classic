@@ -1,0 +1,37 @@
+{
+  "name": "Angel of Destiny",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "gainLife": "triggerAmount"
+        },
+        {
+          "gainLife": "triggerAmount",
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a player, you and that player each gain that much life."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "lifeAboveStarting": 15
+      },
+      "effects": [
+        {
+          "loseGame": true,
+          "who": "playersAttackedBySelfThisTurn"
+        }
+      ],
+      "text": "At the beginning of your end step, if you have at least 15 life more than your starting life total, each player this creature attacked this turn loses the game."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Relic Axe",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1. If it's a Warrior, it gets +2/+1 instead."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ],
+        "filter": {
+          "subtype": "Warrior"
+        }
+      },
+      "text": "Equipped creature gets +1/+1. If it's a Warrior, it gets +2/+1 instead."
+    }
+  ]
+}

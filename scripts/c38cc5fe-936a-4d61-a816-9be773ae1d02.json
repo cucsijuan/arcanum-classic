@@ -1,0 +1,40 @@
+{
+  "name": "Charix, the Raging Isle",
+  "abilities": [
+    {
+      "targetingCostIncrease": {
+        "filter": {
+          "self": true,
+          "controller": "any"
+        },
+        "amount": 2,
+        "spells": true
+      },
+      "text": "Spells your opponents cast that target Charix cost {2} more to cast."
+    },
+    {
+      "cost": "{3}",
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "subtype": "Island",
+                "controller": "you"
+              }
+            },
+            {
+              "count": {
+                "subtype": "Island",
+                "controller": "you"
+              },
+              "times": -1
+            }
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{3}: Charix gets +X/-X until end of turn, where X is the number of Islands you control."
+    }
+  ]
+}

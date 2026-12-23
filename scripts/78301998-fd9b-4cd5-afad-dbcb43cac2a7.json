@@ -1,0 +1,43 @@
+{
+  "name": "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creatureOrPlaneswalker",
+        "text": "target creature or planeswalker",
+        "optional": true
+      },
+      {
+        "kind": "creatureOrPlaneswalker",
+        "text": "target creature or planeswalker",
+        "optional": true
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "if": {
+          "xAtLeast": 6
+        },
+        "then": [
+          {
+            "divideDamage": {
+              "quantity": "X",
+              "times": 2
+            }
+          }
+        ],
+        "else": [
+          {
+            "divideDamage": "X"
+          }
+        ]
+      }
+    ],
+    "text": "Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead."
+  },
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}
