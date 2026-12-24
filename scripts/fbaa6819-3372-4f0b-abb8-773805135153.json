@@ -1,0 +1,33 @@
+{
+  "name": "Ogre Errant",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Knight",
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking Knight"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, another target attacking Knight gains menace until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "The Magic Mirror",
+  "costReduction": {
+    "amount": 1,
+    "perGraveyardCard": {
+      "types": [
+        "instant",
+        "sorcery"
+      ]
+    }
+  },
+  "replaces": [
+    "NoMaximumHandSize"
+  ],
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "knowledge"
+        },
+        {
+          "draw": {
+            "counters": "knowledge"
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a knowledge counter on The Magic Mirror, then draw a card for each knowledge counter on The Magic Mirror."
+    }
+  ]
+}

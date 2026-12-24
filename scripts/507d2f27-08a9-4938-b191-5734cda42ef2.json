@@ -1,0 +1,41 @@
+{
+  "name": "Angelic Exaltation",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "controller": "you",
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            {
+              "count": {
+                "controller": "you",
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, it gets +X/+X until end of turn, where X is the number of creatures you control."
+    }
+  ]
+}

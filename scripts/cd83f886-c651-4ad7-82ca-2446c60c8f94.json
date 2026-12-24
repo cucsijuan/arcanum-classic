@@ -1,0 +1,108 @@
+{
+  "name": "Rowan, Fearless Sparkmage",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            3,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "First strike"
+          ]
+        }
+      ],
+      "text": "+1: Up to one target creature gets +3/+0 and gains first strike until end of turn."
+    },
+    {
+      "cost": "-2",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "eachTarget"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "−2: Rowan deals 1 damage to each of up to two target creatures. Those creatures can't block this turn."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "−9: Gain control of all creatures until end of turn. Untap them. They gain haste until end of turn."
+    }
+  ]
+}

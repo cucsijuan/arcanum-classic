@@ -1,0 +1,30 @@
+{
+  "name": "Skullknocker Ogre",
+  "abilities": [
+    {
+      "trigger": "dealsDamageToOpponent",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "triggeredPlayer",
+          "random": true
+        },
+        {
+          "if": {
+            "atLeast": {
+              "discarded": {}
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "draw": 1,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals damage to an opponent, that player discards a card at random. If the player does, they draw a card."
+    }
+  ]
+}

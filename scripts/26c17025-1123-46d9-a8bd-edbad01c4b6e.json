@@ -1,0 +1,26 @@
+{
+  "name": "Searing Barrage",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 5,
+        "to": "target"
+      },
+      {
+        "if": {
+          "spentToCast": "{R}{R}{R}"
+        },
+        "then": [
+          {
+            "damage": 3,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Searing Barrage deals 5 damage to target creature.\nAdamant — If at least three red mana was spent to cast this spell, Searing Barrage deals 3 damage to that creature's controller."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Joust",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Knight"
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              2,
+              1
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Choose target creature you control and target creature you don't control. The creature you control gets +2/+1 until end of turn if it's a Knight. Then those creatures fight each other."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Shining Armor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Knight"
+          },
+          "text": "target Knight you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "self",
+          "to": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target Knight you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          2
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Equipped creature gets +0/+2 and has vigilance."
+    }
+  ]
+}

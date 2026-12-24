@@ -1,0 +1,37 @@
+{
+  "name": "Rally for the Throne",
+  "spell": {
+    "effects": [
+      {
+        "tokens": 2,
+        "token": {
+          "name": "Human",
+          "types": "Creature — Human",
+          "power": 1,
+          "toughness": 1,
+          "colors": [
+            "W"
+          ]
+        }
+      },
+      {
+        "if": {
+          "spentToCast": "{W}{W}{W}"
+        },
+        "then": [
+          {
+            "gainLife": {
+              "count": {
+                "controller": "you",
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Create two 1/1 white Human creature tokens.\nAdamant — If at least three white mana was spent to cast this spell, you gain 1 life for each creature you control."
+  }
+}

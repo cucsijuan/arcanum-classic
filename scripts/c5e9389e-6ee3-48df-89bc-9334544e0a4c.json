@@ -1,0 +1,33 @@
+{
+  "name": "Mistford River Turtle",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true,
+            "notSubtype": "Human",
+            "other": true
+          },
+          "text": "another target attacking non-Human creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, another target attacking non-Human creature can't be blocked this turn."
+    }
+  ]
+}

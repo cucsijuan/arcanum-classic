@@ -1,0 +1,38 @@
+{
+  "name": "Wintermoor Commander",
+  "toughnessFrom": {
+    "count": {
+      "controller": "you",
+      "subtype": "Knight"
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Knight",
+            "other": true
+          },
+          "text": "another target Knight you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, another target Knight you control gains indestructible until end of turn."
+    }
+  ]
+}

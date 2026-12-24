@@ -1,0 +1,34 @@
+{
+  "name": "Knight of the Ebon Legion",
+  "abilities": [
+    {
+      "cost": "{2}{B}",
+      "effects": [
+        {
+          "pump": [
+            3,
+            3
+          ],
+          "what": "self",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "{2}{B}: This creature gets +3/+3 and gains deathtouch until end of turn."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "playerLostLife": 4
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on this creature."
+    }
+  ]
+}

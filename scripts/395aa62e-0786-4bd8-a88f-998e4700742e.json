@@ -1,0 +1,37 @@
+{
+  "name": "Giant Opportunity",
+  "spell": {
+    "effects": [
+      {
+        "mayPay": "Sacrifice two Foods to create a 7/7 Giant?",
+        "cost": {
+          "sacrifice": {
+            "subtype": "Food"
+          },
+          "sacrificeCount": 2
+        },
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Giant",
+              "types": "Creature — Giant",
+              "power": 7,
+              "toughness": 7,
+              "colors": [
+                "G"
+              ]
+            }
+          }
+        ],
+        "else": [
+          {
+            "tokens": 3,
+            "token": "Food"
+          }
+        ]
+      }
+    ],
+    "text": "You may sacrifice two Foods. If you do, create a 7/7 green Giant creature token. Otherwise, create three Food tokens."
+  }
+}

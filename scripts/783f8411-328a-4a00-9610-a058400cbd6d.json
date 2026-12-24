@@ -1,0 +1,45 @@
+{
+  "name": "Embereth Skyblazer",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ],
+        "while": "yourTurn"
+      },
+      "text": "During your turn, this creature has flying."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {2}{R} to give creatures you control +X/+0?",
+          "mana": "{2}{R}",
+          "effects": [
+            {
+              "pump": [
+                "opponentCount",
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {2}{R}. If you do, creatures you control get +X/+0 until end of turn, where X is the number of opponents you have."
+    }
+  ]
+}

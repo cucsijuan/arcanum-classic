@@ -1,0 +1,36 @@
+{
+  "name": "Sundering Stroke",
+  "spell": {
+    "targets": [
+      "any",
+      {
+        "kind": "any",
+        "optional": true
+      },
+      {
+        "kind": "any",
+        "optional": true
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "if": {
+          "spentToCast": "{R}{R}{R}{R}{R}{R}{R}"
+        },
+        "then": [
+          {
+            "damage": 7,
+            "to": "eachTarget"
+          }
+        ],
+        "else": [
+          {
+            "divideDamage": 7
+          }
+        ]
+      }
+    ],
+    "text": "Sundering Stroke deals 7 damage divided as you choose among one, two, or three targets. If at least seven red mana was spent to cast this spell, instead Sundering Stroke deals 7 damage to each of those permanents and/or players."
+  }
+}

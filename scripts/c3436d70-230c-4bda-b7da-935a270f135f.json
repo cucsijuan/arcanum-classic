@@ -1,0 +1,29 @@
+{
+  "name": "Outflank",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "inCombat": true
+        },
+        "text": "target attacking or blocking creature"
+      }
+    ],
+    "effects": [
+      {
+        "damage": {
+          "count": {
+            "controller": "you",
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "to": "target"
+      }
+    ],
+    "text": "Outflank deals damage to target attacking or blocking creature equal to the number of creatures you control."
+  }
+}

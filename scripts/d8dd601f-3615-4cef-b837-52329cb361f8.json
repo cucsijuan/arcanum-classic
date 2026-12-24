@@ -1,0 +1,28 @@
+{
+  "name": "Brimstone Trebuchet",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "{T}: This creature deals 1 damage to each opponent."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Knight",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "untap": "self"
+        }
+      ],
+      "text": "Whenever a Knight you control enters, untap this creature."
+    }
+  ]
+}

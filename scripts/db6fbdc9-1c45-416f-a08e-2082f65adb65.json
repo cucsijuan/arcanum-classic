@@ -1,0 +1,36 @@
+{
+  "name": "Animating Faerie // Bring to Life",
+  "adventure": {
+    "spell": {
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 0,
+          "toughness": 0,
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "permanent": true
+        },
+        {
+          "counters": 4,
+          "what": "target"
+        }
+      ],
+      "text": "Flying"
+    }
+  }
+}

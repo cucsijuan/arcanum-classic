@@ -1,0 +1,46 @@
+{
+  "name": "Alela, Artful Provocateur",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "keyword": "Flying",
+          "other": true
+        },
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Other creatures you control with flying get +1/+0."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact",
+          "enchantment"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Faerie",
+            "types": "Creature — Faerie",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast an artifact or enchantment spell, create a 1/1 blue Faerie creature token with flying."
+    }
+  ]
+}

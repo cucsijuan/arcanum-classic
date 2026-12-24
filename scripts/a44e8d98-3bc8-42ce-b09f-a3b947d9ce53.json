@@ -1,0 +1,45 @@
+{
+  "name": "Blow Your House Down",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to three target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to three target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to three target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "eachTarget",
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      {
+        "destroy": "eachTarget",
+        "matching": {
+          "subtype": "Wall"
+        }
+      }
+    ],
+    "text": "Up to three target creatures can't block this turn. Destroy any of them that are Walls."
+  }
+}

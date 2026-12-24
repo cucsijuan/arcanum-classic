@@ -1,0 +1,32 @@
+{
+  "name": "District Guide",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a basic land card or Gate card?",
+          "effects": [
+            {
+              "search": {
+                "anyOf": [
+                  {
+                    "types": [
+                      "land"
+                    ],
+                    "supertype": "basic"
+                  },
+                  {
+                    "subtype": "Gate"
+                  }
+                ]
+              },
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a basic land card or Gate card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

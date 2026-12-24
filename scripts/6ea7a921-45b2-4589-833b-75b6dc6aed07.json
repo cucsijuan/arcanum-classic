@@ -1,0 +1,33 @@
+{
+  "name": "Burning-Yard Trainer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Knight",
+            "other": true
+          },
+          "text": "another target Knight you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample",
+            "Haste"
+          ]
+        }
+      ],
+      "text": "When this creature enters, another target Knight you control gets +2/+2 and gains trample and haste until end of turn."
+    }
+  ]
+}

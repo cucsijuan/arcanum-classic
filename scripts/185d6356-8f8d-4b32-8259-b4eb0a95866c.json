@@ -1,0 +1,47 @@
+{
+  "name": "Trail of Crumbs",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "When this enchantment enters, create a Food token."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Food"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to look at the top two cards of your library?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "lookAtTop": 2,
+              "filter": {
+                "types": [
+                  "artifact",
+                  "creature",
+                  "enchantment",
+                  "land",
+                  "planeswalker",
+                  "battle"
+                ]
+              },
+              "take": 1,
+              "reveal": true,
+              "to": "hand",
+              "rest": "bottomAnyOrder"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice a Food, you may pay {1}. If you do, look at the top two cards of your library. You may reveal a permanent card from among them and put it into your hand. Put the rest on the bottom of your library in any order."
+    }
+  ]
+}

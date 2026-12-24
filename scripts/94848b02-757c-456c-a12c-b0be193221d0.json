@@ -1,0 +1,35 @@
+{
+  "name": "Rosethorn Halberd",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "notSubtype": "Human"
+          },
+          "text": "target non-Human creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "attach": "self",
+          "to": "target"
+        }
+      ],
+      "text": "When this Equipment enters, attach it to target non-Human creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +2/+1."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Kraul Harpooner",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "filter": {
+            "keyword": "Flying"
+          },
+          "text": "up to one target creature you don't control with flying"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "graveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            0
+          ],
+          "what": "self"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "may": "Have this creature fight the target?",
+              "effects": [
+                {
+                  "fight": "self",
+                  "with": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Undergrowth — When this creature enters, choose up to one target creature you don't control with flying. This creature gets +X/+0 until end of turn, where X is the number of creature cards in your graveyard, then you may have this creature fight that creature."
+    }
+  ]
+}

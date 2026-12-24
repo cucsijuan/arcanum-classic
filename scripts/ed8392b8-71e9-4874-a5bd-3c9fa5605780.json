@@ -1,0 +1,37 @@
+{
+  "name": "Harmonious Archon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "notSubtype": "Archon"
+        },
+        "setPower": 3,
+        "setToughness": 3
+      },
+      "text": "Non-Archon creatures have base power and toughness 3/3."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 1/1 white Human creature tokens."
+    }
+  ]
+}

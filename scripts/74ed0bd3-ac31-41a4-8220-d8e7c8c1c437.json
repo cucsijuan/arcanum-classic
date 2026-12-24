@@ -1,0 +1,35 @@
+{
+  "name": "Dwarven Mine",
+  "entersTappedUnless": {
+    "control": {
+      "subtype": "Mountain",
+      "other": true
+    },
+    "count": 3
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "when": {
+        "sourceIs": {
+          "untapped": true
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dwarf",
+            "types": "Creature — Dwarf",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "When this land enters untapped, create a 1/1 red Dwarf creature token."
+    }
+  ]
+}

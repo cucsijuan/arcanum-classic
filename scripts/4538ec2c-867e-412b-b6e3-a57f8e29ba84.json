@@ -1,0 +1,41 @@
+{
+  "name": "Scrabbling Claws",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "exileFromGraveyardChosen": {}
+            }
+          ],
+          "who": "target"
+        }
+      ],
+      "text": "{T}: Target player exiles a card from their graveyard."
+    },
+    {
+      "cost": "{1}, sacrifice",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "text": "target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}, Sacrifice this artifact: Exile target card from a graveyard. Draw a card."
+    }
+  ]
+}

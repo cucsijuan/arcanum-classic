@@ -1,0 +1,69 @@
+{
+  "name": "The Circle of Loyalty",
+  "costReduction": {
+    "amount": 0,
+    "amountFrom": {
+      "count": {
+        "controller": "you",
+        "subtype": "Knight"
+      }
+    }
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control get +1/+1."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "supertype": "legendary"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Knight",
+            "types": "Creature — Knight",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a legendary spell, create a 2/2 white Knight creature token with vigilance."
+    },
+    {
+      "cost": "{3}{W}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Knight",
+            "types": "Creature — Knight",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "{3}{W}, {T}: Create a 2/2 white Knight creature token with vigilance."
+    }
+  ]
+}

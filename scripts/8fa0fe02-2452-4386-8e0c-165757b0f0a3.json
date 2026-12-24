@@ -1,0 +1,30 @@
+{
+  "name": "Witch's Oven",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice:creature",
+      "effects": [
+        {
+          "if": {
+            "sacrificed": {
+              "minToughness": 4
+            }
+          },
+          "then": [
+            {
+              "tokens": 2,
+              "token": "Food"
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": "Food"
+            }
+          ]
+        }
+      ],
+      "text": "{T}, Sacrifice a creature: Create a Food token. If the sacrificed creature's toughness was 4 or greater, create two Food tokens instead."
+    }
+  ]
+}

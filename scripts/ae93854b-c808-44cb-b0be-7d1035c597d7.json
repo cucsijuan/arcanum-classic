@@ -1,0 +1,54 @@
+{
+  "name": "Response // Resurgence",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "inCombat": true
+            },
+            "text": "target attacking or blocking creature"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 5,
+            "to": "target"
+          }
+        ],
+        "text": "Response deals 5 damage to target attacking or blocking creature."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "First strike",
+              "Vigilance"
+            ]
+          },
+          {
+            "additionalCombatAndMain": true
+          }
+        ],
+        "text": "Response deals 5 damage to target attacking or blocking creature."
+      }
+    }
+  ]
+}

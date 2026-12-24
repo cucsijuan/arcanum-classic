@@ -1,0 +1,44 @@
+{
+  "name": "Barge In",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "attacking": true
+        },
+        "text": "target attacking creature"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ],
+            "attacking": true,
+            "notSubtype": "Human"
+          }
+        },
+        "keywords": [
+          "Trample"
+        ]
+      }
+    ],
+    "text": "Target attacking creature gets +2/+2 until end of turn. Each attacking non-Human creature gains trample until end of turn."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Giant's Skewer",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +2/+1."
+    },
+    {
+      "trigger": "creatureCombatDamageToCreature",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Food"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a creature, create a Food token."
+    }
+  ]
+}

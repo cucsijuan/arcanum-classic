@@ -1,0 +1,42 @@
+{
+  "name": "Yorvo, Lord of Garenbrig",
+  "entersWithCounters": 4,
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "colors": [
+          "G"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "if": {
+            "lessThan": [
+              {
+                "power": "self"
+              },
+              "triggeredPower"
+            ]
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another green creature you control enters, put a +1/+1 counter on Yorvo. Then if that creature's power is greater than Yorvo's power, put another +1/+1 counter on Yorvo."
+    }
+  ]
+}

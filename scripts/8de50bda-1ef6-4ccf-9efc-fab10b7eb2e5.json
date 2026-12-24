@@ -1,0 +1,39 @@
+{
+  "name": "Fervent Champion",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Knight",
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking Knight you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, another target attacking Knight you control gets +1/+0 until end of turn."
+    },
+    {
+      "abilityCost": {
+        "sources": {},
+        "equipOnly": true,
+        "targetingSelf": true,
+        "amount": 3
+      },
+      "text": "Equip abilities you activate that target this creature cost {3} less to activate."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Bag of Holding",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "if": "triggeredInGraveyard",
+          "then": [
+            {
+              "exile": "triggered",
+              "linked": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you discard a card, exile that card from your graveyard."
+    },
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "{2}, {T}: Draw a card, then discard a card."
+    },
+    {
+      "cost": "{4}, {T}, sacrifice",
+      "effects": [
+        {
+          "returnLinkedExiled": true,
+          "to": "hand"
+        }
+      ],
+      "text": "{4}, {T}, Sacrifice this artifact: Return all cards exiled with this artifact to their owner's hand."
+    }
+  ]
+}
