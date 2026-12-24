@@ -1,0 +1,33 @@
+{
+  "name": "Bubbling Cauldron",
+  "abilities": [
+    {
+      "cost": "{1}, {T}, sacrificeAny:creature",
+      "effects": [
+        {
+          "gainLife": 4
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice a creature: You gain 4 life."
+    },
+    {
+      "cost": "{1}, {T}, sacrificeAny:creature",
+      "sacrificeFilter": {
+        "types": [
+          "creature"
+        ],
+        "name": "Festering Newt"
+      },
+      "effects": [
+        {
+          "loseLife": 4,
+          "who": "opponents"
+        },
+        {
+          "gainLife": "lifeLostThisWay"
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice a creature named Festering Newt: Each opponent loses 4 life. You gain life equal to the life lost this way."
+    }
+  ]
+}

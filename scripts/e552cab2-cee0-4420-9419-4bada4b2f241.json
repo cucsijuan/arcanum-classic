@@ -1,0 +1,48 @@
+{
+  "name": "Gruul Charm",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Creatures without flying can't block this turn.",
+        "effects": [
+          {
+            "cantBlockThisTurn": {
+              "types": [
+                "creature"
+              ],
+              "without": "Flying"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Gain control of all permanents you own.",
+        "effects": [
+          {
+            "ownersGainControl": {
+              "ownedByYou": true
+            }
+          }
+        ]
+      },
+      {
+        "text": "Gruul Charm deals 3 damage to each creature with flying.",
+        "effects": [
+          {
+            "damage": 3,
+            "to": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ],
+                "keyword": "Flying"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

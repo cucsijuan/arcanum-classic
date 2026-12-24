@@ -1,0 +1,38 @@
+{
+  "name": "Xathrid Necromancer",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Human"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          },
+          "tapped": true
+        }
+      ],
+      "text": "Whenever this creature or another Human creature you control dies, create a tapped 2/2 black Zombie creature token."
+    }
+  ]
+}

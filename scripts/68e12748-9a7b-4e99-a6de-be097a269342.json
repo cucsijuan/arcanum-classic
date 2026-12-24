@@ -1,0 +1,66 @@
+{
+  "name": "Chandra, Pyromaster",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "playerOrPlaneswalker",
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "controlledByPlayerTarget": "target",
+          "text": "up to one target creature that player or that planeswalker's controller controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        },
+        {
+          "damage": 1,
+          "to": "target2"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target2",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "+1: Chandra deals 1 damage to target player or planeswalker and 1 damage to up to one target creature that player or that planeswalker's controller controls. That creature can't block this turn."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "0: Exile the top card of your library. You may play it this turn."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "exileTop": 10
+        },
+        {
+          "copyOneExiledThisWay": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "times": 3
+        }
+      ],
+      "text": "−7: Exile the top ten cards of your library. Choose an instant or sorcery card exiled this way and copy it three times. You may cast the copies without paying their mana costs."
+    }
+  ]
+}

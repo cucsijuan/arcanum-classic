@@ -1,0 +1,37 @@
+{
+  "name": "Guardian of the Ages",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attackingYou": true
+      },
+      "if": {
+        "sourceIs": {
+          "keyword": "Defender"
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Trample"
+          ],
+          "loseKeywords": [
+            "Defender"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "When a creature attacks you or a planeswalker you control, if this creature has defender, it loses defender and gains trample."
+    }
+  ]
+}

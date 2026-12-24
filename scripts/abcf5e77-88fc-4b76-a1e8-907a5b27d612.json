@@ -1,0 +1,59 @@
+{
+  "name": "Clan Defiance",
+  "spell": {
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Clan Defiance deals X damage to target creature with flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": "X",
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Clan Defiance deals X damage to target creature without flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "without": "Flying"
+            },
+            "text": "target creature without flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": "X",
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Clan Defiance deals X damage to target player or planeswalker.",
+        "targets": [
+          "playerOrPlaneswalker"
+        ],
+        "effects": [
+          {
+            "damage": "X",
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

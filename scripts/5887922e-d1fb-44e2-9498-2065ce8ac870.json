@@ -1,0 +1,48 @@
+{
+  "name": "Festering Newt",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "name": "Bogbrew Witch"
+            }
+          },
+          "then": [
+            {
+              "pump": [
+                -4,
+                -4
+              ],
+              "what": "target",
+              "keywords": []
+            }
+          ],
+          "else": [
+            {
+              "pump": [
+                -1,
+                -1
+              ],
+              "what": "target",
+              "keywords": []
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, target creature an opponent controls gets -1/-1 until end of turn. That creature gets -4/-4 instead if you control a creature named Bogbrew Witch."
+    }
+  ]
+}

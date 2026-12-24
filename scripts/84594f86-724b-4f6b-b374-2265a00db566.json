@@ -1,0 +1,42 @@
+{
+  "name": "Haunted Plate Mail",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          4,
+          4
+        ]
+      },
+      "text": "Equipped creature gets +4/+4."
+    },
+    {
+      "cost": "{0}",
+      "activateIf": {
+        "not": {
+          "control": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      "effects": [
+        {
+          "become": "self",
+          "power": 4,
+          "toughness": 4,
+          "setTypes": [
+            "artifact",
+            "creature"
+          ],
+          "setSubtypes": [
+            "Spirit"
+          ]
+        }
+      ],
+      "text": "{0}: Until end of turn, this permanent becomes a 4/4 Spirit artifact creature that's no longer an Equipment. Activate only if you control no creatures."
+    }
+  ]
+}
