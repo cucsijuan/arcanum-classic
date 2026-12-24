@@ -1,0 +1,31 @@
+{
+  "name": "Impetuous Devils",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByDefendingPlayer": true,
+          "optional": true,
+          "text": "up to one target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "blocksThisCombatIfAble": "target"
+        }
+      ],
+      "text": "When this creature attacks, up to one target creature defending player controls blocks it this combat if able."
+    },
+    {
+      "trigger": "eachEndStep",
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, sacrifice this creature."
+    }
+  ]
+}

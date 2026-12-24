@@ -1,0 +1,43 @@
+{
+  "name": "Topplegeist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "When this creature enters, tap target creature an opponent controls."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "cardTypesInGraveyard": 4
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Delirium — At the beginning of each opponent's upkeep, if there are four or more card types among cards in your graveyard, tap target creature that player controls."
+    }
+  ]
+}

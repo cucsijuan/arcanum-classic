@@ -1,0 +1,34 @@
+{
+  "name": "Aberrant Researcher // Perfected Form",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mill": 1,
+          "who": "you"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "instant",
+                  "sorcery"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, mill a card. If an instant or sorcery card was milled this way, transform this creature."
+    }
+  ],
+  "back": {}
+}

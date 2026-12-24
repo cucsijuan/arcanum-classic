@@ -1,0 +1,51 @@
+{
+  "name": "Dark Salvation",
+  "spell": {
+    "targets": [
+      "player",
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one target creature"
+      }
+    ],
+    "effects": [
+      {
+        "tokens": "X",
+        "token": {
+          "name": "Zombie",
+          "types": "Creature — Zombie",
+          "power": 2,
+          "toughness": 2,
+          "colors": [
+            "B"
+          ]
+        },
+        "for": "target"
+      },
+      {
+        "pump": [
+          {
+            "count": {
+              "subtype": "Zombie",
+              "controller": "any"
+            },
+            "controlledBy": "target",
+            "times": -1
+          },
+          {
+            "count": {
+              "subtype": "Zombie",
+              "controller": "any"
+            },
+            "controlledBy": "target",
+            "times": -1
+          }
+        ],
+        "what": "target2"
+      }
+    ],
+    "text": "Target player creates X 2/2 black Zombie creature tokens, then up to one target creature gets -1/-1 until end of turn for each Zombie that player controls."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Ironclad Slayer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "text": "target Aura or Equipment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may return target Aura or Equipment card from your graveyard to your hand."
+    }
+  ]
+}

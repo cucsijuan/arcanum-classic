@@ -1,0 +1,56 @@
+{
+  "name": "Smoldering Werewolf // Erupting Dreadwolf",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, it deals 1 damage to each of up to two target creatures."
+    },
+    {
+      "cost": "{4}{R}{R}",
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{4}{R}{R}: Transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "damage": 2,
+            "to": "target"
+          }
+        ],
+        "text": "Whenever this creature attacks, it deals 2 damage to any target."
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Sanctifier of Souls",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature you control enters, this creature gets +1/+1 until end of turn."
+    },
+    {
+      "cost": "{2}{W}, exileGraveyardCards:1:creature",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{2}{W}, Exile a creature card from your graveyard: Create a 1/1 white Spirit creature token with flying."
+    }
+  ]
+}

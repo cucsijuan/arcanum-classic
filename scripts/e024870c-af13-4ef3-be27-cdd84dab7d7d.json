@@ -1,0 +1,34 @@
+{
+  "name": "Thirsting Axe",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          4,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +4/+0."
+    },
+    {
+      "trigger": "endStep",
+      "if": "attachedDealtNoCombatDamageToCreatureThisTurn",
+      "effects": [
+        {
+          "if": {
+            "attachedIs": {
+              "controller": "you"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if equipped creature didn't deal combat damage to a creature this turn, sacrifice it."
+    }
+  ]
+}

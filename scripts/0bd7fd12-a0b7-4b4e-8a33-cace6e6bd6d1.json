@@ -1,0 +1,46 @@
+{
+  "name": "Oath of Liliana",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "opponents"
+        }
+      ],
+      "text": "When Oath of Liliana enters, each opponent sacrifices a creature of their choice."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "enteredThisTurn": {
+          "types": [
+            "planeswalker"
+          ],
+          "controller": "you"
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each end step, if a planeswalker entered the battlefield under your control this turn, create a 2/2 black Zombie creature token."
+    }
+  ]
+}

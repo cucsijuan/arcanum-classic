@@ -1,0 +1,36 @@
+{
+  "name": "Brain in a Jar",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        },
+        {
+          "castFromHandFree": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "manaValue": {
+            "counters": "charge"
+          }
+        }
+      ],
+      "text": "{1}, {T}: Put a charge counter on this artifact, then you may cast an instant or sorcery spell with mana value equal to the number of charge counters on this artifact from your hand without paying its mana cost."
+    },
+    {
+      "cost": "{3}, {T}, removeCounters:X:charge",
+      "effects": [
+        {
+          "scry": "X"
+        }
+      ],
+      "text": "{3}, {T}, Remove X charge counters from this artifact: Scry X."
+    }
+  ]
+}

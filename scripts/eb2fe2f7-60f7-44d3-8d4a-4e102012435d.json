@@ -1,0 +1,30 @@
+{
+  "name": "Silburlind Snapper",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack"
+        ],
+        "while": {
+          "not": {
+            "atLeast": {
+              "spellsCast": {
+                "not": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          }
+        }
+      },
+      "text": "This creature can't attack unless you've cast a noncreature spell this turn."
+    }
+  ]
+}

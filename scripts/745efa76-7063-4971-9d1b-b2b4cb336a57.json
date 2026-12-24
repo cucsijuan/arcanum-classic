@@ -1,0 +1,35 @@
+{
+  "name": "Sin Prodder",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "revealTop": {},
+          "effects": [
+            {
+              "anyOpponentMay": "Have them put the revealed card into their graveyard? (This creature then deals damage to you equal to its mana value.)",
+              "effects": [
+                {
+                  "toGraveyard": "found"
+                },
+                {
+                  "damage": {
+                    "manaValue": "found"
+                  },
+                  "to": "chosenPlayer"
+                }
+              ],
+              "otherwise": [
+                {
+                  "bounce": "found"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, reveal the top card of your library. Any opponent may have you put that card into your graveyard. If a player does, this creature deals damage to that player equal to that card's mana value. Otherwise, put that card into your hand."
+    }
+  ]
+}

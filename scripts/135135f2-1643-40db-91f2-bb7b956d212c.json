@@ -1,0 +1,34 @@
+{
+  "name": "Spell Queller",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "any",
+          "filter": {
+            "maxManaValue": 4
+          },
+          "text": "target spell with mana value 4 or less"
+        }
+      ],
+      "effects": [
+        {
+          "exileSpell": "target",
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, exile target spell with mana value 4 or less."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "ownersMayCastLinkedFree": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, the exiled card's owner may cast that card without paying its mana cost."
+    }
+  ]
+}

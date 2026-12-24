@@ -1,0 +1,51 @@
+{
+  "name": "Curious Homunculus // Voracious Reader",
+  "extraMana": [
+    {
+      "types": "{C}",
+      "amount": 1,
+      "onlyFor": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "graveyard": 3,
+        "filter": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if there are three or more instant and/or sorcery cards in your graveyard, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "spellCost": {
+          "spells": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "amount": 1
+        },
+        "text": "Instant and sorcery spells you cast cost {1} less to cast."
+      }
+    ]
+  }
+}

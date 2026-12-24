@@ -1,0 +1,58 @@
+{
+  "name": "Pious Evangel // Wayward Disciple",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever this creature or another creature you control enters, you gain 1 life."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice:creature",
+      "sacrificeFilter": {
+        "other": true
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice another permanent: Transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureDies",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you"
+        },
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "target"
+          },
+          {
+            "gainLife": 1
+          }
+        ],
+        "text": "Whenever this creature or another creature you control dies, target opponent loses 1 life and you gain 1 life."
+      }
+    ]
+  }
+}

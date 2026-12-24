@@ -1,0 +1,51 @@
+{
+  "name": "Tooth Collector",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, target creature an opponent controls gets -1/-1 until end of turn."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "cardTypesInGraveyard": 4
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Delirium — At the beginning of each opponent's upkeep, if there are four or more card types among cards in your graveyard, target creature that player controls gets -1/-1 until end of turn."
+    }
+  ]
+}

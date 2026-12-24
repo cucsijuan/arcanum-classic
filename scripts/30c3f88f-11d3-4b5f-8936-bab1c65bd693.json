@@ -1,0 +1,62 @@
+{
+  "name": "Shrill Howler // Howling Chorus",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "cantBeBlockedBy": {
+          "lesserPower": true,
+          "controller": "any"
+        }
+      },
+      "text": "Creatures with power less than this creature's power can't block it."
+    },
+    {
+      "cost": "{5}{G}",
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{5}{G}: Transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            0,
+            0
+          ],
+          "cantBeBlockedBy": {
+            "lesserPower": true,
+            "controller": "any"
+          }
+        },
+        "text": "Creatures with power less than this creature's power can't block it."
+      },
+      {
+        "trigger": "combatDamageToPlayer",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Eldrazi Horror",
+              "types": "Creature — Eldrazi Horror",
+              "power": 3,
+              "toughness": 2,
+              "colors": []
+            }
+          }
+        ],
+        "text": "Whenever this creature deals combat damage to a player, create a 3/2 colorless Eldrazi Horror creature token."
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Distended Mindbender",
+  "emerge": "{5}{B}{B}",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discardChosen": "target",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "maxManaValue": 3
+          },
+          "and": {
+            "minManaValue": 4
+          }
+        }
+      ],
+      "text": "When you cast this spell, target opponent reveals their hand. You choose from it a nonland card with mana value 3 or less and a card with mana value 4 or greater. That player discards those cards."
+    }
+  ]
+}

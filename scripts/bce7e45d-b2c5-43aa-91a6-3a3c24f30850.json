@@ -1,0 +1,39 @@
+{
+  "name": "Bruna, the Fading Light",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "anyOf": [
+              {
+                "subtype": "Angel"
+              },
+              {
+                "subtype": "Human"
+              }
+            ]
+          },
+          "text": "target Angel or Human creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that card to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell, you may return target Angel or Human creature card from your graveyard to the battlefield."
+    }
+  ]
+}

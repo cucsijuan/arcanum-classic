@@ -1,0 +1,135 @@
+{
+  "name": "Arlinn Kord // Arlinn, Embraced by the Moon",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "target",
+          "keywords": [
+            "Vigilance",
+            "Haste"
+          ]
+        }
+      ],
+      "text": "+1: Until end of turn, up to one target creature gets +2/+2 and gains vigilance and haste."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        },
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "0: Create a 2/2 green Wolf creature token. Transform Arlinn Kord."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "+1",
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ],
+        "text": "+1: Creatures you control get +1/+1 and gain trample until end of turn."
+      },
+      {
+        "cost": "-1",
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          },
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "−1: Arlinn deals 3 damage to any target. Transform Arlinn."
+      },
+      {
+        "cost": "-6",
+        "effects": [
+          {
+            "emblem": "Arlinn, Embraced by the Moon emblem",
+            "abilities": [
+              {
+                "static": {
+                  "affects": "creatures:you",
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "keywords": [
+                    "Haste"
+                  ],
+                  "grants": [
+                    {
+                      "cost": "{T}",
+                      "targets": [
+                        "any"
+                      ],
+                      "effects": [
+                        {
+                          "damage": {
+                            "power": "self"
+                          },
+                          "to": "target"
+                        }
+                      ],
+                      "text": "{T}: This creature deals damage equal to its power to any target."
+                    }
+                  ]
+                },
+                "text": "Creatures you control have haste and \"{T}: This creature deals damage equal to its power to any target.\""
+              }
+            ]
+          }
+        ],
+        "text": "−6: You get an emblem with \"Creatures you control have haste and '{T}: This creature deals damage equal to its power to any target.'\""
+      }
+    ]
+  }
+}

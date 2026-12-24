@@ -1,0 +1,41 @@
+{
+  "name": "Shreds of Sanity",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "instant"
+          ]
+        },
+        "text": "up to one target instant card"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "sorcery"
+          ]
+        },
+        "text": "up to one target sorcery card"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "eachTarget"
+      },
+      {
+        "discard": 1
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return up to one target instant card and up to one target sorcery card from your graveyard to your hand, then discard a card. Exile Shreds of Sanity."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Rattlechains",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Spirit"
+          },
+          "text": "target Spirit"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Hexproof"
+          ]
+        }
+      ],
+      "text": "When this creature enters, target Spirit gains hexproof until end of turn."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Spirit"
+        },
+        "amount": 0,
+        "grantsFlash": true
+      },
+      "text": "You may cast Spirit spells as though they had flash."
+    }
+  ]
+}

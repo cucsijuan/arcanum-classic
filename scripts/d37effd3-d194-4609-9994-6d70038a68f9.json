@@ -1,0 +1,58 @@
+{
+  "name": "Grizzled Angler // Grisly Anglerfish",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "mill": 2,
+          "who": "you"
+        },
+        {
+          "if": {
+            "graveyard": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "colorless": true
+            }
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Mill two cards. Then if there is a colorless creature card in your graveyard, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{6}",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "opponent"
+              }
+            },
+            "keywords": [
+              "AttacksEachCombat"
+            ]
+          }
+        ],
+        "text": "{6}: Creatures your opponents control attack this turn if able."
+      }
+    ]
+  }
+}

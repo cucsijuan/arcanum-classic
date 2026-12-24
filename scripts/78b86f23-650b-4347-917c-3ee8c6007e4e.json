@@ -1,0 +1,36 @@
+{
+  "name": "Elusive Tormentor // Insidious Mist",
+  "abilities": [
+    {
+      "cost": "{1}, discard",
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{1}, Discard a card: Transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureAttacksUnblocked",
+        "filter": {
+          "self": true
+        },
+        "effects": [
+          {
+            "mayPay": "Pay {2}{B} to transform it?",
+            "mana": "{2}{B}",
+            "effects": [
+              {
+                "transform": "self"
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature attacks and isn't blocked, you may pay {2}{B}. If you do, transform it."
+      }
+    ]
+  }
+}

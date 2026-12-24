@@ -1,0 +1,33 @@
+{
+  "name": "Emrakul's Evangel",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice, sacrifice:creature*X",
+      "sacrificeFilter": {
+        "types": [
+          "creature"
+        ],
+        "notSubtype": "Eldrazi",
+        "other": true
+      },
+      "effects": [
+        {
+          "tokens": {
+            "sum": [
+              1,
+              "X"
+            ]
+          },
+          "token": {
+            "name": "Eldrazi Horror",
+            "types": "Creature — Eldrazi Horror",
+            "power": 3,
+            "toughness": 2,
+            "colors": []
+          }
+        }
+      ],
+      "text": "{T}, Sacrifice this creature and any number of other non-Eldrazi creatures: Create a 3/2 colorless Eldrazi Horror creature token for each creature sacrificed this way."
+    }
+  ]
+}

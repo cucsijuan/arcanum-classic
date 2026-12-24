@@ -1,0 +1,42 @@
+{
+  "name": "Startled Awake // Persistent Nightmare",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "mill": 13,
+        "who": "target"
+      }
+    ],
+    "text": "Target opponent mills thirteen cards."
+  },
+  "abilities": [
+    {
+      "cost": "{3}{U}{U}",
+      "fromGraveyard": true,
+      "sorcery": true,
+      "effects": [
+        {
+          "reanimate": "self",
+          "transformed": true
+        }
+      ],
+      "text": "{3}{U}{U}: Put this card from your graveyard onto the battlefield transformed. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "combatDamageToPlayer",
+        "effects": [
+          {
+            "bounce": "self"
+          }
+        ],
+        "text": "When this creature deals combat damage to a player, return it to its owner's hand."
+      }
+    ]
+  }
+}

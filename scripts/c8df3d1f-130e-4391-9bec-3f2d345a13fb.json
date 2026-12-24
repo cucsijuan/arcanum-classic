@@ -1,0 +1,37 @@
+{
+  "name": "Sparkmage's Gambit",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "damage": 1,
+        "to": "eachTarget"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "eachTarget",
+        "keywords": [
+          "Can't block"
+        ]
+      }
+    ],
+    "text": "Sparkmage's Gambit deals 1 damage to each of up to two target creatures. Those creatures can't block this turn."
+  }
+}

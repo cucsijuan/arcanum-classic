@@ -1,0 +1,27 @@
+{
+  "name": "Wolf of Devil's Breach",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        "creatureOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1}{R} and discard a card?",
+          "mana": "{1}{R}",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "damage": "discardedManaValue",
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {1}{R} and discard a card. If you do, this creature deals damage to target creature or planeswalker equal to the discarded card's mana value."
+    }
+  ]
+}

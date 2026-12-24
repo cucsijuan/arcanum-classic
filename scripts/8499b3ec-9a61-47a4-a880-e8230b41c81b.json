@@ -1,0 +1,29 @@
+{
+  "name": "Prized Amalgam",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "enteredOrCastFromGraveyard": true
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "atNextEndStepAbout": "self",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "tapped": true
+            }
+          ],
+          "text": "Return this card from your graveyard to the battlefield tapped."
+        }
+      ],
+      "text": "Whenever a creature enters, if it entered from your graveyard or you cast it from your graveyard, return this card from your graveyard to the battlefield tapped at the beginning of the next end step."
+    }
+  ]
+}

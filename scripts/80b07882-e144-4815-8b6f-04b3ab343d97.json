@@ -1,0 +1,53 @@
+{
+  "name": "Accursed Witch // Infectious Curse",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {},
+        "amount": 1,
+        "opponentsSpellsTargetingThis": true
+      },
+      "text": "Spells your opponents cast that target this creature cost {1} less to cast."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "reanimate": "self",
+          "transformed": true,
+          "attachTo": "target"
+        }
+      ],
+      "text": "When this creature dies, return it to the battlefield transformed under your control attached to target opponent."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "spellCost": {
+          "spells": {},
+          "amount": 1,
+          "ifTargetsEnchantedPlayer": true
+        },
+        "text": "Spells you cast that target enchanted player cost {1} less to cast."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "when": "enchantedPlayersTurn",
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "activePlayer"
+          },
+          {
+            "gainLife": 1
+          }
+        ],
+        "text": "At the beginning of enchanted player's upkeep, that player loses 1 life and you gain 1 life."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Gisela, the Broken Blade",
+  "meldsWith": "Bruna, the Fading Light",
+  "meldInto": "Brisela, Voice of Nightmares",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "sourceIs": {
+              "ownedByYou": true
+            }
+          },
+          {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "name": "Bruna, the Fading Light",
+              "ownedByYou": true
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "meld": true
+        }
+      ],
+      "text": "At the beginning of your end step, if you both own and control Gisela and a creature named Bruna, the Fading Light, exile them, then meld them into Brisela, Voice of Nightmares."
+    }
+  ]
+}

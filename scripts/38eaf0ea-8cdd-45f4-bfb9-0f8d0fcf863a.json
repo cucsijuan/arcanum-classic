@@ -1,0 +1,33 @@
+{
+  "name": "Harness the Storm",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "castFromHand": true
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "sameNameAsTriggered": true
+          },
+          "text": "target card with the same name as that spell from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyard": {},
+          "card": "target",
+          "noExile": true
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell from your hand, you may cast target card with the same name as that spell from your graveyard."
+    }
+  ]
+}

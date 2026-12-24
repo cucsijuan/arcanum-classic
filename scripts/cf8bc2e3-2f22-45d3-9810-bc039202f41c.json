@@ -1,0 +1,30 @@
+{
+  "name": "Whispers of Emrakul",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "if": {
+          "cardTypesInGraveyard": 4
+        },
+        "then": [
+          {
+            "discard": 2,
+            "who": "target",
+            "random": true
+          }
+        ],
+        "else": [
+          {
+            "discard": 1,
+            "who": "target",
+            "random": true
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent discards a card at random.\nDelirium — If there are four or more card types among cards in your graveyard, that player discards two cards at random instead."
+  }
+}

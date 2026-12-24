@@ -1,0 +1,33 @@
+{
+  "name": "Eldritch Evolution",
+  "additionalCost": {
+    "sacrifice": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "effects": [
+      {
+        "search": {
+          "types": [
+            "creature"
+          ],
+          "maxManaValueFrom": {
+            "sum": [
+              2,
+              "sacrificedManaValue"
+            ]
+          }
+        },
+        "count": 1,
+        "to": "battlefield"
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Search your library for a creature card with mana value X or less, where X is 2 plus the sacrificed creature's mana value. Put that card onto the battlefield, then shuffle. Exile Eldritch Evolution."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Savage Alliance",
+  "escalate": "{1}",
+  "spell": {
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Creatures target player controls gain trample until end of turn.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            },
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Savage Alliance deals 2 damage to target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": 2,
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Savage Alliance deals 1 damage to each creature target opponent controls.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "damage": 1,
+            "to": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

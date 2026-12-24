@@ -1,0 +1,31 @@
+{
+  "name": "Emrakul, the Promised End",
+  "costReduction": {
+    "amount": 0,
+    "amountFrom": "cardTypesInGraveyard"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "protectionFromTypes": [
+          "instant"
+        ]
+      },
+      "text": "Flying, trample, protection from instants"
+    },
+    {
+      "trigger": "castThis",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "controlPlayerNextTurn": "target",
+          "thenExtraTurn": true
+        }
+      ],
+      "text": "When you cast this spell, you gain control of target opponent during that player's next turn. After that turn, that player takes an extra turn."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "name": "Nahiri, the Harbinger",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "mayPay": "Discard a card to draw a card?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "+2: You may discard a card. If you do, draw a card."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              {
+                "types": [
+                  "artifact",
+                  "creature"
+                ],
+                "tapped": true
+              }
+            ]
+          },
+          "text": "target enchantment, tapped artifact, or tapped creature"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "−2: Exile target enchantment, tapped artifact, or tapped creature."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "count": 1,
+          "to": "battlefield"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "found",
+          "keywords": [
+            "Haste"
+          ],
+          "lasting": true
+        },
+        {
+          "atNextEndStepAbout": "found",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ],
+          "text": "Return it to your hand."
+        }
+      ],
+      "text": "−8: Search your library for an artifact or creature card, put it onto the battlefield, then shuffle. It gains haste. Return it to your hand at the beginning of the next end step."
+    }
+  ]
+}

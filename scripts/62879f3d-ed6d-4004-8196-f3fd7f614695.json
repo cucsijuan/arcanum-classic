@@ -1,0 +1,36 @@
+{
+  "name": "Cone of Flame",
+  "spell": {
+    "targets": [
+      "any",
+      {
+        "kind": "any",
+        "text": "another target"
+      },
+      {
+        "kind": "any",
+        "text": "a third target"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "damage": 1,
+            "to": "target"
+          },
+          {
+            "damage": 2,
+            "to": "target2"
+          },
+          {
+            "damage": 3,
+            "to": "target3"
+          }
+        ]
+      }
+    ],
+    "text": "Cone of Flame deals 1 damage to any target, 2 damage to another target, and 3 damage to a third target."
+  }
+}

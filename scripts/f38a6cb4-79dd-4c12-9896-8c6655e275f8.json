@@ -1,0 +1,34 @@
+{
+  "name": "Moonlight Hunt",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "eachDealsDamageEqualToPower": {
+          "each": {
+            "anyOf": [
+              {
+                "subtype": "Wolf"
+              },
+              {
+                "subtype": "Werewolf"
+              }
+            ],
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "to": "target"
+      }
+    ],
+    "text": "Choose target creature you don't control. Each creature you control that's a Wolf or a Werewolf deals damage equal to its power to that creature."
+  }
+}

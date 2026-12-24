@@ -1,0 +1,41 @@
+{
+  "name": "Voldaren Pariah // Abolisher of Bloodlines",
+  "madness": "{B}{B}{B}",
+  "abilities": [
+    {
+      "cost": "sacrifice:creature*3",
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Sacrifice three other creatures: Transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Abolisher of Bloodlines"
+        },
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "sacrifice": 3,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "who": "target"
+          }
+        ],
+        "text": "When this creature transforms into Abolisher of Bloodlines, target opponent sacrifices three creatures of their choice."
+      }
+    ]
+  }
+}

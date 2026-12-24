@@ -1,0 +1,60 @@
+{
+  "name": "Collective Brutality",
+  "escalateExtra": {
+    "discard": 1
+  },
+  "spell": {
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Target opponent reveals their hand. You choose an instant or sorcery card from it. That player discards that card.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "Target creature gets -2/-2 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              -2,
+              -2
+            ],
+            "what": "target",
+            "keywords": []
+          }
+        ]
+      },
+      {
+        "text": "Target opponent loses 2 life and you gain 2 life.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "loseLife": 2,
+            "who": "target"
+          },
+          {
+            "gainLife": 2
+          }
+        ]
+      }
+    ]
+  }
+}

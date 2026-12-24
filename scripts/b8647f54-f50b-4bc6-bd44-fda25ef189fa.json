@@ -1,0 +1,51 @@
+{
+  "name": "Welcome to the Fold",
+  "madness": "{X}{U}{U}",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": "madnessCostPaid",
+        "then": [
+          {
+            "if": {
+              "atLeast": {
+                "sum": [
+                  "X",
+                  {
+                    "toughness": "target",
+                    "times": -1
+                  }
+                ]
+              },
+              "value": 0
+            },
+            "then": [
+              {
+                "gainControl": "target"
+              }
+            ]
+          }
+        ],
+        "else": [
+          {
+            "if": {
+              "target": "target",
+              "is": {
+                "maxToughness": 2
+              }
+            },
+            "then": [
+              {
+                "gainControl": "target"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Gain control of target creature if its toughness is 2 or less. If this spell's madness cost was paid, instead gain control of that creature if its toughness is X or less."
+  }
+}

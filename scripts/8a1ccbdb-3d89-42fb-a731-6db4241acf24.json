@@ -1,0 +1,36 @@
+{
+  "name": "Burn from Within",
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "exileIfDies": "target"
+      },
+      {
+        "damage": "X",
+        "to": "target"
+      },
+      {
+        "if": {
+          "atLeast": "damagedThisWay",
+          "value": 1
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "loseKeywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Burn from Within deals X damage to any target. If a creature is dealt damage this way, it loses indestructible until end of turn. If that creature would die this turn, exile it instead."
+  }
+}

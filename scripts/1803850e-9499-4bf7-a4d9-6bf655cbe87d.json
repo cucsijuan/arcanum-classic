@@ -1,0 +1,48 @@
+{
+  "name": "Mausoleum Wanderer",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Spirit",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Spirit you control enters, this creature gets +1/+1 until end of turn."
+    },
+    {
+      "cost": "sacrifice",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery spell"
+        }
+      ],
+      "effects": [
+        {
+          "counter": "target",
+          "unlessPays": {
+            "power": "self"
+          }
+        }
+      ],
+      "text": "Sacrifice this creature: Counter target instant or sorcery spell unless its controller pays {X}, where X is this creature's power."
+    }
+  ]
+}

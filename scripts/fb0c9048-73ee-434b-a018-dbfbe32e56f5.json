@@ -1,0 +1,36 @@
+{
+  "name": "Compelling Deterrence",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "if": {
+          "control": {
+            "subtype": "Zombie"
+          }
+        },
+        "then": [
+          {
+            "discard": 1,
+            "who": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent to its owner's hand. Then that player discards a card if you control a Zombie."
+  }
+}

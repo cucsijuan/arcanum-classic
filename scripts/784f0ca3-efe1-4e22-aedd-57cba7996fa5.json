@@ -1,0 +1,37 @@
+{
+  "name": "Briarbridge Patrol",
+  "abilities": [
+    {
+      "trigger": "dealsDamageToCreatures",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever this creature deals damage to one or more creatures, investigate."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "atLeast": {
+          "youSacrificedThisTurn": {
+            "subtype": "Clue"
+          }
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ]
+          },
+          "optional": true
+        }
+      ],
+      "text": "At the beginning of each end step, if you sacrificed three or more Clues this turn, you may put a creature card from your hand onto the battlefield."
+    }
+  ]
+}

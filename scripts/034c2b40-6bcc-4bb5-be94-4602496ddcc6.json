@@ -1,0 +1,39 @@
+{
+  "name": "Foul Emissary",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "take": 1,
+          "reveal": true,
+          "to": "hand",
+          "rest": "bottomAnyOrder"
+        }
+      ],
+      "text": "When this creature enters, look at the top four cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library in any order."
+    },
+    {
+      "trigger": "sacrificedForEmerge",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Eldrazi Horror",
+            "types": "Creature — Eldrazi Horror",
+            "power": 3,
+            "toughness": 2,
+            "colors": []
+          }
+        }
+      ],
+      "text": "When you sacrifice this creature while casting a spell with emerge, create a 3/2 colorless Eldrazi Horror creature token."
+    }
+  ]
+}

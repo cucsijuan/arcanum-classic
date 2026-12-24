@@ -1,0 +1,86 @@
+{
+  "name": "Docent of Perfection // Final Iteration",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Wizard",
+            "types": "Creature — Human Wizard",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "U"
+            ]
+          }
+        },
+        {
+          "if": {
+            "control": {
+              "subtype": "Wizard"
+            },
+            "count": 3
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token. Then if you control three or more Wizards, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "filter": {
+            "subtype": "Wizard"
+          },
+          "pump": [
+            2,
+            1
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        },
+        "text": "Wizards you control get +2/+1 and have flying."
+      },
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Human Wizard",
+              "types": "Creature — Human Wizard",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "U"
+              ]
+            }
+          }
+        ],
+        "text": "Whenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token."
+      }
+    ]
+  }
+}

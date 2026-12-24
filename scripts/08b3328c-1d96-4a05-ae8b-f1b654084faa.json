@@ -1,0 +1,85 @@
+{
+  "name": "Extricator of Sin // Extricator of Flesh",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice another permanent to create a 3/2 Eldrazi Horror?",
+          "cost": {
+            "sacrifice": {
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Eldrazi Horror",
+                "types": "Creature — Eldrazi Horror",
+                "power": 3,
+                "toughness": 2,
+                "colors": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice another permanent. If you do, create a 3/2 colorless Eldrazi Horror creature token."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "cardTypesInGraveyard": 4
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Delirium — At the beginning of your upkeep, if there are four or more card types among cards in your graveyard, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "permanents:you",
+          "filter": {
+            "subtype": "Eldrazi"
+          },
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Vigilance"
+          ]
+        },
+        "text": "Eldrazi you control have vigilance."
+      },
+      {
+        "cost": "{2}, {T}, sacrificeAny:creature",
+        "sacrificeFilter": {
+          "types": [
+            "creature"
+          ],
+          "notSubtype": "Eldrazi"
+        },
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Eldrazi Horror",
+              "types": "Creature — Eldrazi Horror",
+              "power": 3,
+              "toughness": 2,
+              "colors": []
+            }
+          }
+        ],
+        "text": "{2}, {T}, Sacrifice a non-Eldrazi creature: Create a 3/2 colorless Eldrazi Horror creature token."
+      }
+    ]
+  }
+}
