@@ -1,0 +1,75 @@
+{
+  "name": "Old-Growth Troll",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "if": {
+        "sourceWas": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "returnSelfAsAura": {
+            "enchant": {
+              "kind": "land",
+              "controller": "you",
+              "filter": {
+                "subtype": "Forest"
+              },
+              "text": "Forest you control"
+            },
+            "abilities": [
+              {
+                "static": {
+                  "affects": "enchanted",
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "grants": [
+                    {
+                      "cost": "{T}",
+                      "effects": [
+                        {
+                          "addMana": "{G}{G}"
+                        }
+                      ],
+                      "text": "{T}: Add {G}{G}."
+                    },
+                    {
+                      "cost": "{1}, {T}, sacrifice",
+                      "effects": [
+                        {
+                          "tokens": 1,
+                          "token": {
+                            "name": "Troll Warrior",
+                            "types": "Creature — Troll Warrior",
+                            "power": 4,
+                            "toughness": 4,
+                            "colors": [
+                              "G"
+                            ],
+                            "keywords": [
+                              "Trample"
+                            ]
+                          },
+                          "tapped": true
+                        }
+                      ],
+                      "text": "{1}, {T}, Sacrifice this land: Create a tapped 4/4 green Troll Warrior creature token with trample."
+                    }
+                  ]
+                },
+                "text": "Enchanted Forest has \"{T}: Add {G}{G}\" and \"{1}, {T}, Sacrifice this land: Create a tapped 4/4 green Troll Warrior creature token with trample.\""
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When Old-Growth Troll dies, if it was a creature, return it to the battlefield. It's an Aura enchantment with enchant Forest you control and \"Enchanted Forest has '{T}: Add {G}{G}' and '{1}, {T}, Sacrifice this land: Create a tapped 4/4 green Troll Warrior creature token with trample.'\""
+    }
+  ]
+}

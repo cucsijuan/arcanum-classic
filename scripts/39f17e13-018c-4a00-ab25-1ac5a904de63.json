@@ -1,0 +1,61 @@
+{
+  "name": "Thornmantle Striker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "text": "When this creature enters, choose one —",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Remove X counters from target permanent, where X is the number of Elves you control.",
+          "targets": [
+            "permanent"
+          ],
+          "effects": [
+            {
+              "removeUpToCounters": {
+                "count": {
+                  "controller": "you",
+                  "subtype": "Elf"
+                }
+              },
+              "from": "target",
+              "exactly": true
+            }
+          ]
+        },
+        {
+          "text": "Target creature an opponent controls gets -X/-X until end of turn, where X is the number of Elves you control.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "opponent",
+              "text": "target creature an opponent controls"
+            }
+          ],
+          "effects": [
+            {
+              "pump": [
+                {
+                  "count": {
+                    "controller": "you",
+                    "subtype": "Elf"
+                  },
+                  "times": -1
+                },
+                {
+                  "count": {
+                    "controller": "you",
+                    "subtype": "Elf"
+                  },
+                  "times": -1
+                }
+              ],
+              "what": "target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

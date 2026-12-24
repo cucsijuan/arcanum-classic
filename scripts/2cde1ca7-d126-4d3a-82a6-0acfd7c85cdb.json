@@ -1,0 +1,36 @@
+{
+  "name": "Karfell Kennel-Master",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "eachTarget",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "When this creature enters, up to two target creatures each get +1/+0 and gain indestructible until end of turn."
+    }
+  ]
+}

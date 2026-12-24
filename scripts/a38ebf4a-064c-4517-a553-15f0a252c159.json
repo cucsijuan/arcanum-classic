@@ -1,0 +1,79 @@
+{
+  "name": "The Three Seasons",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mill": 3,
+          "who": "you"
+        }
+      ],
+      "text": "I — Mill three cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ],
+            "supertype": "snow"
+          },
+          "text": "up to two target snow permanent cards from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ],
+            "supertype": "snow"
+          },
+          "text": "up to two target snow permanent cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "II — Return up to two target snow permanent cards from your graveyard to your hand."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "shuffleChosenFromEachGraveyard": 3
+        }
+      ],
+      "text": "III — Choose three cards in each graveyard. Their owners shuffle those cards into their libraries."
+    }
+  ]
+}

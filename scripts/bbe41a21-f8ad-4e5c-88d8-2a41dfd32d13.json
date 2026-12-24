@@ -1,0 +1,32 @@
+{
+  "name": "Quakebringer",
+  "opponentsCantGainLife": true,
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "damage": 2,
+          "to": "opponents"
+        }
+      ],
+      "text": "At the beginning of your upkeep, Quakebringer deals 2 damage to each opponent. This ability triggers only if Quakebringer is on the battlefield or if Quakebringer is in your graveyard and you control a Giant."
+    },
+    {
+      "trigger": "upkeep",
+      "fromGraveyard": true,
+      "when": {
+        "control": {
+          "subtype": "Giant"
+        }
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "opponents"
+        }
+      ],
+      "text": "At the beginning of your upkeep, Quakebringer deals 2 damage to each opponent. This ability triggers only if Quakebringer is on the battlefield or if Quakebringer is in your graveyard and you control a Giant."
+    }
+  ]
+}

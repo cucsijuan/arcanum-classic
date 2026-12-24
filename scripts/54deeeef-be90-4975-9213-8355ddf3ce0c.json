@@ -1,0 +1,59 @@
+{
+  "name": "Fall of the Impostor",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "I, II — Put a +1/+1 counter on up to one target creature."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ]
+          },
+          "greatestPower": true,
+          "among": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            },
+            "controlledBy": "target"
+          }
+        },
+        {
+          "exile": "chosen"
+        }
+      ],
+      "text": "III — Exile a creature with the greatest power among creatures target opponent controls."
+    }
+  ]
+}

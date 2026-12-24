@@ -1,0 +1,78 @@
+{
+  "name": "The Bloodsky Massacre",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Demon Berserker",
+            "types": "Creature — Demon Berserker",
+            "power": 2,
+            "toughness": 3,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 2/3 red Demon Berserker creature token with menace."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "emblem": "The Bloodsky Massacre",
+          "untilEndOfTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureAttacks",
+              "filter": {
+                "subtype": "Berserker",
+                "controller": "any"
+              },
+              "effects": [
+                {
+                  "draw": 1
+                },
+                {
+                  "loseLife": 1
+                }
+              ],
+              "text": "Whenever a Berserker attacks this turn, you draw a card and you lose 1 life."
+            }
+          ]
+        }
+      ],
+      "text": "II — Whenever a Berserker attacks this turn, you draw a card and you lose 1 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "addManaUntilEndOfTurn": "{R}",
+          "times": {
+            "count": {
+              "controller": "you",
+              "subtype": "Berserker"
+            }
+          }
+        }
+      ],
+      "text": "III — Add {R} for each Berserker you control. Until end of turn, you don't lose this mana as steps and phases end."
+    }
+  ]
+}

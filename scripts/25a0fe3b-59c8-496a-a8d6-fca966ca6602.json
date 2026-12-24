@@ -1,0 +1,43 @@
+{
+  "name": "Blizzard Brawl",
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "atLeast": {
+            "count": {
+              "supertype": "snow",
+              "controller": "you"
+            }
+          },
+          "value": 3
+        },
+        "then": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Choose target creature you control and target creature you don't control. If you control three or more snow permanents, the creature you control gets +1/+0 and gains indestructible until end of turn. Then those creatures fight each other."
+  }
+}

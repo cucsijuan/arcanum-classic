@@ -1,0 +1,35 @@
+{
+  "name": "Giant's Grasp",
+  "aura": {
+    "kind": "creature",
+    "controller": "you",
+    "filter": {
+      "subtype": "Giant"
+    },
+    "text": "Giant you control"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "whileSource": true
+        }
+      ],
+      "text": "When this Aura enters, gain control of target nonland permanent for as long as this Aura remains on the battlefield."
+    }
+  ]
+}

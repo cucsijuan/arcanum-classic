@@ -1,0 +1,38 @@
+{
+  "name": "Frostpyre Arcanist",
+  "costReduction": {
+    "amount": 1,
+    "if": {
+      "control": {
+        "anyOf": [
+          {
+            "subtype": "Giant"
+          },
+          {
+            "subtype": "Wizard"
+          }
+        ]
+      }
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "instant",
+              "sorcery"
+            ],
+            "sharesNameWithYourGraveyard": true
+          },
+          "count": 1,
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When this creature enters, search your library for an instant or sorcery card with the same name as a card in your graveyard, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "name": "The Raven's Warning",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Bird",
+            "types": "Creature — Bird",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "I — Create a 1/1 blue Bird creature token with flying. You gain 2 life."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "emblem": "The Raven's Warning",
+          "untilEndOfTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureCombatDamageToPlayer",
+              "batchedPerPlayer": true,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "keyword": "Flying"
+              },
+              "effects": [
+                {
+                  "lookAtHand": "triggeredPlayer"
+                },
+                {
+                  "draw": 1
+                }
+              ],
+              "text": "Whenever one or more creatures you control with flying deal combat damage to a player this turn, look at that player's hand and draw a card."
+            }
+          ]
+        }
+      ],
+      "text": "II — Whenever one or more creatures you control with flying deal combat damage to a player this turn, look at that player's hand and draw a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "outsideCardToHand": true,
+          "toLibraryTop": true
+        }
+      ],
+      "text": "III — You may put a card you own from outside the game on top of your library."
+    }
+  ]
+}

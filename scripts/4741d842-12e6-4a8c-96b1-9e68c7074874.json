@@ -1,0 +1,39 @@
+{
+  "name": "Elderfang Venom",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Elf",
+          "attacking": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Attacking Elves you control have deathtouch."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "subtype": "Elf",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever an Elf you control dies, each opponent loses 1 life and you gain 1 life."
+    }
+  ]
+}

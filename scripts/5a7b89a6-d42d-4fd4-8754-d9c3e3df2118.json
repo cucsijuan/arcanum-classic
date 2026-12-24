@@ -1,0 +1,72 @@
+{
+  "name": "Battle of Frost and Fire",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "damage": 4,
+          "to": {
+            "each": {
+              "controller": "any",
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ],
+                  "notSubtype": "Giant"
+                },
+                {
+                  "types": [
+                    "planeswalker"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "text": "I — This Saga deals 4 damage to each non-Giant creature and each planeswalker."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "scry": 3
+        }
+      ],
+      "text": "II — Scry 3."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "wheneverYouCastThisTurn": {
+            "filter": {
+              "minManaValue": 5
+            },
+            "effects": [
+              {
+                "draw": 2
+              },
+              {
+                "discard": 1
+              }
+            ],
+            "text": "Whenever you cast a spell with mana value 5 or greater this turn, draw two cards, then discard a card."
+          }
+        }
+      ],
+      "text": "III — Whenever you cast a spell with mana value 5 or greater this turn, draw two cards, then discard a card."
+    }
+  ]
+}

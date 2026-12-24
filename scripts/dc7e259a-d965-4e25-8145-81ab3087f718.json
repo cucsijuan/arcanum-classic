@@ -1,0 +1,35 @@
+{
+  "name": "Warchanter Skald",
+  "abilities": [
+    {
+      "trigger": "becomesTapped",
+      "if": {
+        "sourceIs": {
+          "anyOf": [
+            {
+              "enchanted": true
+            },
+            {
+              "equipped": true
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dwarf Berserker",
+            "types": "Creature — Dwarf Berserker",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature becomes tapped, if it's enchanted or equipped, create a 2/1 red Dwarf Berserker creature token."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Forging the Tyrite Sword",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "I, II — Create a Treasure token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "name": "Halvar, God of Battle"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "count": 1,
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "III — Search your library for a card named Halvar, God of Battle or an Equipment card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Kaya the Inexorable",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "token": false
+          },
+          "text": "up to one target nontoken creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "ghostform"
+        },
+        {
+          "become": "target",
+          "permanent": true,
+          "abilities": [
+            {
+              "trigger": "diesOrExiled",
+              "effects": [
+                {
+                  "bounce": "self"
+                },
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Spirit",
+                    "types": "Creature — Spirit",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": [
+                      "W"
+                    ],
+                    "keywords": [
+                      "Flying"
+                    ]
+                  }
+                }
+              ],
+              "text": "When this creature dies or is put into exile, return it to its owner's hand and create a 1/1 white Spirit creature token with flying."
+            }
+          ]
+        }
+      ],
+      "text": "+1: Put a ghostform counter on up to one target nontoken creature. It gains \"When this creature dies or is put into exile, return it to its owner's hand and create a 1/1 white Spirit creature token with flying.\""
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "−3: Exile target nonland permanent."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "emblem": "Kaya the Inexorable emblem",
+          "abilities": [
+            {
+              "trigger": "upkeep",
+              "effects": [
+                {
+                  "castFreeFromHandGraveyardOrExile": {
+                    "supertype": "legendary"
+                  }
+                }
+              ],
+              "text": "At the beginning of your upkeep, you may cast a legendary spell from your hand, from your graveyard, or from among cards you own in exile without paying its mana cost."
+            }
+          ]
+        }
+      ],
+      "text": "−7: You get an emblem with \"At the beginning of your upkeep, you may cast a legendary spell from your hand, from your graveyard, or from among cards you own in exile without paying its mana cost.\""
+    }
+  ]
+}

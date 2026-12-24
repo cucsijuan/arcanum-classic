@@ -49,7 +49,7 @@ def rows(path):
         reader = csv.reader(f)
         header = next(reader)
         yield header
-        yield from reader
+        yield from (row for row in reader if len(row) == len(header))  # a published file can end in a cut row
 
 
 def in_hand(path):

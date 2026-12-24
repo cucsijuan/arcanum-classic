@@ -1,0 +1,57 @@
+{
+  "name": "Ascent of the Worthy",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1,
+        2
+      ],
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        {
+          "redirectYourCreaturesDamageTo": "chosen"
+        }
+      ],
+      "text": "I, II — Choose a creature you control. Until your next turn, all damage that would be dealt to creatures you control is dealt to that creature instead."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "counterKinds": [
+            "flying"
+          ],
+          "addSubtypes": [
+            "Angel",
+            "Warrior"
+          ]
+        }
+      ],
+      "text": "III — Return target creature card from your graveyard to the battlefield with a flying counter on it. That creature is an Angel Warrior in addition to its other types."
+    }
+  ]
+}

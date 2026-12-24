@@ -1,0 +1,65 @@
+{
+  "name": "Rune of Flight",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "text": "permanent"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this Aura enters, draw a card."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "As long as enchanted permanent is a creature, it has flying."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "subtype": "Equipment"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "static": {
+              "affects": "equipped",
+              "pump": [
+                0,
+                0
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            },
+            "text": "Equipped creature has flying."
+          }
+        ]
+      },
+      "text": "As long as enchanted permanent is an Equipment, it has \"Equipped creature has flying.\""
+    }
+  ]
+}

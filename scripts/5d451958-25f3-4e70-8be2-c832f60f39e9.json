@@ -1,0 +1,35 @@
+{
+  "name": "Serpent's Soul-Jar",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "subtype": "Elf",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "exile": "triggered",
+          "linked": true
+        }
+      ],
+      "text": "Whenever an Elf you control dies, exile it."
+    },
+    {
+      "cost": "{T}, life:2",
+      "effects": [
+        {
+          "playExiledWithThisThisTurn": true,
+          "castOnly": true,
+          "oneSpell": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "{T}, Pay 2 life: Until end of turn, you may cast a creature spell from among cards exiled with this artifact."
+    }
+  ]
+}

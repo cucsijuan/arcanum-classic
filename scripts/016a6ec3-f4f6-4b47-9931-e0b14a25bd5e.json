@@ -1,0 +1,58 @@
+{
+  "name": "Giant's Amulet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {3}{U} to create a 4/4 Giant Wizard and attach this Equipment to it?",
+          "mana": "{3}{U}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Giant Wizard",
+                "types": "Creature — Giant Wizard",
+                "power": 4,
+                "toughness": 4,
+                "colors": [
+                  "U"
+                ]
+              }
+            },
+            {
+              "attach": "created"
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment enters, you may pay {3}{U}. If you do, create a 4/4 blue Giant Wizard creature token, then attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          1
+        ],
+        "grants": [
+          {
+            "static": {
+              "affects": "self",
+              "while": "untapped",
+              "pump": [
+                0,
+                0
+              ],
+              "keywords": [
+                "Hexproof"
+              ]
+            },
+            "text": "This creature has hexproof as long as it's untapped."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +0/+1 and has \"This creature has hexproof as long as it's untapped.\""
+    }
+  ]
+}

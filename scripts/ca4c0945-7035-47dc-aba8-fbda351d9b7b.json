@@ -1,0 +1,45 @@
+{
+  "name": "Cultivator of Blades",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "fabricate": 2
+        }
+      ],
+      "text": "Fabricate 2"
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "may": "Have other attacking creatures get +X/+X until end of turn?",
+          "effects": [
+            {
+              "pump": [
+                {
+                  "power": "self"
+                },
+                {
+                  "power": "self"
+                }
+              ],
+              "what": {
+                "each": {
+                  "controller": "any",
+                  "types": [
+                    "creature"
+                  ],
+                  "attacking": true,
+                  "other": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may have other attacking creatures get +X/+X until end of turn, where X is this creature's power."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Harald Unites the Elves",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mill": 3,
+          "who": "you"
+        },
+        {
+          "may": "Put an Elf or Tyvar card from your graveyard onto the battlefield?",
+          "effects": [
+            {
+              "returnFromGraveyard": {
+                "types": [
+                  "artifact",
+                  "creature",
+                  "enchantment",
+                  "land",
+                  "planeswalker",
+                  "battle"
+                ],
+                "anyOf": [
+                  {
+                    "subtype": "Elf"
+                  },
+                  {
+                    "subtype": "Tyvar"
+                  }
+                ]
+              },
+              "count": 1,
+              "to": "battlefield"
+            }
+          ]
+        }
+      ],
+      "text": "I — Mill three cards. You may put an Elf or Tyvar card from your graveyard onto the battlefield."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "subtype": "Elf",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "II — Put a +1/+1 counter on each Elf you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "emblem": "Harald Unites the Elves",
+          "untilEndOfTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureAttacks",
+              "filter": {
+                "subtype": "Elf",
+                "controller": "you"
+              },
+              "targets": [
+                {
+                  "kind": "creature",
+                  "controller": "opponent",
+                  "text": "target creature an opponent controls"
+                }
+              ],
+              "effects": [
+                {
+                  "pump": [
+                    -1,
+                    -1
+                  ],
+                  "what": "target"
+                }
+              ],
+              "text": "Whenever an Elf you control attacks this turn, target creature an opponent controls gets -1/-1 until end of turn."
+            }
+          ]
+        }
+      ],
+      "text": "III — Whenever an Elf you control attacks this turn, target creature an opponent controls gets -1/-1 until end of turn."
+    }
+  ]
+}

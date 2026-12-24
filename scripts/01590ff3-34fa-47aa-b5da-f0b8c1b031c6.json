@@ -1,0 +1,51 @@
+{
+  "name": "Icebreaker Kraken",
+  "costReduction": {
+    "amount": 0,
+    "amountFrom": {
+      "count": {
+        "types": [
+          "land"
+        ],
+        "supertype": "snow",
+        "controller": "you"
+      }
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "skipNextUntap": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "artifact",
+                "creature"
+              ]
+            },
+            "controlledBy": "target"
+          },
+          "player": "target"
+        }
+      ],
+      "text": "When this creature enters, artifacts and creatures target opponent controls don't untap during that player's next untap step."
+    },
+    {
+      "cost": "returnPermanent:land*3",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "returnFilter": {
+        "supertype": "snow"
+      },
+      "text": "Return three snow lands you control to their owner's hand: Return this creature to its owner's hand."
+    }
+  ]
+}

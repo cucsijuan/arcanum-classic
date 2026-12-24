@@ -1,0 +1,39 @@
+{
+  "name": "Fire Giant's Fury",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "filter": {
+          "subtype": "Giant"
+        },
+        "text": "target Giant you control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target",
+        "keywords": [
+          "Trample"
+        ]
+      },
+      {
+        "whenDealsCombatDamageThisTurn": "target",
+        "effects": [
+          {
+            "exileTopPlayable": "triggerAmount",
+            "chooseOne": false,
+            "untilNextTurn": true
+          }
+        ],
+        "text": "Whenever it deals combat damage to a player this turn, exile that many cards from the top of your library. Until the end of your next turn, you may play those cards."
+      }
+    ],
+    "text": "Target Giant you control gets +2/+2 and gains trample until end of turn. Whenever it deals combat damage to a player this turn, exile that many cards from the top of your library. Until the end of your next turn, you may play those cards."
+  }
+}

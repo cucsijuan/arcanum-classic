@@ -1,0 +1,31 @@
+{
+  "name": "Aegar, the Freezing Flame",
+  "abilities": [
+    {
+      "trigger": "excessDamage",
+      "filter": {
+        "types": [
+          "creature",
+          "planeswalker"
+        ],
+        "controller": "opponent",
+        "damagedThisTurnByYourPermanentOrSpell": {
+          "anyOf": [
+            {
+              "subtype": "Giant"
+            },
+            {
+              "subtype": "Wizard"
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a creature or planeswalker an opponent controls is dealt excess damage, if a Giant, Wizard, or spell you controlled dealt damage to it this turn, draw a card."
+    }
+  ]
+}

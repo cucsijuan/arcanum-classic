@@ -1,0 +1,40 @@
+{
+  "name": "Master Skald",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Exile a creature card from your graveyard?",
+          "cost": {
+            "exileGraveyard": 1,
+            "exileGraveyardFilter": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may exile a creature card from your graveyard. If you do, return target artifact or enchantment card from your graveyard to your hand."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Blood on the Snow",
+  "spell": {
+    "text": "Choose one — • Destroy all creatures. • Destroy all planeswalkers.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy all creatures.",
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          },
+          {
+            "returnFromGraveyard": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ],
+              "maxManaValueFrom": "snowManaSpent"
+            },
+            "count": 1,
+            "to": "battlefield"
+          }
+        ]
+      },
+      {
+        "text": "Destroy all planeswalkers.",
+        "effects": [
+          {
+            "destroy": {
+              "each": {
+                "types": [
+                  "planeswalker"
+                ]
+              }
+            }
+          },
+          {
+            "returnFromGraveyard": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ],
+              "maxManaValueFrom": "snowManaSpent"
+            },
+            "count": 1,
+            "to": "battlefield"
+          }
+        ]
+      }
+    ]
+  }
+}

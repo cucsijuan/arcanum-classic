@@ -1,0 +1,43 @@
+{
+  "name": "Smashing Success",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact",
+            "land"
+          ]
+        },
+        "text": "target artifact or land"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "destroyed": {
+              "types": [
+                "artifact"
+              ],
+              "controller": "any"
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": "Treasure"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target artifact or land. If an artifact is destroyed this way, create a Treasure token."
+  }
+}

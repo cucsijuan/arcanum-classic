@@ -385,7 +385,10 @@ def main():
                        f"colors{theme_note}.")
         out += [line(n, name) for n, name in sorted(picks, key=lambda p: (mana_value(cards[p[1]]), p[1]))]
         out += [line(n, name) for n, name in lands]
-        out += [line(counts[c], BASICS[c]) for c in colors if counts[c]]
+        # A set whose boosters hold snow-covered basic lands plays those.
+        snow = {c: f"Snow-Covered {name}" for c, name in BASICS.items()}
+        basic = snow if all(name in in_set for name in snow.values()) else BASICS
+        out += [line(counts[c], basic[c]) for c in colors if counts[c]]
         path = os.path.join(ROOT, "decks", f"{code}-{colors.lower()}.txt")
         creatures = sum(n for n, name in picks if "Creature" in cards[name]["type_line"])
         summary = (f"{code}-{colors.lower()}: {sum(n for n, _ in picks)} spells ({creatures} creatures, "

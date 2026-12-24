@@ -1,0 +1,39 @@
+{
+  "name": "Wolverine Riders",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elf Warrior",
+            "types": "Creature — Elf Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each upkeep, create a 1/1 green Elf Warrior creature token."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Elf",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "gainLife": {
+            "toughness": "triggered"
+          }
+        }
+      ],
+      "text": "Whenever another Elf you control enters, you gain life equal to its toughness."
+    }
+  ]
+}

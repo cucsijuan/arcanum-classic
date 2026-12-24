@@ -1,0 +1,70 @@
+{
+  "name": "Arni Slays the Troll",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        "creature:you",
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "target",
+          "with": "target2"
+        }
+      ],
+      "text": "I — Target creature you control fights up to one target creature you don't control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "addMana": "{R}"
+        },
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "II — Add {R}. Put two +1/+1 counters on up to one target creature you control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "gainLife": {
+            "greatestPowerAmong": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "III — You gain life equal to the greatest power among creatures you control."
+    }
+  ]
+}

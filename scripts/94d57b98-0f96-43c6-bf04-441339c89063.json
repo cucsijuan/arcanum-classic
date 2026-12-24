@@ -1,0 +1,65 @@
+{
+  "name": "Rune of Speed",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "text": "permanent"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this Aura enters, draw a card."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          1,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "As long as enchanted permanent is a creature, it gets +1/+0 and has haste."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "subtype": "Equipment"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "static": {
+              "affects": "equipped",
+              "pump": [
+                1,
+                0
+              ],
+              "keywords": [
+                "Haste"
+              ]
+            },
+            "text": "Equipped creature gets +1/+0 and has haste."
+          }
+        ]
+      },
+      "text": "As long as enchanted permanent is an Equipment, it has \"Equipped creature gets +1/+0 and has haste.\""
+    }
+  ]
+}

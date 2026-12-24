@@ -1,0 +1,43 @@
+{
+  "name": "Esika, God of the Tree // The Prismatic Bridge",
+  "tapForMana": "any",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "supertype": "legendary",
+          "other": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ],
+        "grantsMana": "any"
+      },
+      "text": "Other legendary creatures you control have vigilance and \"{T}: Add one mana of any color.\""
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "revealUntil": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ]
+            },
+            "to": "battlefield"
+          }
+        ],
+        "text": "At the beginning of your upkeep, reveal cards from the top of your library until you reveal a creature or planeswalker card. Put that card onto the battlefield and the rest on the bottom of your library in a random order."
+      }
+    ]
+  }
+}

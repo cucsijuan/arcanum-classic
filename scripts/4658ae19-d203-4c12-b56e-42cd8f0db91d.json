@@ -1,0 +1,29 @@
+{
+  "name": "Deathknell Berserker",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "if": {
+        "atLeast": {
+          "power": "self"
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie Berserker",
+            "types": "Creature — Zombie Berserker",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature dies, if its power was 3 or greater, create a 2/2 black Zombie Berserker creature token."
+    }
+  ]
+}

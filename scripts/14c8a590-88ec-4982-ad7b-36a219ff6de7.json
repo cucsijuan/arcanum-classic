@@ -1,0 +1,100 @@
+{
+  "name": "Tyvar Kell",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Elf"
+        },
+        "grantsMana": "{B}"
+      },
+      "text": "Elves you control have \"{T}: Add {B}.\""
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "subtype": "Elf"
+          },
+          "text": "up to one target Elf"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "+1: Put a +1/+1 counter on up to one target Elf. Untap it. It gains deathtouch until end of turn."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elf Warrior",
+            "types": "Creature — Elf Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "0: Create a 1/1 green Elf Warrior creature token."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Tyvar Kell emblem",
+          "abilities": [
+            {
+              "trigger": "castSpell",
+              "filter": {
+                "subtype": "Elf"
+              },
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "triggered",
+                  "keywords": [
+                    "Haste"
+                  ]
+                },
+                {
+                  "draw": 2
+                }
+              ],
+              "text": "Whenever you cast an Elf spell, it gains haste until end of turn and you draw two cards."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"Whenever you cast an Elf spell, it gains haste until end of turn and you draw two cards.\""
+    }
+  ]
+}

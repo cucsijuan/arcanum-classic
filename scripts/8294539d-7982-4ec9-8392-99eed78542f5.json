@@ -1,0 +1,66 @@
+{
+  "name": "Battle for Bretagard",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human Warrior",
+            "types": "Creature — Human Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 1/1 white Human Warrior creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elf Warrior",
+            "types": "Creature — Elf Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "II — Create a 1/1 green Elf Warrior creature token."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "copyChosenWithDifferentNames": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "token": true,
+            "controller": "you"
+          }
+        }
+      ],
+      "text": "III — Choose any number of artifact tokens and/or creature tokens you control with different names. For each of them, create a token that's a copy of it."
+    }
+  ]
+}

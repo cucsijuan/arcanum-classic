@@ -1,0 +1,32 @@
+{
+  "name": "Shepherd of the Cosmos",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ],
+            "maxManaValue": 2
+          },
+          "text": "target permanent card with mana value 2 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "When this creature enters, return target permanent card with mana value 2 or less from your graveyard to the battlefield."
+    }
+  ]
+}

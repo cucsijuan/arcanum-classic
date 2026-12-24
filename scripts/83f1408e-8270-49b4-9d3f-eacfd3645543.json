@@ -1,0 +1,56 @@
+{
+  "name": "Hero of Bretagard",
+  "abilities": [
+    {
+      "trigger": "youExileFromHandOrBattlefield",
+      "batched": true,
+      "effects": [
+        {
+          "counters": "batchCount",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more cards are put into exile from your hand or a spell or ability you control exiles one or more permanents from the battlefield, put that many +1/+1 counters on this creature."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ],
+        "addSubtypes": [
+          "Angel"
+        ],
+        "while": {
+          "counters": 5,
+          "kind": "any"
+        }
+      },
+      "text": "As long as this creature has five or more counters on it, it has flying and is an Angel in addition to its other types."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Indestructible"
+        ],
+        "addSubtypes": [
+          "God"
+        ],
+        "while": {
+          "counters": 10,
+          "kind": "any"
+        }
+      },
+      "text": "As long as this creature has ten or more counters on it, it has indestructible and is a God in addition to its other types."
+    }
+  ]
+}

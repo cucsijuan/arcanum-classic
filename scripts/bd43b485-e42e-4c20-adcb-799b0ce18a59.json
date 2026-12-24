@@ -1,0 +1,52 @@
+{
+  "name": "Jorn, God of Winter // Kaldring, the Rimestaff",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "supertype": "snow",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever Jorn attacks, untap each snow permanent you control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ],
+              "supertype": "snow"
+            },
+            "text": "target snow permanent card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "castFromGraveyardThisTurn": "target",
+            "play": true,
+            "entersTapped": true
+          }
+        ],
+        "text": "{T}: You may play target snow permanent card from your graveyard this turn. If you do, it enters tapped."
+      }
+    ]
+  }
+}

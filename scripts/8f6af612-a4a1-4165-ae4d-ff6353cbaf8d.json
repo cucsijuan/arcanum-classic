@@ -1,0 +1,41 @@
+{
+  "name": "Roots of Wisdom",
+  "spell": {
+    "effects": [
+      {
+        "mill": 3,
+        "who": "you"
+      },
+      {
+        "returnFromGraveyard": {
+          "anyOf": [
+            {
+              "types": [
+                "land"
+              ]
+            },
+            {
+              "subtype": "Elf"
+            }
+          ]
+        },
+        "count": 1,
+        "to": "hand"
+      },
+      {
+        "if": {
+          "not": {
+            "atLeast": "returned",
+            "value": 1
+          }
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Mill three cards, then return a land card or Elf card from your graveyard to your hand. If you can't, draw a card."
+  }
+}

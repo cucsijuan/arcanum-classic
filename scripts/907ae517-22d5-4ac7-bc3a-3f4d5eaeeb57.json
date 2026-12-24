@@ -1,0 +1,92 @@
+{
+  "name": "Valki, God of Lies // Tibalt, Cosmic Impostor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "eachOpponentRevealsExileUntilLeaves": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "When Valki enters, each opponent reveals their hand. For each opponent, exile a creature card they revealed this way until Valki leaves the battlefield."
+    },
+    {
+      "cost": "{X}",
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "exiledWithThis",
+          "mayChooseAmong": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "ofExiledCard": true,
+          "lasting": true,
+          "required": true
+        }
+      ],
+      "text": "{X}: Choose a creature card exiled with Valki with mana value X. Valki becomes a copy of that card."
+    }
+  ],
+  "back": {
+    "entersEmblem": {
+      "emblem": "Tibalt, Cosmic Impostor emblem",
+      "emblemText": "You may play cards exiled with Tibalt, Cosmic Impostor, and you may spend mana as though it were mana of any color to cast those spells."
+    },
+    "abilities": [
+      {
+        "cost": "+2",
+        "effects": [
+          {
+            "exileTop": 1,
+            "linked": true,
+            "who": "everyone"
+          }
+        ],
+        "text": "+2: Exile the top card of each player's library."
+      },
+      {
+        "cost": "-3",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact",
+                "creature"
+              ]
+            },
+            "text": "target artifact or creature"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target",
+            "linked": true
+          }
+        ],
+        "text": "−3: Exile target artifact or creature."
+      },
+      {
+        "cost": "-8",
+        "effects": [
+          {
+            "exileGraveyard": "everyone",
+            "linked": true
+          },
+          {
+            "addMana": "{R}{R}{R}"
+          }
+        ],
+        "text": "−8: Exile all graveyards. Add {R}{R}{R}."
+      }
+    ]
+  }
+}
