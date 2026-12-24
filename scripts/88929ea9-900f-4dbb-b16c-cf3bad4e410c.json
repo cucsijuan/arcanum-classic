@@ -1,0 +1,27 @@
+{
+  "name": "Progenitor Mimic",
+  "entersAsCopy": {
+    "controller": "any",
+    "types": [
+      "creature"
+    ]
+  },
+  "entersAsCopyAddAbilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "not": {
+          "sourceIs": {
+            "token": true
+          }
+        }
+      },
+      "effects": [
+        {
+          "copy": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this creature isn't a token, create a token that's a copy of this creature."
+    }
+  ]
+}

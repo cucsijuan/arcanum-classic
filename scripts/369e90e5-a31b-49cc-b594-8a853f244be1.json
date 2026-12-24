@@ -1,0 +1,34 @@
+{
+  "name": "Mana Echoes",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Add {C} for each creature you control that shares a creature type with it?",
+          "effects": [
+            {
+              "addMana": "{C}",
+              "amount": {
+                "count": {
+                  "controller": "you",
+                  "types": [
+                    "creature"
+                  ],
+                  "sharesCreatureTypeWithTriggered": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature enters, you may add an amount of {C} equal to the number of creatures you control that share a creature type with it."
+    }
+  ]
+}

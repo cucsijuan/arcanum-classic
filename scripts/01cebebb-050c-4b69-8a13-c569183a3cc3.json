@@ -1,0 +1,32 @@
+{
+  "name": "Cogwork Assembler",
+  "abilities": [
+    {
+      "cost": "{7}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "gainsHaste": true,
+          "atNextEndStep": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "{7}: Create a token that's a copy of target artifact. That token gains haste. Exile it at the beginning of the next end step."
+    }
+  ]
+}

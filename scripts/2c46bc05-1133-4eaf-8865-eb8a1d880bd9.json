@@ -1,0 +1,44 @@
+{
+  "name": "Weapon Surge",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "First strike"
+        ]
+      }
+    ],
+    "text": "Target creature you control gets +1/+0 and gains first strike until end of turn."
+  },
+  "overload": "{1}{R}",
+  "overloaded": {
+    "effects": [
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "keywords": [
+          "First strike"
+        ]
+      }
+    ],
+    "text": "Each creature you control gets +1/+0 and gains first strike until end of turn."
+  }
+}

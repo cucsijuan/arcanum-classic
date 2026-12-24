@@ -1,0 +1,35 @@
+{
+  "name": "Balduvian Rage",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "attacking": true
+        },
+        "text": "target attacking creature"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          "X",
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "atNextUpkeep": {
+          "effects": [
+            {
+              "draw": 1
+            }
+          ],
+          "text": "Draw a card at the beginning of the next turn's upkeep."
+        }
+      }
+    ],
+    "text": "Target attacking creature gets +X/+0 until end of turn.\nDraw a card at the beginning of the next turn's upkeep."
+  }
+}

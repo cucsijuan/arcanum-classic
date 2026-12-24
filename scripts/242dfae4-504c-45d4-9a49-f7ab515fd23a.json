@@ -1,0 +1,44 @@
+{
+  "name": "Karrthus, Tyrant of Jund",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "controller": "any",
+              "subtype": "Dragon"
+            }
+          }
+        },
+        {
+          "untap": {
+            "each": {
+              "controller": "any",
+              "subtype": "Dragon"
+            }
+          }
+        }
+      ],
+      "text": "When Karrthus enters, gain control of all Dragons, then untap all Dragons."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Dragon"
+        },
+        "other": true,
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other Dragon creatures you control have haste."
+    }
+  ]
+}

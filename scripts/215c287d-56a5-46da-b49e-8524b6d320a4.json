@@ -1,0 +1,44 @@
+{
+  "name": "Sword of the Meek",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          2
+        ]
+      },
+      "text": "Equipped creature gets +1/+2."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "minPower": 1,
+        "maxPower": 1,
+        "minToughness": 1,
+        "maxToughness": 1
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Return this card to the battlefield attached to that creature?",
+          "effects": [
+            {
+              "reanimate": "self"
+            },
+            {
+              "attach": "self",
+              "to": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a 1/1 creature you control enters, you may return this card from your graveyard to the battlefield, then attach it to that creature."
+    }
+  ]
+}

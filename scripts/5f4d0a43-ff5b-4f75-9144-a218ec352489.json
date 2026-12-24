@@ -1,0 +1,69 @@
+{
+  "name": "Dismantle",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "text": "target artifact"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "allCountersOn": "target"
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "choose": {
+              "types": [
+                "artifact"
+              ],
+              "controller": "you"
+            },
+            "chooser": "you"
+          },
+          {
+            "chooseEffect": [
+              {
+                "text": "Put +1/+1 counters on it",
+                "effects": [
+                  {
+                    "counters": {
+                      "allCountersOn": "target"
+                    },
+                    "what": "chosen"
+                  }
+                ]
+              },
+              {
+                "text": "Put charge counters on it",
+                "effects": [
+                  {
+                    "counters": {
+                      "allCountersOn": "target"
+                    },
+                    "what": "chosen",
+                    "kind": "charge"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target artifact. If that artifact had counters on it, put that many +1/+1 counters or charge counters on an artifact you control."
+  }
+}
