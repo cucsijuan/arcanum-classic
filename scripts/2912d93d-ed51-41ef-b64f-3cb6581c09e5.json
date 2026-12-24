@@ -1,0 +1,56 @@
+{
+  "name": "Disrupting Shoal",
+  "alternativeCost": {
+    "cost": "{0}",
+    "extra": {
+      "exileFromHand": {
+        "colors": [
+          "U"
+        ]
+      },
+      "exileFromHandSetsX": true
+    }
+  },
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "if": {
+          "all": [
+            {
+              "atLeast": {
+                "sum": [
+                  {
+                    "manaValue": "target"
+                  },
+                  "-X"
+                ]
+              },
+              "value": 0
+            },
+            {
+              "atLeast": {
+                "sum": [
+                  "X",
+                  {
+                    "manaValue": "target",
+                    "times": -1
+                  }
+                ]
+              },
+              "value": 0
+            }
+          ]
+        },
+        "then": [
+          {
+            "counter": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Counter target spell if its mana value is X."
+  }
+}

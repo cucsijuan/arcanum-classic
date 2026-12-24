@@ -1,0 +1,27 @@
+{
+  "name": "Unstable Mutation",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Enchanted creature gets +3/+3."
+    },
+    {
+      "trigger": "enchantedControllersUpkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "attached",
+          "kind": "-1/-1"
+        }
+      ],
+      "text": "At the beginning of the upkeep of enchanted creature's controller, put a -1/-1 counter on that creature."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Sparkspitter",
+  "abilities": [
+    {
+      "cost": "{R}, {T}, discard",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spark Elemental",
+            "types": "Creature — Elemental",
+            "power": 3,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Trample",
+              "Haste"
+            ],
+            "abilities": [
+              {
+                "trigger": "eachEndStep",
+                "effects": [
+                  {
+                    "sacrificeIt": "self"
+                  }
+                ],
+                "text": "At the beginning of the end step, sacrifice this token."
+              }
+            ],
+            "text": "At the beginning of the end step, sacrifice this token."
+          }
+        }
+      ],
+      "text": "{R}, {T}, Discard a card: Create a 3/1 red Elemental creature token named Spark Elemental. It has trample, haste, and \"At the beginning of the end step, sacrifice this token.\""
+    }
+  ]
+}

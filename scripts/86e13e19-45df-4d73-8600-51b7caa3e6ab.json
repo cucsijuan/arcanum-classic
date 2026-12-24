@@ -1,0 +1,28 @@
+{
+  "name": "Sovereigns of Lost Alara",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "search": {
+            "subtype": "Aura"
+          },
+          "to": "battlefield",
+          "attachTo": "triggered",
+          "optional": true
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, you may search your library for an Aura card that could enchant that creature, put it onto the battlefield attached to that creature, then shuffle."
+    }
+  ]
+}

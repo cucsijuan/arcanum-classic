@@ -1,0 +1,39 @@
+{
+  "name": "Mana Vault",
+  "doesntUntap": true,
+  "tapForMana": "{C}",
+  "manaAmount": 3,
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Pay {4} to untap this artifact?",
+          "mana": "{4}",
+          "effects": [
+            {
+              "untap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact."
+    },
+    {
+      "trigger": "eachDrawStep",
+      "when": "yourTurn",
+      "if": {
+        "sourceIs": {
+          "tapped": true
+        }
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "you"
+        }
+      ],
+      "text": "At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you."
+    }
+  ]
+}

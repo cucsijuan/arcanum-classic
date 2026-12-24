@@ -1,0 +1,30 @@
+{
+  "name": "Fecundity",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "may": "Draw a card?",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a creature dies, that creature's controller may draw a card."
+    }
+  ]
+}

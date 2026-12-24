@@ -1,0 +1,21 @@
+{
+  "name": "Myr Servitor",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "not": "triggeredInGraveyard"
+      },
+      "effects": [
+        {
+          "reanimateAll": {
+            "name": "Myr Servitor"
+          },
+          "from": "everyone",
+          "ownerControl": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this creature is on the battlefield, each player returns all cards named Myr Servitor from their graveyard to the battlefield."
+    }
+  ]
+}

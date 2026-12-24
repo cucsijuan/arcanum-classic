@@ -1,0 +1,46 @@
+{
+  "name": "Dawn Charm",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Prevent all combat damage that would be dealt this turn.",
+        "effects": [
+          {
+            "preventDamage": true,
+            "combatOnly": true
+          }
+        ]
+      },
+      {
+        "text": "Regenerate target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "regenerate": "target"
+          }
+        ]
+      },
+      {
+        "text": "Counter target spell that targets you.",
+        "targets": [
+          {
+            "kind": "spell",
+            "controller": "any",
+            "filter": {
+              "targetsYou": true
+            },
+            "text": "target spell that targets you"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

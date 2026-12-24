@@ -1,0 +1,32 @@
+{
+  "name": "Through the Breach",
+  "splice": "{2}{R}{R}",
+  "spell": {
+    "effects": [
+      {
+        "putFromHand": {
+          "types": [
+            "creature"
+          ]
+        },
+        "one": true
+      },
+      {
+        "become": "enteredThisWay",
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      },
+      {
+        "atNextEndStepAbout": "enteredThisWay",
+        "effects": [
+          {
+            "sacrificeIt": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "You may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice that creature at the beginning of the next end step."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Apprentice Necromancer",
+  "abilities": [
+    {
+      "cost": "{B}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        },
+        {
+          "atNextEndStepAbout": "target",
+          "effects": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ],
+          "text": "Sacrifice that creature."
+        }
+      ],
+      "text": "{B}, {T}, Sacrifice this creature: Return target creature card from your graveyard to the battlefield. That creature gains haste. At the beginning of the next end step, sacrifice it."
+    }
+  ]
+}

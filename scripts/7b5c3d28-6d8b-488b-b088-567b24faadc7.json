@@ -1,0 +1,42 @@
+{
+  "name": "Shirei, Shizo's Caretaker",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "ownedByYou": true,
+        "maxPower": 1
+      },
+      "effects": [
+        {
+          "may": "Return that card to the battlefield at the beginning of the next end step?",
+          "effects": [
+            {
+              "atNextEndStepAbout": "triggered",
+              "effects": [
+                {
+                  "if": {
+                    "control": {
+                      "self": true
+                    }
+                  },
+                  "then": [
+                    {
+                      "reanimate": "triggered"
+                    }
+                  ]
+                }
+              ],
+              "text": "Return that card to the battlefield if this creature is still on the battlefield."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature with power 1 or less is put into your graveyard from the battlefield, you may return that card to the battlefield at the beginning of the next end step if Shirei is still on the battlefield."
+    }
+  ]
+}
