@@ -1,0 +1,36 @@
+{
+  "name": "Crawl from the Cellar",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      },
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "subtype": "Zombie"
+        },
+        "text": "up to one target Zombie you control"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "counters": 1,
+        "what": "target2"
+      }
+    ],
+    "text": "Return target creature card from your graveyard to your hand. Put a +1/+1 counter on up to one target Zombie you control."
+  }
+}

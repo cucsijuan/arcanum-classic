@@ -1,0 +1,54 @@
+{
+  "name": "Restless Bloodseeker // Bloodsoaked Reveler",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "gainedLife",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "At the beginning of your end step, if you gained life this turn, create a Blood token."
+    },
+    {
+      "cost": "sacrificeAny:Blood*2",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Sacrifice two Blood tokens: Transform this creature. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "endStep",
+        "if": "gainedLife",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": "Blood"
+          }
+        ],
+        "text": "At the beginning of your end step, if you gained life this turn, create a Blood token."
+      },
+      {
+        "cost": "{4}{B}",
+        "effects": [
+          {
+            "loseLife": 2,
+            "who": "opponents"
+          },
+          {
+            "gainLife": 2
+          }
+        ],
+        "text": "{4}{B}: Each opponent loses 2 life and you gain 2 life."
+      }
+    ]
+  }
+}

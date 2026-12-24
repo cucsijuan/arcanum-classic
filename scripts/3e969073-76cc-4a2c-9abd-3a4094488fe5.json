@@ -1,0 +1,39 @@
+{
+  "name": "Vilespawn Spider",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mill": 1
+        }
+      ],
+      "text": "At the beginning of your upkeep, mill a card."
+    },
+    {
+      "cost": "{2}{G}{U}, {T}, sacrifice",
+      "sorcery": true,
+      "effects": [
+        {
+          "tokens": {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "token": {
+            "name": "Insect",
+            "types": "Creature — Insect",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "{2}{G}{U}, {T}, Sacrifice this creature: Create a 1/1 green Insect creature token for each creature card in your graveyard. Activate only as a sorcery."
+    }
+  ]
+}

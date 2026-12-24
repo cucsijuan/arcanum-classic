@@ -1,0 +1,42 @@
+{
+  "name": "Cultivator Colossus",
+  "powerFrom": {
+    "count": {
+      "types": [
+        "land"
+      ]
+    }
+  },
+  "toughnessFrom": {
+    "count": {
+      "types": [
+        "land"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "land"
+            ]
+          },
+          "one": true,
+          "tapped": true,
+          "ifYouDo": [
+            {
+              "draw": 1
+            },
+            {
+              "repeatProcess": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may put a land card from your hand onto the battlefield tapped. If you do, draw a card and repeat this process."
+    }
+  ]
+}

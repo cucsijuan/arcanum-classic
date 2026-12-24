@@ -1,0 +1,41 @@
+{
+  "name": "Lunarch Veteran // Luminous Phantom",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever another creature you control enters, you gain 1 life."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureLeaves",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you",
+          "other": true
+        },
+        "effects": [
+          {
+            "gainLife": 1
+          }
+        ],
+        "text": "Whenever another creature you control leaves the battlefield, you gain 1 life."
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Voldaren Bloodcaster // Bloodbat Summoner",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "token": false
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "Whenever this creature or another nontoken creature you control dies, create a Blood token."
+    },
+    {
+      "trigger": "tokenCreated",
+      "filter": {
+        "subtype": "Blood"
+      },
+      "if": {
+        "control": {
+          "subtype": "Blood"
+        },
+        "count": 5
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Whenever you create a Blood token, if you control five or more Blood tokens, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "beginCombat",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "you",
+            "optional": true,
+            "filter": {
+              "subtype": "Blood",
+              "token": true
+            },
+            "text": "up to one target Blood token you control"
+          }
+        ],
+        "effects": [
+          {
+            "become": "target",
+            "power": 2,
+            "toughness": 2,
+            "addTypes": [
+              "creature"
+            ],
+            "addSubtypes": [
+              "Bat"
+            ],
+            "setColors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying",
+              "Haste"
+            ],
+            "permanent": true
+          }
+        ],
+        "text": "At the beginning of combat on your turn, up to one target Blood token you control becomes a 2/2 black Bat creature with flying and haste in addition to its other types."
+      }
+    ]
+  }
+}

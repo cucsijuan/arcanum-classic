@@ -1,0 +1,43 @@
+{
+  "name": "Edgar Markov",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "subtype": "Vampire",
+        "other": true
+      },
+      "fromCommandZone": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "Whenever Edgar attacks, put a +1/+1 counter on each Vampire you control."
+    }
+  ]
+}

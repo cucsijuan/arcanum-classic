@@ -1,0 +1,87 @@
+{
+  "name": "Sorin, Imperious Bloodlord",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Deathtouch",
+            "Lifelink"
+          ]
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Vampire"
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "+1: Target creature you control gains deathtouch and lifelink until end of turn. If it's a Vampire, put a +1/+1 counter on it."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a Vampire?",
+          "cost": {
+            "sacrifice": {
+              "subtype": "Vampire"
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": 3,
+                    "to": "target"
+                  },
+                  {
+                    "gainLife": 3
+                  }
+                ],
+                "text": "When you do, Sorin deals 3 damage to any target and you gain 3 life."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "+1: You may sacrifice a Vampire. When you do, Sorin deals 3 damage to any target and you gain 3 life."
+    },
+    {
+      "cost": "-3",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Vampire"
+          },
+          "one": true
+        }
+      ],
+      "text": "−3: You may put a Vampire creature card from your hand onto the battlefield."
+    }
+  ]
+}
