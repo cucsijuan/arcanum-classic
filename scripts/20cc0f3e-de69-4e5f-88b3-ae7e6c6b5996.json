@@ -1,0 +1,55 @@
+{
+  "name": "Naya Charm",
+  "spell": {
+    "text": "Choose one — • Naya Charm deals 3 damage to target creature. • Return target card from a graveyard to its owner's hand. • Tap all creatures target player controls.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Naya Charm deals 3 damage to target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target card from a graveyard to its owner's hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "text": "target card from a graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Tap all creatures target player controls.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "tap": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

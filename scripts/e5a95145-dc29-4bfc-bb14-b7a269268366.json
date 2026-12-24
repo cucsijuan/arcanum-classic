@@ -1,0 +1,48 @@
+{
+  "name": "Tezzeret, Cruel Machinist",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "+1: Draw a card."
+    },
+    {
+      "cost": "0",
+      "targets": [
+        "artifact:you"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 5,
+          "toughness": 5,
+          "addTypes": [
+            "creature"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "0: Until your next turn, target artifact you control becomes a 5/5 creature in addition to its other types."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "putFromHand": {},
+          "faceDownAs": {
+            "name": "Face-down creature",
+            "types": "Artifact Creature",
+            "power": 5,
+            "toughness": 5,
+            "colors": []
+          }
+        }
+      ],
+      "text": "−7: Put any number of cards from your hand onto the battlefield face down. They're 5/5 artifact creatures."
+    }
+  ]
+}

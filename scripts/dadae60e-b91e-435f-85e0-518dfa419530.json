@@ -1,0 +1,23 @@
+{
+  "name": "Stinkdrinker Bandit",
+  "prowl": "{1}{B}",
+  "abilities": [
+    {
+      "trigger": "creatureAttacksUnblocked",
+      "filter": {
+        "subtype": "Rogue",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            1
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Rogue you control attacks and isn't blocked, it gets +2/+1 until end of turn."
+    }
+  ]
+}

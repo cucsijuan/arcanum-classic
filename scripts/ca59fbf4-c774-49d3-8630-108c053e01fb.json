@@ -1,0 +1,37 @@
+{
+  "name": "Whispersteel Dagger",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "mayCastFromGraveyardOf": "triggeredPlayer",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "anyColorMana": true
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, you may cast a creature spell from that player's graveyard this turn, and you may spend mana as though it were mana of any color to cast that spell."
+    }
+  ]
+}

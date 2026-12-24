@@ -1,0 +1,35 @@
+{
+  "name": "Lazav, Dimir Mastermind",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoAnyGraveyard",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "notOwnedByYou": true
+      },
+      "effects": [
+        {
+          "may": "Have Lazav become a copy of that card?",
+          "effects": [
+            {
+              "becomeCopy": "self",
+              "target": "triggered",
+              "ofGraveyardCard": true,
+              "exceptName": "Lazav, Dimir Mastermind",
+              "addLegendary": true,
+              "keywords": [
+                "Hexproof"
+              ],
+              "keepThisAbility": true,
+              "lasting": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature card is put into an opponent's graveyard from anywhere, you may have Lazav become a copy of that card, except its name is Lazav, Dimir Mastermind, it's legendary in addition to its other types, and it has hexproof and this ability."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Chomping Kavu",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "other": true
+            }
+          },
+          "then": [
+            {
+              "become": "target",
+              "abilities": [
+                {
+                  "static": {
+                    "affects": "self",
+                    "cantBeBlockedBy": {
+                      "maxPower": 2
+                    }
+                  },
+                  "text": "This creature can't be blocked by creatures with power 2 or less."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Backup 1"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "cantBeBlockedBy": {
+          "maxPower": 2
+        }
+      },
+      "text": "This creature can't be blocked by creatures with power 2 or less."
+    }
+  ]
+}

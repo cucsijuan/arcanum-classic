@@ -204,6 +204,13 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   Event Decks (a 60-card deck with a 15-card sideboard, sold alone) are `decks/<code>-theme-<name>.txt` with a `Sideboard` section, listed
   in the career precons with their retail price and no booster.
   The MTGJSON lists of Intro Packs and Event Decks can name older cards from outside the set. Those cards need scripts too.
+- Completeness check, once the set is finished: compare the official deck lists of the set code, by deck type (Commander, Intro Pack,
+  Planeswalker Deck, Clash Pack, Starter Kit, Theme Deck, Welcome Deck or Sample Deck), with `decks/`, and add every missing deck with
+  its `career/career.json` entry. Precons go to `precons` with their real price (an Intro Pack with its booster, as above). Commander
+  decks also go to the commander night's `decks`. Welcome Decks go to `giftDecks`, the 30-card ones as their ten pairs. A new name
+  prefix in `matchmaking` `deckPower` gives starter decks 1 and tournament decks 3; other decks get 2 without an entry. The
+  non-Commander decks also go to the casual night's `decks`. Not counted: bundle land packs, digital-only decks and the deck
+  builder's toolkits.
 
 ## 7. Draft ratings
 

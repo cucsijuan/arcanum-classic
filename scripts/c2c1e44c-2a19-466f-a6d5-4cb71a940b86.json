@@ -1,0 +1,59 @@
+{
+  "name": "Sarkhan, Dragonsoul",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "damage": 1,
+              "to": "opponents"
+            },
+            {
+              "damage": 1,
+              "to": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "opponent"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "+2: Sarkhan deals 1 damage to each opponent and each creature your opponents control."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "damage": 4,
+          "to": "target"
+        }
+      ],
+      "text": "−3: Sarkhan deals 4 damage to target player or planeswalker."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Dragon"
+          },
+          "count": 99,
+          "to": "battlefield"
+        }
+      ],
+      "text": "−9: Search your library for any number of Dragon creature cards, put them onto the battlefield, then shuffle."
+    }
+  ]
+}

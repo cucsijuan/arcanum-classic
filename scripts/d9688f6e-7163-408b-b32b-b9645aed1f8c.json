@@ -1,0 +1,40 @@
+{
+  "name": "Open into Wonder",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "countOf": "X",
+        "text": "X target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "eachTarget",
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      {
+        "become": "eachTarget",
+        "abilities": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "draw": 1
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, draw a card."
+          }
+        ]
+      }
+    ],
+    "text": "X target creatures can't be blocked this turn. Until end of turn, those creatures gain \"Whenever this creature deals combat damage to a player, draw a card.\""
+  }
+}

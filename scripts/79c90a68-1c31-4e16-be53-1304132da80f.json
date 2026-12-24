@@ -1,0 +1,34 @@
+{
+  "name": "Sigiled Sentinel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "other": true
+            }
+          },
+          "then": [
+            {
+              "become": "target",
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Backup 1"
+    }
+  ]
+}

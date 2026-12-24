@@ -1,0 +1,29 @@
+{
+  "name": "Enigma Thief",
+  "prowl": "{3}{U}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "perPlayer": true,
+          "text": "up to one target nonland permanent that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, for each opponent, return up to one target nonland permanent that player controls to its owner's hand."
+    }
+  ]
+}

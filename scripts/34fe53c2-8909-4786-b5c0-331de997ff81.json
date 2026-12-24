@@ -1,0 +1,60 @@
+{
+  "name": "Vivien of the Arkbow",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "+2: Put two +1/+1 counters on up to one target creature."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature:you",
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "bite": "target",
+          "to": "target2"
+        }
+      ],
+      "text": "−3: Target creature you control deals damage equal to its power to target creature you don't control."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "pump": [
+            4,
+            4
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "−9: Creatures you control get +4/+4 and gain trample until end of turn."
+    }
+  ]
+}

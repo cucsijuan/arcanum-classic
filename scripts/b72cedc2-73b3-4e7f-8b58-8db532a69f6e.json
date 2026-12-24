@@ -1,0 +1,29 @@
+{
+  "name": "Oona's Blackguard",
+  "othersEnterWithCounters": 1,
+  "othersEnterFilter": {
+    "types": [
+      "creature"
+    ],
+    "subtype": "Rogue"
+  },
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "+1/+1"
+      },
+      "effects": [
+        {
+          "discard": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, that player discards a card."
+    }
+  ]
+}

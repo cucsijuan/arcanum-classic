@@ -1,0 +1,56 @@
+{
+  "name": "Storm the Seedcore",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to four target creatures you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to four target creatures you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to four target creatures you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to four target creatures you control"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "distributeCounters": 4
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "keywords": [
+          "Vigilance",
+          "Trample"
+        ]
+      }
+    ],
+    "text": "Distribute four +1/+1 counters among up to four target creatures you control. Creatures you control gain vigilance and trample until end of turn."
+  }
+}

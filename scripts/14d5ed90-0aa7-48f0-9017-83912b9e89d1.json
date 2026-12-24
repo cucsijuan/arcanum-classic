@@ -1,0 +1,33 @@
+{
+  "name": "Geistwave",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "if": {
+          "targetControlledByYou": "target"
+        },
+        "then": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent to its owner's hand. If you controlled that permanent, draw a card."
+  }
+}

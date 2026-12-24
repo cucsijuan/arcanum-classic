@@ -1,0 +1,62 @@
+{
+  "name": "Planar Outburst",
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any",
+            "not": [
+              "land"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "Destroy all nonland creatures."
+  },
+  "awaken": "{5}{W}{W}{W}",
+  "awakened": {
+    "targets": [
+      "land:you"
+    ],
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any",
+            "not": [
+              "land"
+            ]
+          }
+        }
+      },
+      {
+        "counters": 4,
+        "what": "target"
+      },
+      {
+        "become": "target",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Destroy all nonland creatures. Put four +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}
