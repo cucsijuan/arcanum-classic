@@ -1,0 +1,26 @@
+{
+  "name": "Haunting Hymn",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": "castDuringMainPhase",
+        "then": [
+          {
+            "discard": 4,
+            "who": "target"
+          }
+        ],
+        "else": [
+          {
+            "discard": 2,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player discards two cards. If you cast this spell during your main phase, that player discards four cards instead."
+  }
+}

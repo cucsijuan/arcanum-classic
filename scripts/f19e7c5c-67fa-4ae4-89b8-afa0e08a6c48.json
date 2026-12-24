@@ -1,0 +1,47 @@
+{
+  "name": "Vizkopa Guildmage",
+  "abilities": [
+    {
+      "cost": "{1}{W}{B}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "{1}{W}{B}: Target creature gains lifelink until end of turn."
+    },
+    {
+      "cost": "{1}{W}{B}",
+      "effects": [
+        {
+          "emblem": "Vizkopa Guildmage",
+          "untilEndOfTurn": true,
+          "emblemText": "Whenever you gain life this turn, each opponent loses that much life.",
+          "abilities": [
+            {
+              "trigger": "gainLife",
+              "effects": [
+                {
+                  "loseLife": "triggerAmount",
+                  "who": "opponents"
+                }
+              ],
+              "text": "Whenever you gain life this turn, each opponent loses that much life."
+            }
+          ]
+        }
+      ],
+      "text": "{1}{W}{B}: Whenever you gain life this turn, each opponent loses that much life."
+    }
+  ]
+}

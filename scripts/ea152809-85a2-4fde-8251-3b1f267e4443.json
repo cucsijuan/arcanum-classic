@@ -1,0 +1,38 @@
+{
+  "name": "Lord of the Pit",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "then": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "other": true
+              }
+            }
+          ],
+          "else": [
+            {
+              "damage": 7,
+              "to": "you"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice a creature other than this creature. If you can't, this creature deals 7 damage to you."
+    }
+  ]
+}

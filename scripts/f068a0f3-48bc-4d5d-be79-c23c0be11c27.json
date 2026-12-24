@@ -1,0 +1,38 @@
+{
+  "name": "Bladewing's Thrall",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Flying"
+        ],
+        "while": {
+          "control": {
+            "subtype": "Dragon"
+          }
+        }
+      },
+      "text": "This creature has flying as long as you control a Dragon."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Dragon",
+        "controller": "any"
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Return this card to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When a Dragon enters, you may return this card from your graveyard to the battlefield."
+    }
+  ]
+}
