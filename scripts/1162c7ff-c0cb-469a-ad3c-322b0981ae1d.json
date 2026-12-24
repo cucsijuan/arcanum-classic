@@ -1,0 +1,44 @@
+{
+  "name": "Mitotic Slime",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Ooze",
+            "types": "Creature — Ooze",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ],
+            "abilities": [
+              {
+                "trigger": "dies",
+                "effects": [
+                  {
+                    "tokens": 2,
+                    "token": {
+                      "name": "Ooze",
+                      "types": "Creature — Ooze",
+                      "power": 1,
+                      "toughness": 1,
+                      "colors": [
+                        "G"
+                      ]
+                    }
+                  }
+                ],
+                "text": "When this token dies, create two 1/1 green Ooze creature tokens."
+              }
+            ],
+            "text": "When this token dies, create two 1/1 green Ooze creature tokens."
+          }
+        }
+      ],
+      "text": "When this creature dies, create two 2/2 green Ooze creature tokens. They have \"When this token dies, create two 1/1 green Ooze creature tokens.\""
+    }
+  ]
+}

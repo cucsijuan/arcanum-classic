@@ -1,0 +1,27 @@
+{
+  "name": "Vengeful Archon",
+  "abilities": [
+    {
+      "cost": "{X}",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "preventDamage": true,
+          "to": "you",
+          "next": "X",
+          "immediately": true,
+          "whenPrevented": [
+            {
+              "damage": "triggerAmount",
+              "to": "target"
+            }
+          ],
+          "whenPreventedText": "If damage is prevented this way, this creature deals that much damage to target player or planeswalker."
+        }
+      ],
+      "text": "{X}: Prevent the next X damage that would be dealt to you this turn. If damage is prevented this way, this creature deals that much damage to target player or planeswalker."
+    }
+  ]
+}

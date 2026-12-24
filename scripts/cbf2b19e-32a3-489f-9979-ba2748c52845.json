@@ -1,0 +1,36 @@
+{
+  "name": "Leyline of Vitality",
+  "startsOnBattlefield": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          1
+        ]
+      },
+      "text": "Creatures you control get +0/+1."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control enters, you may gain 1 life."
+    }
+  ]
+}

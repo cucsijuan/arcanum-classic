@@ -1,0 +1,32 @@
+{
+  "name": "Cyclops Gladiator",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have this creature and the target deal damage equal to their power to each other?",
+          "effects": [
+            {
+              "bite": "self",
+              "to": "target"
+            },
+            {
+              "bite": "target",
+              "to": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may have it deal damage equal to its power to target creature defending player controls. If you do, that creature deals damage equal to its power to this creature."
+    }
+  ]
+}
