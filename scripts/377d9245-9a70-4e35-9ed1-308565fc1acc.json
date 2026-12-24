@@ -1,0 +1,48 @@
+{
+  "name": "Scepter of Empires",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "if": {
+            "all": [
+              {
+                "control": {
+                  "types": [
+                    "artifact"
+                  ],
+                  "name": "Crown of Empires"
+                }
+              },
+              {
+                "control": {
+                  "types": [
+                    "artifact"
+                  ],
+                  "name": "Throne of Empires"
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "damage": 3,
+              "to": "target"
+            }
+          ],
+          "else": [
+            {
+              "damage": 1,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: This artifact deals 1 damage to target player or planeswalker. It deals 3 damage instead if you control artifacts named Crown of Empires and Throne of Empires."
+    }
+  ]
+}

@@ -150,6 +150,10 @@ ARCANUM_MODULE_PATH=$PWD ARCANUM_BOOSTER_SET=<code> ARCANUM_CARD_FILE="$CARDS" \
 `ARCANUM_MODULE_PATH` must be absolute. The tests in this section and in section 9 read the card data from `ARCANUM_CARD_FILE`, which is
 `$CARDS` from the top of this page. They do not use the game's user data folder.
 
+Print runs: a set that the print-run research doesn't cover (m11, m12) uses random sheets, as m10 does. m13, m14 and m15 use the US
+print runs, with each common layout's share and the foil's kind (a common or basic land 60%, an uncommon 25%, a rare or mythic
+rare 15%) derived and disclosed in the booster's `description`.
+
 ## 5. Scenes
 
 A set whose cards' art joins into one picture (a scene) lists the scenes in its set file, as `"scenes"`: each with a
@@ -197,7 +201,8 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   sold as one 40-card deck is `decks/<code>-welcome-<color>.txt`. A Welcome Deck sold as two 30-card half-decks (the box's color
   plus one of the other four colors) is one 60-card file per pair, `decks/<code>-welcome-<color1>-<color2>.txt`, with the colors in
   white, blue, black, red, green order. Every pair is equally likely, which matches the box: its color is uniform and the other half
-  is uniform among the four. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so
+  is uniform among the four. Sample Decks given in two versions per color (A and B) are ten pairs per version, one file for each pair
+  and version: `decks/<code>-welcome-<color1>-<color2>-a.txt` and `-b.txt`. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so
   they are not sold: they are listed in `career/career.json` as `giftDecks` (see *Career*), one entry per file.
   Intro Packs (a 41-card deck sold with a booster) are `decks/<code>-theme-<name>.txt` like theme decks. List each one in the career
   precons with `"boosters": 1, "boosterSet": "<code>"` and its retail price, so the store sells the deck with its booster.

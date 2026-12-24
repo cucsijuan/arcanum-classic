@@ -1,0 +1,43 @@
+{
+  "name": "Call to the Grave",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "notSubtype": "Zombie"
+          },
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player sacrifices a non-Zombie creature of their choice."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "not": {
+          "atLeast": {
+            "count": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of the end step, if no creatures are on the battlefield, sacrifice this enchantment."
+    }
+  ]
+}
