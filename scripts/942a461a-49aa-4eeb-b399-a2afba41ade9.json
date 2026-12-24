@@ -1,0 +1,53 @@
+{
+  "name": "Paragon of Eternal Wilds",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "G"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other green creatures you control get +1/+1."
+    },
+    {
+      "cost": "{G}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "colors": [
+              "G"
+            ]
+          },
+          "other": true,
+          "text": "another target green creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{G}, {T}: Another target green creature you control gains trample until end of turn."
+    }
+  ]
+}

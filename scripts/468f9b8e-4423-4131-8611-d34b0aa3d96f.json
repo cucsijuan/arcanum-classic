@@ -1,0 +1,80 @@
+{
+  "name": "Nissa, Worldwaker",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 4,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ],
+          "keywords": [
+            "Trample"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "+1: Target land you control becomes a 4/4 Elemental creature with trample. It's still a land."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "land",
+          "controller": "any",
+          "filter": {
+            "subtype": "Forest"
+          },
+          "upTo": 4,
+          "text": "up to four target Forests"
+        }
+      ],
+      "effects": [
+        {
+          "untap": "eachTarget"
+        }
+      ],
+      "text": "+1: Untap up to four target Forests."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "types": [
+              "land"
+            ]
+          },
+          "count": "librarySize",
+          "to": "battlefield"
+        },
+        {
+          "become": "found",
+          "power": 4,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ],
+          "keywords": [
+            "Trample"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "−7: Search your library for any number of basic land cards, put them onto the battlefield, then shuffle. Those lands become 4/4 Elemental creatures with trample. They're still lands."
+    }
+  ]
+}

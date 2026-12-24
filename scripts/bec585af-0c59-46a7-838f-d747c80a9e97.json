@@ -1,0 +1,33 @@
+{
+  "name": "Arbor Colossus",
+  "abilities": [
+    {
+      "cost": "{3}{G}{G}{G}",
+      "effects": [
+        {
+          "monstrosity": 3
+        }
+      ],
+      "text": "{3}{G}{G}{G}: Monstrosity 3."
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "keyword": "Flying"
+          },
+          "text": "target creature with flying an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature becomes monstrous, destroy target creature with flying an opponent controls."
+    }
+  ]
+}

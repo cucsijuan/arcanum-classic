@@ -1,0 +1,54 @@
+{
+  "name": "Jace, the Living Guildpact",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "lookAtTop": 2,
+          "take": 1,
+          "required": true,
+          "to": "graveyard",
+          "rest": "top"
+        }
+      ],
+      "text": "+1: Look at the top two cards of your library. Put one of them into your graveyard."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "other": true,
+          "text": "another target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "−3: Return another target nonland permanent to its owner's hand."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "shuffleIntoLibraries": "everyone",
+          "hand": true,
+          "graveyard": true
+        },
+        {
+          "draw": 7
+        }
+      ],
+      "text": "−8: Each player shuffles their hand and graveyard into their library. You draw seven cards."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Paragon of Open Graves",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "B"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other black creatures you control get +1/+1."
+    },
+    {
+      "cost": "{2}{B}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "colors": [
+              "B"
+            ]
+          },
+          "other": true,
+          "text": "another target black creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "{2}{B}, {T}: Another target black creature you control gains deathtouch until end of turn."
+    }
+  ]
+}

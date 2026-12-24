@@ -1,0 +1,35 @@
+{
+  "name": "Constricting Sliver",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Sliver",
+        "grants": [
+          {
+            "trigger": "enters",
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "opponent",
+                "text": "target creature an opponent controls"
+              }
+            ],
+            "effects": [
+              {
+                "may": "Exile the target creature until this creature leaves the battlefield?",
+                "effects": [
+                  {
+                    "exileUntilLeaves": "target"
+                  }
+                ]
+              }
+            ],
+            "text": "When this creature enters, you may exile target creature an opponent controls until this creature leaves the battlefield."
+          }
+        ]
+      },
+      "text": "Sliver creatures you control have \"When this creature enters, you may exile target creature an opponent controls until this creature leaves the battlefield.\""
+    }
+  ]
+}

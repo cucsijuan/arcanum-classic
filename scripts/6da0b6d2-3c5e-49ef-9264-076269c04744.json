@@ -1,0 +1,48 @@
+{
+  "name": "Avacyn, Guardian Angel",
+  "abilities": [
+    {
+      "cost": "{1}{W}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "other": true,
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "chooseColor": true
+        },
+        {
+          "preventDamage": true,
+          "to": "target",
+          "sources": {
+            "chosenColor": true
+          }
+        }
+      ],
+      "text": "{1}{W}: Prevent all damage that would be dealt to another target creature this turn by sources of the color of your choice."
+    },
+    {
+      "cost": "{5}{W}{W}",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "chooseColor": true
+        },
+        {
+          "preventDamage": true,
+          "to": "target",
+          "sources": {
+            "chosenColor": true
+          }
+        }
+      ],
+      "text": "{5}{W}{W}: Prevent all damage that would be dealt to target player or planeswalker this turn by sources of the color of your choice."
+    }
+  ]
+}

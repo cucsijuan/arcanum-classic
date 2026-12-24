@@ -1,0 +1,34 @@
+{
+  "name": "Indulgent Tormentor",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "unless": "target",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            {
+              "life": 3
+            }
+          ],
+          "otherwise": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, draw a card unless target opponent sacrifices a creature of their choice or pays 3 life."
+    }
+  ]
+}

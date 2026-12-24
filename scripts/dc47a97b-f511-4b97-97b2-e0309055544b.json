@@ -1,0 +1,39 @@
+{
+  "name": "Necromancer's Stockpile",
+  "abilities": [
+    {
+      "cost": "{1}{B}, discard:creature",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "discarded": {
+                "subtype": "Zombie"
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Zombie",
+                "types": "Creature — Zombie",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              },
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "{1}{B}, Discard a creature card: Draw a card. If the discarded card was a Zombie card, create a tapped 2/2 black Zombie creature token."
+    }
+  ]
+}

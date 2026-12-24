@@ -1,0 +1,53 @@
+{
+  "name": "Paragon of New Dawns",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "W"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other white creatures you control get +1/+1."
+    },
+    {
+      "cost": "{W}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "colors": [
+              "W"
+            ]
+          },
+          "other": true,
+          "text": "another target white creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "{W}, {T}: Another target white creature you control gains vigilance until end of turn."
+    }
+  ]
+}

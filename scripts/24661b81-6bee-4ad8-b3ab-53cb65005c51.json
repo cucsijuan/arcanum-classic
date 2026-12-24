@@ -1,0 +1,60 @@
+{
+  "name": "Goblin Rabblemaster",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Goblin",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Attacks each combat if able"
+        ]
+      },
+      "text": "Other Goblin creatures you control attack each combat if able."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Goblin",
+            "types": "Creature — Goblin",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            {
+              "attacking": {
+                "controller": "any",
+                "subtype": "Goblin",
+                "other": true
+              }
+            },
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature attacks, it gets +1/+0 until end of turn for each other attacking Goblin."
+    }
+  ]
+}

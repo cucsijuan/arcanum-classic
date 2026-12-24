@@ -1,0 +1,53 @@
+{
+  "name": "Paragon of Gathering Mists",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "U"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other blue creatures you control get +1/+1."
+    },
+    {
+      "cost": "{U}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "colors": [
+              "U"
+            ]
+          },
+          "other": true,
+          "text": "another target blue creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{U}, {T}: Another target blue creature you control gains flying until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Paragon of Fierce Defiance",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "R"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other red creatures you control get +1/+1."
+    },
+    {
+      "cost": "{R}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "colors": [
+              "R"
+            ]
+          },
+          "other": true,
+          "text": "another target red creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "{R}, {T}: Another target red creature you control gains haste until end of turn."
+    }
+  ]
+}
