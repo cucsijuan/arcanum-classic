@@ -1,0 +1,38 @@
+{
+  "name": "Hellion Crucible",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{1}{R}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "pressure"
+        }
+      ],
+      "text": "{1}{R}, {T}: Put a pressure counter on this land."
+    },
+    {
+      "cost": "{1}{R}, {T}, removeCounters:2:pressure, sacrifice",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Hellion",
+            "types": "Creature — Hellion",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "{1}{R}, {T}, Remove two pressure counters from this land and sacrifice it: Create a 4/4 red Hellion creature token with haste."
+    }
+  ]
+}

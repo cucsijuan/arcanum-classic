@@ -1,0 +1,28 @@
+{
+  "name": "War Falcon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't attack"
+        ],
+        "while": {
+          "not": {
+            "control": {
+              "anyOf": [
+                {
+                  "subtype": "Knight"
+                },
+                {
+                  "subtype": "Soldier"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "text": "This creature can't attack unless you control a Knight or a Soldier."
+    }
+  ]
+}

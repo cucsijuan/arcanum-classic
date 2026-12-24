@@ -1,0 +1,22 @@
+{
+  "name": "Blood Reckoning",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attackingYou": true
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a creature attacks you or a planeswalker you control, that creature's controller loses 1 life."
+    }
+  ]
+}

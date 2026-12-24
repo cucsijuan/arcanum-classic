@@ -1,0 +1,21 @@
+{
+  "name": "Elderscale Wurm",
+  "damageCantReduceYourLifeBelow": 7,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "not": {
+          "life": 7
+        }
+      },
+      "effects": [
+        {
+          "lifeBecomes": 7,
+          "who": "you"
+        }
+      ],
+      "text": "When this creature enters, if your life total is less than 7, your life total becomes 7."
+    }
+  ]
+}

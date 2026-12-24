@@ -1,0 +1,37 @@
+{
+  "name": "Slumbering Dragon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "counters": 5
+          }
+        }
+      },
+      "text": "This creature can't attack or block unless it has five or more +1/+1 counters on it."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attackingYou": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature attacks you or a planeswalker you control, put a +1/+1 counter on this creature."
+    }
+  ]
+}

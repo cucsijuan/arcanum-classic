@@ -1,0 +1,29 @@
+{
+  "name": "Hamletback Goliath",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Put +1/+1 counters equal to its power on this creature?",
+          "effects": [
+            {
+              "counters": {
+                "power": "triggered"
+              },
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature enters, you may put X +1/+1 counters on this creature, where X is that creature's power."
+    }
+  ]
+}

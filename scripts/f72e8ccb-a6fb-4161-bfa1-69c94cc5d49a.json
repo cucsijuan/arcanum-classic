@@ -1,0 +1,39 @@
+{
+  "name": "Ring of Thune",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Equipped creature has vigilance."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "attachedIs": {
+              "colors": [
+                "W"
+              ]
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a +1/+1 counter on equipped creature if it's white."
+    }
+  ]
+}

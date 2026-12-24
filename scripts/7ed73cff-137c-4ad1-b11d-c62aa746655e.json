@@ -1,0 +1,28 @@
+{
+  "name": "Fettergeist",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "playerMayPay": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "who": "you",
+          "ifNot": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice this creature unless you pay {1} for each other creature you control."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Veilborn Ghoul",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Swamp",
+        "controller": "you"
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Return this card to your hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Swamp you control enters, you may return this card from your graveyard to your hand."
+    }
+  ]
+}

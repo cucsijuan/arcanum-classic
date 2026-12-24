@@ -1,0 +1,42 @@
+{
+  "name": "Ring of Evos Isle",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "attached",
+          "keywords": [
+            "Hexproof"
+          ]
+        }
+      ],
+      "text": "{2}: Equipped creature gains hexproof until end of turn."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "attachedIs": {
+              "colors": [
+                "U"
+              ]
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a +1/+1 counter on equipped creature if it's blue."
+    }
+  ]
+}
