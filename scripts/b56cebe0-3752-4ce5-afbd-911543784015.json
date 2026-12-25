@@ -1,0 +1,44 @@
+{
+  "name": "Atla Palani, Nest Tender",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Egg",
+            "types": "Creature — Egg",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Defender"
+            ]
+          }
+        }
+      ],
+      "text": "{2}, {T}: Create a 0/1 green Egg creature token with defender."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "subtype": "Egg",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "creature"
+            ]
+          },
+          "to": "battlefield"
+        }
+      ],
+      "text": "Whenever an Egg you control dies, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield and the rest on the bottom of your library in a random order."
+    }
+  ]
+}

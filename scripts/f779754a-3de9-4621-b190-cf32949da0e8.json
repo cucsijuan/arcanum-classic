@@ -1,0 +1,47 @@
+{
+  "name": "Ashenmoor Liege",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "B"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other black creatures you control get +1/+1."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "R"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other red creatures you control get +1/+1."
+    },
+    {
+      "trigger": "becomesTarget",
+      "effects": [
+        {
+          "loseLife": 4,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever this creature becomes the target of a spell or ability an opponent controls, that player loses 4 life."
+    }
+  ]
+}

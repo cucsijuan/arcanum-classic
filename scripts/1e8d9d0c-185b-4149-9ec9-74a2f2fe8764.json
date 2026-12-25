@@ -1,0 +1,39 @@
+{
+  "name": "Mathas, Fiend Seeker",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "bounty"
+        },
+        {
+          "become": "target",
+          "whileCounter": "bounty",
+          "abilities": [
+            {
+              "trigger": "dies",
+              "effects": [
+                {
+                  "draw": 1,
+                  "who": "opponents"
+                },
+                {
+                  "gainLife": 2,
+                  "who": "opponents"
+                }
+              ],
+              "text": "When this creature dies, each opponent draws a card and gains 2 life."
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, put a bounty counter on target creature an opponent controls. For as long as that creature has a bounty counter on it, it has \"When this creature dies, each opponent draws a card and gains 2 life.\""
+    }
+  ]
+}

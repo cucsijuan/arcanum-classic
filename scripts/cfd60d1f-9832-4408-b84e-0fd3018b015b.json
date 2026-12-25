@@ -1,0 +1,29 @@
+{
+  "name": "Forbidden Orchard",
+  "tapForMana": "any",
+  "abilities": [
+    {
+      "trigger": "playerTapsLandForMana",
+      "filter": {
+        "self": true
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          },
+          "for": "target"
+        }
+      ],
+      "text": "Whenever you tap this land for mana, target opponent creates a 1/1 colorless Spirit creature token."
+    }
+  ]
+}

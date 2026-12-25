@@ -1,0 +1,45 @@
+{
+  "name": "Firesong and Sunspeaker",
+  "yourSpellsHaveLifelink": {
+    "types": [
+      "instant",
+      "sorcery"
+    ],
+    "colors": [
+      "R"
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "spellCausesYouToGainLife",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "colors": [
+          "W"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "any",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature or player"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever a white instant or sorcery spell causes you to gain life, Firesong and Sunspeaker deals 3 damage to target creature or player."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Thraximundar",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Whenever Thraximundar attacks, defending player sacrifices a creature of their choice."
+    },
+    {
+      "trigger": "playerSacrifices",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "may": "Put a +1/+1 counter on Thraximundar?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a player sacrifices a creature, you may put a +1/+1 counter on Thraximundar."
+    }
+  ]
+}

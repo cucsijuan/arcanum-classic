@@ -1,0 +1,60 @@
+{
+  "name": "Marchesa, the Black Rose",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": "triggeredPlayerMostLife",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Dethrone"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "grants": [
+          {
+            "trigger": "attacks",
+            "when": "triggeredPlayerMostLife",
+            "effects": [
+              {
+                "counters": 1,
+                "what": "self"
+              }
+            ],
+            "text": "Dethrone"
+          }
+        ]
+      },
+      "text": "Other creatures you control have dethrone."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "hasCounterKind": "+1/+1"
+      },
+      "effects": [
+        {
+          "atTheNextEndStep": {
+            "effects": [
+              {
+                "reanimate": "batch"
+              }
+            ],
+            "text": "At the beginning of the next end step, return that card to the battlefield under your control."
+          },
+          "aboutAll": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control with a +1/+1 counter on it dies, return that card to the battlefield under your control at the beginning of the next end step."
+    }
+  ]
+}

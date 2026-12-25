@@ -1,0 +1,41 @@
+{
+  "name": "Fireblade Artist",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "playerOrPlaneswalker",
+                    "controller": "opponent",
+                    "text": "target opponent or planeswalker"
+                  }
+                ],
+                "effects": [
+                  {
+                    "damage": 2,
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, this creature deals 2 damage to target opponent or planeswalker."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may sacrifice a creature. When you do, this creature deals 2 damage to target opponent or planeswalker."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Varina, Lich Queen",
+  "abilities": [
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Zombie"
+      },
+      "effects": [
+        {
+          "draw": "triggerAmount"
+        },
+        {
+          "discard": "triggerAmount"
+        },
+        {
+          "gainLife": "triggerAmount"
+        }
+      ],
+      "text": "Whenever you attack with one or more Zombies, draw that many cards, then discard that many cards. You gain that much life."
+    },
+    {
+      "cost": "{2}, exileGraveyardCards:2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          },
+          "tapped": true
+        }
+      ],
+      "text": "{2}, Exile two cards from your graveyard: Create a tapped 2/2 black Zombie creature token."
+    }
+  ]
+}

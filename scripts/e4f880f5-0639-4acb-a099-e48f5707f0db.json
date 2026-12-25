@@ -1,0 +1,35 @@
+{
+  "name": "Anointer of Valor",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {3} to put a +1/+1 counter on the attacking creature?",
+          "mana": "{3}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "about": "triggered",
+                "effects": [
+                  {
+                    "counters": 1,
+                    "what": "triggered"
+                  }
+                ],
+                "text": "When you do, put a +1/+1 counter on that creature."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature attacks, you may pay {3}. When you do, put a +1/+1 counter on that creature."
+    }
+  ]
+}

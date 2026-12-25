@@ -1,0 +1,37 @@
+{
+  "name": "League Guildmage",
+  "abilities": [
+    {
+      "cost": "{3}{U}, {T}",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{3}{U}, {T}: Draw a card."
+    },
+    {
+      "cost": "{X}{R}, {T}",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target instant or sorcery spell you control with mana value X"
+        }
+      ],
+      "effects": [
+        {
+          "copySpell": "target"
+        }
+      ],
+      "text": "{X}{R}, {T}: Copy target instant or sorcery spell you control with mana value X. You may choose new targets for the copy."
+    }
+  ]
+}

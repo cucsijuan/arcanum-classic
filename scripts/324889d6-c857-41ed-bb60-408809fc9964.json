@@ -1,0 +1,52 @@
+{
+  "name": "Bant Charm",
+  "spell": {
+    "text": "Choose one — • Destroy target artifact. • Put target creature on the bottom of its owner's library. • Counter target instant spell.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Put target creature on the bottom of its owner's library.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "toLibrary": "target",
+            "bottom": true
+          }
+        ]
+      },
+      {
+        "text": "Counter target instant spell.",
+        "targets": [
+          {
+            "kind": "spell",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "instant"
+              ]
+            },
+            "text": "target instant spell"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

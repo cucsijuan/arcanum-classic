@@ -1,0 +1,23 @@
+{
+  "name": "Kambal, Consul of Allocation",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredPlayer"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever an opponent casts a noncreature spell, that player loses 2 life and you gain 2 life."
+    }
+  ]
+}
