@@ -1,0 +1,28 @@
+{
+  "name": "Satyr Firedancer",
+  "abilities": [
+    {
+      "trigger": "yourSourceDealsDamageToOpponent",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever an instant or sorcery spell you control deals damage to an opponent, this creature deals that much damage to target creature that player controls."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Kiora, the Crashing Wave",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "permanent:opponent"
+      ],
+      "effects": [
+        {
+          "preventDamage": true,
+          "to": "target",
+          "untilYourNextTurn": true
+        },
+        {
+          "preventDamage": true,
+          "dealtBy": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Until your next turn, prevent all damage that would be dealt to and dealt by target permanent an opponent controls."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "additionalLand": true
+        }
+      ],
+      "text": "−1: Draw a card. You may play an additional land this turn."
+    },
+    {
+      "cost": "-5",
+      "effects": [
+        {
+          "emblem": "Kiora, the Crashing Wave",
+          "abilities": [
+            {
+              "trigger": "endStep",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Kraken",
+                    "types": "Creature — Kraken",
+                    "power": 9,
+                    "toughness": 9,
+                    "colors": [
+                      "U"
+                    ]
+                  }
+                }
+              ],
+              "text": "At the beginning of your end step, create a 9/9 blue Kraken creature token."
+            }
+          ]
+        }
+      ],
+      "text": "−5: You get an emblem with \"At the beginning of your end step, create a 9/9 blue Kraken creature token.\""
+    }
+  ]
+}

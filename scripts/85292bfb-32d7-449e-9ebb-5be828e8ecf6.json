@@ -1,0 +1,61 @@
+{
+  "name": "Heroes' Podium",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "supertype": "legendary"
+        },
+        "pump": [
+          {
+            "sum": [
+              {
+                "count": {
+                  "controller": "you",
+                  "types": [
+                    "creature"
+                  ],
+                  "supertype": "legendary"
+                }
+              },
+              -1
+            ]
+          },
+          {
+            "sum": [
+              {
+                "count": {
+                  "controller": "you",
+                  "types": [
+                    "creature"
+                  ],
+                  "supertype": "legendary"
+                }
+              },
+              -1
+            ]
+          }
+        ]
+      },
+      "text": "Each legendary creature you control gets +1/+1 for each other legendary creature you control."
+    },
+    {
+      "cost": "{X}, {T}",
+      "effects": [
+        {
+          "lookAtTop": "X",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "supertype": "legendary"
+          },
+          "take": 1,
+          "reveal": true
+        }
+      ],
+      "text": "{X}, {T}: Look at the top X cards of your library. You may reveal a legendary creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

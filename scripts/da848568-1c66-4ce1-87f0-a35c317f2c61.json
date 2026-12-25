@@ -1,0 +1,48 @@
+{
+  "name": "Ephara's Enlightenment",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "attached"
+        }
+      ],
+      "text": "When this Aura enters, put a +1/+1 counter on enchanted creature."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Enchanted creature has flying."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Return this Aura to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control enters, you may return this Aura to its owner's hand."
+    }
+  ]
+}

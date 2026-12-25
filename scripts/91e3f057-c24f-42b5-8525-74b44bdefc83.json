@@ -1,0 +1,39 @@
+{
+  "name": "Felhide Spiritbinder",
+  "abilities": [
+    {
+      "trigger": "becomesUntapped",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1}{R} to create a token that's a copy of the target creature?",
+          "mana": "{1}{R}",
+          "effects": [
+            {
+              "copy": "target",
+              "addTypes": [
+                "enchantment"
+              ],
+              "gainsHaste": true,
+              "atNextEndStep": [
+                {
+                  "exile": "triggered"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Inspired — Whenever this creature becomes untapped, you may pay {1}{R}. If you do, create a token that's a copy of another target creature, except it's an enchantment in addition to its other types. It gains haste. Exile it at the beginning of the next end step."
+    }
+  ]
+}

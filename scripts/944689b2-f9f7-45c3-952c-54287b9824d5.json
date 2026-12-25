@@ -1,0 +1,27 @@
+{
+  "name": "Acolyte's Reward",
+  "spell": {
+    "targets": [
+      "creature",
+      "any"
+    ],
+    "effects": [
+      {
+        "preventDamage": true,
+        "to": "target",
+        "next": {
+          "devotion": "W"
+        },
+        "immediately": true,
+        "whenPrevented": [
+          {
+            "damage": "triggerAmount",
+            "to": "target2"
+          }
+        ],
+        "whenPreventedText": "If damage is prevented this way, Acolyte's Reward deals that much damage to any target."
+      }
+    ],
+    "text": "Prevent the next X damage that would be dealt to target creature this turn, where X is your devotion to white. If damage is prevented this way, Acolyte's Reward deals that much damage to any target."
+  }
+}

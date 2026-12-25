@@ -1,0 +1,37 @@
+{
+  "name": "Champion of Stray Souls",
+  "abilities": [
+    {
+      "cost": "{3}{B}{B}, {T}, sacrifice:creature*X",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "countOf": "X",
+          "text": "X target creature cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "eachTarget"
+        }
+      ],
+      "text": "{3}{B}{B}, {T}, Sacrifice X other creatures: Return X target creature cards from your graveyard to the battlefield."
+    },
+    {
+      "cost": "{5}{B}{B}, fromGraveyard",
+      "effects": [
+        {
+          "toLibrary": "self",
+          "top": true
+        }
+      ],
+      "text": "{5}{B}{B}: Put this card from your graveyard on top of your library."
+    }
+  ]
+}

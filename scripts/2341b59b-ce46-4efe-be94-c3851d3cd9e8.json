@@ -1,0 +1,28 @@
+{
+  "name": "Nessian Demolok",
+  "tribute": 3,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "tributeNotPaid",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, if tribute wasn't paid, destroy target noncreature permanent."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Everflame Eidolon",
+  "abilities": [
+    {
+      "cost": "{R}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Aura"
+            }
+          },
+          "then": [
+            {
+              "pump": [
+                1,
+                0
+              ],
+              "what": "attached"
+            }
+          ],
+          "else": [
+            {
+              "pump": [
+                1,
+                0
+              ],
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{R}: This creature gets +1/+0 until end of turn. If it's an Aura, enchanted creature gets +1/+0 until end of turn instead."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1."
+    }
+  ]
+}
