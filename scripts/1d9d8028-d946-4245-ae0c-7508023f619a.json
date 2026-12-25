@@ -35,6 +35,23 @@
         ]
       },
       "text": "Squirrels you control have \"{T}: Target Squirrel gets +2/+2 and gains trample until end of turn. Activate only as a sorcery.\""
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Squirrel",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more Squirrels you control deal combat damage to a player, draw a card."
     }
   ]
 }

@@ -2,11 +2,8 @@
   "name": "Ayula, Queen Among Bears",
   "abilities": [
     {
-      "trigger": "creatureEnters",
+      "trigger": "permanentEnters",
       "filter": {
-        "types": [
-          "creature"
-        ],
         "subtype": "Bear",
         "controller": "you",
         "other": true
@@ -17,7 +14,7 @@
           "text": "Put two +1/+1 counters on target Bear.",
           "targets": [
             {
-              "kind": "creature",
+              "kind": "permanent",
               "controller": "any",
               "filter": {
                 "subtype": "Bear"
@@ -36,7 +33,7 @@
           "text": "Target Bear you control fights target creature you don't control.",
           "targets": [
             {
-              "kind": "creature",
+              "kind": "permanent",
               "controller": "you",
               "filter": {
                 "subtype": "Bear"

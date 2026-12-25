@@ -3,10 +3,9 @@
   "abilities": [
     {
       "trigger": "attacks",
-      "may": true,
       "targets": [
         {
-          "kind": "creature",
+          "kind": "permanent",
           "controller": "you",
           "filter": {
             "subtype": "Dinosaur",
@@ -17,11 +16,16 @@
       ],
       "effects": [
         {
-          "becomeCopy": "self",
-          "target": "target",
-          "exceptName": "Sunfrill Imitator",
-          "keepThisAbility": true,
-          "lasting": true
+          "may": "Become a copy of the target Dinosaur?",
+          "effects": [
+            {
+              "becomeCopy": "self",
+              "target": "target",
+              "exceptName": "Sunfrill Imitator",
+              "keepThisAbility": true,
+              "lasting": true
+            }
+          ]
         }
       ],
       "text": "Whenever this creature attacks, you may have it become a copy of another target Dinosaur you control, except its name is Sunfrill Imitator and it has this ability."

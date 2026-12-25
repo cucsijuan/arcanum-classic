@@ -2,38 +2,52 @@
   "name": "Lonis, Cryptozoologist",
   "abilities": [
     {
-      "trigger": "countersPlaced",
-      "onSelf": true,
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "token": false
+      },
       "effects": [
         {
-          "tokens": "triggerAmount",
+          "tokens": 1,
           "token": "Clue"
         }
       ],
-      "text": "Whenever one or more +1/+1 counters are put on Lonis, investigate that many times."
+      "text": "Whenever another nontoken creature you control enters, investigate."
     },
     {
-      "trigger": "youSacrifice",
-      "filter": {
-        "subtype": "Clue"
-      },
+      "cost": "{T}, sacrificeAny:Clue*X",
       "targets": [
-        {
-          "kind": "creature",
-          "controller": "you",
-          "filter": {
-            "other": true
-          },
-          "text": "another target creature you control"
-        }
+        "opponent"
       ],
       "effects": [
         {
-          "counters": 1,
-          "what": "target"
+          "lookAtTop": 0,
+          "countIsX": true,
+          "of": "target",
+          "revealAll": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "battle",
+              "creature",
+              "enchantment",
+              "planeswalker"
+            ],
+            "not": [
+              "land"
+            ]
+          },
+          "maxManaValueX": true,
+          "take": 1,
+          "to": "battlefield"
         }
       ],
-      "text": "Whenever you sacrifice a Clue, put a +1/+1 counter on another target creature you control."
+      "text": "{T}, Sacrifice X Clues: Target opponent reveals the top X cards of their library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield under your control. That player puts the rest on the bottom of their library in a random order."
     }
   ]
 }
