@@ -1,0 +1,46 @@
+{
+  "name": "Erebos's Emissary",
+  "abilities": [
+    {
+      "cost": "discard:creature",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Aura"
+            }
+          },
+          "then": [
+            {
+              "pump": [
+                2,
+                2
+              ],
+              "what": "attached"
+            }
+          ],
+          "else": [
+            {
+              "pump": [
+                2,
+                2
+              ],
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Discard a creature card: This creature gets +2/+2 until end of turn. If this permanent is an Aura, enchanted creature gets +2/+2 until end of turn instead."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Enchanted creature gets +3/+3."
+    }
+  ]
+}

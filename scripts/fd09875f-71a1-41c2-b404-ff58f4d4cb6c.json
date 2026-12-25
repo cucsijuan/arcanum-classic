@@ -1,0 +1,68 @@
+{
+  "name": "Triad of Fates",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "fate"
+        }
+      ],
+      "text": "{1}, {T}: Put a fate counter on another target creature."
+    },
+    {
+      "cost": "{W}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "hasCounterKind": "fate"
+          },
+          "text": "target creature that has a fate counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "blink": "target"
+        }
+      ],
+      "text": "{W}, {T}: Exile target creature that has a fate counter on it, then return it to the battlefield under its owner's control."
+    },
+    {
+      "cost": "{B}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "hasCounterKind": "fate"
+          },
+          "text": "target creature that has a fate counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "draw": 2,
+          "who": "targetController"
+        }
+      ],
+      "text": "{B}, {T}: Exile target creature that has a fate counter on it. Its controller draws two cards."
+    }
+  ]
+}

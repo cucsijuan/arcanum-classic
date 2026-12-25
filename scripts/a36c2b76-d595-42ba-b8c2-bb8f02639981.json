@@ -1,0 +1,24 @@
+{
+  "name": "Underworld Cerberus",
+  "minimumBlockers": 3,
+  "graveyardCardsCantBeTargeted": true,
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "exile": "self"
+        },
+        {
+          "returnFromGraveyardAll": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "everyone"
+        }
+      ],
+      "text": "When this creature dies, exile it and each player returns all creature cards from their graveyard to their hand."
+    }
+  ]
+}

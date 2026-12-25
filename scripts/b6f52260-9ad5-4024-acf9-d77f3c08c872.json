@@ -1,0 +1,49 @@
+{
+  "name": "Ashiok, Nightmare Weaver",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileTop": 3,
+          "who": "target",
+          "linked": true
+        }
+      ],
+      "text": "+2: Exile the top three cards of target opponent's library."
+    },
+    {
+      "cost": "-X",
+      "effects": [
+        {
+          "putExiledWithThis": {
+            "types": [
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "required": true,
+          "addSubtypes": [
+            "Nightmare"
+          ]
+        }
+      ],
+      "text": "−X: Put a creature card with mana value X exiled with Ashiok onto the battlefield under your control. That creature is a Nightmare in addition to its other types."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "exileHand": "opponents"
+        },
+        {
+          "exileGraveyard": "opponents"
+        }
+      ],
+      "text": "−10: Exile all cards from all opponents' hands and graveyards."
+    }
+  ]
+}

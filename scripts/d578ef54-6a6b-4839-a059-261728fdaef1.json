@@ -1,0 +1,31 @@
+{
+  "name": "Fate Foretold",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this Aura enters, draw a card."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "draw": 1,
+          "who": "triggeredController"
+        }
+      ],
+      "text": "When enchanted creature dies, its controller draws a card."
+    }
+  ]
+}

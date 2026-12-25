@@ -1,0 +1,33 @@
+{
+  "name": "Keepsake Gorgon",
+  "abilities": [
+    {
+      "cost": "{5}{B}{B}",
+      "effects": [
+        {
+          "monstrosity": 1
+        }
+      ],
+      "text": "{5}{B}{B}: Monstrosity 1."
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "notSubtype": "Gorgon"
+          },
+          "text": "target non-Gorgon creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature becomes monstrous, destroy target non-Gorgon creature an opponent controls."
+    }
+  ]
+}

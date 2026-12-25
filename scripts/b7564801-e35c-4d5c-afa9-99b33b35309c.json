@@ -1,0 +1,29 @@
+{
+  "name": "Skymark Roc",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controlledByDefendingPlayer": true,
+          "filter": {
+            "maxToughness": 2
+          },
+          "text": "target creature defending player controls with toughness 2 or less"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the target creature to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may return target creature defending player controls with toughness 2 or less to its owner's hand."
+    }
+  ]
+}

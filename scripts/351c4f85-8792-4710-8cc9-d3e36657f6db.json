@@ -1,0 +1,36 @@
+{
+  "name": "Sealock Monster",
+  "cantAttackUnlessDefenderControls": {
+    "types": [
+      "land"
+    ],
+    "subtype": "Island"
+  },
+  "abilities": [
+    {
+      "cost": "{5}{U}{U}",
+      "effects": [
+        {
+          "monstrosity": 3
+        }
+      ],
+      "text": "{5}{U}{U}: Monstrosity 3."
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "targets": [
+        "land"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addSubtypes": [
+            "Island"
+          ],
+          "forever": true
+        }
+      ],
+      "text": "When this creature becomes monstrous, target land becomes an Island in addition to its other types."
+    }
+  ]
+}

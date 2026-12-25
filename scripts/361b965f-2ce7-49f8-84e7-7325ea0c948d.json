@@ -1,0 +1,84 @@
+{
+  "name": "Bow of Nylea",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "attacking": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Attacking creatures you control have deathtouch."
+    },
+    {
+      "cost": "{1}{G}, {T}",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Put a +1/+1 counter on target creature.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "counters": 1,
+              "what": "target"
+            }
+          ]
+        },
+        {
+          "text": "Bow of Nylea deals 2 damage to target creature with flying.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "any",
+              "filter": {
+                "keyword": "Flying"
+              },
+              "text": "target creature with flying"
+            }
+          ],
+          "effects": [
+            {
+              "damage": 2,
+              "to": "target"
+            }
+          ]
+        },
+        {
+          "text": "You gain 3 life.",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        },
+        {
+          "text": "Put up to four target cards from your graveyard on the bottom of your library in any order.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "upTo": 4,
+              "text": "up to four target cards from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "toLibrary": "eachTarget",
+              "bottom": true
+            }
+          ]
+        }
+      ],
+      "text": "{1}{G}, {T}: Choose one —"
+    }
+  ]
+}

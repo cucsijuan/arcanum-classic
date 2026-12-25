@@ -1,0 +1,42 @@
+{
+  "name": "Abhorrent Overlord",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": {
+            "devotion": "B"
+          },
+          "token": {
+            "name": "Harpy",
+            "types": "Creature — Harpy",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create a number of 1/1 black Harpy creature tokens with flying equal to your devotion to black."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice a creature."
+    }
+  ]
+}

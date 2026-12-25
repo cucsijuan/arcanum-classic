@@ -1,0 +1,52 @@
+{
+  "name": "Lavinia of the Tenth",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Protection from red"
+        ]
+      },
+      "text": "Protection from red"
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "controller": "opponent",
+              "not": [
+                "land"
+              ],
+              "maxManaValue": 4
+            }
+          },
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": {
+            "each": {
+              "controller": "opponent",
+              "not": [
+                "land"
+              ],
+              "maxManaValue": 4
+            }
+          },
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "When Lavinia enters, detain each nonland permanent your opponents control with mana value 4 or less."
+    }
+  ]
+}

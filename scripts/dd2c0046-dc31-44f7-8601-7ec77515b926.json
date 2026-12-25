@@ -1,0 +1,29 @@
+{
+  "name": "Stoneshock Giant",
+  "abilities": [
+    {
+      "cost": "{6}{R}{R}",
+      "effects": [
+        {
+          "monstrosity": 3
+        }
+      ],
+      "text": "{6}{R}{R}: Monstrosity 3."
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "effects": [
+        {
+          "cantBlockThisTurn": {
+            "types": [
+              "creature"
+            ],
+            "without": "Flying",
+            "controller": "opponent"
+          }
+        }
+      ],
+      "text": "When this creature becomes monstrous, creatures without flying your opponents control can't block this turn."
+    }
+  ]
+}
