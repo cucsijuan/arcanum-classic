@@ -1,0 +1,47 @@
+{
+  "name": "Flamespeaker's Will",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "targets": [
+        "artifact"
+      ],
+      "effects": [
+        {
+          "may": "Sacrifice this Aura to destroy the target artifact?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "destroy": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever enchanted creature deals combat damage to a player, you may sacrifice this Aura. If you do, destroy target artifact."
+    }
+  ]
+}

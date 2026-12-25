@@ -1,0 +1,35 @@
+{
+  "name": "Hour of Need",
+  "extraTargetCost": "{1}{U}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "exile": "eachTarget"
+      },
+      {
+        "exiledControllersCreate": {
+          "name": "Sphinx",
+          "types": "Creature — Sphinx",
+          "power": 4,
+          "toughness": 4,
+          "colors": [
+            "U"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      }
+    ],
+    "text": "Exile any number of target creatures. For each creature exiled this way, its controller creates a 4/4 blue Sphinx creature token with flying."
+  }
+}

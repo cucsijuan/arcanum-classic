@@ -1,0 +1,35 @@
+{
+  "name": "Harness by Force",
+  "extraTargetCost": "{2}{R}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "gainControl": "eachTarget",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "eachTarget"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "eachTarget",
+        "keywords": [
+          "Haste"
+        ]
+      }
+    ],
+    "text": "Gain control of any number of target creatures until end of turn. Untap those creatures. They gain haste until end of turn."
+  }
+}

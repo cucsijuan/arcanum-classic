@@ -1,0 +1,36 @@
+{
+  "name": "King Macar, the Gold-Cursed",
+  "abilities": [
+    {
+      "trigger": "becomesUntapped",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Exile the target creature to create a Gold token?",
+          "effects": [
+            {
+              "exile": "target"
+            },
+            {
+              "if": {
+                "atLeast": {
+                  "exiled": {}
+                },
+                "value": 1
+              },
+              "then": [
+                {
+                  "tokens": 1,
+                  "token": "Gold"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Inspired — Whenever King Macar becomes untapped, you may exile target creature. If you do, create a Gold token."
+    }
+  ]
+}

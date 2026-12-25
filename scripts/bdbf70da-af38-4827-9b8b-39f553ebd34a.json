@@ -1,0 +1,33 @@
+{
+  "name": "Sage of Hours",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, put a +1/+1 counter on it."
+    },
+    {
+      "cost": "removeCounters:all",
+      "effects": [
+        {
+          "repeat": {
+            "dividedDown": "X",
+            "by": 5
+          },
+          "effects": [
+            {
+              "extraTurn": true
+            }
+          ]
+        }
+      ],
+      "text": "Remove all +1/+1 counters from this creature: For each five counters removed this way, take an extra turn after this one."
+    }
+  ]
+}

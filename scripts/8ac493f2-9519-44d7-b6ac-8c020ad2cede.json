@@ -1,0 +1,35 @@
+{
+  "name": "Consign to Dust",
+  "extraTargetCost": "{2}{G}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            }
+          ]
+        },
+        "anyNumber": true,
+        "text": "any number of target artifacts and/or enchantments"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      }
+    ],
+    "text": "Destroy any number of target artifacts and/or enchantments."
+  }
+}

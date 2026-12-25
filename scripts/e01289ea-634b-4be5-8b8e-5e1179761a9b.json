@@ -1,0 +1,38 @@
+{
+  "name": "Daring Thief",
+  "abilities": [
+    {
+      "trigger": "becomesUntapped",
+      "targetRule": "shareCardType",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent you control"
+        },
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "text": "target permanent an opponent controls that shares a card type with it"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exchange control of the two targets?",
+          "effects": [
+            {
+              "exchangeControl": "target",
+              "with": "target2"
+            }
+          ]
+        }
+      ],
+      "text": "Inspired — Whenever this creature becomes untapped, you may exchange control of target nonland permanent you control and target permanent an opponent controls that shares a card type with it."
+    }
+  ]
+}

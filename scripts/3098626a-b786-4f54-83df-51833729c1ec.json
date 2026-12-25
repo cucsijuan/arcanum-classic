@@ -1,0 +1,30 @@
+{
+  "name": "Polymorphous Rush",
+  "extraTargetCost": "{1}{U}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "anyNumber": true,
+        "text": "any number of target creatures you control"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "choose": {
+          "types": [
+            "creature"
+          ],
+          "controller": "any"
+        }
+      },
+      {
+        "becomeCopy": "eachTarget",
+        "target": "chosen"
+      }
+    ],
+    "text": "Choose a creature on the battlefield. Any number of target creatures you control each become a copy of that creature until end of turn."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Ajani, Mentor of Heroes",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "target creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "distributeCounters": 3
+        }
+      ],
+      "text": "+1: Distribute three +1/+1 counters among one, two, or three target creatures you control."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "types": [
+                  "creature",
+                  "planeswalker"
+                ]
+              }
+            ]
+          },
+          "take": 1,
+          "to": "hand",
+          "reveal": true,
+          "restAnyOrder": true
+        }
+      ],
+      "text": "+1: Look at the top four cards of your library. You may reveal an Aura, creature, or planeswalker card from among them and put it into your hand. Put the rest on the bottom of your library in any order."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "gainLife": 100
+        }
+      ],
+      "text": "−8: You gain 100 life."
+    }
+  ]
+}

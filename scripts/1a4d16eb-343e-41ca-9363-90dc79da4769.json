@@ -1,0 +1,41 @@
+{
+  "name": "Armament of Nyx",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Double strike"
+        ],
+        "while": {
+          "attachedIs": {
+            "types": [
+              "enchantment"
+            ]
+          }
+        }
+      },
+      "text": "Enchanted creature has double strike as long as it's an enchantment. Otherwise, prevent all damage that would be dealt by enchanted creature."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "preventDamage": "dealtBy",
+        "while": {
+          "not": {
+            "attachedIs": {
+              "types": [
+                "enchantment"
+              ]
+            }
+          }
+        }
+      },
+      "text": "Enchanted creature has double strike as long as it's an enchantment. Otherwise, prevent all damage that would be dealt by enchanted creature."
+    }
+  ]
+}
