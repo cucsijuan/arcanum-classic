@@ -208,6 +208,7 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   precons with `"boosters": 1, "boosterSet": "<code>"` and its retail price, so the store sells the deck with its booster.
   Event Decks (a 60-card deck with a 15-card sideboard, sold alone) are `decks/<code>-theme-<name>.txt` with a `Sideboard` section, listed
   in the career precons with their retail price and no booster.
+  Booster Battle Packs are `decks/<set>-battle-<guild>.txt` decks of 22 cards with a `# format: booster-battle` line, sold as one career entry with `"pick": 2` and two boosters. Return to Ravnica and Gatecrash have them. Magic 2012 and Magic 2013 do not: how their packets are combined isn't known.
   The MTGJSON lists of Intro Packs and Event Decks can name older cards from outside the set. Those cards need scripts too.
 - Completeness check, once the set is finished: compare the official deck lists of the set code, by deck type (Commander, Intro Pack,
   Planeswalker Deck, Clash Pack, Starter Kit, Theme Deck, Welcome Deck or Sample Deck), with `decks/`, and add every missing deck with
