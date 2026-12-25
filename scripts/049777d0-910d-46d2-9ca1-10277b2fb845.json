@@ -1,0 +1,29 @@
+{
+  "name": "Demonlord of Ashmouth",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ],
+                "other": true
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "exile": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, exile it unless you sacrifice another creature."
+    }
+  ]
+}

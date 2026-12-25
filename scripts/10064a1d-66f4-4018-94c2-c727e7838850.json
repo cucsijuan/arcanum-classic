@@ -1,0 +1,52 @@
+{
+  "name": "Demonic Rising",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "atLeast": {
+              "count": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          {
+            "not": {
+              "atLeast": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "value": 2
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Demon",
+            "types": "Creature — Demon",
+            "power": 5,
+            "toughness": 5,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, if you control exactly one creature, create a 5/5 black Demon creature token with flying."
+    }
+  ]
+}

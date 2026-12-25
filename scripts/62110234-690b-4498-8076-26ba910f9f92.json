@@ -1,0 +1,30 @@
+{
+  "name": "Gang of Devils",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targetRule": "allDifferent",
+      "targets": [
+        "any",
+        {
+          "kind": "any",
+          "controller": "any",
+          "optional": true,
+          "text": "another target"
+        },
+        {
+          "kind": "any",
+          "controller": "any",
+          "optional": true,
+          "text": "another target"
+        }
+      ],
+      "effects": [
+        {
+          "divideDamage": 3
+        }
+      ],
+      "text": "When this creature dies, it deals 3 damage divided as you choose among one, two, or three targets."
+    }
+  ]
+}

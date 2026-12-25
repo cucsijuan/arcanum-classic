@@ -1,0 +1,39 @@
+{
+  "name": "Moonsilver Spear",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "Equipped creature has first strike."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Angel",
+            "types": "Creature — Angel",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever equipped creature attacks, create a 4/4 white Angel creature token with flying."
+    }
+  ]
+}

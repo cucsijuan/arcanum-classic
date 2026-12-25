@@ -1,0 +1,69 @@
+{
+  "name": "Tamiyo, the Moon Sage",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "+1: Tap target permanent. It doesn't untap during its controller's next untap step."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "tapped": true
+            },
+            "controlledBy": "target"
+          }
+        }
+      ],
+      "text": "−2: Draw a card for each tapped creature target player controls."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Tamiyo, the Moon Sage",
+          "replaces": [
+            "NoMaximumHandSize"
+          ],
+          "abilities": [
+            {
+              "trigger": "cardPutIntoYourGraveyard",
+              "effects": [
+                {
+                  "may": "Return that card to your hand?",
+                  "effects": [
+                    {
+                      "bounce": "triggered"
+                    }
+                  ]
+                }
+              ],
+              "text": "Whenever a card is put into your graveyard from anywhere, you may return it to your hand."
+            }
+          ],
+          "emblemText": "You have no maximum hand size.\nWhenever a card is put into your graveyard from anywhere, you may return it to your hand."
+        }
+      ],
+      "text": "−8: You get an emblem with \"You have no maximum hand size\" and \"Whenever a card is put into your graveyard from anywhere, you may return it to your hand.\""
+    }
+  ]
+}

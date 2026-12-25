@@ -1,0 +1,34 @@
+{
+  "name": "Eaten by Spiders",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "keyword": "Flying"
+        },
+        "text": "target creature with flying"
+      }
+    ],
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "destroy": "target"
+          },
+          {
+            "destroy": {
+              "each": {
+                "subtype": "Equipment",
+                "controller": "any"
+              },
+              "attachedTo": "target"
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target creature with flying and all Equipment attached to that creature."
+  }
+}

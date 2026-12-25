@@ -1,0 +1,27 @@
+{
+  "name": "Lone Revenant",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "not": {
+          "control": {
+            "types": [
+              "creature"
+            ],
+            "other": true
+          }
+        }
+      },
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "take": 1,
+          "to": "hand",
+          "rest": "bottom"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, if you control no other creatures, look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order."
+    }
+  ]
+}

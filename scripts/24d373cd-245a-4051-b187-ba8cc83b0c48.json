@@ -1,0 +1,40 @@
+{
+  "name": "Bladed Bracers",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ],
+        "while": {
+          "attachedIs": {
+            "anyOf": [
+              {
+                "subtype": "Human"
+              },
+              {
+                "subtype": "Angel"
+              }
+            ]
+          }
+        }
+      },
+      "text": "As long as equipped creature is a Human or an Angel, it has vigilance."
+    }
+  ]
+}

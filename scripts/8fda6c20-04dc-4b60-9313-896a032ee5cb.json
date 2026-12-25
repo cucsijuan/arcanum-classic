@@ -1,0 +1,35 @@
+{
+  "name": "Havengul Skaab",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "then": [
+            {
+              "choose": {
+                "types": [
+                  "creature"
+                ],
+                "other": true,
+                "controller": "you"
+              }
+            },
+            {
+              "bounce": "chosen"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, return another creature you control to its owner's hand."
+    }
+  ]
+}

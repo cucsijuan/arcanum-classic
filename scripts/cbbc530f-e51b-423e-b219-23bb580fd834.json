@@ -1,0 +1,31 @@
+{
+  "name": "Druids' Repository",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever a creature you control attacks, put a charge counter on this enchantment."
+    },
+    {
+      "cost": "removeCounters:1:charge",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "Remove a charge counter from this enchantment: Add one mana of any color."
+    }
+  ]
+}

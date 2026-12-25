@@ -1,0 +1,44 @@
+{
+  "name": "Homicidal Seclusion",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          3,
+          1
+        ],
+        "keywords": [
+          "Lifelink"
+        ],
+        "while": {
+          "all": [
+            {
+              "atLeast": {
+                "count": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "value": 1
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "count": {
+                    "types": [
+                      "creature"
+                    ]
+                  }
+                },
+                "value": 2
+              }
+            }
+          ]
+        }
+      },
+      "text": "As long as you control exactly one creature, that creature gets +3/+1 and has lifelink."
+    }
+  ]
+}

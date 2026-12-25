@@ -1,0 +1,32 @@
+{
+  "name": "Aggravate",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "damage": 1,
+        "to": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledBy": "target"
+        }
+      },
+      {
+        "attacksThisTurnIfAble": {
+          "damagedThisWay": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "Aggravate deals 1 damage to each creature target player controls. Each creature dealt damage this way attacks this turn if able."
+  }
+}
