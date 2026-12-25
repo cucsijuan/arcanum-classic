@@ -1,0 +1,38 @@
+{
+  "name": "Izzet Chemister",
+  "abilities": [
+    {
+      "cost": "{R}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card in your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "{R}, {T}: Exile target instant or sorcery card from your graveyard."
+    },
+    {
+      "cost": "{1}{R}, {T}, sacrifice",
+      "effects": [
+        {
+          "castExiledFreeAnyNumber": true,
+          "among": "exiledWithThis"
+        }
+      ],
+      "text": "{1}{R}, {T}, Sacrifice this creature: Cast any number of cards exiled with this creature without paying their mana costs."
+    }
+  ]
+}

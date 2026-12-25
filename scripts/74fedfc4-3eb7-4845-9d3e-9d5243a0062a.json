@@ -1,0 +1,36 @@
+{
+  "name": "Court Hussar",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 3,
+          "take": 1,
+          "to": "hand",
+          "rest": "bottom",
+          "restAnyOrder": true
+        }
+      ],
+      "text": "When this creature enters, look at the top three cards of your library, then put one of them into your hand and the rest on the bottom of your library in any order."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "spentToCast": "{W}"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless {W} was spent to cast it."
+    }
+  ]
+}

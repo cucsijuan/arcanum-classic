@@ -1,0 +1,51 @@
+{
+  "name": "Dirge of Dread",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          }
+        },
+        "keywords": [
+          "Fear"
+        ]
+      }
+    ],
+    "text": "All creatures gain fear until end of turn."
+  },
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Fear"
+          ]
+        }
+      ],
+      "text": "When you cycle this card, you may have target creature gain fear until end of turn."
+    }
+  ]
+}

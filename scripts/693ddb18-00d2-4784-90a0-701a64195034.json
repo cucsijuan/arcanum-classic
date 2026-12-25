@@ -1,0 +1,40 @@
+{
+  "name": "Laquatus's Champion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "loseLife": 6,
+          "who": "target"
+        },
+        {
+          "rememberPlayer": "target"
+        }
+      ],
+      "text": "When this creature enters, target player loses 6 life."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "gainLife": 6,
+          "who": "chosenPlayer"
+        }
+      ],
+      "text": "When this creature leaves the battlefield, that player gains 6 life."
+    },
+    {
+      "cost": "{B}",
+      "effects": [
+        {
+          "regenerate": "self"
+        }
+      ],
+      "text": "{B}: Regenerate this creature."
+    }
+  ]
+}

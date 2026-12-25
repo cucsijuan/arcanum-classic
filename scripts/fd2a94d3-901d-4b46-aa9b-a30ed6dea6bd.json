@@ -1,0 +1,25 @@
+{
+  "name": "Balduvian Horde",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "discard": 1,
+              "discardAtRandom": true
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless you discard a card at random."
+    }
+  ]
+}

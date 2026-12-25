@@ -1,0 +1,47 @@
+{
+  "name": "Deadly Designs",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "anyPlayer": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "plot"
+        }
+      ],
+      "text": "{2}: Put a plot counter on this enchantment. Any player may activate this ability."
+    },
+    {
+      "trigger": "state",
+      "when": {
+        "counters": 5,
+        "kind": "plot"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "count": 2,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "destroy": "eachTarget"
+            }
+          ]
+        }
+      ],
+      "text": "When there are five or more plot counters on this enchantment, sacrifice it. If you do, destroy up to two target creatures."
+    }
+  ]
+}

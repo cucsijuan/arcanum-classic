@@ -1,0 +1,35 @@
+{
+  "name": "Stangg",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Stangg Twin",
+            "types": "Legendary Creature — Human Warrior",
+            "power": 3,
+            "toughness": 4,
+            "colors": [
+              "R",
+              "G"
+            ]
+          }
+        },
+        {
+          "exileWhenSourceLeaves": "created"
+        },
+        {
+          "whenLeaves": "created",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When Stangg enters, create Stangg Twin, a legendary 3/4 red and green Human Warrior creature token. Exile that token when Stangg leaves the battlefield. Sacrifice Stangg when that token leaves the battlefield."
+    }
+  ]
+}

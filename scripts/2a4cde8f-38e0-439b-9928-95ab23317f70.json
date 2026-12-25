@@ -1,0 +1,43 @@
+{
+  "name": "Skeletonize",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "whenDiesThisTurn": "target",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Skeleton",
+              "types": "Creature — Skeleton",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "B"
+              ],
+              "abilities": [
+                {
+                  "cost": "{B}",
+                  "effects": [
+                    {
+                      "regenerate": "self"
+                    }
+                  ],
+                  "text": "{B}: Regenerate this token."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Skeletonize deals 3 damage to target creature. When a creature dealt damage this way dies this turn, create a 1/1 black Skeleton creature token with \"{B}: Regenerate this token.\""
+  }
+}

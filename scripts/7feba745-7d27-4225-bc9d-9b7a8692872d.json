@@ -1,0 +1,23 @@
+{
+  "name": "Erg Raiders",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "not": "attackedThisTurn"
+          },
+          "controlledSinceTurnStart"
+        ]
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "you"
+        }
+      ],
+      "text": "At the beginning of your end step, if this creature didn't attack this turn, it deals 2 damage to you unless it came under your control this turn."
+    }
+  ]
+}

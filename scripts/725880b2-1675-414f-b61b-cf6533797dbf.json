@@ -1,0 +1,44 @@
+{
+  "name": "Animar, Soul of Elements",
+  "spellCost": {
+    "spells": {
+      "types": [
+        "creature"
+      ]
+    },
+    "amount": {
+      "counters": "+1/+1"
+    }
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from white",
+          "Protection from black"
+        ]
+      },
+      "text": "Protection from white and from black"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a creature spell, put a +1/+1 counter on Animar."
+    }
+  ]
+}

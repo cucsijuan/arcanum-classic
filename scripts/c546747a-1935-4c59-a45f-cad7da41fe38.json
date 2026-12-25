@@ -1,0 +1,49 @@
+{
+  "name": "Genju of the Falls",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "effects": [
+        {
+          "become": "attached",
+          "power": 3,
+          "toughness": 2,
+          "colors": [
+            "U"
+          ],
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Spirit"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{2}: Enchanted Island becomes a 3/2 blue Spirit creature with flying until end of turn. It's still a land."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "land"
+        ],
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "may": "Return this card from your graveyard to your hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When enchanted Island is put into a graveyard, you may return this card from your graveyard to your hand."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Prossh, Skyraider of Kher",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "effects": [
+        {
+          "tokens": "manaSpentOnThis",
+          "token": {
+            "name": "Kobolds of Kher Keep",
+            "types": "Creature — Kobold",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "When you cast this spell, create X 0/1 red Kobold creature tokens named Kobolds of Kher Keep, where X is the amount of mana spent to cast it."
+    },
+    {
+      "cost": "sacrifice:creature",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Sacrifice another creature: Prossh gets +1/+0 until end of turn."
+    }
+  ]
+}
