@@ -1,0 +1,31 @@
+{
+  "name": "High Priest of Penance",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy that permanent?",
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature is dealt damage, you may destroy target nonland permanent."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Boros Battleshaper",
+  "abilities": [
+    {
+      "trigger": "eachBeginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature that attacks or blocks this combat if able"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature that can't attack or block this combat"
+        }
+      ],
+      "effects": [
+        {
+          "attacksThisCombat": "target"
+        },
+        {
+          "blocksThisCombat": "target"
+        },
+        {
+          "cantAttackThisCombat": "target2"
+        },
+        {
+          "cantBlockThisCombat": "target2"
+        }
+      ],
+      "text": "At the beginning of each combat, up to one target creature attacks or blocks this combat if able and up to one target creature can't attack or block this combat."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Essence Backlash",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      },
+      {
+        "damage": {
+          "power": "target"
+        },
+        "to": "targetController"
+      }
+    ],
+    "text": "Counter target creature spell. Essence Backlash deals damage equal to that spell's power to its controller."
+  }
+}

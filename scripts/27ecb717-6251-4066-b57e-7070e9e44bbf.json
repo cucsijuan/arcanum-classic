@@ -1,0 +1,68 @@
+{
+  "name": "Archon of the Triumvirate",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent an opponent controls"
+        },
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": "target",
+          "untilYourNextTurn": true
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target2",
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": "target2",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "Whenever this creature attacks, detain up to two target nonland permanents your opponents control."
+    }
+  ]
+}

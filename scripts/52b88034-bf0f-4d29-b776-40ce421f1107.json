@@ -1,0 +1,35 @@
+{
+  "name": "Sylvan Primordial",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "perPlayer": true,
+          "text": "target noncreature permanent that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "eachTarget"
+        },
+        {
+          "search": {
+            "subtype": "Forest"
+          },
+          "count": "destroyedThisWay",
+          "to": "battlefield",
+          "tapped": true
+        }
+      ],
+      "text": "When this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle."
+    }
+  ]
+}

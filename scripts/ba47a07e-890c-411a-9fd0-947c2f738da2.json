@@ -1,0 +1,45 @@
+{
+  "name": "Volatile Rig",
+  "attacksEachCombat": true,
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "effects": [
+        {
+          "flipCoin": true,
+          "lost": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature is dealt damage, flip a coin. If you lose the flip, sacrifice this creature."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "flipCoin": true,
+          "lost": [
+            {
+              "damage": 4,
+              "to": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              }
+            },
+            {
+              "damage": 4,
+              "to": "everyone"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, flip a coin. If you lose the flip, it deals 4 damage to each creature and each player."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Search the City",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileTop": 5,
+          "linked": true
+        }
+      ],
+      "text": "When this enchantment enters, exile the top five cards of your library."
+    },
+    {
+      "trigger": "youPlayLand",
+      "filter": {
+        "sameNameAsExiledWithSource": true
+      },
+      "effects": [
+        {
+          "may": "Put one of the exiled cards with that name into its owner's hand?",
+          "effects": [
+            {
+              "exiledWithThisToHand": {
+                "sameNameAsTriggered": true
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "not": "cardsExiledWithThis"
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "extraTurn": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you play a card with the same name as one of the exiled cards, you may put one of those cards with that name into its owner's hand. Then if there are no cards exiled with this enchantment, sacrifice it. If you do, take an extra turn after this one."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "sameNameAsExiledWithSource": true
+      },
+      "effects": [
+        {
+          "may": "Put one of the exiled cards with that name into its owner's hand?",
+          "effects": [
+            {
+              "exiledWithThisToHand": {
+                "sameNameAsTriggered": true
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "not": "cardsExiledWithThis"
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "extraTurn": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you play a card with the same name as one of the exiled cards, you may put one of those cards with that name into its owner's hand. Then if there are no cards exiled with this enchantment, sacrifice it. If you do, take an extra turn after this one."
+    }
+  ]
+}

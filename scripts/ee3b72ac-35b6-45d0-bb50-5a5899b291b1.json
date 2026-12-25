@@ -1,0 +1,30 @@
+{
+  "name": "Morgue Burst",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      },
+      "any"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "damage": {
+          "power": "target"
+        },
+        "to": "target2"
+      }
+    ],
+    "text": "Return target creature card from your graveyard to your hand. Morgue Burst deals damage to any target equal to the power of the card returned this way."
+  }
+}

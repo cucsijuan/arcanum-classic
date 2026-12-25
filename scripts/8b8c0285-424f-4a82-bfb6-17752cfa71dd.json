@@ -1,0 +1,44 @@
+{
+  "name": "Izzet Keyrune",
+  "abilities": [
+    {
+      "cost": "{U}{R}",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ],
+          "setSubtypes": [
+            "Elemental"
+          ],
+          "power": 2,
+          "toughness": 1,
+          "setColors": [
+            "U",
+            "R"
+          ]
+        }
+      ],
+      "text": "{U}{R}: Until end of turn, this artifact becomes a 2/1 blue and red Elemental artifact creature."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this artifact deals combat damage to a player, you may draw a card. If you do, discard a card."
+    }
+  ]
+}

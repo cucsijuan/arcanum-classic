@@ -1,0 +1,39 @@
+{
+  "name": "Legion Loyalist",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "when": {
+        "attackers": 3
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "First strike",
+            "Trample"
+          ],
+          "cantBeBlockedBy": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ],
+            "token": true
+          }
+        }
+      ],
+      "text": "Battalion — Whenever this creature and at least two other creatures attack, creatures you control gain first strike and trample until end of turn and can't be blocked by creature tokens this turn."
+    }
+  ]
+}

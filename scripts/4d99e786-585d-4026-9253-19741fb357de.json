@@ -1,0 +1,63 @@
+{
+  "name": "Dimir Charm",
+  "spell": {
+    "text": "Choose one — • Counter target sorcery spell. • Destroy target creature with power 2 or less. • Look at the top three cards of target player's library. Put one back and the rest into that player's graveyard.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Counter target sorcery spell.",
+        "targets": [
+          {
+            "kind": "spell",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "sorcery"
+              ]
+            },
+            "text": "target sorcery spell"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target creature with power 2 or less.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "maxPower": 2
+            },
+            "text": "target creature with power 2 or less"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Look at the top three cards of target player's library. Put one back and the rest into that player's graveyard.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "lookAtTop": 3,
+            "of": "target",
+            "take": 1,
+            "to": "top",
+            "required": true,
+            "rest": "graveyard"
+          }
+        ]
+      }
+    ]
+  }
+}

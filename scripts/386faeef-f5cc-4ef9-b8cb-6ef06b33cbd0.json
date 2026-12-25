@@ -1,0 +1,25 @@
+{
+  "name": "Righteous Authority",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          "affectedHandSize",
+          "affectedHandSize"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 for each card in its controller's hand."
+    },
+    {
+      "trigger": "enchantedControllersDrawStep",
+      "effects": [
+        {
+          "draw": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of the draw step of enchanted creature's controller, that player draws an additional card."
+    }
+  ]
+}

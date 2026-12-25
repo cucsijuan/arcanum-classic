@@ -1,0 +1,46 @@
+{
+  "name": "Rix Maadi Guildmage",
+  "abilities": [
+    {
+      "cost": "{B}{R}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "blocking": true
+          },
+          "text": "target blocking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{B}{R}: Target blocking creature gets -1/-1 until end of turn."
+    },
+    {
+      "cost": "{B}{R}",
+      "targets": [
+        {
+          "kind": "player",
+          "controller": "any",
+          "lostLifeThisTurn": true,
+          "text": "target player who lost life this turn"
+        }
+      ],
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "target"
+        }
+      ],
+      "text": "{B}{R}: Target player who lost life this turn loses 1 life."
+    }
+  ]
+}

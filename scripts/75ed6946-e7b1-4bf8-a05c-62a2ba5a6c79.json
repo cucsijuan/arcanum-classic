@@ -1,0 +1,58 @@
+{
+  "name": "Ral Zarek",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targetRule": "allDifferent",
+      "targets": [
+        "permanent",
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "text": "another target permanent"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "untap": "target2"
+        }
+      ],
+      "text": "+1: Tap target permanent, then untap another target permanent."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "−2: Ral Zarek deals 3 damage to any target."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "repeat": 5,
+          "effects": [
+            {
+              "flipCoin": true,
+              "heads": [
+                {
+                  "extraTurn": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "−7: Flip five coins. Take an extra turn after this one for each coin that comes up heads."
+    }
+  ]
+}

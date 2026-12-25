@@ -1,0 +1,28 @@
+{
+  "name": "Gruul Ragebeast",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "triggered",
+          "with": "target"
+        }
+      ],
+      "text": "Whenever this creature or another creature you control enters, that creature fights target creature an opponent controls."
+    }
+  ]
+}

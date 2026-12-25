@@ -1,0 +1,33 @@
+{
+  "name": "Treasury Thrull",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact, creature, or enchantment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may return target artifact, creature, or enchantment card from your graveyard to your hand."
+    }
+  ]
+}

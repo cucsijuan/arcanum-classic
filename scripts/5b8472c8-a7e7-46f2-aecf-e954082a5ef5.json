@@ -1,0 +1,53 @@
+{
+  "name": "Beck // Call",
+  "split": [
+    {
+      "spell": {
+        "effects": [
+          {
+            "wheneverCreatureEntersThisTurn": [
+              {
+                "may": "Draw a card?",
+                "effects": [
+                  {
+                    "draw": 1
+                  }
+                ]
+              }
+            ],
+            "filter": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "Whenever a creature enters this turn, you may draw a card."
+          }
+        ],
+        "text": "Whenever a creature enters this turn, you may draw a card."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "tokens": 4,
+            "token": {
+              "name": "Bird",
+              "types": "Creature — Bird",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ],
+        "text": "Whenever a creature enters this turn, you may draw a card."
+      }
+    }
+  ]
+}

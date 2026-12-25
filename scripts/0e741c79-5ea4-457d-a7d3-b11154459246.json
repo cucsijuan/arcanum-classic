@@ -1,0 +1,33 @@
+{
+  "name": "Species Gorger",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "choose": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "bounce": "chosen"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, return a creature you control to its owner's hand."
+    }
+  ]
+}

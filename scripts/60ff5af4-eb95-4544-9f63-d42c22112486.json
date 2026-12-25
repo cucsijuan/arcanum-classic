@@ -1,0 +1,32 @@
+{
+  "name": "Soul Tithe",
+  "aura": {
+    "kind": "permanent",
+    "filter": {
+      "not": [
+        "land"
+      ]
+    },
+    "text": "nonland permanent"
+  },
+  "abilities": [
+    {
+      "trigger": "enchantedControllersUpkeep",
+      "effects": [
+        {
+          "playerMayPay": {
+            "manaValue": "triggered"
+          },
+          "who": "triggeredPlayer",
+          "ifNot": [
+            {
+              "sacrificeIt": "triggered",
+              "by": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of the upkeep of enchanted permanent's controller, that player sacrifices it unless they pay {X}, where X is its mana value."
+    }
+  ]
+}

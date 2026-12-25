@@ -1,0 +1,32 @@
+{
+  "name": "Grave Betrayal",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "atNextEndStepAbout": "triggered",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "counters": 1,
+              "addColors": [
+                "B"
+              ],
+              "addSubtypes": [
+                "Zombie"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you don't control dies, return it to the battlefield under your control with an additional +1/+1 counter on it at the beginning of the next end step. That creature is a black Zombie in addition to its other colors and types."
+    }
+  ]
+}

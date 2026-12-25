@@ -1,0 +1,70 @@
+{
+  "name": "Gideon, Champion of Justice",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "counters": {
+            "count": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            },
+            "controlledBy": "target"
+          },
+          "what": "self",
+          "kind": "loyalty"
+        }
+      ],
+      "text": "+1: Put a loyalty counter on Gideon for each creature target opponent controls."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Human",
+            "Soldier"
+          ],
+          "powerFrom": {
+            "counters": "loyalty"
+          },
+          "toughnessFrom": {
+            "counters": "loyalty"
+          },
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "preventDamage": true,
+          "to": "self"
+        }
+      ],
+      "text": "0: Until end of turn, Gideon becomes a Human Soldier creature with power and toughness each equal to the number of loyalty counters on him and gains indestructible. He's still a planeswalker. Prevent all damage that would be dealt to him this turn."
+    },
+    {
+      "cost": "-15",
+      "effects": [
+        {
+          "exile": {
+            "each": {
+              "controller": "any",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "−15: Exile all other permanents."
+    }
+  ]
+}

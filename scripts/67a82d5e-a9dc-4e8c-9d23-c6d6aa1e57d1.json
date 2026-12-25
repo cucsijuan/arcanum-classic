@@ -1,0 +1,36 @@
+{
+  "name": "Give // Take",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "counters": 3,
+            "what": "target"
+          }
+        ],
+        "text": "Put three +1/+1 counters on target creature."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "removeAllCounters": "target",
+            "kind": "+1/+1"
+          },
+          {
+            "draw": "countersRemovedThisWay"
+          }
+        ],
+        "text": "Put three +1/+1 counters on target creature."
+      }
+    }
+  ]
+}

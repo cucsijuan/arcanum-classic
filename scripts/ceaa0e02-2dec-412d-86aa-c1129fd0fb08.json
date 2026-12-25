@@ -1,0 +1,31 @@
+{
+  "name": "Aurelia's Fury",
+  "spell": {
+    "targets": [
+      {
+        "kind": "any",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of targets"
+      }
+    ],
+    "effects": [
+      {
+        "divideDamage": "X"
+      },
+      {
+        "tap": {
+          "damagedThisWay": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      {
+        "cantCastNoncreatureSpellsThisTurn": "playersDamagedThisWay"
+      }
+    ],
+    "text": "Aurelia's Fury deals X damage divided as you choose among any number of targets. Tap each creature dealt damage this way. Players dealt damage this way can't cast noncreature spells this turn."
+  }
+}
