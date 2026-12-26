@@ -30,6 +30,11 @@ MIN_GAMES = 500
 csv.field_size_limit(sys.maxsize)
 
 
+def file_name(code):
+    """A set code as a file name: "con" can't name a file on Windows, so it takes an underscore, as the game expects."""
+    return code + "_" if code in ("con", "prn", "aux", "nul") else code
+
+
 def download(kind, code, fmt, cache):
     path = os.path.join(cache, f"{kind}_data_public.{code}.{fmt}.csv.gz")
     if not os.path.exists(path):
@@ -136,7 +141,7 @@ def main(argv):
         "cards": cards,
     }
     os.makedirs(os.path.join(ROOT, "ratings"), exist_ok=True)
-    path = os.path.join(ROOT, "ratings", code.lower() + ".json")
+    path = os.path.join(ROOT, "ratings", file_name(code.lower()) + ".json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")

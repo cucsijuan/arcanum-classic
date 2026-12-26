@@ -1,0 +1,44 @@
+{
+  "name": "Gwafa Hazid, Profiteer",
+  "abilities": [
+    {
+      "cost": "{W}{U}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "bribery",
+          "what": "target"
+        },
+        {
+          "draw": 1,
+          "who": "targetController"
+        }
+      ],
+      "text": "{W}{U}, {T}: Put a bribery counter on target creature you don't control. Its controller draws a card."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "hasCounterKind": "bribery"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ]
+      },
+      "text": "Creatures with bribery counters on them can't attack or block."
+    }
+  ]
+}

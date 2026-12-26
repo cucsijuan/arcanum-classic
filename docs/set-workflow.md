@@ -53,9 +53,25 @@ prints, then commit the file with the set. A new set changes which cards the nic
 (official collation percentages; printings by collector number, foil and showcase treatments as printed). Write down any ratio that had
 to be derived from published numbers. Check the packs: every sheet non-empty, the right pack size, no unsupported card.
 
+A set code that Windows keeps for a device (`con`, `prn`, `aux`, `nul`) names its files with an underscore: `sets/con_.json`,
+`ratings/con_.json` and `tools/themes/con_.json`. The `code` inside the files stays `con`. The tools and the game add the underscore
+themselves, so nothing else changes.
+
 A booster kind (under `boosters`, e.g. `collector`) may give its own `"pack": {"image": ..., "seals": [top, bottom]}` like the set's
 pack, when its picture differs. Measure the seals on that picture: the crimped top and bottom ends, as fractions of the picture
 height. Without them the defaults are 0.07 and 0.06. A kind without its own pack uses the set's.
+
+A booster sold in another shape than a pack (a hanging card, say) gives a `"front"` in its `pack` instead of a picture of the whole
+pack: `"front": {"color": "#rrggbb", "parts": [{"from": [left, top, width, height], "to": [left, top, width, height], "fade": 0.078}]}`.
+The game lays each part, in order, over the color. `from` is in fractions of the picture as downloaded, `to` in fractions of the
+pack's front, which is 0.56 as wide as tall; the game draws the crimped ends (the top 12.3% and bottom 10.3%). `fade` softens a
+part's edges, as a fraction of the front's width; an edge on the pack's side isn't faded. Don't give `seals` with a `front`. The
+`premium` kind of `sets/ala.json` is the example.
+
+A booster kind sold under a name of its own (a block's booster, listed apart from the set's boosters in the price guide) may give
+`"marketProduct"`: the product's name in the price guide. `tools/mart_prices.py` reads it to find the kind's price. Without it, the
+script looks for the set's booster by its name. The `premium` kind of `sets/ala.json` is the example: all foil, with sheets from the
+block's three sets, sold as "Alara Block All-Foil Booster".
 
 A booster kind may give `"variants"` instead of `"slots"`: a list of `{"weight": n, "slots": [...]}`, one of which each booster
 opened rolls by weight (`weight` defaults to 1). A themed booster (the `jumpstart` kind) has one variant per theme, and each
@@ -154,6 +170,9 @@ Print runs: a set that the print-run research doesn't cover (m11, m12) uses rand
 print runs, with each common layout's share and the foil's kind (a common or basic land 60%, an uncommon 25%, a rare or mythic
 rare 15%) derived and disclosed in the booster's `description`.
 
+ala uses the US print runs too. The share of each common layout is derived so that every common but the short-printed one appears
+equally often, and the booster's `description` says so. con and arb aren't covered by the research, so they use random sheets.
+
 ## 5. Scenes
 
 A set whose cards' art joins into one picture (a scene) lists the scenes in its set file, as `"scenes"`: each with a
@@ -186,6 +205,9 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   mechanics), is passed with `--themes <json>`. Cards matching a theme get a bonus, and the deck header prints the theme's note.
   A stats file may carry a `source` field, which the deck header names instead of the 17Lands line. fra's `archetypes.fra.json` is made
   from 17Lands card data per archetype (the set has no public game data yet), so its 13 decks are built like the data sets' decks.
+- A set made around three-color groups gets one archetype deck per group, not per color pair. The Alara block (ala, con, arb) has
+  five groups: WUG, WUB, UBR, BRG and WRG, so `decks/ala-wug.txt`, `decks/ala-wub.txt` and so on.
+  `tools/build_archetype_decks.py --lands-from <set>` adds four copies of each land of that set that taps for exactly the archetype's three colors, or sacrifices itself to find a basic of exactly those colors (the con and arb decks use the lands of ala); the basic lands fill the rest. Only with `--ratings` (a set without game data) do the gold-card bonus and the minimum apply: a card of two or more of the archetype's colors scores 0.03 higher (`GOLD_BONUS`), and each color the spells need gets at least four basic lands (`MIN_BASICS`).
 - Competitive Standard decks: `decks/std-<archetype>.txt` (no set code), made by hand from a current tournament meta list. Cards the game
   doesn't support yet are replaced by a card that does the same job in that deck's plan (found by searching for cards with the same
   effect), at a close cost and in the deck's colors, not just any card of the color. Each file's header lists the replacements.
@@ -266,7 +288,7 @@ decks go to `giftDecks`, the free decks a prize with `giftDeck` gives (the Satur
 
 The store sells a booster kind only when `boosterPrices` has a price for it (`set` and `collector` are the usual kinds). A new kind
 needs its entry there, or it is not sold. The `jumpstart` kind is priced at 450, like a Play Booster, since the real product has the
-same retail price.
+same retail price. The `premium` kind of the Alara block (`ala`) is priced at 1199, its real price.
 
 ### Career texts
 

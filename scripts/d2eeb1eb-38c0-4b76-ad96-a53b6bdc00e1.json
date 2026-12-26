@@ -1,0 +1,58 @@
+{
+  "name": "Quenchable Fire",
+  "spell": {
+    "targets": [
+      "playerOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        },
+        "then": [
+          {
+            "atNextUpkeep": {
+              "effects": [
+                {
+                  "damage": 3,
+                  "to": "triggered"
+                }
+              ],
+              "text": "Quenchable Fire deals an additional 3 damage to that planeswalker."
+            },
+            "yours": true,
+            "about": "target",
+            "player": "targetController",
+            "unlessPaid": "{U}"
+          }
+        ],
+        "else": [
+          {
+            "atNextUpkeep": {
+              "effects": [
+                {
+                  "damage": 3,
+                  "to": "triggeredPlayer"
+                }
+              ],
+              "text": "Quenchable Fire deals an additional 3 damage to that player."
+            },
+            "yours": true,
+            "player": "target",
+            "unlessPaid": "{U}"
+          }
+        ]
+      }
+    ],
+    "text": "Quenchable Fire deals 3 damage to target player or planeswalker. It deals an additional 3 damage to that player or planeswalker at the beginning of your next upkeep step unless that player or that planeswalker's controller pays {U} before that step."
+  }
+}

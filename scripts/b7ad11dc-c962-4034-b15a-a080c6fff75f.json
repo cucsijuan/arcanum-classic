@@ -1,0 +1,26 @@
+{
+  "name": "Deathgreeter",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature dies, you may gain 1 life."
+    }
+  ]
+}

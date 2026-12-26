@@ -1,0 +1,29 @@
+{
+  "name": "Vicious Shadows",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "may": "Deal damage to the target player equal to the number of cards in their hand?",
+          "effects": [
+            {
+              "damage": "targetHandSize",
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature dies, you may have this enchantment deal damage to target player equal to the number of cards in that player's hand."
+    }
+  ]
+}

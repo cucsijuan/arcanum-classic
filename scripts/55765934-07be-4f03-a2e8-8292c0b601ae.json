@@ -1,0 +1,45 @@
+{
+  "name": "Fatestitcher",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target permanent"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Tap it",
+              "effects": [
+                {
+                  "tap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Untap it",
+              "effects": [
+                {
+                  "untap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Neither",
+              "effects": []
+            }
+          ]
+        }
+      ],
+      "text": "{T}: You may tap or untap another target permanent."
+    }
+  ]
+}

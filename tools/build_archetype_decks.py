@@ -4,7 +4,7 @@
 Builds a 60-card deck for each archetype of a set, from how the set's cards did in that archetype.
 
 Usage: tools/build_archetype_decks.py <card-file.jsonl.gz> <support.tsv> <set code> [--stats <archetypes.json>]
-       [--ratings <ratings.json> --archetypes WU,UB,... --source <text>] [--max-color N] [--max-colorless N] [--min-share 0.03] [--dry-run]
+       [--ratings <ratings.json> --archetypes WU,UB,... --source <text>] [--max-color N] [--max-colorless N] [--lands-from <set code>] [--min-share 0.03] [--dry-run]
 
 Data, one of:
 - --stats (default ~/.cache/arcanum/17lands/archetypes.<set>.json, made by tools/archetype_stats.py from the 17Lands
@@ -16,6 +16,8 @@ Data, one of:
   --archetypes naming the color combinations and --source naming where the ratings come from; the curve and creature count then follow DEFAULT_CURVE.
 - --max-color / --max-colorless: the most copies of one color's cards and of colorless ones, so that a deck of a color
   pair really plays both colors (ratings alone may favor one). No limit by default.
+- --lands-from: for archetypes of three colors, four copies of each of that set's (the block's) lands that tap for the three
+  colors or find a basic land of any of them. Such decks also favor cards of several colors and get four or more basic lands' worth of each color.
 Only cards the engine fully supports (support.tsv from tools/SupportDump) with a printing in the set are used; every line
 names that printing. Sweepers stay out of creature decks. Nonland cards get four copies (two for legendary ones), the strongest first, as the curve allows;
 the set's lands that make two of the archetype's colors get four copies when the stronger players play them. Basic lands
@@ -37,6 +39,8 @@ COLOR_NAMES = {"W": "white", "U": "blue", "B": "black", "R": "red", "G": "green"
 ORDER = "WUBRG"
 SHRINK = 300            # games of prior weight toward the archetype's win rate
 MIN_PRESENCE = 0.04     # copies per stronger player's game for a card to count as part of the archetype
+GOLD_BONUS = 0.03       # --ratings, three colors: what a card of several of them is worth more
+MIN_BASICS = 4          # --ratings, three colors: basic lands of each color
 DEFAULT_CURVE = {1: 0.08, 2: 0.30, 3: 0.24, 4: 0.20, 5: 0.12, 6: 0.06}
 DEFAULT_CREATURES = 0.62
 # A sweeper that hits its own side's creatures stays out of decks with this share of creatures among the spells.
@@ -61,6 +65,11 @@ TRIBE_BONUS = 0.03
 # set's archetype signposts; cards matching it gain THEME_BONUS. Ratings are moved to the game data's scale (RATING_LOW..RATING_HIGH) so the bonuses weigh the same.
 THEME_BONUS = 0.03
 RATING_LOW, RATING_HIGH = 0.45, 0.60
+
+
+def file_name(code):
+    """A set code as a file name: "con" can't name a file on Windows, so it takes an underscore, as the game expects."""
+    return code + "_" if code in ("con", "prn", "aux", "nul") else code
 
 
 def set_printings(path, code):
@@ -179,6 +188,14 @@ def makes(card):
     return out
 
 
+def finds(card):
+    """The colors of the basic lands a land sacrifices itself to find, from its rules text."""
+    text = card.get("oracle_text", "")
+    if "Sacrifice this land: Search your library for a basic" not in text:
+        return set()
+    return {c for c, name in BASICS.items() if re.search(rf"\b{name}\b", text)}
+
+
 def build(colors, scored, cards, curve, creature_share, nonland, lands_in, max_color=None, max_colorless=None):
     """scored: [(score, name)] best first. Returns [(count, name)] for the spells and the lands."""
     kinds = {}      # copies picked of each color alone ("W", ...) and without colored mana ("")
@@ -234,7 +251,7 @@ def build(colors, scored, cards, curve, creature_share, nonland, lands_in, max_c
 def main():
     args = sys.argv[1:]
     opts = {}
-    for key in ("--stats", "--ratings", "--archetypes", "--min-share", "--source", "--themes", "--max-color", "--max-colorless"):
+    for key in ("--stats", "--ratings", "--archetypes", "--min-share", "--source", "--themes", "--max-color", "--max-colorless", "--lands-from"):
         if key in args:
             i = args.index(key)
             opts[key] = args[i + 1]
@@ -247,7 +264,7 @@ def main():
         return 1
     card_file, support_file, code = args
     code = code.lower()
-    with open(os.path.join(ROOT, "sets", f"{code}.json"), encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "sets", f"{file_name(code)}.json"), encoding="utf-8") as f:
         set_info = json.load(f)
     in_set = set(set_info["cards"])
     numbers = set_printings(card_file, code)
@@ -258,6 +275,9 @@ def main():
         c = cards.get(name)
         return c is not None and front(c["name"]) in full and (c["name"] in numbers or front(c["name"]) in numbers) \
             and (c["name"] in in_set or front(c["name"]) in in_set)
+
+    lands_code = opts.get("--lands-from", "").lower()
+    land_numbers = set_printings(card_file, lands_code) if lands_code else {}
 
     themes = {}
     if "--themes" in opts:
@@ -342,6 +362,8 @@ def main():
             if (theme_text and theme_text.search(c.get("oracle_text", "") + " " + c["type_line"])) or \
                     (theme_types and (subtypes(c) & theme_types or names_type(c, theme_types))):
                 score += THEME_BONUS
+            if info is None and len(colors) == 3 and sum(1 for k in pips(c).values() if k) > 1:
+                score += GOLD_BONUS
             spells.append((score, name))
         spells.sort(key=lambda x: -x[0])
         duals.sort(key=lambda x: -x[0])
@@ -349,6 +371,9 @@ def main():
                       *(int(opts[k]) if k in opts else None for k in ("--max-color", "--max-colorless")))
         land_count = 60 - sum(n for n, _ in picks)
         lands = [(4, name) for _, name in duals[:max(0, min(len(duals), (land_count - 8) // 4))]]
+        if len(colors) == 3 and land_numbers:
+            lands = [(4, name) for name in sorted(land_numbers) if name in cards and front(name) in full and "Land" in cards[name]["type_line"]
+                     and allowed in (makes(cards[name]), finds(cards[name]))]
         weights = {c: 0 for c in colors}
         for n, name in picks:
             for c, k in pips(cards[name]).items():
@@ -356,7 +381,7 @@ def main():
                     weights[c] += n * k
         basics_left = land_count - sum(n for n, _ in lands)
         total_weight = sum(weights.values()) or 1
-        counts = {c: max(1 if weights[c] else 0, round(basics_left * weights[c] / total_weight)) for c in colors}
+        counts = {c: max((MIN_BASICS if info is None and len(colors) == 3 else 1) if weights[c] else 0, round(basics_left * weights[c] / total_weight)) for c in colors}
         while sum(counts.values()) > basics_left:
             counts[max(counts, key=counts.get)] -= 1
         while sum(counts.values()) < basics_left:
@@ -367,6 +392,8 @@ def main():
             key = next((k for k in (name, full_name, front(full_name)) if k in numbers), front(full_name))
             if key in numbers:
                 return f"{n} {key} ({code.upper()}) {numbers[key]}"
+            if name in land_numbers:
+                return f"{n} {name} ({lands_code.upper()}) {land_numbers[name]}"
             return f"{n} {key}"
         colors_text = "-".join(COLOR_NAMES[c] for c in colors)
         out = [f"# {code.upper()}: the {colors_text} archetype, 60 cards."]

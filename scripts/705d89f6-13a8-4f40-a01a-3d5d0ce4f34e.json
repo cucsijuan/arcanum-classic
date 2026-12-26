@@ -1,0 +1,39 @@
+{
+  "name": "Vein Drinker",
+  "abilities": [
+    {
+      "cost": "{R}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "bite": "self",
+          "to": "target"
+        },
+        {
+          "bite": "target",
+          "to": "self"
+        }
+      ],
+      "text": "{R}, {T}: This creature deals damage equal to its power to target creature. That creature deals damage equal to its power to this creature."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "damagedBySource": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature dealt damage by this creature this turn dies, put a +1/+1 counter on this creature."
+    }
+  ]
+}

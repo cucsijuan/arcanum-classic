@@ -1,0 +1,35 @@
+{
+  "name": "Slave of Bolas",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "gainControl": "target"
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "atNextEndStepAbout": "target",
+        "effects": [
+          {
+            "sacrificeIt": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Gain control of target creature. Untap that creature. It gains haste until end of turn. Sacrifice it at the beginning of the next end step."
+  }
+}

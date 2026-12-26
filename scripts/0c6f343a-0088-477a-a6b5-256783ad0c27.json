@@ -1,0 +1,31 @@
+{
+  "name": "Corrupted Roots",
+  "aura": {
+    "kind": "land",
+    "controller": "any",
+    "filter": {
+      "controller": "any",
+      "anyOf": [
+        {
+          "subtype": "Forest"
+        },
+        {
+          "subtype": "Plains"
+        }
+      ]
+    },
+    "text": "target Forest or Plains"
+  },
+  "abilities": [
+    {
+      "trigger": "attachedBecomesTapped",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever enchanted land becomes tapped, its controller loses 2 life."
+    }
+  ]
+}

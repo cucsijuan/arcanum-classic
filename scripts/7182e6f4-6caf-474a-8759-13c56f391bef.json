@@ -1,0 +1,32 @@
+{
+  "name": "Sigil Captain",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "if": {
+        "triggered": {
+          "types": [
+            "creature"
+          ],
+          "minPower": 1,
+          "maxPower": 1,
+          "minToughness": 1,
+          "maxToughness": 1
+        }
+      },
+      "effects": [
+        {
+          "counters": 2,
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a creature you control enters, if that creature is 1/1, put two +1/+1 counters on it."
+    }
+  ]
+}

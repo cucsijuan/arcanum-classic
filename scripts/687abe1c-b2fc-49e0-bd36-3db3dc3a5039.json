@@ -1,0 +1,28 @@
+{
+  "name": "Lightning Reaver",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, put a charge counter on it."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "damage": {
+            "counters": "charge"
+          },
+          "to": "opponents"
+        }
+      ],
+      "text": "At the beginning of your end step, this creature deals damage equal to the number of charge counters on it to each opponent."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Quietus Spike",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Equipped creature has deathtouch."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "loseLife": "affectedHalfLife",
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, that player loses half their life, rounded up."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Banewasp Affliction",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "loseLife": "triggeredToughness",
+          "who": "triggeredController"
+        }
+      ],
+      "text": "When enchanted creature dies, that creature's controller loses life equal to its toughness."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Necromancer's Covenant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileGraveyard": "target",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        {
+          "tokens": {
+            "exiled": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, exile all creature cards from target player's graveyard, then create a 2/2 black Zombie creature token for each card exiled this way."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "subtype": "Zombie",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      "text": "Zombies you control have lifelink."
+    }
+  ]
+}

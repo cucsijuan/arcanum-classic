@@ -1,0 +1,51 @@
+{
+  "name": "Lich Lord of Unx",
+  "abilities": [
+    {
+      "cost": "{U}{B}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie Wizard",
+            "types": "Creature — Zombie Wizard",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "U",
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "{U}{B}, {T}: Create a 1/1 blue and black Zombie Wizard creature token."
+    },
+    {
+      "cost": "{U}{U}{B}{B}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "loseLife": {
+            "count": {
+              "controller": "you",
+              "subtype": "Zombie"
+            }
+          },
+          "who": "target"
+        },
+        {
+          "mill": {
+            "count": {
+              "controller": "you",
+              "subtype": "Zombie"
+            }
+          },
+          "who": "target"
+        }
+      ],
+      "text": "{U}{U}{B}{B}: Target player loses X life and mills X cards, where X is the number of Zombies you control."
+    }
+  ]
+}

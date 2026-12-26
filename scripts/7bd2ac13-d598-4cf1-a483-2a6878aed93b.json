@@ -1,0 +1,47 @@
+{
+  "name": "Jund Charm",
+  "spell": {
+    "text": "Choose one — • Exile target player's graveyard. • Jund Charm deals 2 damage to each creature. • Put two +1/+1 counters on target creature.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Exile target player's graveyard.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "exileGraveyard": "target"
+          }
+        ]
+      },
+      {
+        "text": "Jund Charm deals 2 damage to each creature.",
+        "effects": [
+          {
+            "damage": 2,
+            "to": {
+              "each": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Put two +1/+1 counters on target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "counters": 2,
+            "what": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

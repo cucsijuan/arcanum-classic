@@ -1,0 +1,27 @@
+{
+  "name": "Drumhunter",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "minPower": 5
+        }
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you control a creature with power 5 or greater, you may draw a card."
+    }
+  ]
+}

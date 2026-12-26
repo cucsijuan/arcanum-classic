@@ -1,0 +1,45 @@
+{
+  "name": "Filigree Fracture",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact",
+            "enchantment"
+          ]
+        },
+        "text": "target artifact or enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "colors": [
+              "U",
+              "B"
+            ]
+          }
+        },
+        "then": [
+          {
+            "destroy": "target"
+          },
+          {
+            "draw": 1
+          }
+        ],
+        "else": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target artifact or enchantment. If that permanent was blue or black, draw a card."
+  }
+}

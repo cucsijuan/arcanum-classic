@@ -1,0 +1,55 @@
+{
+  "name": "Resounding Silence",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "attacking": true
+        },
+        "text": "target attacking creature"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      }
+    ],
+    "text": "Exile target attacking creature."
+  },
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "exile": "target2"
+        }
+      ],
+      "text": "When you cycle this card, exile up to two target attacking creatures."
+    }
+  ]
+}

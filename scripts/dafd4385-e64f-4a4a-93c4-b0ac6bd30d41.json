@@ -1,0 +1,28 @@
+{
+  "name": "Wretched Banquet",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ],
+            "leastPowerOnBattlefield": true
+          }
+        },
+        "then": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target creature if it has the least power or is tied for least power among creatures on the battlefield."
+  }
+}

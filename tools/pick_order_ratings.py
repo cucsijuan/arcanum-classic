@@ -21,6 +21,11 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 BASICS = {"Plains", "Island", "Swamp", "Mountain", "Forest"}
 
 
+def file_name(code):
+    """A set code as a file name: "con" can't name a file on Windows, so it takes an underscore, as the game expects."""
+    return code + "_" if code in ("con", "prn", "aux", "nul") else code
+
+
 def key(name):
     """A name without accents, punctuation or case, so "Fire Ice" finds "Fire // Ice"."""
     plain = unicodedata.normalize("NFD", name)
@@ -38,7 +43,7 @@ def read_order(path):
 
 
 def set_cards(code):
-    with open(os.path.join(ROOT, "sets", code + ".json"), encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "sets", file_name(code) + ".json"), encoding="utf-8") as f:
         return [c if isinstance(c, str) else c["name"] for c in json.load(f)["cards"]]
 
 
@@ -67,7 +72,7 @@ def main(argv):
         if card and card not in ranked:
             ranked.append(card)
     out = {"credit": credit, "set": code, "format": "PickOrder", "cards": {n: {"rank": i} for i, n in enumerate(ranked, 1)}}
-    path = os.path.join(ROOT, "ratings", code + ".json")
+    path = os.path.join(ROOT, "ratings", file_name(code) + ".json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")

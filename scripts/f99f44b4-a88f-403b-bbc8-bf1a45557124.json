@@ -1,0 +1,28 @@
+{
+  "name": "Elder Mastery",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          3,
+          3
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Enchanted creature gets +3/+3 and has flying."
+    },
+    {
+      "trigger": "attachedDealsDamageToPlayer",
+      "effects": [
+        {
+          "discard": 2,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever enchanted creature deals damage to a player, that player discards two cards."
+    }
+  ]
+}

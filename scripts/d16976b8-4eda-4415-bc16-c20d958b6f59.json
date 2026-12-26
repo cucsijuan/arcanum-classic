@@ -1,0 +1,61 @@
+{
+  "name": "Unscythe, Killer of Kings",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          3
+        ],
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "Equipped creature gets +3/+3 and has first strike."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "damagedByAttached": true
+      },
+      "effects": [
+        {
+          "may": "Exile that card to create a 2/2 Zombie?",
+          "effects": [
+            {
+              "exile": "triggered"
+            },
+            {
+              "if": {
+                "atLeast": {
+                  "exiled": {}
+                },
+                "value": 1
+              },
+              "then": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Zombie",
+                    "types": "Creature — Zombie",
+                    "power": 2,
+                    "toughness": 2,
+                    "colors": [
+                      "B"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature dealt damage by equipped creature this turn dies, you may exile that card. If you do, create a 2/2 black Zombie creature token."
+    }
+  ]
+}

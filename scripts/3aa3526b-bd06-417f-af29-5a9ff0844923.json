@@ -1,0 +1,35 @@
+{
+  "name": "Sigil of Distinction",
+  "entersWithCounters": "X",
+  "entersWithCounterKind": "charge",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "counters": "charge"
+          },
+          {
+            "counters": "charge"
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+1 for each charge counter on this Equipment."
+    },
+    {
+      "cost": "removeCounters:1:charge",
+      "sorcery": true,
+      "equip": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip—Remove a charge counter from this Equipment."
+    }
+  ]
+}

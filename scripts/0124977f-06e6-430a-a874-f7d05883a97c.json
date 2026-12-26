@@ -1,0 +1,41 @@
+{
+  "name": "Minion Reflector",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {2} to create a token copy of that creature?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "copy": "triggered",
+              "addKeywords": [
+                "Haste"
+              ],
+              "abilities": [
+                {
+                  "trigger": "eachEndStep",
+                  "effects": [
+                    {
+                      "sacrificeIt": "self"
+                    }
+                  ],
+                  "text": "At the beginning of the end step, sacrifice this permanent."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken creature you control enters, you may pay {2}. If you do, create a token that's a copy of that creature, except it has haste and \"At the beginning of the end step, sacrifice this permanent.\""
+    }
+  ]
+}

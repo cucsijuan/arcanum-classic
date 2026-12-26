@@ -1,0 +1,37 @@
+{
+  "name": "Immortal Coil",
+  "preventDamageToYou": {
+    "amount": "all",
+    "then": [
+      {
+        "exileFromGraveyardChosen": {},
+        "count": "triggerAmount"
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "cost": "{T}, exileGraveyardCards:2",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{T}, Exile two cards from your graveyard: Draw a card."
+    },
+    {
+      "trigger": "state",
+      "when": {
+        "not": {
+          "graveyard": 1
+        }
+      },
+      "effects": [
+        {
+          "loseGame": true
+        }
+      ],
+      "text": "When there are no cards in your graveyard, you lose the game."
+    }
+  ]
+}

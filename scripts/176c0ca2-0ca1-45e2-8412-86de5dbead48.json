@@ -1,0 +1,33 @@
+{
+  "name": "Aven Mimeomancer",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Put a feather counter on the target creature?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "feather",
+              "what": "target"
+            },
+            {
+              "become": "target",
+              "power": 3,
+              "toughness": 1,
+              "keywords": [
+                "Flying"
+              ],
+              "whileCounter": "feather"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may put a feather counter on target creature. If you do, that creature has base power and toughness 3/1 and has flying for as long as it has a feather counter on it."
+    }
+  ]
+}
