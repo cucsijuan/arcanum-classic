@@ -1,0 +1,44 @@
+{
+  "name": "Saheeli's Artistry",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Create a token that's a copy of target artifact.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact"
+          }
+        ],
+        "effects": [
+          {
+            "copy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Create a token that's a copy of target creature, except it's an artifact in addition to its other types.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "copy": "target",
+            "addTypes": [
+              "artifact"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

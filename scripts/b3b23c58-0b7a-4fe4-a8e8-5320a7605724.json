@@ -1,0 +1,34 @@
+{
+  "name": "Bristling Hydra",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}{E}."
+    },
+    {
+      "cost": "energy:3",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Hexproof"
+          ]
+        }
+      ],
+      "text": "Pay {E}{E}{E}: Put a +1/+1 counter on this creature. It gains hexproof until end of turn."
+    }
+  ]
+}

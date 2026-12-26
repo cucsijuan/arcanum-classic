@@ -1,0 +1,34 @@
+{
+  "name": "Baral, Chief of Compliance",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Instant and sorcery spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "yourSpellOrAbilityCountersSpell",
+      "effects": [
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a spell or ability you control counters a spell, you may draw a card. If you do, discard a card."
+    }
+  ]
+}

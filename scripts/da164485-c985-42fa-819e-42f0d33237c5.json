@@ -1,0 +1,36 @@
+{
+  "name": "Captured by the Consulate",
+  "aura": {
+    "kind": "creature",
+    "controller": "opponent"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack"
+        ]
+      },
+      "text": "Enchanted creature can't attack."
+    },
+    {
+      "trigger": "opponentCastsSpell",
+      "filter": {
+        "singleTarget": true
+      },
+      "effects": [
+        {
+          "changeTarget": "triggered",
+          "to": "attached",
+          "must": true
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, if it has a single target, change the target to enchanted creature if able."
+    }
+  ]
+}

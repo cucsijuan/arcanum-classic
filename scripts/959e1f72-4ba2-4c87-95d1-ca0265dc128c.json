@@ -1,0 +1,25 @@
+{
+  "name": "Deadeye Harpooner",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "yourPermanentLeft",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Revolt — When this creature enters, if a permanent left the battlefield under your control this turn, destroy target tapped creature an opponent controls."
+    }
+  ]
+}

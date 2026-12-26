@@ -1,0 +1,48 @@
+{
+  "name": "Siege Modification",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "filter": {
+      "anyOf": [
+        {
+          "types": [
+            "creature"
+          ]
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "addTypes": [
+          "creature"
+        ],
+        "while": {
+          "attachedIs": {
+            "subtype": "Vehicle"
+          }
+        }
+      },
+      "text": "As long as enchanted permanent is a Vehicle, it's a creature in addition to its other types."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          3,
+          0
+        ],
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "Enchanted creature gets +3/+0 and has first strike."
+    }
+  ]
+}

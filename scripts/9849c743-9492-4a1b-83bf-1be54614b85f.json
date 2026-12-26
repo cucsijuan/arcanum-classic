@@ -1,0 +1,103 @@
+{
+  "name": "Multiform Wonder",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 3
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}{E}."
+    },
+    {
+      "cost": "energy:1",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Flying",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "self",
+                  "keywords": [
+                    "Flying"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Vigilance",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "self",
+                  "keywords": [
+                    "Vigilance"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Lifelink",
+              "effects": [
+                {
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "what": "self",
+                  "keywords": [
+                    "Lifelink"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Pay {E}: This creature gains your choice of flying, vigilance, or lifelink until end of turn."
+    },
+    {
+      "cost": "energy:1",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "+2/-2",
+              "effects": [
+                {
+                  "pump": [
+                    2,
+                    -2
+                  ],
+                  "what": "self"
+                }
+              ]
+            },
+            {
+              "text": "-2/+2",
+              "effects": [
+                {
+                  "pump": [
+                    -2,
+                    2
+                  ],
+                  "what": "self"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Pay {E}: This creature gets +2/-2 or -2/+2 until end of turn."
+    }
+  ]
+}

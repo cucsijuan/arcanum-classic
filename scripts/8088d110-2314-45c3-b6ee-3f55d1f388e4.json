@@ -1,0 +1,53 @@
+{
+  "name": "Insidious Will",
+  "spell": {
+    "text": "Choose one — • Counter target spell. • You may choose new targets for target spell. • Copy target instant or sorcery spell. You may choose new targets for the copy.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Counter target spell.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "You may choose new targets for target spell.",
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "changeTarget": "target",
+            "allTargets": true
+          }
+        ]
+      },
+      {
+        "text": "Copy target instant or sorcery spell. You may choose new targets for the copy.",
+        "targets": [
+          {
+            "kind": "spell",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "text": "target instant or sorcery spell"
+          }
+        ],
+        "effects": [
+          {
+            "copySpell": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

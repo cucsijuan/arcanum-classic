@@ -13,7 +13,6 @@
               {
                 "kind": "permanent",
                 "controller": "opponent",
-                "optional": true,
                 "filter": {
                   "not": [
                     "land"
@@ -24,7 +23,12 @@
             ],
             "effects": [
               {
-                "bounce": "target"
+                "may": "Return that permanent to its owner's hand?",
+                "effects": [
+                  {
+                    "bounce": "target"
+                  }
+                ]
               }
             ],
             "text": "When you do, you may return target nonland permanent an opponent controls to its owner's hand."

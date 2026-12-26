@@ -1,0 +1,48 @@
+{
+  "name": "Built to Smash",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "attacking": true
+        },
+        "text": "target attacking creature"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          3,
+          3
+        ],
+        "what": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "allTypes": [
+              "artifact",
+              "creature"
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target attacking creature gets +3/+3 until end of turn. If it's an artifact creature, it gains trample until end of turn."
+  }
+}

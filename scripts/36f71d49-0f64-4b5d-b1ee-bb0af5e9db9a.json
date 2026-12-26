@@ -1,0 +1,38 @@
+{
+  "name": "Restoration Specialist",
+  "abilities": [
+    {
+      "cost": "{W}, sacrifice",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "up to one target artifact card from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "enchantment"
+            ]
+          },
+          "text": "up to one target enchantment card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "{W}, Sacrifice this creature: Return up to one target artifact card and up to one target enchantment card from your graveyard to your hand."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Animation Module",
+  "abilities": [
+    {
+      "trigger": "countersPlaced",
+      "counterKind": "+1/+1",
+      "filter": {
+        "controller": "you"
+      },
+      "batched": true,
+      "effects": [
+        {
+          "mayPay": "Pay {1} to create a Servo?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Servo",
+                "types": "Artifact Creature — Servo",
+                "power": 1,
+                "toughness": 1,
+                "colors": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more +1/+1 counters are put on a permanent you control, you may pay {1}. If you do, create a 1/1 colorless Servo artifact creature token."
+    },
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        "permanentOrPlayer"
+      ],
+      "effects": [
+        {
+          "anotherCounterOfChosenKind": "target"
+        }
+      ],
+      "text": "{3}, {T}: Choose a counter on target permanent or player. Give that permanent or player another counter of that kind."
+    }
+  ]
+}

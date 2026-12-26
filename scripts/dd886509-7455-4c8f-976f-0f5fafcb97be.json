@@ -1,0 +1,36 @@
+{
+  "name": "Tezzeret's Simulacrum",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "planeswalker"
+              ],
+              "subtype": "Tezzeret"
+            }
+          },
+          "then": [
+            {
+              "loseLife": 3,
+              "who": "target"
+            }
+          ],
+          "else": [
+            {
+              "loseLife": 1,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Target opponent loses 1 life. If you control a Tezzeret planeswalker, that player loses 3 life instead."
+    }
+  ]
+}

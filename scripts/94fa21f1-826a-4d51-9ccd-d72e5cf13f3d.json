@@ -1,0 +1,38 @@
+{
+  "name": "Gremlin Infestation",
+  "aura": "artifact",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "damage": 2,
+          "to": "attachedController"
+        }
+      ],
+      "text": "At the beginning of your end step, this Aura deals 2 damage to enchanted artifact's controller."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Gremlin",
+            "types": "Creature — Gremlin",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "R"
+            ]
+          }
+        }
+      ],
+      "text": "When enchanted artifact is put into a graveyard, create a 2/2 red Gremlin creature token."
+    }
+  ]
+}

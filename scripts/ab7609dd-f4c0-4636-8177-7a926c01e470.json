@@ -1,0 +1,36 @@
+{
+  "name": "Voltaic Brawler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E} for +1/+1 and trample?",
+          "energyFrom": 1,
+          "effects": [
+            {
+              "pump": [
+                1,
+                1
+              ],
+              "what": "self",
+              "keywords": [
+                "Trample"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}. If you do, it gets +1/+1 and gains trample until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Shrewd Negotiation",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "text": "target artifact you control"
+      },
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature"
+          ]
+        },
+        "text": "target artifact or creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "exchangeControl": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Exchange control of target artifact you control and target artifact or creature you don't control."
+  }
+}

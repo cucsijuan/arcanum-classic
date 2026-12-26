@@ -1,0 +1,39 @@
+{
+  "name": "Quicksmith Spy",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "abilities": [
+            {
+              "cost": "{T}",
+              "effects": [
+                {
+                  "draw": 1
+                }
+              ],
+              "text": "{T}: Draw a card"
+            }
+          ],
+          "continuous": true,
+          "whileYouControlSource": true
+        }
+      ],
+      "text": "When this creature enters, target artifact you control gains \"{T}: Draw a card\" for as long as you control this creature."
+    }
+  ]
+}

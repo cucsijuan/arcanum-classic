@@ -1,0 +1,30 @@
+{
+  "name": "Secret Salvage",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "search": {},
+        "sameNameAs": "target",
+        "count": 99,
+        "to": "hand",
+        "reveal": true
+      }
+    ],
+    "text": "Exile target nonland card from your graveyard. Search your library for any number of cards with the same name as that card, reveal them, put them into your hand, then shuffle."
+  }
+}

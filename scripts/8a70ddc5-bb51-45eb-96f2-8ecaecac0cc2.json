@@ -1,0 +1,79 @@
+{
+  "name": "Ajani Unyielding",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "lookAtTop": 3,
+          "revealAll": true,
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker",
+              "battle"
+            ],
+            "not": [
+              "land"
+            ]
+          },
+          "take": -1,
+          "required": true,
+          "to": "hand",
+          "restAnyOrder": true
+        }
+      ],
+      "text": "+2: Reveal the top three cards of your library. Put all nonland permanent cards revealed this way into your hand and the rest on the bottom of your library in any order."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "gainLife": {
+            "power": "target"
+          },
+          "who": "targetController"
+        }
+      ],
+      "text": "−2: Exile target creature. Its controller gains life equal to its power."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "counters": 5,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "counters": 5,
+          "kind": "loyalty",
+          "what": {
+            "each": {
+              "types": [
+                "planeswalker"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "−9: Put five +1/+1 counters on each creature you control and five loyalty counters on each other planeswalker you control."
+    }
+  ]
+}

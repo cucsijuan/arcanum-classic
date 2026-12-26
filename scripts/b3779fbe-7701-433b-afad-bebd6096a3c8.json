@@ -1,0 +1,37 @@
+{
+  "name": "Ajani's Aid",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library and/or graveyard for Ajani, Valiant Protector?",
+          "effects": [
+            {
+              "searchLibraryOrGraveyard": {
+                "name": "Ajani, Valiant Protector"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this enchantment enters, you may search your library and/or graveyard for a card named Ajani, Valiant Protector, reveal it, and put it into your hand. If you search your library this way, shuffle."
+    },
+    {
+      "cost": "sacrifice",
+      "effects": [
+        {
+          "preventDamage": true,
+          "combatOnly": true,
+          "fromChosenSource": true,
+          "sources": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "Sacrifice this enchantment: Prevent all combat damage a creature of your choice would deal this turn."
+    }
+  ]
+}

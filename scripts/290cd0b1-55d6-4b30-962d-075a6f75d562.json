@@ -1,0 +1,48 @@
+{
+  "name": "Aerial Modification",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "filter": {
+      "anyOf": [
+        {
+          "types": [
+            "creature"
+          ]
+        },
+        {
+          "subtype": "Vehicle"
+        }
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "addTypes": [
+          "creature"
+        ],
+        "while": {
+          "attachedIs": {
+            "subtype": "Vehicle"
+          }
+        }
+      },
+      "text": "As long as enchanted permanent is a Vehicle, it's a creature in addition to its other types."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Enchanted creature gets +2/+2 and has flying."
+    }
+  ]
+}

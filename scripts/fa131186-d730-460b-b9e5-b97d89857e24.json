@@ -1,0 +1,28 @@
+{
+  "name": "Caught in the Brights",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ]
+      },
+      "text": "Enchanted creature can't attack or block."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "subtype": "Vehicle",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "exile": "attached"
+        }
+      ],
+      "text": "When a Vehicle you control attacks, exile enchanted creature."
+    }
+  ]
+}

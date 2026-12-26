@@ -1,0 +1,33 @@
+{
+  "name": "Daredevil Dragster",
+  "abilities": [
+    {
+      "trigger": "endOfCombat",
+      "if": "attackedOrBlockedThisCombat",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "velocity"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "counters": "velocity"
+            },
+            "value": 2
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "At end of combat, if this Vehicle attacked or blocked this combat, put a velocity counter on it. Then if it has two or more velocity counters on it, sacrifice it and draw two cards."
+    }
+  ]
+}

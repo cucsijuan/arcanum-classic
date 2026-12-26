@@ -1,0 +1,22 @@
+{
+  "name": "Black Vise",
+  "chooseOnEnter": "opponent",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "triggeredPlayerIsChosen",
+      "effects": [
+        {
+          "damage": {
+            "sum": [
+              "triggeredPlayerHandSize",
+              -4
+            ]
+          },
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of the chosen player's upkeep, this artifact deals X damage to that player, where X is the number of cards in their hand minus 4."
+    }
+  ]
+}

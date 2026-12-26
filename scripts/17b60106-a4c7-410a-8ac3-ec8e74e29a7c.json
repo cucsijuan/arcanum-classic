@@ -15,7 +15,6 @@
         {
           "kind": "graveyardCard",
           "controller": "you",
-          "optional": true,
           "filter": {
             "types": [
               "instant",
@@ -27,8 +26,13 @@
       ],
       "effects": [
         {
-          "toLibrary": "target",
-          "top": true
+          "may": "Put that card on top of your library?",
+          "effects": [
+            {
+              "toLibrary": "target",
+              "top": true
+            }
+          ]
         }
       ],
       "text": "When this land enters untapped, you may put target instant or sorcery card from your graveyard on top of your library."

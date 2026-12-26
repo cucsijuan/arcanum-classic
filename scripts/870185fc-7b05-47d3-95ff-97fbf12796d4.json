@@ -1,0 +1,50 @@
+{
+  "name": "Underhanded Designs",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}? Each opponent loses 1 life and you gain 1 life.",
+          "mana": "{1}",
+          "effects": [
+            {
+              "loseLife": 1,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an artifact you control enters, you may pay {1}. If you do, each opponent loses 1 life and you gain 1 life."
+    },
+    {
+      "cost": "{1}{B}, sacrifice",
+      "activateIf": {
+        "control": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "count": 2
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{1}{B}, Sacrifice this enchantment: Destroy target creature. Activate only if you control two or more artifacts."
+    }
+  ]
+}

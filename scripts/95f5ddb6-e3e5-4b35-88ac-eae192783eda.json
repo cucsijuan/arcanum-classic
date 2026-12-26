@@ -1,0 +1,31 @@
+{
+  "name": "Fretwork Colony",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a +1/+1 counter on this creature and you lose 1 life."
+    }
+  ]
+}
