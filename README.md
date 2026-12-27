@@ -1,6 +1,6 @@
 # arcanum-classic
 
-Content module for [Arcanum](https://github.com/cucsijuan/arcanum): where to download card data and images,
+Content module for [Arcanum](https://github.com/cucsijuan/arcanum) based on Magic: where to download card data and images,
 card ability scripts, formats and sample decks. The release zip brings the card data already made, and Arcanum downloads
 card images at runtime; no card data or images are stored in this repository.
 
