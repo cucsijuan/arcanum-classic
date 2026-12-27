@@ -1,0 +1,85 @@
+{
+  "name": "The Bears of Littjara",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Shapeshifter",
+            "types": "Creature — Shapeshifter",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Changeling"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 2/2 blue Shapeshifter creature token with changeling."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Shapeshifter"
+          },
+          "anyNumber": true,
+          "text": "any number of target Shapeshifter creatures you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "eachTarget",
+          "power": 4,
+          "toughness": 4,
+          "permanent": true
+        }
+      ],
+      "text": "II — Any number of target Shapeshifter creatures you control have base power and toughness 4/4."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "creatureOrPlaneswalker",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "eachDealsDamageEqualToPower": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "minPower": 4
+            }
+          },
+          "to": "target"
+        }
+      ],
+      "text": "III — Choose up to one target creature or planeswalker. Each creature with power 4 or greater you control deals damage equal to its power to that permanent."
+    }
+  ]
+}

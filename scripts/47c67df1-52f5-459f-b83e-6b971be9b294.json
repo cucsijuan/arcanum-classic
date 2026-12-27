@@ -1,0 +1,33 @@
+{
+  "name": "Skemfar Avenger",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "anyOf": [
+          {
+            "subtype": "Elf"
+          },
+          {
+            "subtype": "Berserker"
+          }
+        ],
+        "token": false,
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever another nontoken Elf or Berserker you control dies, you draw a card and you lose 1 life."
+    }
+  ]
+}

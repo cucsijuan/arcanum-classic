@@ -1,0 +1,34 @@
+{
+  "name": "Arni Brokenbrow",
+  "abilities": [
+    {
+      "cost": "{1}",
+      "effects": [
+        {
+          "may": "Change Arni's base power until end of turn?",
+          "effects": [
+            {
+              "become": "self",
+              "powerFrom": {
+                "sum": [
+                  1,
+                  {
+                    "greatestPowerAmong": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you",
+                      "other": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "boast": true,
+      "text": "Boast — {1}: You may have Arni's base power become 1 plus the greatest power among other creatures you control until end of turn."
+    }
+  ]
+}

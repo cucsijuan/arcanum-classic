@@ -1,0 +1,30 @@
+{
+  "name": "Verazol, the Split Current",
+  "entersWithCounters": "manaSpentToCast",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "kicked": true
+      },
+      "effects": [
+        {
+          "mayPay": "Remove two +1/+1 counters from Verazol to copy that spell?",
+          "cost": {
+            "removeCountersFromCreatures": 2,
+            "removeCountersFrom": {
+              "self": true
+            },
+            "removeCountersKind": "+1/+1"
+          },
+          "effects": [
+            {
+              "copySpell": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a kicked spell, you may remove two +1/+1 counters from Verazol. If you do, copy that spell. You may choose new targets for the copy."
+    }
+  ]
+}

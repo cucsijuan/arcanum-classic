@@ -1,0 +1,32 @@
+{
+  "name": "Hour of Revelation",
+  "costReduction": {
+    "amount": 3,
+    "if": {
+      "atLeast": {
+        "count": {
+          "not": [
+            "land"
+          ],
+          "controller": "any"
+        }
+      },
+      "value": 10
+    }
+  },
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "not": [
+              "land"
+            ],
+            "controller": "any"
+          }
+        }
+      }
+    ],
+    "text": "Destroy all nonland permanents."
+  }
+}

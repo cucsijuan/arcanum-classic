@@ -1,0 +1,89 @@
+{
+  "name": "Tergrid, God of Fright // Tergrid's Lantern",
+  "abilities": [
+    {
+      "trigger": "opponentSacrifices",
+      "filter": {
+        "token": false
+      },
+      "effects": [
+        {
+          "may": "Put that card onto the battlefield under your control?",
+          "effects": [
+            {
+              "reanimate": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent sacrifices a nontoken permanent or discards a permanent card, you may put that card from a graveyard onto the battlefield under your control."
+    },
+    {
+      "trigger": "opponentDiscards",
+      "filter": {
+        "types": [
+          "artifact",
+          "creature",
+          "enchantment",
+          "land",
+          "planeswalker",
+          "battle"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Put that card onto the battlefield under your control?",
+          "effects": [
+            {
+              "reanimate": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent sacrifices a nontoken permanent or discards a permanent card, you may put that card from a graveyard onto the battlefield under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "unless": "target",
+            "options": [
+              {
+                "sacrifice": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              },
+              {
+                "discard": 1
+              }
+            ],
+            "otherwise": [
+              {
+                "loseLife": 3,
+                "who": "target"
+              }
+            ]
+          }
+        ],
+        "text": "{T}: Target player loses 3 life unless they sacrifice a nonland permanent of their choice or discard a card."
+      },
+      {
+        "cost": "{3}{B}",
+        "effects": [
+          {
+            "untap": "self"
+          }
+        ],
+        "text": "{3}{B}: Untap Tergrid's Lantern."
+      }
+    ]
+  }
+}

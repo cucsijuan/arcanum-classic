@@ -1,0 +1,37 @@
+{
+  "name": "Fleshtaker",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "other": true
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever you sacrifice another creature, you gain 1 life and scry 1."
+    },
+    {
+      "cost": "{1}, sacrifice:creature",
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{1}, Sacrifice another creature: This creature gets +2/+2 until end of turn."
+    }
+  ]
+}

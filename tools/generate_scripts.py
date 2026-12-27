@@ -163,7 +163,7 @@ def filtered_target(phrase):
         elif adj == "attacking or blocking":
             flt["inCombat"] = True
         elif adj in ("attacking", "blocking"):
-            flt["attacking" if adj == "attacking" else "inCombat"] = True
+            flt[adj] = True
         elif adj == "nontoken":
             flt["token"] = False
         elif adj == "nonland":
@@ -225,6 +225,7 @@ class Builder:
 
     def __init__(self, triggered=False):
         self.targets = []
+        self.rule = None  # "allDifferent" when a later target is "another target …" than the first
         self.triggered = triggered  # "that creature" refers to the object the trigger was about
 
     def add_target(self, kind):
@@ -248,6 +249,20 @@ class Builder:
         kind = target_kind(phrase[0].lower() + phrase[1:])
         if kind is None or base_kind(kind) in ("player", "opponent", "spell", "any"):
             raise Unsupported(phrase)
+        if self.targets:
+            spec = dict(kind) if isinstance(kind, dict) else {"kind": kind.split(":")[0], **({"controller": kind.split(":")[1]} if ":" in kind else {})}
+            if "another target" in phrase.lower():
+                # Another than the target before, not than this object.
+                spec["filter"] = {k: v for k, v in spec.get("filter", {}).items() if k != "other"}
+                if not spec["filter"]:
+                    del spec["filter"]
+                spec["text"] = phrase[0].lower() + phrase[1:]
+                self.rule = "allDifferent"
+                return self.add_target(spec)
+            same = sum(1 for t in self.targets if t == kind or isinstance(t, dict) and {k: v for k, v in t.items() if k != "word"} == spec)
+            if same:
+                # A "target" word of its own: it can be the same object (rule 115.3).
+                return self.add_target({**spec, "word": same + 1})
         return self.add_target(kind)
 
 
@@ -877,6 +892,8 @@ def trigger_ability(line):
     effs = effects_of(rest, b)
     if b.targets:
         ab["targets"] = b.targets
+    if b.rule:
+        ab["targetRule"] = b.rule
     ab["effects"] = effs
     return ab
 
@@ -915,6 +932,8 @@ def modes_of(count, up_to, bullets, name):
         mode = {"text": text.replace("CARDNAME", name)}
         if b.targets:
             mode["targets"] = b.targets
+        if b.rule:
+            mode["targetRule"] = b.rule
         mode["effects"] = effs
         modes.append(mode)
     out = {"modes": modes}
@@ -1036,6 +1055,8 @@ def generate(card):
             ab = {"cost": parse_cost(m.group(1))}
             if b.targets:
                 ab["targets"] = b.targets
+            if b.rule:
+                ab["targetRule"] = b.rule
             ab["effects"] = effs
             ab["text"] = line.replace("CARDNAME", name)
             if sorcery:
@@ -1052,6 +1073,8 @@ def generate(card):
         spell = {}
         if b.targets:
             spell["targets"] = b.targets
+        if b.rule:
+            spell["targetRule"] = b.rule
         spell["effects"] = effs
         script["spell"] = spell
     script.pop("_derived", None)

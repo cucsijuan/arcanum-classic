@@ -1,0 +1,59 @@
+{
+  "name": "Depala, Pilot Exemplar",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Dwarf",
+          "other": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Dwarves you control get +1/+1."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Vehicle"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Each Vehicle you control gets +1/+1 as long as it's a creature."
+    },
+    {
+      "trigger": "becomesTapped",
+      "effects": [
+        {
+          "mayPayX": "Pay {X} to reveal the top X cards?",
+          "effects": [
+            {
+              "lookAtTop": "X",
+              "revealAll": true,
+              "filter": {
+                "anyOf": [
+                  {
+                    "subtype": "Dwarf"
+                  },
+                  {
+                    "subtype": "Vehicle"
+                  }
+                ]
+              },
+              "take": -1,
+              "required": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Depala becomes tapped, you may pay {X}. If you do, reveal the top X cards of your library, put all Dwarf and Vehicle cards from among them into your hand, then put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

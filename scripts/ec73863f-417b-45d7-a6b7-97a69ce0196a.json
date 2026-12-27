@@ -1,0 +1,36 @@
+{
+  "name": "Might Makes Right",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": "controlEachGreatestPower",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control each creature on the battlefield with the greatest power, gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Disciple of Deceit",
+  "abilities": [
+    {
+      "trigger": "becomesUntapped",
+      "effects": [
+        {
+          "mayPay": "Discard a nonland card to search for a card with the same mana value?",
+          "cost": {
+            "discard": 1,
+            "discardFilter": {
+              "not": [
+                "land"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "search": {},
+              "manaValueIs": {
+                "quantity": "discardedManaValue",
+                "offset": 0
+              },
+              "reveal": true,
+              "to": "hand"
+            }
+          ]
+        }
+      ],
+      "text": "Inspired — Whenever this creature becomes untapped, you may discard a nonland card. If you do, search your library for a card with the same mana value as that card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

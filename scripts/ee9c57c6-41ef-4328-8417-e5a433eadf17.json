@@ -1,0 +1,75 @@
+{
+  "name": "Tibalt, the Fiend-Blooded",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1,
+          "random": true
+        }
+      ],
+      "text": "+1: Draw a card, then discard a card at random."
+    },
+    {
+      "cost": "-4",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "damage": "targetHandSize",
+          "to": "target"
+        }
+      ],
+      "text": "−4: Tibalt deals damage equal to the number of cards in target player's hand to that player."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "−6: Gain control of all creatures until end of turn. Untap them. They gain haste until end of turn."
+    }
+  ]
+}

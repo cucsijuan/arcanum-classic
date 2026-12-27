@@ -1,0 +1,71 @@
+{
+  "name": "Garruk, Caller of Beasts",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "lookAtTop": 5,
+          "revealAll": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "take": -1,
+          "required": true,
+          "to": "hand"
+        }
+      ],
+      "text": "+1: Reveal the top five cards of your library. Put all creature cards revealed this way into your hand and the rest on the bottom of your library in any order."
+    },
+    {
+      "cost": "-3",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "colors": [
+              "G"
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "−3: You may put a green creature card from your hand onto the battlefield."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "emblem": "Garruk, Caller of Beasts emblem",
+          "abilities": [
+            {
+              "trigger": "castSpell",
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "effects": [
+                {
+                  "search": {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  "to": "battlefield",
+                  "optional": true
+                }
+              ],
+              "text": "Whenever you cast a creature spell, you may search your library for a creature card, put it onto the battlefield, then shuffle."
+            }
+          ]
+        }
+      ],
+      "text": "−7: You get an emblem with \"Whenever you cast a creature spell, you may search your library for a creature card, put it onto the battlefield, then shuffle.\""
+    }
+  ]
+}

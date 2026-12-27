@@ -1,0 +1,39 @@
+{
+  "name": "Geistblast",
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "damage": 2,
+        "to": "target"
+      }
+    ],
+    "text": "Geistblast deals 2 damage to any target."
+  },
+  "abilities": [
+    {
+      "cost": "{2}{U}, exileFromGraveyard",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery spell you control"
+        }
+      ],
+      "effects": [
+        {
+          "copySpell": "target"
+        }
+      ],
+      "text": "{2}{U}, Exile this card from your graveyard: Copy target instant or sorcery spell you control. You may choose new targets for the copy."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Increasing Confusion",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": "castFromGraveyard",
+        "then": [
+          {
+            "mill": {
+              "sum": [
+                "X",
+                "X"
+              ]
+            },
+            "who": "target"
+          }
+        ],
+        "else": [
+          {
+            "mill": "X",
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player mills X cards. If this spell was cast from a graveyard, that player mills twice that many cards instead."
+  }
+}

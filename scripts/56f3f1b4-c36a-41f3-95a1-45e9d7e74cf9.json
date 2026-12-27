@@ -1,0 +1,33 @@
+{
+  "name": "Sedraxis Alchemist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "colors": [
+            "U"
+          ]
+        }
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, if you control a blue permanent, return target nonland permanent to its owner's hand."
+    }
+  ]
+}

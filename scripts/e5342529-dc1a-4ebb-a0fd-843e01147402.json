@@ -1,0 +1,33 @@
+{
+  "name": "Foundry Hornet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "hasCounters": true
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, if you control a creature with a +1/+1 counter on it, creatures your opponents control get -1/-1 until end of turn."
+    }
+  ]
+}

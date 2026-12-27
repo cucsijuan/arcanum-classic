@@ -1,0 +1,38 @@
+{
+  "name": "Deicide",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "enchantment"
+          ]
+        },
+        "text": "target enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "exiled": {
+              "subtype": "God"
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "namesakesOfExiled": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target enchantment. If the exiled card is a God card, search its controller's graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles."
+  }
+}

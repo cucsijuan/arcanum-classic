@@ -1,0 +1,44 @@
+{
+  "name": "Once and Future",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "text": "target card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "text": "up to one other target card from your graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "if": {
+          "spentToCast": "{G}{G}{G}"
+        },
+        "then": [
+          {
+            "bounce": "eachTarget"
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          },
+          {
+            "toLibrary": "target2",
+            "top": true
+          }
+        ]
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return target card from your graveyard to your hand. Put up to one other target card from your graveyard on top of your library. Exile Once and Future.\nAdamant — If at least three green mana was spent to cast this spell, instead return those cards to your hand and exile Once and Future."
+  }
+}

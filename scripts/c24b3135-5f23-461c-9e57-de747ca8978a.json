@@ -1,0 +1,55 @@
+{
+  "name": "Mindwrack Liege",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "U"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other blue creatures you control get +1/+1."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "R"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other red creatures you control get +1/+1."
+    },
+    {
+      "cost": "{U/R}{U/R}{U/R}{U/R}",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ],
+            "colors": [
+              "U",
+              "R"
+            ]
+          },
+          "one": true
+        }
+      ],
+      "text": "{U/R}{U/R}{U/R}{U/R}: You may put a blue or red creature card from your hand onto the battlefield."
+    }
+  ]
+}

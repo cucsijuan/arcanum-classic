@@ -1,0 +1,33 @@
+{
+  "name": "Mycoid Shepherd",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "minPower": 5
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Gain 5 life?",
+          "effects": [
+            {
+              "gainLife": 5
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another creature you control with power 5 or greater dies, you may gain 5 life."
+    }
+  ]
+}

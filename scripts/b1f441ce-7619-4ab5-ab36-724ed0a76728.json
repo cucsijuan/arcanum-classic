@@ -1,0 +1,35 @@
+{
+  "name": "Bloodcrazed Hoplite",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, put a +1/+1 counter on it."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "perCounter": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever a +1/+1 counter is put on this creature, remove a +1/+1 counter from target creature an opponent controls."
+    }
+  ]
+}

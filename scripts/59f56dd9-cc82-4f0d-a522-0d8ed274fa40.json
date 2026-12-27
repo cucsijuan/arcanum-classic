@@ -1,0 +1,33 @@
+{
+  "name": "Dynavolt Tower",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, you get {E}{E}."
+    },
+    {
+      "cost": "{T}, energy:5",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        }
+      ],
+      "text": "{T}, Pay {E}{E}{E}{E}{E}: This artifact deals 3 damage to any target."
+    }
+  ]
+}

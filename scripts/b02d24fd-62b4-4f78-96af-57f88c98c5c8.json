@@ -1,0 +1,88 @@
+{
+  "name": "Dragonshift",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "loseAllAbilities": "target"
+      },
+      {
+        "become": "target",
+        "setSubtypes": [
+          "Dragon"
+        ],
+        "setColors": [
+          "U",
+          "R"
+        ],
+        "power": 4,
+        "toughness": 4
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Flying"
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature you control becomes a blue and red Dragon with base power and toughness 4/4, loses all abilities, and gains flying."
+  },
+  "overload": "{3}{U}{U}{R}{R}",
+  "overloaded": {
+    "effects": [
+      {
+        "loseAllAbilities": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "become": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "setSubtypes": [
+          "Dragon"
+        ],
+        "setColors": [
+          "U",
+          "R"
+        ],
+        "power": 4,
+        "toughness": 4
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "keywords": [
+          "Flying"
+        ]
+      }
+    ],
+    "text": "Until end of turn, each creature you control becomes a blue and red Dragon with base power and toughness 4/4, loses all abilities, and gains flying."
+  }
+}

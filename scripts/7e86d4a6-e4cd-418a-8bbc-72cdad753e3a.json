@@ -1,0 +1,50 @@
+{
+  "name": "Relic Vial",
+  "abilities": [
+    {
+      "cost": "{2}, {T}, sacrificeAny:creature",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice a creature: Draw a card."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "creatureDies",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            },
+            "effects": [
+              {
+                "loseLife": 1,
+                "who": "opponents"
+              },
+              {
+                "gainLife": 1
+              }
+            ],
+            "text": "Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life."
+          }
+        ],
+        "while": {
+          "control": {
+            "subtype": "Cleric"
+          }
+        }
+      },
+      "text": "As long as you control a Cleric, this artifact has \"Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life.\""
+    }
+  ]
+}

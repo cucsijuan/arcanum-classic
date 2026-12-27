@@ -1,0 +1,32 @@
+{
+  "name": "Realm Razer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exile": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, exile all lands."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnLinkedExiled": true,
+          "tapped": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return the exiled cards to the battlefield tapped under their owners' control."
+    }
+  ]
+}

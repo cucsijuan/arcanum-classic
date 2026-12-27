@@ -1,0 +1,60 @@
+{
+  "name": "Workshop Elders",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Artifact creatures you control have flying."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "artifact",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Turn that artifact into a 0/0 creature with four +1/+1 counters?",
+          "effects": [
+            {
+              "become": "target",
+              "power": 0,
+              "toughness": 0,
+              "addTypes": [
+                "artifact",
+                "creature"
+              ],
+              "permanent": true
+            },
+            {
+              "counters": 4,
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may have target noncreature artifact you control become a 0/0 artifact creature. If you do, put four +1/+1 counters on it."
+    }
+  ]
+}

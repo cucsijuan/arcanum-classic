@@ -1,0 +1,35 @@
+{
+  "name": "Wrangle",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "maxPower": 4
+        },
+        "text": "target creature with power 4 or less"
+      }
+    ],
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      }
+    ],
+    "text": "Gain control of target creature with power 4 or less until end of turn. Untap that creature. It gains haste until end of turn."
+  }
+}

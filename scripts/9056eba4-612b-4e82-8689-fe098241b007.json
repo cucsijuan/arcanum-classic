@@ -1,0 +1,38 @@
+{
+  "name": "Trove Warden",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "instant",
+              "sorcery"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target permanent card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, exile target permanent card with mana value 3 or less from your graveyard."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        }
+      ],
+      "text": "When this creature dies, put each permanent card exiled with it onto the battlefield under the control of that card's owner."
+    }
+  ]
+}

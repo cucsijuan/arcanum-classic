@@ -1,0 +1,51 @@
+{
+  "name": "Clackbridge Troll",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Goat",
+            "types": "Creature — Goat",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          },
+          "for": "target"
+        }
+      ],
+      "text": "When this creature enters, target opponent creates three 0/1 white Goat creature tokens."
+    },
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "opponentMaySacrifice": {
+            "types": [
+              "creature"
+            ]
+          },
+          "effects": [
+            {
+              "tap": "self"
+            },
+            {
+              "gainLife": 3
+            },
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, any opponent may sacrifice a creature of their choice. If a player does, tap this creature, you gain 3 life, and you draw a card."
+    }
+  ]
+}

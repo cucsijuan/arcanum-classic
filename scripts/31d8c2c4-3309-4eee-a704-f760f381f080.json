@@ -1,0 +1,30 @@
+{
+  "name": "Allied Assault",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          "partySize",
+          "partySize"
+        ],
+        "what": "eachTarget"
+      }
+    ],
+    "text": "Up to two target creatures each get +X/+X until end of turn, where X is the number of creatures in your party."
+  }
+}

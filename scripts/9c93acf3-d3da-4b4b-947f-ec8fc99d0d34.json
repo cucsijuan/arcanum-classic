@@ -1,0 +1,46 @@
+{
+  "name": "Grakmaw, Skyclave Ravager",
+  "entersWithCounters": 3,
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "hasCounterKind": "+1/+1"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature you control dies, if it had a +1/+1 counter on it, put a +1/+1 counter on Grakmaw."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": 1,
+          "size": {
+            "counters": "+1/+1"
+          },
+          "token": {
+            "name": "Hydra",
+            "types": "Creature — Hydra",
+            "power": 0,
+            "toughness": 0,
+            "colors": [
+              "B",
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When Grakmaw dies, create an X/X black and green Hydra creature token, where X is the number of +1/+1 counters on Grakmaw."
+    }
+  ]
+}

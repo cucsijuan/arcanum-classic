@@ -1,0 +1,35 @@
+{
+  "name": "Hunter's Prowess",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          3,
+          3
+        ],
+        "what": "target",
+        "keywords": [
+          "Trample"
+        ]
+      },
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "draw": "triggerAmount"
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, draw that many cards."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature gets +3/+3 and gains trample and \"Whenever this creature deals combat damage to a player, draw that many cards.\""
+  }
+}

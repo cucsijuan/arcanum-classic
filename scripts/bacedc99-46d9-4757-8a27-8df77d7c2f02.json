@@ -1,0 +1,63 @@
+{
+  "name": "Flaxen Intruder // Welcome Home",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mayPay": "Sacrifice this creature?",
+          "cost": {
+            "sacrifice": {
+              "self": true
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "any",
+                    "filter": {
+                      "types": [
+                        "artifact",
+                        "enchantment"
+                      ]
+                    },
+                    "text": "target artifact or enchantment"
+                  }
+                ],
+                "effects": [
+                  {
+                    "destroy": "target"
+                  }
+                ],
+                "text": "When you do, destroy target artifact or enchantment."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may sacrifice it. When you do, destroy target artifact or enchantment."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "effects": [
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Bear",
+            "types": "Creature — Bear",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may sacrifice it. When you do, destroy target artifact or enchantment."
+    }
+  }
+}

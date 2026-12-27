@@ -1,0 +1,32 @@
+{
+  "name": "Havengul Lich",
+  "abilities": [
+    {
+      "cost": "{1}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card in a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayCastThisTurnWhenYouDo": "target",
+          "effects": [
+            {
+              "gainActivatedAbilitiesOf": "triggered"
+            }
+          ],
+          "text": "When you cast it this turn, this creature gains all activated abilities of that card until end of turn."
+        }
+      ],
+      "text": "{1}: You may cast target creature card in a graveyard this turn. When you cast it this turn, this creature gains all activated abilities of that card until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Vectis Dominator",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "unless": "targetController",
+          "options": [
+            {
+              "life": 2
+            }
+          ],
+          "otherwise": [
+            {
+              "tap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Tap target creature unless its controller pays 2 life."
+    }
+  ]
+}

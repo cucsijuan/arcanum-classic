@@ -1,0 +1,68 @@
+{
+  "name": "Afflicted Deserter // Werewolf Ransacker",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "may": "Destroy that artifact?",
+            "effects": [
+              {
+                "destroy": "target"
+              },
+              {
+                "if": {
+                  "atLeast": {
+                    "destroyed": {
+                      "controller": "any"
+                    }
+                  },
+                  "value": 1
+                },
+                "then": [
+                  {
+                    "damage": 3,
+                    "to": "targetController"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature transforms into Werewolf Ransacker, you may destroy target artifact. If that artifact is put into a graveyard this way, this creature deals 3 damage to that artifact's controller."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

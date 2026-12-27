@@ -1,0 +1,36 @@
+{
+  "name": "Burning Sun's Avatar",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "controller": "opponent",
+          "text": "target opponent or planeswalker"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "damage": 3,
+              "to": "target"
+            },
+            {
+              "damage": 3,
+              "to": "target2"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, it deals 3 damage to target opponent or planeswalker and 3 damage to up to one target creature."
+    }
+  ]
+}

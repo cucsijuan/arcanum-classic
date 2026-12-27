@@ -1,0 +1,51 @@
+{
+  "name": "Avacynian Missionaries // Lunarch Inquisitors",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "sourceIs": {
+          "equipped": true
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if this creature is equipped, transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Lunarch Inquisitors"
+        },
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "other": true
+            },
+            "text": "another target creature"
+          }
+        ],
+        "effects": [
+          {
+            "may": "Exile that creature until this creature leaves the battlefield?",
+            "effects": [
+              {
+                "exileUntilLeaves": "target"
+              }
+            ]
+          }
+        ],
+        "text": "When this creature transforms into Lunarch Inquisitors, you may exile another target creature until this creature leaves the battlefield."
+      }
+    ]
+  }
+}

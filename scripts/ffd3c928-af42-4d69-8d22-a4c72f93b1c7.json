@@ -1,0 +1,47 @@
+{
+  "name": "Harvest Hand // Scrounged Scythe",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "reanimate": "self",
+          "transformed": true
+        }
+      ],
+      "text": "When this creature dies, return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "equipped",
+          "pump": [
+            1,
+            1
+          ]
+        },
+        "text": "Equipped creature gets +1/+1."
+      },
+      {
+        "static": {
+          "affects": "equipped",
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Menace"
+          ],
+          "while": {
+            "attachedIs": {
+              "subtype": "Human"
+            }
+          }
+        },
+        "text": "As long as equipped creature is a Human, it has menace."
+      }
+    ]
+  }
+}

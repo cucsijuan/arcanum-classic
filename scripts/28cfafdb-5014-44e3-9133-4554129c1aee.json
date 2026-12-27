@@ -1,0 +1,27 @@
+{
+  "name": "Fated Retribution",
+  "spell": {
+    "effects": [
+      {
+        "destroy": {
+          "each": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ],
+            "controller": "any"
+          }
+        }
+      },
+      {
+        "if": "yourTurn",
+        "then": [
+          {
+            "scry": 2
+          }
+        ]
+      }
+    ],
+    "text": "Destroy all creatures and planeswalkers. If it's your turn, scry 2."
+  }
+}

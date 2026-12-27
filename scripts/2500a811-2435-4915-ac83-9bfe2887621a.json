@@ -1,0 +1,40 @@
+{
+  "name": "Deathbringer Thoctar",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Put a +1/+1 counter on this creature?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature dies, you may put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "removeCounters:1",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "Remove a +1/+1 counter from this creature: It deals 1 damage to any target."
+    }
+  ]
+}

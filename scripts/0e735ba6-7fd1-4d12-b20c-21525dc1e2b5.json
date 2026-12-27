@@ -1,0 +1,57 @@
+{
+  "name": "Hanweir Battlements",
+  "meldsWith": "Hanweir Garrison",
+  "meldInto": "Hanweir, the Writhing Township",
+  "abilities": [
+    {
+      "cost": "{R}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "{R}, {T}: Target creature gains haste until end of turn."
+    },
+    {
+      "cost": "{3}{R}{R}, {T}",
+      "effects": [
+        {
+          "if": {
+            "all": [
+              {
+                "sourceIs": {
+                  "ownedByYou": true
+                }
+              },
+              {
+                "control": {
+                  "types": [
+                    "creature"
+                  ],
+                  "name": "Hanweir Garrison",
+                  "ownedByYou": true
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "meld": true
+            }
+          ]
+        }
+      ],
+      "text": "{3}{R}{R}, {T}: If you both own and control this land and a creature named Hanweir Garrison, exile them, then meld them into Hanweir, the Writhing Township."
+    }
+  ]
+}

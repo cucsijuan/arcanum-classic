@@ -1,0 +1,29 @@
+{
+  "name": "Fleshpulper Giant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "maxToughness": 2
+          },
+          "text": "target creature with toughness 2 or less"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy the target creature?",
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may destroy target creature with toughness 2 or less."
+    }
+  ]
+}

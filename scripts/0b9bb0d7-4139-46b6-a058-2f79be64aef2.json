@@ -1,0 +1,30 @@
+{
+  "name": "Kitesail Cleric",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "if": "kicked",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, if it was kicked, tap up to two target creatures."
+    }
+  ]
+}

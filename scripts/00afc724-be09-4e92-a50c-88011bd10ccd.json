@@ -1,0 +1,41 @@
+{
+  "name": "Hunt the Hunter",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "filter": {
+          "colors": [
+            "G"
+          ]
+        },
+        "text": "target green creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "filter": {
+          "colors": [
+            "G"
+          ]
+        },
+        "text": "target green creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Target green creature you control gets +2/+2 until end of turn. It fights target green creature an opponent controls."
+  }
+}

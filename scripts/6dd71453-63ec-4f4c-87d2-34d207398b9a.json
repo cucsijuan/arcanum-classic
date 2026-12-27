@@ -1,0 +1,30 @@
+{
+  "name": "Lathnu Hellion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E} to keep this creature?",
+          "energyFrom": 2,
+          "effects": [],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, sacrifice this creature unless you pay {E}{E}."
+    }
+  ]
+}

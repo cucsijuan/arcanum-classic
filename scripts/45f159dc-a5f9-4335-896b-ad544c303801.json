@@ -1,0 +1,35 @@
+{
+  "name": "Geistlight Snare",
+  "costReduction": [
+    {
+      "amount": 1,
+      "if": {
+        "control": {
+          "subtype": "Spirit"
+        }
+      }
+    },
+    {
+      "amount": 1,
+      "if": {
+        "control": {
+          "types": [
+            "enchantment"
+          ]
+        }
+      }
+    }
+  ],
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "counter": "target",
+        "unlessPays": "{3}"
+      }
+    ],
+    "text": "Counter target spell unless its controller pays {3}."
+  }
+}

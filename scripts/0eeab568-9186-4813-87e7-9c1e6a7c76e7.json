@@ -1,0 +1,38 @@
+{
+  "name": "Fated Return",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from a graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "become": "enteredThisWay",
+        "permanent": true,
+        "keywords": [
+          "Indestructible"
+        ]
+      },
+      {
+        "if": "yourTurn",
+        "then": [
+          {
+            "scry": 2
+          }
+        ]
+      }
+    ],
+    "text": "Put target creature card from a graveyard onto the battlefield under your control. It gains indestructible. If it's your turn, scry 2."
+  }
+}

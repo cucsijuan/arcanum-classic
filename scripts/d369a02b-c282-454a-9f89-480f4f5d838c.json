@@ -1,0 +1,62 @@
+{
+  "name": "Lord of Shatterskull Pass",
+  "abilities": [
+    {
+      "cost": "{1}{R}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}{R}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 5
+        },
+        "setPower": 6,
+        "setToughness": 6
+      },
+      "text": "LEVEL 1-5: 6/6"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 6,
+          "kind": "level"
+        },
+        "setPower": 6,
+        "setToughness": 6,
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "damage": 6,
+                "to": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any"
+                  },
+                  "controlledBy": "defendingPlayer"
+                }
+              }
+            ],
+            "text": "Whenever this creature attacks, it deals 6 damage to each creature defending player controls."
+          }
+        ]
+      },
+      "text": "LEVEL 6+: 6/6; Whenever this creature attacks, it deals 6 damage to each creature defending player controls."
+    }
+  ]
+}

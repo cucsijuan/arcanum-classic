@@ -1,0 +1,25 @@
+{
+  "name": "Lifesmith",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "artifact"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to gain 3 life?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an artifact spell, you may pay {1}. If you do, you gain 3 life."
+    }
+  ]
+}

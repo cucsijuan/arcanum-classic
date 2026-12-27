@@ -1,0 +1,28 @@
+{
+  "name": "Dying Wish",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "loseLife": "triggeredPower",
+          "who": "target"
+        },
+        {
+          "gainLife": "triggeredPower"
+        }
+      ],
+      "text": "When enchanted creature dies, target player loses X life and you gain X life, where X is its power."
+    }
+  ]
+}

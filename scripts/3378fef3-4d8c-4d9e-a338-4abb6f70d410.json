@@ -1,0 +1,30 @@
+{
+  "name": "Aqueous Form",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "Enchanted creature can't be blocked."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever enchanted creature attacks, scry 1."
+    }
+  ]
+}

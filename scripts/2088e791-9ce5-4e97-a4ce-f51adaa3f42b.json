@@ -1,0 +1,23 @@
+{
+  "name": "Cyclone Summoner",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "castFromHand",
+      "effects": [
+        {
+          "bounceAll": {
+            "not": [
+              "land"
+            ],
+            "notSubtypes": [
+              "Giant",
+              "Wizard"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, if you cast it from your hand, return all permanents to their owners' hands except for Giants, Wizards, and lands."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Finest Hour",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "when": {
+        "attackersExactly": 1
+      },
+      "if": "firstCombatPhase",
+      "effects": [
+        {
+          "untap": "triggered"
+        },
+        {
+          "additionalCombat": true
+        }
+      ],
+      "text": "Whenever a creature you control attacks alone, if it's the first combat phase of the turn, untap that creature. After this phase, there is an additional combat phase."
+    }
+  ]
+}

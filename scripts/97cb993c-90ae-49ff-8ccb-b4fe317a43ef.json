@@ -1,0 +1,34 @@
+{
+  "name": "Garna, the Bloodflame",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "returnFromGraveyardAll": {
+            "types": [
+              "creature"
+            ],
+            "putIntoZoneThisTurn": true,
+            "controller": "you"
+          }
+        }
+      ],
+      "text": "When Garna enters, return to your hand all creature cards in your graveyard that were put there from anywhere this turn."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Other creatures you control have haste."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Syr Gwyn, Hero of Ashvale",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "equipped": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever an equipped creature you control attacks, you draw a card and you lose 1 life."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Equipment"
+        },
+        "grants": [
+          {
+            "cost": "{0}",
+            "equip": true,
+            "sorcery": true,
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "you",
+                "filter": {
+                  "subtype": "Knight"
+                },
+                "text": "target Knight you control"
+              }
+            ],
+            "effects": [
+              {
+                "attach": "target"
+              }
+            ],
+            "text": "Equip Knight {0}"
+          }
+        ]
+      },
+      "text": "Equipment you control have equip Knight {0}."
+    }
+  ]
+}

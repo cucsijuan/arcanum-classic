@@ -1,0 +1,42 @@
+{
+  "name": "Downsize",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          -4,
+          0
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Target creature you don't control gets -4/-0 until end of turn."
+  },
+  "overload": "{2}{U}",
+  "overloaded": {
+    "effects": [
+      {
+        "pump": [
+          -4,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent"
+          }
+        }
+      }
+    ],
+    "text": "Each creature you don't control gets -4/-0 until end of turn."
+  }
+}

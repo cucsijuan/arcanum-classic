@@ -1,0 +1,30 @@
+{
+  "name": "Foreboding Fruit",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "draw": 2,
+        "who": "target"
+      },
+      {
+        "loseLife": 2,
+        "who": "target"
+      },
+      {
+        "if": {
+          "spentToCast": "{B}{B}{B}"
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": "Food"
+          }
+        ]
+      }
+    ],
+    "text": "Target player draws two cards and loses 2 life.\nAdamant — If at least three black mana was spent to cast this spell, create a Food token."
+  }
+}

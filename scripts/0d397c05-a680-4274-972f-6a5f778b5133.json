@@ -1,0 +1,100 @@
+{
+  "name": "Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            4,
+            4
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or transforms into Ulrich of the Krallenhorde, target creature gets +4/+4 until end of turn."
+    },
+    {
+      "trigger": "transforms",
+      "onSelf": true,
+      "filter": {
+        "name": "Ulrich of the Krallenhorde"
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            4,
+            4
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or transforms into Ulrich of the Krallenhorde, target creature gets +4/+4 until end of turn."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform Ulrich of the Krallenhorde."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Ulrich, Uncontested Alpha"
+        },
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "filter": {
+              "notSubtype": "Werewolf"
+            },
+            "text": "target non-Werewolf creature you don't control"
+          }
+        ],
+        "effects": [
+          {
+            "may": "Have it fight that creature?",
+            "effects": [
+              {
+                "fight": "self",
+                "with": "target"
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature transforms into Ulrich, Uncontested Alpha, you may have it fight target non-Werewolf creature you don't control."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform Ulrich."
+      }
+    ]
+  }
+}

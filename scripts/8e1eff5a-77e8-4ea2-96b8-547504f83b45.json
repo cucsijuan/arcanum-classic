@@ -1,0 +1,28 @@
+{
+  "name": "Scrounging Bandar",
+  "entersWithCounters": 2,
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "moveAnyNumberOfCounters": {
+            "from": "self",
+            "to": "target"
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may move any number of +1/+1 counters from this creature onto another target creature."
+    }
+  ]
+}

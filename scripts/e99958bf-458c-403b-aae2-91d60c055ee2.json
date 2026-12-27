@@ -1,0 +1,36 @@
+{
+  "name": "Concussive Bolt",
+  "spell": {
+    "targets": [
+      "playerOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "damage": 4,
+        "to": "target"
+      },
+      {
+        "if": {
+          "control": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "count": 3
+        },
+        "then": [
+          {
+            "cantBlockThisTurn": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "targetPlayerOrController"
+          }
+        ]
+      }
+    ],
+    "text": "Concussive Bolt deals 4 damage to target player or planeswalker.\nMetalcraft — If you control three or more artifacts, creatures controlled by that player or by that planeswalker's controller can't block this turn."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Scrap Trawler",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "types": [
+              "artifact"
+            ],
+            "other": true
+          }
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "lesserManaValueThanTriggered": true
+          },
+          "text": "target artifact card in your graveyard with lesser mana value"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Whenever this creature dies or another artifact you control is put into a graveyard from the battlefield, return to your hand target artifact card in your graveyard with lesser mana value."
+    }
+  ]
+}

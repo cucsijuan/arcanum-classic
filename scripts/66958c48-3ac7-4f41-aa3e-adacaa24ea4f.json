@@ -1,0 +1,29 @@
+{
+  "name": "Magus of the Abyss",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "targetsChosenByTriggeredPlayer": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "artifact"
+            ]
+          },
+          "controlledByTriggeredPlayer": true,
+          "text": "target nonartifact creature that player controls of their choice"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target",
+          "noRegeneration": true
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, destroy target nonartifact creature that player controls of their choice. It can't be regenerated."
+    }
+  ]
+}

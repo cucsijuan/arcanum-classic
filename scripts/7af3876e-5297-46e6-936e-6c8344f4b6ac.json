@@ -1,0 +1,51 @@
+{
+  "name": "Biolume Egg // Biolume Serpent",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When this creature enters, scry 2."
+    },
+    {
+      "trigger": "selfSacrificed",
+      "effects": [
+        {
+          "atNextEndStepAbout": "self",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "transformed": true,
+              "ownerControl": true
+            }
+          ],
+          "text": "Return this card to the battlefield transformed under its owner's control."
+        }
+      ],
+      "text": "When you sacrifice this creature, return it to the battlefield transformed under its owner's control at the beginning of the next end step."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "sacrificeAny:Island*2",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "self",
+            "keywords": [
+              "Can't be blocked"
+            ]
+          }
+        ],
+        "text": "Sacrifice two Islands: This creature can't be blocked this turn."
+      }
+    ]
+  }
+}

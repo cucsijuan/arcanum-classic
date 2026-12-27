@@ -1,0 +1,23 @@
+{
+  "name": "Balefire Dragon",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "any"
+            },
+            "controlledBy": "triggeredPlayer"
+          }
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, it deals that much damage to each creature that player controls."
+    }
+  ]
+}

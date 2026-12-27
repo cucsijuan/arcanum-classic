@@ -1,0 +1,44 @@
+{
+  "name": "Ulvenwald Mystics // Ulvenwald Primordials",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{G}",
+        "effects": [
+          {
+            "regenerate": "self"
+          }
+        ],
+        "text": "{G}: Regenerate this creature."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

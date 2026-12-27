@@ -1,0 +1,53 @@
+{
+  "name": "Relentless Dead",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "mayPay": "Pay {B} to return it to its owner's hand?",
+          "mana": "{B}",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may pay {B}. If you do, return it to its owner's hand."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Zombie",
+            "other": true
+          },
+          "text": "another target Zombie creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay mana equal to that card's mana value to return it to the battlefield?",
+          "mana": "{1}",
+          "manaTimes": {
+            "manaValue": "target"
+          },
+          "payZero": true,
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may pay {X}. If you do, return another target Zombie creature card with mana value X from your graveyard to the battlefield."
+    }
+  ]
+}

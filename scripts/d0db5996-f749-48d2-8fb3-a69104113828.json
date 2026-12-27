@@ -1,0 +1,24 @@
+{
+  "name": "Death's Presence",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": "triggeredPower",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever a creature you control dies, put X +1/+1 counters on target creature you control, where X is the power of the creature that died."
+    }
+  ]
+}

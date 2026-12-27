@@ -1,0 +1,29 @@
+{
+  "name": "Burn the Impure",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "keyword": "Infect"
+          }
+        },
+        "then": [
+          {
+            "damage": 3,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Burn the Impure deals 3 damage to target creature. If that creature has infect, Burn the Impure deals 3 damage to that creature's controller."
+  }
+}

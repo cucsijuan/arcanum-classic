@@ -1,0 +1,31 @@
+{
+  "name": "Pia's Revolution",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "token": false,
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "unlessDealtDamage": 3,
+          "who": "target",
+          "otherwise": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken artifact is put into your graveyard from the battlefield, return that card to your hand unless target opponent has this enchantment deal 3 damage to them."
+    }
+  ]
+}

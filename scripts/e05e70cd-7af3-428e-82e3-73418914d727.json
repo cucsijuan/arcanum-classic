@@ -1,0 +1,39 @@
+{
+  "name": "Thraben Doomsayer",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "{T}: Create a 1/1 white Human creature token."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          2,
+          2
+        ],
+        "while": {
+          "not": {
+            "life": 6
+          }
+        }
+      },
+      "text": "Fateful hour — As long as you have 5 or less life, other creatures you control get +2/+2."
+    }
+  ]
+}

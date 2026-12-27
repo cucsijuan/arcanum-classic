@@ -1,0 +1,33 @@
+{
+  "name": "Riparian Tiger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E} for +2/+2?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "pump": [
+                2,
+                2
+              ],
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}{E}. If you do, it gets +2/+2 until end of turn."
+    }
+  ]
+}

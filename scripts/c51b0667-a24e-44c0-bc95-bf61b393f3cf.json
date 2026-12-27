@@ -1,0 +1,47 @@
+{
+  "name": "Toolcraft Exemplar",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "control": {
+          "types": [
+            "artifact"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            1
+          ],
+          "what": "self"
+        },
+        {
+          "if": {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "count": 3
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "self",
+              "keywords": [
+                "First strike"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control an artifact, this creature gets +2/+1 until end of turn. If you control three or more artifacts, it also gains first strike until end of turn."
+    }
+  ]
+}

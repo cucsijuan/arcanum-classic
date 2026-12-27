@@ -1,0 +1,55 @@
+{
+  "name": "Primal Clay",
+  "chooseOnEnter": "option",
+  "enterOptions": [
+    "3/3 artifact creature",
+    "2/2 artifact creature with flying",
+    "1/6 Wall artifact creature with defender"
+  ],
+  "powerFrom": 0,
+  "toughnessFrom": 0,
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 3,
+        "setToughness": 3,
+        "while": {
+          "chosenOption": "3/3 artifact creature"
+        }
+      },
+      "text": "(It's a 3/3 artifact creature.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 2,
+        "setToughness": 2,
+        "keywords": [
+          "Flying"
+        ],
+        "while": {
+          "chosenOption": "2/2 artifact creature with flying"
+        }
+      },
+      "text": "(It's a 2/2 artifact creature with flying.)"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 1,
+        "setToughness": 6,
+        "keywords": [
+          "Defender"
+        ],
+        "addSubtypes": [
+          "Wall"
+        ],
+        "while": {
+          "chosenOption": "1/6 Wall artifact creature with defender"
+        }
+      },
+      "text": "(It's a 1/6 Wall artifact creature with defender.)"
+    }
+  ]
+}

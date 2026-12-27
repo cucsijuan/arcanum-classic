@@ -1,0 +1,29 @@
+{
+  "name": "Voldaren Ambusher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "opponentLostLife",
+      "targets": [
+        {
+          "kind": "creatureOrPlaneswalker",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          },
+          "to": "target"
+        }
+      ],
+      "text": "When this creature enters, if an opponent lost life this turn, it deals X damage to up to one target creature or planeswalker, where X is the number of Vampires you control."
+    }
+  ]
+}

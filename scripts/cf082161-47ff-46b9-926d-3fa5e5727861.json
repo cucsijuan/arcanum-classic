@@ -1,0 +1,43 @@
+{
+  "name": "Abuna Acolyte",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "preventDamage": true,
+          "to": "target",
+          "next": 1
+        }
+      ],
+      "text": "{T}: Prevent the next 1 damage that would be dealt to any target this turn."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "allTypes": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "preventDamage": true,
+          "to": "target",
+          "next": 2
+        }
+      ],
+      "text": "{T}: Prevent the next 2 damage that would be dealt to target artifact creature this turn."
+    }
+  ]
+}

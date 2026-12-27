@@ -1,0 +1,29 @@
+{
+  "name": "Blood Tyrant",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "everyone"
+        },
+        {
+          "counters": "lifeLostThisWay",
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep, each player loses 1 life. Put a +1/+1 counter on this creature for each 1 life lost this way."
+    },
+    {
+      "trigger": "playerLoses",
+      "effects": [
+        {
+          "counters": 5,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a player loses the game, put five +1/+1 counters on this creature."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Hidden Strings",
+  "spell": {
+    "targets": [
+      "permanent",
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "text": "another target permanent"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "chooseEffect": [
+          {
+            "text": "Tap it",
+            "effects": [
+              {
+                "tap": "target"
+              }
+            ]
+          },
+          {
+            "text": "Untap it",
+            "effects": [
+              {
+                "untap": "target"
+              }
+            ]
+          },
+          {
+            "text": "Neither",
+            "effects": []
+          }
+        ]
+      },
+      {
+        "chooseEffect": [
+          {
+            "text": "Tap it",
+            "effects": [
+              {
+                "tap": "target2"
+              }
+            ]
+          },
+          {
+            "text": "Untap it",
+            "effects": [
+              {
+                "untap": "target2"
+              }
+            ]
+          },
+          {
+            "text": "Neither",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "text": "You may tap or untap target permanent, then you may tap or untap another target permanent."
+  }
+}

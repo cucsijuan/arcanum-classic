@@ -1,0 +1,39 @@
+{
+  "name": "Battlefield Thaumaturge",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": 1,
+        "perTarget": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "text": "Each instant and sorcery spell you cast costs {1} less to cast for each creature it targets."
+    },
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Hexproof"
+          ]
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, this creature gains hexproof until end of turn."
+    }
+  ]
+}

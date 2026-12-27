@@ -1,0 +1,33 @@
+{
+  "name": "Geth, Lord of the Vault",
+  "abilities": [
+    {
+      "cost": "{X}{B}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ],
+            "manaValueIsX": true
+          },
+          "text": "target artifact or creature card with mana value X from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "tapped": true
+        },
+        {
+          "mill": "X",
+          "who": "targetOwner"
+        }
+      ],
+      "text": "{X}{B}: Put target artifact or creature card with mana value X from an opponent's graveyard onto the battlefield tapped under your control. Then that player mills X cards."
+    }
+  ]
+}

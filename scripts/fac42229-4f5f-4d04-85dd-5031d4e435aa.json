@@ -1,0 +1,41 @@
+{
+  "name": "Sword of Body and Mind",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Protection from green",
+          "Protection from blue"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has protection from green and from blue."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        },
+        {
+          "mill": 10,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, you create a 2/2 green Wolf creature token and that player mills ten cards."
+    }
+  ]
+}

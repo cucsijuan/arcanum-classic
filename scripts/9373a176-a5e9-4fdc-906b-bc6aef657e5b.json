@@ -1,0 +1,36 @@
+{
+  "name": "Aether Inspector",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E} to create a Servo?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Servo",
+                "types": "Artifact Creature — Servo",
+                "power": 1,
+                "toughness": 1,
+                "colors": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}{E}. If you do, create a 1/1 colorless Servo artifact creature token."
+    }
+  ]
+}

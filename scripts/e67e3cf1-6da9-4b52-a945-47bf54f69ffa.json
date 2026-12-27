@@ -1,0 +1,47 @@
+{
+  "name": "Soulsworn Spirit",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "This creature can't be blocked."
+    },
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "When this creature enters, detain target creature an opponent controls."
+    }
+  ]
+}

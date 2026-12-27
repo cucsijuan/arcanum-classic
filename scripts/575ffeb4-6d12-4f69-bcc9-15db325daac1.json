@@ -1,0 +1,37 @@
+{
+  "name": "Archghoul of Thraben",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Zombie",
+            "controller": "you"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "lookAtTopRoutes": [
+            {
+              "filter": {
+                "subtype": "Zombie"
+              },
+              "to": "hand",
+              "reveal": true
+            },
+            {
+              "filter": {},
+              "to": "graveyard"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another Zombie you control dies, look at the top card of your library. If it's a Zombie card, you may reveal it and put it into your hand. If you don't put the card into your hand, you may put it into your graveyard."
+    }
+  ]
+}

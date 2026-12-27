@@ -1,0 +1,32 @@
+{
+  "name": "Verdant Eidolon",
+  "abilities": [
+    {
+      "cost": "{G}, sacrifice",
+      "effects": [
+        {
+          "addManaAnyColor": 3
+        }
+      ],
+      "text": "{G}, Sacrifice this creature: Add three mana of any one color."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "multicolored": true
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Return this card to your hand?",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a multicolored spell, you may return this card from your graveyard to your hand."
+    }
+  ]
+}

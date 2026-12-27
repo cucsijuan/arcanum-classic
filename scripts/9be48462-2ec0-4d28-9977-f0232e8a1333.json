@@ -1,0 +1,43 @@
+{
+  "name": "Clinging Mists",
+  "spell": {
+    "effects": [
+      {
+        "preventDamage": true,
+        "combatOnly": true
+      },
+      {
+        "if": {
+          "not": {
+            "life": 6
+          }
+        },
+        "then": [
+          {
+            "tap": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "attacking": true
+              }
+            }
+          },
+          {
+            "skipNextUntap": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any",
+                "attacking": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Prevent all combat damage that would be dealt this turn.\nFateful hour — If you have 5 or less life, tap all attacking creatures. Those creatures don't untap during their controller's next untap step."
+  }
+}

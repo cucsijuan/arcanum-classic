@@ -1,0 +1,43 @@
+{
+  "name": "Spiritmonger",
+  "abilities": [
+    {
+      "trigger": "dealsDamageTo",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature deals damage to a creature, put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "{B}",
+      "effects": [
+        {
+          "regenerate": "self"
+        }
+      ],
+      "text": "{B}: Regenerate this creature."
+    },
+    {
+      "cost": "{G}",
+      "effects": [
+        {
+          "chooseColor": true
+        },
+        {
+          "become": "self",
+          "setChosenColor": true
+        }
+      ],
+      "text": "{G}: This creature becomes the color of your choice until end of turn."
+    }
+  ]
+}

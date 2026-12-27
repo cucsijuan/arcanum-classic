@@ -1,0 +1,85 @@
+{
+  "name": "Archangel Avacyn // Avacyn, the Purifier",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "When Archangel Avacyn enters, creatures you control gain indestructible until end of turn."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "notSubtype": "Angel"
+      },
+      "effects": [
+        {
+          "atNextUpkeep": {
+            "effects": [
+              {
+                "transform": "self"
+              }
+            ],
+            "text": "Transform Archangel Avacyn."
+          }
+        }
+      ],
+      "text": "When a non-Angel creature you control dies, transform Archangel Avacyn at the beginning of the next upkeep."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Avacyn, the Purifier"
+        },
+        "effects": [
+          {
+            "simultaneously": [
+              {
+                "damage": 3,
+                "to": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any",
+                    "other": true
+                  }
+                }
+              },
+              {
+                "damage": 3,
+                "to": "opponents"
+              }
+            ]
+          }
+        ],
+        "text": "When this creature transforms into Avacyn, the Purifier, it deals 3 damage to each other creature and each opponent."
+      }
+    ]
+  }
+}

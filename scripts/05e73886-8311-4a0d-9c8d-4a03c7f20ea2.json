@@ -1,0 +1,51 @@
+{
+  "name": "Roost of Drakes",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Drake",
+            "types": "Creature — Drake",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, if it was kicked, create a 2/2 blue Drake creature token with flying."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "kicked": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Drake",
+            "types": "Creature — Drake",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a kicked spell, create a 2/2 blue Drake creature token with flying."
+    }
+  ]
+}

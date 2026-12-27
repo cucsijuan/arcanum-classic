@@ -1,0 +1,39 @@
+{
+  "name": "Blizzard Specter",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "That player returns a permanent they control to its owner's hand.",
+          "effects": [
+            {
+              "eachPlayer": [
+                {
+                  "choose": {
+                    "controller": "you"
+                  }
+                },
+                {
+                  "bounce": "chosen"
+                }
+              ],
+              "who": "triggeredPlayer"
+            }
+          ]
+        },
+        {
+          "text": "That player discards a card.",
+          "effects": [
+            {
+              "discard": 1,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, choose one —\n• That player returns a permanent they control to its owner's hand.\n• That player discards a card."
+    }
+  ]
+}

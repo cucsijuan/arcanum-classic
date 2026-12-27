@@ -1,0 +1,43 @@
+{
+  "name": "Showdown of the Skalds",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "exileTopPlayable": 4,
+          "chooseOne": false,
+          "untilNextTurn": true
+        }
+      ],
+      "text": "I — Exile the top four cards of your library. Until the end of your next turn, you may play those cards."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2,
+        3
+      ],
+      "effects": [
+        {
+          "wheneverYouCastThisTurn": {
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "counters": 1,
+                "what": "target"
+              }
+            ],
+            "text": "Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control."
+          }
+        }
+      ],
+      "text": "II, III — Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control."
+    }
+  ]
+}

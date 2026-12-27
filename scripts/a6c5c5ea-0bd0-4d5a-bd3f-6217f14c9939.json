@@ -1,0 +1,51 @@
+{
+  "name": "Piper of the Swarm",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Rat"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Rats you control have menace."
+    },
+    {
+      "cost": "{1}{B}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Rat",
+            "types": "Creature — Rat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "{1}{B}, {T}: Create a 1/1 black Rat creature token."
+    },
+    {
+      "cost": "{2}{B}{B}, {T}, sacrificeAny:Rat*3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "gainControl": "target"
+        }
+      ],
+      "text": "{2}{B}{B}, {T}, Sacrifice three Rats: Gain control of target creature."
+    }
+  ]
+}

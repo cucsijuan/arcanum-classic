@@ -1,0 +1,29 @@
+{
+  "name": "Disciple of the Vault",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "artifact"
+        ]
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "may": "Have the target opponent lose 1 life?",
+          "effects": [
+            {
+              "loseLife": 1,
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an artifact is put into a graveyard from the battlefield, you may have target opponent lose 1 life."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Inga Rune-Eyes",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 3
+        }
+      ],
+      "text": "When Inga Rune-Eyes enters, scry 3."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "if": {
+            "atLeast": "creaturesDiedThisTurn",
+            "value": 3
+          },
+          "then": [
+            {
+              "draw": 3
+            }
+          ]
+        }
+      ],
+      "text": "When Inga Rune-Eyes dies, draw three cards if three or more creatures died this turn."
+    }
+  ]
+}

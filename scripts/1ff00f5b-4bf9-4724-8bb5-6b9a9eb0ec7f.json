@@ -1,0 +1,39 @@
+{
+  "name": "Replicating Ring",
+  "tapForMana": "any",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "night"
+        },
+        {
+          "if": {
+            "counters": 8,
+            "kind": "night"
+          },
+          "then": [
+            {
+              "removeAllCounters": "self",
+              "kind": "night"
+            },
+            {
+              "tokens": 8,
+              "token": {
+                "name": "Replicated Ring",
+                "types": "Snow Artifact",
+                "colors": [],
+                "tapForMana": "any",
+                "text": "{T}: Add one mana of any color."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a night counter on this artifact. Then if it has eight or more night counters on it, remove all of them and create eight colorless snow artifact tokens named Replicated Ring with \"{T}: Add one mana of any color.\""
+    }
+  ]
+}

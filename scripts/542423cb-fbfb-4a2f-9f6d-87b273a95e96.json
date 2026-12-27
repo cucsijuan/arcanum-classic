@@ -1,0 +1,59 @@
+{
+  "name": "Ajani, Valiant Protector",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "+2: Put two +1/+1 counters on up to one target creature."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Reveal cards from the top of your library until you reveal a creature card. Put that card into your hand and the rest on the bottom of your library in a random order."
+    },
+    {
+      "cost": "-11",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": "life",
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "−11: Put X +1/+1 counters on target creature, where X is your life total. That creature gains trample until end of turn."
+    }
+  ]
+}

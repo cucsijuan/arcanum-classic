@@ -1,0 +1,47 @@
+{
+  "name": "Wasitora, Nekoru Queen",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "triggeredPlayer"
+        },
+        {
+          "if": {
+            "lessThan": [
+              "sacrificedThisWay",
+              1
+            ]
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Cat Dragon",
+                "types": "Creature — Cat Dragon",
+                "power": 3,
+                "toughness": 3,
+                "colors": [
+                  "B",
+                  "R",
+                  "G"
+                ],
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Wasitora deals combat damage to a player, that player sacrifices a creature of their choice. If the player can't, you create a 3/3 black, red, and green Cat Dragon creature token with flying."
+    }
+  ]
+}

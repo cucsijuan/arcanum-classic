@@ -1,0 +1,35 @@
+{
+  "name": "Midnight Oil",
+  "entersWithCounters": 7,
+  "entersWithCounterKind": "hour",
+  "yourMaximumHandSizeFrom": {
+    "counters": "hour"
+  },
+  "abilities": [
+    {
+      "trigger": "eachDrawStep",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "removeCounters": 2,
+          "what": "self",
+          "kind": "hour"
+        }
+      ],
+      "text": "At the beginning of your draw step, draw an additional card and remove two hour counters from this enchantment."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever you discard a card, you lose 1 life."
+    }
+  ]
+}

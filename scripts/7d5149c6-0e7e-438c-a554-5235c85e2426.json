@@ -1,0 +1,52 @@
+{
+  "name": "Metallurgic Summonings",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "power": 0,
+            "toughness": 0,
+            "colors": []
+          },
+          "size": {
+            "manaValue": "triggered"
+          }
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, create an X/X colorless Construct artifact creature token, where X is that spell's mana value."
+    },
+    {
+      "cost": "{3}{U}{U}, exile",
+      "activateIf": {
+        "control": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "count": 6
+      },
+      "effects": [
+        {
+          "returnFromGraveyardAll": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "{3}{U}{U}, Exile this enchantment: Return all instant and sorcery cards from your graveyard to your hand. Activate only if you control six or more artifacts."
+    }
+  ]
+}

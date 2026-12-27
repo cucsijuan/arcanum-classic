@@ -1,0 +1,54 @@
+{
+  "name": "Tyrite Sanctum",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "supertype": "legendary"
+          },
+          "text": "target legendary creature"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addSubtypes": [
+            "God"
+          ],
+          "permanent": true
+        },
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "{2}, {T}: Target legendary creature becomes a God in addition to its other types. Put a +1/+1 counter on it."
+    },
+    {
+      "cost": "{4}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "God"
+          },
+          "text": "target God"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "indestructible"
+        }
+      ],
+      "text": "{4}, {T}, Sacrifice this land: Put an indestructible counter on target God."
+    }
+  ]
+}

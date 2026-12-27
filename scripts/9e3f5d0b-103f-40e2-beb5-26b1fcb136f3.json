@@ -1,0 +1,26 @@
+{
+  "name": "Shrieking Affliction",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "all": [
+          "triggeredPlayerIsOpponent",
+          {
+            "not": {
+              "atLeast": "triggeredPlayerHandSize",
+              "value": 2
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each opponent's upkeep, if that player has one or fewer cards in hand, they lose 3 life."
+    }
+  ]
+}

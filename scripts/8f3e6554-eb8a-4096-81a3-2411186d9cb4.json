@@ -1,0 +1,40 @@
+{
+  "name": "Covetous Castaway // Ghostly Castigator",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "mill": 3
+        }
+      ],
+      "text": "When this creature dies, mill three cards."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "enters",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "text": "up to three target cards from your graveyard",
+            "upTo": 3
+          }
+        ],
+        "effects": [
+          {
+            "may": "Shuffle the target cards into your library?",
+            "effects": [
+              {
+                "shuffleIntoLibrary": "eachTarget"
+              }
+            ]
+          }
+        ],
+        "text": "When this creature enters, you may shuffle up to three target cards from your graveyard into your library."
+      }
+    ]
+  }
+}

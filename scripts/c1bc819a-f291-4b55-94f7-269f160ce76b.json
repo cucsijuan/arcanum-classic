@@ -1,0 +1,33 @@
+{
+  "name": "Luminate Primordial",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "perPlayer": true,
+          "text": "up to one target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        },
+        {
+          "forEachTarget": [
+            {
+              "gainLife": {
+                "power": "target"
+              },
+              "who": "targetController"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, for each opponent, exile up to one target creature that player controls and that player gains life equal to its power."
+    }
+  ]
+}

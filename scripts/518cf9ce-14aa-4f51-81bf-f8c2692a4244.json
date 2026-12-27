@@ -1,0 +1,44 @@
+{
+  "name": "To the Slaughter",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "if": {
+          "cardTypesInGraveyard": 4
+        },
+        "then": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "who": "target",
+            "and": {
+              "types": [
+                "planeswalker"
+              ]
+            }
+          }
+        ],
+        "else": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ]
+            },
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player sacrifices a creature or planeswalker of their choice.\nDelirium — If there are four or more card types among cards in your graveyard, instead that player sacrifices a creature and a planeswalker of their choice."
+  }
+}

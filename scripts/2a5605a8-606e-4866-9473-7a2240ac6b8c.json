@@ -1,0 +1,33 @@
+{
+  "name": "Vexing Scuttler",
+  "emerge": "{6}{U}",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell, you may return target instant or sorcery card from your graveyard to your hand."
+    }
+  ]
+}

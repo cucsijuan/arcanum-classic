@@ -1,0 +1,47 @@
+{
+  "name": "Mask of Immolation",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        },
+        {
+          "attach": "created"
+        }
+      ],
+      "text": "When this Equipment enters, create a 1/1 red Elemental creature token, then attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "grants": [
+          {
+            "cost": "sacrifice",
+            "targets": [
+              "any"
+            ],
+            "effects": [
+              {
+                "damage": 1,
+                "to": "target"
+              }
+            ],
+            "text": "Sacrifice this creature: It deals 1 damage to any target."
+          }
+        ]
+      },
+      "text": "Equipped creature has \"Sacrifice this creature: It deals 1 damage to any target.\""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Redcap Melee",
+  "spell": {
+    "targets": [
+      "creatureOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "damage": 4,
+        "to": "target"
+      },
+      {
+        "if": {
+          "all": [
+            {
+              "atLeast": "damagedThisWay",
+              "value": 1
+            },
+            {
+              "not": {
+                "target": "target",
+                "is": {
+                  "colors": [
+                    "R"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "then": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "land"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Redcap Melee deals 4 damage to target creature or planeswalker. If a nonred permanent is dealt damage this way, you sacrifice a land."
+  }
+}

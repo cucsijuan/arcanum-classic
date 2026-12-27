@@ -1,0 +1,34 @@
+{
+  "name": "Mikaeus, the Unhallowed",
+  "abilities": [
+    {
+      "trigger": "creatureDealsDamageToYou",
+      "filter": {
+        "subtype": "Human"
+      },
+      "effects": [
+        {
+          "destroy": "triggered"
+        }
+      ],
+      "text": "Whenever a Human deals damage to you, destroy it."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "notSubtype": "Human"
+        },
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Undying"
+        ]
+      },
+      "text": "Other non-Human creatures you control get +1/+1 and have undying."
+    }
+  ]
+}

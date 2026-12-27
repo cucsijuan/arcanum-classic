@@ -1,0 +1,39 @@
+{
+  "name": "Bounty of the Luxa",
+  "abilities": [
+    {
+      "trigger": "precombatMain",
+      "effects": [
+        {
+          "removeCounters": {
+            "counters": "flood"
+          },
+          "what": "self",
+          "kind": "flood"
+        },
+        {
+          "if": {
+            "atLeast": "countersRemovedThisWay",
+            "value": 1
+          },
+          "then": [
+            {
+              "addMana": "{C}{G}{U}"
+            }
+          ],
+          "else": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "flood"
+            },
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your first main phase, remove all flood counters from this enchantment. If no counters were removed this way, put a flood counter on this enchantment and draw a card. Otherwise, add {C}{G}{U}."
+    }
+  ]
+}

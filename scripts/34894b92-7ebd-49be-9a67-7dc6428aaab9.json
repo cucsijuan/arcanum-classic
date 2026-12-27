@@ -1,0 +1,22 @@
+{
+  "name": "Defiler of Souls",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "triggeredPlayer",
+          "filter": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ],
+            "monocolored": true
+          }
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player sacrifices a monocolored creature of their choice."
+    }
+  ]
+}

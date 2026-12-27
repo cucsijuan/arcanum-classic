@@ -53,9 +53,25 @@ prints, then commit the file with the set. A new set changes which cards the nic
 (official collation percentages; printings by collector number, foil and showcase treatments as printed). Write down any ratio that had
 to be derived from published numbers. Check the packs: every sheet non-empty, the right pack size, no unsupported card.
 
+A set code that Windows keeps for a device (`con`, `prn`, `aux`, `nul`) names its files with an underscore: `sets/con_.json`,
+`ratings/con_.json` and `tools/themes/con_.json`. The `code` inside the files stays `con`. The tools and the game add the underscore
+themselves, so nothing else changes.
+
 A booster kind (under `boosters`, e.g. `collector`) may give its own `"pack": {"image": ..., "seals": [top, bottom]}` like the set's
 pack, when its picture differs. Measure the seals on that picture: the crimped top and bottom ends, as fractions of the picture
 height. Without them the defaults are 0.07 and 0.06. A kind without its own pack uses the set's.
+
+A booster sold in another shape than a pack (a hanging card, say) gives a `"front"` in its `pack` instead of a picture of the whole
+pack: `"front": {"color": "#rrggbb", "parts": [{"from": [left, top, width, height], "to": [left, top, width, height], "fade": 0.078}]}`.
+The game lays each part, in order, over the color. `from` is in fractions of the picture as downloaded, `to` in fractions of the
+pack's front, which is 0.56 as wide as tall; the game draws the crimped ends (the top 12.3% and bottom 10.3%). `fade` softens a
+part's edges, as a fraction of the front's width; an edge on the pack's side isn't faded. Don't give `seals` with a `front`. The
+`premium` kind of `sets/ala.json` is the example.
+
+A booster kind sold under a name of its own (a block's booster, listed apart from the set's boosters in the price guide) may give
+`"marketProduct"`: the product's name in the price guide. `tools/mart_prices.py` reads it to find the kind's price. Without it, the
+script looks for the set's booster by its name. The `premium` kind of `sets/ala.json` is the example: all foil, with sheets from the
+block's three sets, sold as "Alara Block All-Foil Booster".
 
 A booster kind may give `"variants"` instead of `"slots"`: a list of `{"weight": n, "slots": [...]}`, one of which each booster
 opened rolls by weight (`weight` defaults to 1). A themed booster (the `jumpstart` kind) has one variant per theme, and each
@@ -132,7 +148,7 @@ mythics, or a share with an alternate-treatment rare, or with a land of a specia
 It re-weights the slot shares from the public collation data, and solves for the slot share that gives the published booster-wide
 figure. The booster's `description` says which of these odds were derived this way, and gives the published figure each one was solved from.
 
-A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. A ripple foil printing is marked the same way. Other special foils (such as facet or double rainbow) are shown as traditional foils.
+A fracture foil printing needs no flag. The importer marks it from its `promo_types`, and it has its own collector number. Every special foil listed in the game's `SpecialFoils.cs` is marked the same way, by its own promo kind in `promo_types`. A new treatment has to be added there (see `docs/engine-map.md`, Special foils). One that isn't there shows as a traditional foil.
 
 Echoed and other paired cards: a sheet lists its pairs as `"pairs": [["Card A", "Card B"], ...]` (two names per pair, both on that
 sheet). A slot with `"pair": true` gives both cards of one pair per pick, so its `"count"` is the number of pairs and the slot holds
@@ -149,6 +165,13 @@ ARCANUM_MODULE_PATH=$PWD ARCANUM_BOOSTER_SET=<code> ARCANUM_CARD_FILE="$CARDS" \
 
 `ARCANUM_MODULE_PATH` must be absolute. The tests in this section and in section 9 read the card data from `ARCANUM_CARD_FILE`, which is
 `$CARDS` from the top of this page. They do not use the game's user data folder.
+
+Print runs: a set that the print-run research doesn't cover (m11, m12) uses random sheets, as m10 does. m13, m14 and m15 use the US
+print runs, with each common layout's share and the foil's kind (a common or basic land 60%, an uncommon 25%, a rare or mythic
+rare 15%) derived and disclosed in the booster's `description`.
+
+ala uses the US print runs too. The share of each common layout is derived so that every common but the short-printed one appears
+equally often, and the booster's `description` says so. con and arb aren't covered by the research, so they use random sheets.
 
 ## 5. Scenes
 
@@ -177,11 +200,14 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
      left out. A creature type that the archetype's decks play heavily is its tribe: its creatures and the cards naming it get a bonus.
   A set without 17Lands public data (m19, ori, m10; step 7 comes first, since an old set can have public data after all) gets its decks from a ratings file made by hand (a JSON object of card name
   to rating, from draftsim.com pick orders for m19 and ori; m10 uses an expert review's per-color pick order), passed with
-  `--ratings <json> --archetypes WU,UB,... --source <text>`. Its theme file, `tools/themes/<code>.json` (archetype -> note, card text
+  `--ratings <json> --archetypes WU,UB,... --source <text>`. `--max-color N --max-colorless N` of `tools/build_archetype_decks.py` limit the copies of one color's cards and of colorless cards, so a pair's deck really plays both colors (16 and 10 were used for som, mbs and roe). For a set without public data or pick order, the ratings can come from the bot-draft grades in `ratings/<code>.json`, ranked by win rate (shrunk toward the mean for cards with few games). Its theme file, `tools/themes/<code>.json` (archetype -> note, card text
   regex and creature types, from the set's two-color signpost cards; m10 has none, so its themes follow each color pair's shared
   mechanics), is passed with `--themes <json>`. Cards matching a theme get a bonus, and the deck header prints the theme's note.
   A stats file may carry a `source` field, which the deck header names instead of the 17Lands line. fra's `archetypes.fra.json` is made
   from 17Lands card data per archetype (the set has no public game data yet), so its 13 decks are built like the data sets' decks.
+- A set made around three-color groups gets one archetype deck per group, not per color pair. The Alara block (ala, con, arb) has
+  five groups: WUG, WUB, UBR, BRG and WRG, so `decks/ala-wug.txt`, `decks/ala-wub.txt` and so on.
+  `tools/build_archetype_decks.py --lands-from <set>` adds four copies of each land of that set that taps for exactly the archetype's three colors, or sacrifices itself to find a basic of exactly those colors (the con and arb decks use the lands of ala); the basic lands fill the rest. Only with `--ratings` (a set without game data) do the gold-card bonus and the minimum apply: a card of two or more of the archetype's colors scores 0.03 higher (`GOLD_BONUS`), and each color the spells need gets at least four basic lands (`MIN_BASICS`).
 - Competitive Standard decks: `decks/std-<archetype>.txt` (no set code), made by hand from a current tournament meta list. Cards the game
   doesn't support yet are replaced by a card that does the same job in that deck's plan (found by searching for cards with the same
   effect), at a close cost and in the deck's colors, not just any card of the color. Each file's header lists the replacements.
@@ -197,13 +223,22 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
   sold as one 40-card deck is `decks/<code>-welcome-<color>.txt`. A Welcome Deck sold as two 30-card half-decks (the box's color
   plus one of the other four colors) is one 60-card file per pair, `decks/<code>-welcome-<color1>-<color2>.txt`, with the colors in
   white, blue, black, red, green order. Every pair is equally likely, which matches the box: its color is uniform and the other half
-  is uniform among the four. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so
+  is uniform among the four. Sample Decks given in two versions per color (A and B) are ten pairs per version, one file for each pair
+  and version: `decks/<code>-welcome-<color1>-<color2>-a.txt` and `-b.txt`. Theme decks are sold in the career store at their retail price. Welcome Decks are free in real life, so
   they are not sold: they are listed in `career/career.json` as `giftDecks` (see *Career*), one entry per file.
   Intro Packs (a 41-card deck sold with a booster) are `decks/<code>-theme-<name>.txt` like theme decks. List each one in the career
   precons with `"boosters": 1, "boosterSet": "<code>"` and its retail price, so the store sells the deck with its booster.
   Event Decks (a 60-card deck with a 15-card sideboard, sold alone) are `decks/<code>-theme-<name>.txt` with a `Sideboard` section, listed
   in the career precons with their retail price and no booster.
+  Booster Battle Packs are sold as one career entry with two boosters. Return to Ravnica and Gatecrash have `decks/<set>-battle-<guild>.txt` decks of 22 cards with a `# format: booster-battle` line, and use `"pick": 2` of five of them. Magic 2013 has five 20-card decks `decks/m13-battle-<colors>.txt`, sold in the five pairs seen in opened packs (`"contents"`). Magic 2012 has ten 10-card halves `decks/packs/m12-battle-<color>-<a|b>.txt`, each pack holding four halves of four different colors (`"contents"`). The pack structure of each product is in the `sealedProduct` entry of the set's file at mtgjson.com.
   The MTGJSON lists of Intro Packs and Event Decks can name older cards from outside the set. Those cards need scripts too.
+- Completeness check, once the set is finished: compare the official deck lists of the set code, by deck type (Commander, Intro Pack,
+  Planeswalker Deck, Clash Pack, Starter Kit, Theme Deck, Welcome Deck or Sample Deck), with `decks/`, and add every missing deck with
+  its `career/career.json` entry. Precons go to `precons` with their real price (an Intro Pack with its booster, as above). Commander
+  decks also go to the commander night's `decks`. Welcome Decks go to `giftDecks`, the 30-card ones as their ten pairs. A new name
+  prefix in `matchmaking` `deckPower` gives starter decks 1 and tournament decks 3; other decks get 2 without an entry. The
+  non-Commander decks also go to the casual night's `decks`. Not counted: bundle land packs, digital-only decks and the deck
+  builder's toolkits.
 
 ## 7. Draft ratings
 
@@ -253,7 +288,7 @@ decks go to `giftDecks`, the free decks a prize with `giftDeck` gives (the Satur
 
 The store sells a booster kind only when `boosterPrices` has a price for it (`set` and `collector` are the usual kinds). A new kind
 needs its entry there, or it is not sold. The `jumpstart` kind is priced at 450, like a Play Booster, since the real product has the
-same retail price.
+same retail price. The `premium` kind of the Alara block (`ala`) is priced at 1199, its real price.
 
 ### Career texts
 

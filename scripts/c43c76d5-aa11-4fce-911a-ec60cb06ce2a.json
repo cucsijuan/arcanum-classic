@@ -1,0 +1,73 @@
+{
+  "name": "Kabira Vindicator",
+  "abilities": [
+    {
+      "cost": "{2}{W}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {2}{W}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 2,
+          "kind": "level",
+          "atMost": 4
+        },
+        "setPower": 3,
+        "setToughness": 6
+      },
+      "text": "LEVEL 2-4: 3/6"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          1,
+          1
+        ],
+        "while": {
+          "counters": 2,
+          "kind": "level",
+          "atMost": 4
+        }
+      },
+      "text": "LEVEL 2-4: Other creatures you control get +1/+1."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        },
+        "setPower": 4,
+        "setToughness": 8
+      },
+      "text": "LEVEL 5+: 4/8"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          2,
+          2
+        ],
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        }
+      },
+      "text": "LEVEL 5+: Other creatures you control get +2/+2."
+    }
+  ]
+}

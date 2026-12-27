@@ -1,0 +1,46 @@
+{
+  "name": "Godsend",
+  "opponentsCantCastExiledName": true,
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Equipped creature gets +3/+3."
+    },
+    {
+      "trigger": "equippedBlocksOrBlocked",
+      "batched": true,
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ]
+          },
+          "among": "batch",
+          "optional": true
+        },
+        {
+          "exile": "chosen",
+          "linked": true
+        }
+      ],
+      "text": "Whenever equipped creature blocks or becomes blocked by one or more creatures, you may exile one of those creatures."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Your opponents can't cast spells with the same name as a card exiled with Godsend."
+    }
+  ]
+}

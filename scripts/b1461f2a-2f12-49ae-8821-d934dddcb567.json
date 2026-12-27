@@ -1,0 +1,32 @@
+{
+  "name": "Notorious Throng",
+  "prowl": "{5}{U}",
+  "spell": {
+    "effects": [
+      {
+        "tokens": "damageToOpponentsThisTurn",
+        "token": {
+          "name": "Faerie Rogue",
+          "types": "Creature — Faerie Rogue",
+          "power": 1,
+          "toughness": 1,
+          "colors": [
+            "B"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      },
+      {
+        "if": "prowled",
+        "then": [
+          {
+            "extraTurn": true
+          }
+        ]
+      }
+    ],
+    "text": "Create X 1/1 black Faerie Rogue creature tokens with flying, where X is the damage dealt to your opponents this turn. If this spell's prowl cost was paid, take an extra turn after this one."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Moonlit Scavengers",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "types": [
+            "artifact",
+            "enchantment"
+          ]
+        }
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, if you control an artifact or enchantment, return target creature an opponent controls to its owner's hand."
+    }
+  ]
+}

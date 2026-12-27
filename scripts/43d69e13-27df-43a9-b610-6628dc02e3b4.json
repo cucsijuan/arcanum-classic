@@ -1,0 +1,32 @@
+{
+  "name": "Psychic Miasma",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "discard": 1,
+        "who": "target"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "discarded": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "thisSpellToHand": true
+          }
+        ]
+      }
+    ],
+    "text": "Target player discards a card. If a land card is discarded this way, return Psychic Miasma to its owner's hand."
+  }
+}

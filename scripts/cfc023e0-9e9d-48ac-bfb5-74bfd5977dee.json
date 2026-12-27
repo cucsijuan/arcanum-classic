@@ -1,0 +1,41 @@
+{
+  "name": "Alpha Brawl",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "bite": "target",
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "controlledBy": "targetController",
+          "exceptTargets": true
+        }
+      },
+      {
+        "eachDealsDamageEqualToPower": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "controlledBy": "targetController",
+          "exceptTargets": true
+        },
+        "to": "target"
+      }
+    ],
+    "text": "Target creature an opponent controls deals damage equal to its power to each other creature that player controls, then each of those creatures deals damage equal to its power to that creature."
+  }
+}

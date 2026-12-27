@@ -1,0 +1,46 @@
+{
+  "name": "Shackles of Treachery",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "become": "target",
+        "keywords": [
+          "Haste"
+        ],
+        "abilities": [
+          {
+            "trigger": "dealsDamage",
+            "targets": [
+              {
+                "kind": "permanent",
+                "controller": "any",
+                "filter": {
+                  "subtype": "Equipment",
+                  "attachedToThis": true
+                },
+                "text": "target Equipment attached to this creature"
+              }
+            ],
+            "effects": [
+              {
+                "destroy": "target"
+              }
+            ],
+            "text": "Whenever this creature deals damage, destroy target Equipment attached to it."
+          }
+        ]
+      }
+    ],
+    "text": "Gain control of target creature until end of turn. Untap that creature. Until end of turn, it gains haste and \"Whenever this creature deals damage, destroy target Equipment attached to it.\""
+  }
+}

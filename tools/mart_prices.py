@@ -95,7 +95,7 @@ def booster_name_matches(name, kind):
     if any(word in n for word in BOOSTER_SKIP):
         return False
     if kind is None:
-        return "booster" in n and not any(k in n for k in ("collector", "set booster", "jumpstart"))
+        return "booster" in n and not any(k in n for k in ("collector", "set booster", "jumpstart", "premium"))
     return f"{kind} booster" in n
 
 
@@ -121,9 +121,11 @@ def booster_prices(market_ids):
         # A set's singles may sit in several of the guide's expansions (its extras apart): the boosters are in one of them.
         rank = {e: i for i, e in enumerate(sorted(expansions, key=expansions.get, reverse=True))}
         for kind in [None] + sorted((definition.get("boosters") or {}).keys()):
-            matches = [p for p in products if p["idExpansion"] in rank and booster_name_matches(p["name"], kind)]
+            # A booster kind sold under a name of its own (a block's booster, listed apart from the set) gives it as "marketProduct".
+            own = ((definition.get("boosters") or {}).get(kind) or {}).get("marketProduct")
+            matches = [p for p in products if (p["name"] == own if own else p["idExpansion"] in rank and booster_name_matches(p["name"], kind))]
             # The plain booster: a play booster, else a draft booster, else the set's only booster.
-            matches.sort(key=lambda p: (rank[p["idExpansion"]], 0 if "play booster" in p["name"].lower() else 1 if "draft booster" in p["name"].lower() else 2, len(p["name"])))
+            matches.sort(key=lambda p: (rank.get(p["idExpansion"], 0), 0 if "play booster" in p["name"].lower() else 1 if "draft booster" in p["name"].lower() else 2, len(p["name"])))
             price = None
             for product in matches:
                 g = guide.get(product["idProduct"], {})

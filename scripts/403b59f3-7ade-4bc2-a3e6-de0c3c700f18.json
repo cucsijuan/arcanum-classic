@@ -1,0 +1,28 @@
+{
+  "name": "Turntimber Symbiosis // Turntimber, Serpentine Wood",
+  "spell": {
+    "effects": [
+      {
+        "lookAtTop": 7,
+        "take": 1,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "to": "battlefield",
+        "enterCountersIf": {
+          "count": 3,
+          "if": {
+            "maxManaValue": 3
+          }
+        }
+      }
+    ],
+    "text": "Look at the top seven cards of your library. You may put a creature card from among them onto the battlefield. If that card has mana value 3 or less, it enters with three additional +1/+1 counters on it. Put the rest on the bottom of your library in a random order."
+  },
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}

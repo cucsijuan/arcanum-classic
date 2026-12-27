@@ -16,8 +16,15 @@
           "mayPayX": "Pay {X} to put X +1/+1 counters on this creature?",
           "effects": [
             {
-              "counters": "X",
-              "what": "self"
+              "whenYouDo": {
+                "amount": "X",
+                "effects": [
+                  {
+                    "counters": "triggerAmount",
+                    "what": "self"
+                  }
+                ]
+              }
             }
           ]
         }

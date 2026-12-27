@@ -1,0 +1,52 @@
+{
+  "name": "Kari Zev's Expertise",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "subtype": "Vehicle"
+            }
+          ]
+        },
+        "text": "target creature or Vehicle"
+      }
+    ],
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "castFromHandFree": {
+          "not": [
+            "land"
+          ]
+        },
+        "maxManaValue": 2
+      }
+    ],
+    "text": "Gain control of target creature or Vehicle until end of turn. Untap it. It gains haste until end of turn.\nYou may cast a spell with mana value 2 or less from your hand without paying its mana cost."
+  }
+}

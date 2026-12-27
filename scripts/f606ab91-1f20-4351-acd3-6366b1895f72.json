@@ -1,0 +1,39 @@
+{
+  "name": "Mindreaver",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileTop": 3,
+          "who": "target",
+          "linked": true
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, exile the top three cards of target player's library."
+    },
+    {
+      "cost": "{U}{U}, sacrifice",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "any",
+          "filter": {
+            "sameNameAsExiledWithSource": true
+          },
+          "text": "target spell with the same name as a card exiled with this creature"
+        }
+      ],
+      "effects": [
+        {
+          "counter": "target"
+        }
+      ],
+      "text": "{U}{U}, Sacrifice this creature: Counter target spell with the same name as a card exiled with this creature."
+    }
+  ]
+}

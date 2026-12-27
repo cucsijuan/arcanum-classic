@@ -1,0 +1,30 @@
+{
+  "name": "Vendetta",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "notColors": [
+            "B"
+          ]
+        },
+        "text": "target nonblack creature"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target",
+        "noRegeneration": true
+      },
+      {
+        "loseLife": {
+          "toughness": "target"
+        },
+        "who": "you"
+      }
+    ],
+    "text": "Destroy target nonblack creature. It can't be regenerated. You lose life equal to that creature's toughness."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Civilized Scholar // Homicidal Brute",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "discarded": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "untap": "self"
+            },
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Draw a card, then discard a card. If a creature card is discarded this way, untap this creature, then transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "endStep",
+        "if": {
+          "not": "attackedThisTurn"
+        },
+        "effects": [
+          {
+            "tap": "self"
+          },
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of your end step, if this creature didn't attack this turn, tap this creature, then transform it."
+      }
+    ]
+  }
+}

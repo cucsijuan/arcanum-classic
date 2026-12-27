@@ -1,0 +1,79 @@
+{
+  "name": "Deathrite Shaman",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "target land card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Exile target land card from a graveyard. Add one mana of any color."
+    },
+    {
+      "cost": "{B}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        }
+      ],
+      "text": "{B}, {T}: Exile target instant or sorcery card from a graveyard. Each opponent loses 2 life."
+    },
+    {
+      "cost": "{G}, {T}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "{G}, {T}: Exile target creature card from a graveyard. You gain 2 life."
+    }
+  ]
+}

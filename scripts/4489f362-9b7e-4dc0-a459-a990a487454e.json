@@ -1,0 +1,28 @@
+{
+  "name": "Absorb Identity",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "may": "Have Shapeshifters you control become copies of that creature until end of turn?",
+        "effects": [
+          {
+            "becomeCopy": {
+              "each": {
+                "subtype": "Shapeshifter",
+                "controller": "you"
+              }
+            },
+            "target": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand. You may have Shapeshifters you control become copies of that creature until end of turn."
+  }
+}

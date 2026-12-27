@@ -1,0 +1,55 @@
+{
+  "name": "Chemister's Trick",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          -2,
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "attacksThisTurnIfAble": "target"
+      }
+    ],
+    "text": "Target creature you don't control gets -2/-0 until end of turn and attacks this turn if able."
+  },
+  "overload": "{3}{U}{R}",
+  "overloaded": {
+    "effects": [
+      {
+        "pump": [
+          -2,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent"
+          }
+        }
+      },
+      {
+        "attacksThisTurnIfAble": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent"
+          }
+        }
+      }
+    ],
+    "text": "Each creature you don't control gets -2/-0 until end of turn and attacks this turn if able."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Tidebinder Mage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "colors": [
+              "R",
+              "G"
+            ]
+          },
+          "text": "target red or green creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "doesntUntapWhileYouControlSource": "target"
+        }
+      ],
+      "text": "When this creature enters, tap target red or green creature an opponent controls. That creature doesn't untap during its controller's untap step for as long as you control this creature."
+    }
+  ]
+}

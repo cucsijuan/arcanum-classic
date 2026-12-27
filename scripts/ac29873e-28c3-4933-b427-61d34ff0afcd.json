@@ -1,0 +1,50 @@
+{
+  "name": "Jace, Unraveler of Secrets",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "scry": 1
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "+1: Scry 1, then draw a card."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "−2: Return target creature to its owner's hand."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Jace, Unraveler of Secrets emblem",
+          "abilities": [
+            {
+              "trigger": "opponentCastsSpell",
+              "nth": 1,
+              "effects": [
+                {
+                  "counter": "triggered"
+                }
+              ],
+              "text": "Whenever an opponent casts their first spell each turn, counter that spell."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"Whenever an opponent casts their first spell each turn, counter that spell.\""
+    }
+  ]
+}

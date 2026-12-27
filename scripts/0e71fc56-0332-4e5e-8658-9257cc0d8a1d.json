@@ -1,0 +1,49 @@
+{
+  "name": "Steel Sabotage",
+  "spell": {
+    "text": "Choose one — • Counter target artifact spell. • Return target artifact to its owner's hand.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Counter target artifact spell.",
+        "targets": [
+          {
+            "kind": "spell",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact spell"
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return target artifact to its owner's hand.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

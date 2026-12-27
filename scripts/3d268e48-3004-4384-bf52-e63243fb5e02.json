@@ -1,0 +1,55 @@
+{
+  "name": "Magda, Brazen Outlaw",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Dwarf",
+          "other": true
+        },
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Other Dwarves you control get +1/+0."
+    },
+    {
+      "trigger": "permanentBecomesTapped",
+      "filter": {
+        "subtype": "Dwarf",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever a Dwarf you control becomes tapped, create a Treasure token."
+    },
+    {
+      "cost": "sacrificeAny:Treasure*5",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "types": [
+                  "artifact"
+                ]
+              },
+              {
+                "subtype": "Dragon"
+              }
+            ]
+          },
+          "count": 1,
+          "to": "battlefield"
+        }
+      ],
+      "text": "Sacrifice five Treasures: Search your library for an artifact or Dragon card, put that card onto the battlefield, then shuffle."
+    }
+  ]
+}

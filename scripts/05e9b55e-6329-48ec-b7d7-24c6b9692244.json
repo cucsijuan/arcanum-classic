@@ -1,0 +1,60 @@
+{
+  "name": "Nicol Bolas, Planeswalker",
+  "abilities": [
+    {
+      "cost": "+3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "+3: Destroy target noncreature permanent."
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "gainControl": "target"
+        }
+      ],
+      "text": "−2: Gain control of target creature."
+    },
+    {
+      "cost": "-9",
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "damage": 7,
+          "to": "target"
+        },
+        {
+          "discard": 7,
+          "who": "targetPlayerOrController"
+        },
+        {
+          "sacrifice": 7,
+          "filter": {},
+          "who": "targetPlayerOrController"
+        }
+      ],
+      "text": "−9: Nicol Bolas deals 7 damage to target player or planeswalker. That player or that planeswalker's controller discards seven cards, then sacrifices seven permanents of their choice."
+    }
+  ]
+}

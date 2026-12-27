@@ -1,0 +1,29 @@
+{
+  "name": "Throne of Makindi",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{1}, {T}: Put a charge counter on this land."
+    },
+    {
+      "cost": "{T}, removeCounters:1:charge",
+      "effects": [
+        {
+          "addManaAnyColor": 2,
+          "onlyFor": {
+            "kicked": true
+          }
+        }
+      ],
+      "text": "{T}, Remove a charge counter from this land: Add two mana of any one color. Spend this mana only to cast kicked spells."
+    }
+  ]
+}

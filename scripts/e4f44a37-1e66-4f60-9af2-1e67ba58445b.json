@@ -1,0 +1,32 @@
+{
+  "name": "Gore Vassal",
+  "abilities": [
+    {
+      "cost": "sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target",
+          "kind": "-1/-1"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "minToughness": 1
+            }
+          },
+          "then": [
+            {
+              "regenerate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Sacrifice this creature: Put a -1/-1 counter on target creature. Then if that creature's toughness is 1 or greater, regenerate it."
+    }
+  ]
+}

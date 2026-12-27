@@ -1,0 +1,58 @@
+{
+  "name": "Tezzeret, Master of Metal",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "artifact"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Reveal cards from the top of your library until you reveal an artifact card. Put that card into your hand and the rest on the bottom of your library in a random order."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "loseLife": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "who": "target"
+        }
+      ],
+      "text": "−3: Target opponent loses life equal to the number of artifacts you control."
+    },
+    {
+      "cost": "-8",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "gainControl": {
+            "each": {
+              "types": [
+                "artifact",
+                "creature"
+              ]
+            },
+            "controlledBy": "target"
+          }
+        }
+      ],
+      "text": "−8: Gain control of all artifacts and creatures target opponent controls."
+    }
+  ]
+}

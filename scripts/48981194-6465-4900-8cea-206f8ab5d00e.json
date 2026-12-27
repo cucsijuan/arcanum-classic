@@ -1,0 +1,36 @@
+{
+  "name": "Feed the Pack",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a nontoken creature to create Wolves?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ],
+              "token": false
+            }
+          },
+          "effects": [
+            {
+              "tokens": "sacrificedToughness",
+              "token": {
+                "name": "Wolf",
+                "types": "Creature — Wolf",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may sacrifice a nontoken creature. If you do, create X 2/2 green Wolf creature tokens, where X is the sacrificed creature's toughness."
+    }
+  ]
+}

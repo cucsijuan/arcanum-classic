@@ -1,0 +1,60 @@
+{
+  "name": "Sorin, Grim Nemesis",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "revealTop": {},
+          "effects": [
+            {
+              "bounce": "found"
+            },
+            {
+              "loseLife": "foundManaValue",
+              "who": "opponents"
+            }
+          ]
+        }
+      ],
+      "text": "+1: Reveal the top card of your library and put that card into your hand. Each opponent loses life equal to its mana value."
+    },
+    {
+      "cost": "-X",
+      "targets": [
+        "creatureOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "damage": "X",
+          "to": "target"
+        },
+        {
+          "gainLife": "X"
+        }
+      ],
+      "text": "−X: Sorin deals X damage to target creature or planeswalker and you gain X life."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "tokens": "highestLifeTotal",
+          "token": {
+            "name": "Vampire Knight",
+            "types": "Creature — Vampire Knight",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "−9: Create a number of 1/1 black Vampire Knight creature tokens with lifelink equal to the highest life total among all players."
+    }
+  ]
+}

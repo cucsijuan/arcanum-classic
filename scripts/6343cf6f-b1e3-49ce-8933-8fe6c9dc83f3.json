@@ -1,0 +1,27 @@
+{
+  "name": "Kresh the Bloodbraided",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Put that many +1/+1 counters on Kresh?",
+          "effects": [
+            {
+              "counters": "triggeredPower",
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature dies, you may put X +1/+1 counters on Kresh, where X is that creature's power."
+    }
+  ]
+}

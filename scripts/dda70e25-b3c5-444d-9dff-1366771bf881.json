@@ -1,0 +1,40 @@
+{
+  "name": "Wicked Guardian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Have it deal 2 damage to another creature you control and draw a card?",
+          "effects": [
+            {
+              "choose": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "other": true
+              }
+            },
+            {
+              "damage": 2,
+              "to": "chosen"
+            },
+            {
+              "if": {
+                "atLeast": "damagedThisWay",
+                "value": 1
+              },
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may have it deal 2 damage to another creature you control. If you do, draw a card."
+    }
+  ]
+}

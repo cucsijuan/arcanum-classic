@@ -1,0 +1,26 @@
+{
+  "name": "Cosmos Elixir",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "if": {
+            "lifeAboveStarting": 1
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ],
+          "else": [
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, draw a card if your life total is greater than your starting life total. Otherwise, you gain 2 life."
+    }
+  ]
+}

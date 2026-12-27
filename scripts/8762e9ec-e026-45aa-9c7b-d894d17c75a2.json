@@ -1,0 +1,45 @@
+{
+  "name": "Draugr's Helm",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {2}{B} to create a 2/2 Zombie Berserker and attach this Equipment to it?",
+          "mana": "{2}{B}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Zombie Berserker",
+                "types": "Creature — Zombie Berserker",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              }
+            },
+            {
+              "attach": "created"
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment enters, you may pay {2}{B}. If you do, create a 2/2 black Zombie Berserker creature token, then attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          2
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "text": "Equipped creature gets +2/+2 and has menace."
+    }
+  ]
+}

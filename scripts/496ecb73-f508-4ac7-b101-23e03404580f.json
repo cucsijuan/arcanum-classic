@@ -1,0 +1,29 @@
+{
+  "name": "Skemfar Shadowsage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "text": "When this creature enters, choose one —",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Each opponent loses X life, where X is the greatest number of creatures you control that have a creature type in common.",
+          "effects": [
+            {
+              "loseLife": "yourCreaturesSharingACreatureType",
+              "who": "opponents"
+            }
+          ]
+        },
+        {
+          "text": "You gain X life, where X is the greatest number of creatures you control that have a creature type in common.",
+          "effects": [
+            {
+              "gainLife": "yourCreaturesSharingACreatureType"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Confounding Conundrum",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this enchantment enters, draw a card."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "opponent"
+      },
+      "if": {
+        "triggeredControllerHadAnotherEnter": {
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "choose": {
+                "types": [
+                  "land"
+                ],
+                "controller": "you"
+              }
+            },
+            {
+              "bounce": "chosen"
+            }
+          ],
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever a land an opponent controls enters, if that player had another land enter the battlefield under their control this turn, they return a land they control to its owner's hand."
+    }
+  ]
+}

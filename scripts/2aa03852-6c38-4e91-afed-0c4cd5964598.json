@@ -1,0 +1,31 @@
+{
+  "name": "Gibbering Fiend",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "When this creature enters, it deals 1 damage to each opponent."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "cardTypesInGraveyard": 4
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Delirium — At the beginning of each opponent's upkeep, if there are four or more card types among cards in your graveyard, this creature deals 1 damage to that player."
+    }
+  ]
+}

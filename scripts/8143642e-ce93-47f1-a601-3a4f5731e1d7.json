@@ -1,0 +1,52 @@
+{
+  "name": "Cerebral Eruption",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "revealTopOf": "target"
+      },
+      {
+        "simultaneously": [
+          {
+            "damage": {
+              "manaValue": "found"
+            },
+            "to": "target"
+          },
+          {
+            "damage": {
+              "manaValue": "found"
+            },
+            "to": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "any"
+              },
+              "controlledBy": "target"
+            }
+          }
+        ]
+      },
+      {
+        "if": {
+          "foundHas": {
+            "types": [
+              "land"
+            ]
+          }
+        },
+        "then": [
+          {
+            "thisSpellToHand": true
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals the top card of their library. Cerebral Eruption deals damage equal to the revealed card's mana value to that player and each creature that player controls. If a land card is revealed this way, return Cerebral Eruption to its owner's hand."
+  }
+}

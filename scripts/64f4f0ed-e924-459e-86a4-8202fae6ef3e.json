@@ -1,0 +1,37 @@
+{
+  "name": "Timely Reinforcements",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "opponentHasMore": "life"
+        },
+        "then": [
+          {
+            "gainLife": 6
+          }
+        ]
+      },
+      {
+        "if": {
+          "opponentHasMore": "creatures"
+        },
+        "then": [
+          {
+            "tokens": 3,
+            "token": {
+              "name": "Soldier",
+              "types": "Creature — Soldier",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "If you have less life than an opponent, you gain 6 life. If you control fewer creatures than an opponent, create three 1/1 white Soldier creature tokens."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Return Upon the Tide",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "Elf"
+          }
+        },
+        "then": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Elf Warrior",
+              "types": "Creature — Elf Warrior",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "G"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature card from your graveyard to the battlefield. If it's an Elf, create two 1/1 green Elf Warrior creature tokens."
+  }
+}

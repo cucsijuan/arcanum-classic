@@ -1,0 +1,32 @@
+{
+  "name": "Decommission",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact",
+            "enchantment"
+          ]
+        },
+        "text": "target artifact or enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": "yourPermanentLeft",
+        "then": [
+          {
+            "gainLife": 3
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target artifact or enchantment.\nRevolt — If a permanent left the battlefield under your control this turn, you gain 3 life."
+  }
+}

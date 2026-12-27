@@ -1,0 +1,40 @@
+{
+  "name": "Street Spasm",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "filter": {
+          "without": "Flying"
+        },
+        "text": "target creature without flying you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "damage": "X",
+        "to": "target"
+      }
+    ],
+    "text": "Street Spasm deals X damage to target creature without flying you don't control."
+  },
+  "overload": "{X}{X}{R}{R}",
+  "overloaded": {
+    "effects": [
+      {
+        "damage": "X",
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent",
+            "without": "Flying"
+          }
+        }
+      }
+    ],
+    "text": "Street Spasm deals X damage to each creature without flying you don't control."
+  }
+}

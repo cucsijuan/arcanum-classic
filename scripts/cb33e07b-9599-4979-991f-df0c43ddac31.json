@@ -1,0 +1,72 @@
+{
+  "name": "Nicol Bolas, God-Pharaoh",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "revealUntil": {
+            "not": [
+              "land"
+            ]
+          },
+          "from": "target",
+          "castThisTurn": true,
+          "castFree": true
+        }
+      ],
+      "text": "+2: Target opponent exiles cards from the top of their library until they exile a nonland card. Until end of turn, you may cast that card without paying its mana cost."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "exileFromOwnHand": 2,
+          "who": "opponents"
+        }
+      ],
+      "text": "+1: Each opponent exiles two cards from their hand."
+    },
+    {
+      "cost": "-4",
+      "targets": [
+        {
+          "kind": "any",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "battle"
+            ]
+          },
+          "text": "target opponent, creature an opponent controls, or planeswalker an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 7,
+          "to": "target"
+        }
+      ],
+      "text": "−4: Nicol Bolas deals 7 damage to target opponent, creature an opponent controls, or planeswalker an opponent controls."
+    },
+    {
+      "cost": "-12",
+      "effects": [
+        {
+          "exile": {
+            "each": {
+              "not": [
+                "land"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "−12: Exile each nonland permanent your opponents control."
+    }
+  ]
+}

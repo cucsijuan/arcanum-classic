@@ -1,0 +1,61 @@
+{
+  "name": "Throne of Empires",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "if": {
+            "all": [
+              {
+                "control": {
+                  "types": [
+                    "artifact"
+                  ],
+                  "name": "Crown of Empires"
+                }
+              },
+              {
+                "control": {
+                  "types": [
+                    "artifact"
+                  ],
+                  "name": "Scepter of Empires"
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "tokens": 5,
+              "token": {
+                "name": "Soldier",
+                "types": "Creature — Soldier",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "W"
+                ]
+              }
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Soldier",
+                "types": "Creature — Soldier",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "W"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "{1}, {T}: Create a 1/1 white Soldier creature token. Create five of those tokens instead if you control artifacts named Crown of Empires and Scepter of Empires."
+    }
+  ]
+}

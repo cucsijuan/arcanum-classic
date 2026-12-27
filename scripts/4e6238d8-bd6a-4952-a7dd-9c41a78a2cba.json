@@ -1,0 +1,33 @@
+{
+  "name": "Gonti's Machinations",
+  "abilities": [
+    {
+      "trigger": "playerLosesLife",
+      "when": {
+        "all": [
+          "triggeredPlayerIsYou",
+          "triggeredPlayerFirstLossThisTurn"
+        ]
+      },
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever you lose life for the first time each turn, you get {E}."
+    },
+    {
+      "cost": "energy:2, sacrifice",
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "opponents"
+        },
+        {
+          "gainLife": "lifeLostThisWay"
+        }
+      ],
+      "text": "Pay {E}{E}, Sacrifice this enchantment: Each opponent loses 3 life. You gain life equal to the life lost this way."
+    }
+  ]
+}

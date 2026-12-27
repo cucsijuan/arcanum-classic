@@ -1,0 +1,31 @@
+{
+  "name": "Court Street Denizen",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "colors": [
+          "W"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever another white creature you control enters, tap target creature an opponent controls."
+    }
+  ]
+}

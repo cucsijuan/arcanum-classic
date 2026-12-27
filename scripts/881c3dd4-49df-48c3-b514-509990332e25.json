@@ -1,0 +1,39 @@
+{
+  "name": "Mace of the Valiant",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          {
+            "counters": "charge"
+          },
+          {
+            "counters": "charge"
+          }
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Equipped creature gets +1/+1 for each charge counter on this Equipment and has vigilance."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever a creature you control enters, put a charge counter on this Equipment."
+    }
+  ]
+}

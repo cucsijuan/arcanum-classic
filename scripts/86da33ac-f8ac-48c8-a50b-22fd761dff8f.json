@@ -1,0 +1,30 @@
+{
+  "name": "Domestication",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "givesControl": true
+      },
+      "text": "You control enchanted creature."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "attachedIs": {
+          "minPower": 4
+        }
+      },
+      "effects": [
+        {
+          "sacrificeIt": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if enchanted creature's power is 4 or greater, sacrifice this Aura."
+    }
+  ]
+}

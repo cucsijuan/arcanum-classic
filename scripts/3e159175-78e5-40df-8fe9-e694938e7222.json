@@ -1,0 +1,31 @@
+{
+  "name": "Boarded Window",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "controller": "any",
+          "attackingYouDirectly": true
+        },
+        "pump": [
+          -1,
+          0
+        ]
+      },
+      "text": "Creatures attacking you get -1/-0."
+    },
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "youDealtDamage": 4
+      },
+      "effects": [
+        {
+          "exile": "self"
+        }
+      ],
+      "text": "At the beginning of each end step, if you were dealt 4 or more damage this turn, exile this artifact."
+    }
+  ]
+}

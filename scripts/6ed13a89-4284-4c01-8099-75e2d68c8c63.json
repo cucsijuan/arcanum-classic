@@ -1,0 +1,33 @@
+{
+  "name": "Ruric Thar, the Unbowed",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Attacks each combat if able"
+        ]
+      },
+      "text": "Ruric Thar attacks each combat if able."
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "damage": 6,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player casts a noncreature spell, Ruric Thar deals 6 damage to that player."
+    }
+  ]
+}

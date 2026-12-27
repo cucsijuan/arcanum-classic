@@ -1,0 +1,67 @@
+{
+  "name": "Doom Foretold",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "if": {
+            "triggeredPlayerControls": {
+              "not": [
+                "land"
+              ],
+              "token": false
+            }
+          },
+          "then": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "not": [
+                  "land"
+                ],
+                "token": false
+              },
+              "who": "triggeredPlayer"
+            }
+          ],
+          "else": [
+            {
+              "discard": 1,
+              "who": "triggeredPlayer"
+            },
+            {
+              "loseLife": 2,
+              "who": "triggeredPlayer"
+            },
+            {
+              "draw": 1
+            },
+            {
+              "gainLife": 2
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Knight",
+                "types": "Creature — Knight",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "W"
+                ],
+                "keywords": [
+                  "Vigilance"
+                ]
+              }
+            },
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player sacrifices a nonland, nontoken permanent of their choice. If that player can't, they discard a card, they lose 2 life, you draw a card, you gain 2 life, you create a 2/2 white Knight creature token with vigilance, then you sacrifice this enchantment."
+    }
+  ]
+}

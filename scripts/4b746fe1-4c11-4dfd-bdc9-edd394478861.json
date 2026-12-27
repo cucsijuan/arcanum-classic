@@ -1,0 +1,40 @@
+{
+  "name": "Pyxis of Pandemonium",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "exileTop": 1,
+          "who": "everyone",
+          "linked": true,
+          "faceDown": true
+        }
+      ],
+      "text": "{T}: Each player exiles the top card of their library face down."
+    },
+    {
+      "cost": "{7}, {T}, sacrifice",
+      "effects": [
+        {
+          "turnExiledFaceUp": "exiledWithThis"
+        },
+        {
+          "returnExiledWithThis": true,
+          "to": "battlefield",
+          "filter": {
+            "types": [
+              "artifact",
+              "battle",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker"
+            ]
+          }
+        }
+      ],
+      "text": "{7}, {T}, Sacrifice this artifact: Each player turns face up all cards they own exiled with this artifact, then puts all permanent cards among them onto the battlefield."
+    }
+  ]
+}

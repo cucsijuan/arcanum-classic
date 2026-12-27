@@ -1,0 +1,33 @@
+{
+  "name": "Rust Scarab",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "controlledByDefendingPlayer": true,
+          "text": "target artifact or enchantment defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy that permanent?",
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature becomes blocked, you may destroy target artifact or enchantment defending player controls."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Arcane Artisan",
+  "abilities": [
+    {
+      "cost": "{2}{U}, {T}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "draw": 1,
+          "who": "target"
+        },
+        {
+          "exileFromOwnHand": 1,
+          "who": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "copy": "exiled",
+              "for": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{2}{U}, {T}: Target player draws a card, then exiles a card from their hand. If a creature card is exiled this way, that player creates a token that's a copy of that card."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "atNextEndStepAbout": "self",
+          "effects": [
+            {
+              "exile": {
+                "each": {
+                  "controller": "any",
+                  "token": true,
+                  "createdWithThis": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature leaves the battlefield, exile all tokens created with it at the beginning of the next end step."
+    }
+  ]
+}

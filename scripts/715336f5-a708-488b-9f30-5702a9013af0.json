@@ -1,0 +1,68 @@
+{
+  "name": "Pia Nalaar",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When Pia Nalaar enters, create a 1/1 colorless Thopter artifact creature token with flying."
+    },
+    {
+      "cost": "{1}{R}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{1}{R}: Target artifact creature gets +1/+0 until end of turn."
+    },
+    {
+      "cost": "{1}, sacrificeAny:artifact",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "{1}, Sacrifice an artifact: Target creature can't block this turn."
+    }
+  ]
+}

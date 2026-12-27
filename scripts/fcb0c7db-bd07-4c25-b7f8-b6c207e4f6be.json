@@ -1,0 +1,28 @@
+{
+  "name": "Brago, King Eternal",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "anyNumber": true,
+          "text": "any number of target nonland permanents you control"
+        }
+      ],
+      "effects": [
+        {
+          "blink": "eachTarget"
+        }
+      ],
+      "text": "Whenever Brago deals combat damage to a player, exile any number of target nonland permanents you control, then return those cards to the battlefield under their owner's control."
+    }
+  ]
+}

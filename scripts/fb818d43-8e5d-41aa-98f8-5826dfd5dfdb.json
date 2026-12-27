@@ -1,0 +1,57 @@
+{
+  "name": "Janjeet Sentry",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "cost": "{T}, energy:2",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Tap it",
+              "effects": [
+                {
+                  "tap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Untap it",
+              "effects": [
+                {
+                  "untap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Neither",
+              "effects": []
+            }
+          ]
+        }
+      ],
+      "text": "{T}, Pay {E}{E}: You may tap or untap target artifact or creature."
+    }
+  ]
+}

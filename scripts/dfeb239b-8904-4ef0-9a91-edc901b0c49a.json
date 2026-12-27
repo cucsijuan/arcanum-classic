@@ -1,0 +1,40 @@
+{
+  "name": "Silverfur Partisan",
+  "abilities": [
+    {
+      "trigger": "permanentBecomesTargetOfAny",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Wolf"
+          },
+          {
+            "subtype": "Werewolf"
+          }
+        ],
+        "controller": "you"
+      },
+      "targetedBySpell": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a Wolf or Werewolf you control becomes the target of an instant or sorcery spell, create a 2/2 green Wolf creature token."
+    }
+  ]
+}

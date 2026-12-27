@@ -1,0 +1,55 @@
+{
+  "name": "Dovin Baan",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -3,
+            0
+          ],
+          "what": "target",
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Until your next turn, up to one target creature gets -3/-0 and its activated abilities can't be activated."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "gainLife": 2
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "−1: You gain 2 life and draw a card."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "emblem": "Dovin Baan emblem",
+          "opponentsUntapAtMost": 2,
+          "abilities": [],
+          "emblemText": "Your opponents can't untap more than two permanents during their untap steps."
+        }
+      ],
+      "text": "−7: You get an emblem with \"Your opponents can't untap more than two permanents during their untap steps.\""
+    }
+  ]
+}

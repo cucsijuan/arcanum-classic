@@ -1,0 +1,30 @@
+{
+  "name": "Covenant of Minds",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "revealTopCards": 3
+      },
+      {
+        "opponentChooses": "Put the revealed cards into that player's hand? (If you don't, they go to the graveyard and that player draws five cards.)",
+        "yes": [
+          {
+            "bounce": "found"
+          }
+        ],
+        "no": [
+          {
+            "toGraveyard": "found"
+          },
+          {
+            "draw": 5
+          }
+        ]
+      }
+    ],
+    "text": "Reveal the top three cards of your library. Target opponent may choose to put those cards into your hand. If they don't, put those cards into your graveyard and draw five cards."
+  }
+}

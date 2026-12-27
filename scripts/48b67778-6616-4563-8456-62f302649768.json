@@ -1,0 +1,63 @@
+{
+  "name": "Blessed Alliance",
+  "escalate": "{2}",
+  "spell": {
+    "chooseCount": 3,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Target player gains 4 life.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "gainLife": 4,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "text": "Untap up to two target creatures.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target creatures"
+          },
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "untap": "eachTarget"
+          }
+        ]
+      },
+      {
+        "text": "Target opponent sacrifices an attacking creature of their choice.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "attacking": true
+            },
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

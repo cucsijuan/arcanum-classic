@@ -1,0 +1,108 @@
+{
+  "name": "Huntmaster of the Fells // Ravager of the Fells",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever this creature enters or transforms into Huntmaster of the Fells, create a 2/2 green Wolf creature token and you gain 2 life."
+    },
+    {
+      "trigger": "transforms",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever this creature enters or transforms into Huntmaster of the Fells, create a 2/2 green Wolf creature token and you gain 2 life."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "targets": [
+          {
+            "kind": "playerOrPlaneswalker",
+            "playerOpponent": true,
+            "text": "target opponent or planeswalker"
+          },
+          {
+            "kind": "creature",
+            "optional": true,
+            "controlledByPlayerTarget": "target",
+            "text": "up to one target creature that player or that planeswalker's controller controls"
+          }
+        ],
+        "effects": [
+          {
+            "simultaneously": [
+              {
+                "damage": 2,
+                "to": "target"
+              },
+              {
+                "damage": 2,
+                "to": "target2"
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature transforms into Ravager of the Fells, it deals 2 damage to target opponent or planeswalker and 2 damage to up to one target creature that player or that planeswalker's controller controls."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Trigon of Rage",
+  "abilities": [
+    {
+      "cost": "{R}{R}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "{R}{R}, {T}: Put a charge counter on this artifact."
+    },
+    {
+      "cost": "{2}, {T}, removeCounters:1:charge",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            3,
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{2}, {T}, Remove a charge counter from this artifact: Target creature gets +3/+0 until end of turn."
+    }
+  ],
+  "entersWithCounters": 3,
+  "entersWithCounterKind": "charge"
+}

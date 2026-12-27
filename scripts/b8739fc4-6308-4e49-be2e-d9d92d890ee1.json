@@ -1,0 +1,34 @@
+{
+  "name": "Runed Crown",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library, hand, and/or graveyard for a Rune card?",
+          "effects": [
+            {
+              "searchHandOrLibrary": {
+                "subtype": "Rune"
+              },
+              "alsoGraveyard": true,
+              "to": "battlefield",
+              "attachTo": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment enters, you may search your library, hand, and/or graveyard for a Rune card and put it onto the battlefield attached to this Equipment. If you search your library this way, shuffle."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Circle of Flame",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attackingYou": true,
+        "without": "Flying"
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "triggered"
+        }
+      ],
+      "text": "Whenever a creature without flying attacks you or a planeswalker you control, this enchantment deals 1 damage to that creature."
+    }
+  ]
+}

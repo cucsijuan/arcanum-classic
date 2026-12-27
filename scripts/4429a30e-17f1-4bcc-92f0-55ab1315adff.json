@@ -1,0 +1,39 @@
+{
+  "name": "Panic Spellbomb",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Target creature can't block this turn."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {R} to draw a card?",
+          "mana": "{R}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact is put into a graveyard from the battlefield, you may pay {R}. If you do, draw a card."
+    }
+  ]
+}

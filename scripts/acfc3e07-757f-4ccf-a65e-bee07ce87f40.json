@@ -1,0 +1,96 @@
+{
+  "name": "Halvar, God of Battle // Sword of the Realms",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "anyOf": [
+            {
+              "enchanted": true
+            },
+            {
+              "equipped": true
+            }
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Double strike"
+        ]
+      },
+      "text": "Creatures you control that are enchanted or equipped have double strike."
+    },
+    {
+      "trigger": "eachBeginCombat",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ],
+            "attachedToYours": true,
+            "attachedToCreature": true
+          },
+          "text": "target Aura or Equipment attached to a creature you control"
+        },
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "may": "Attach that Aura or Equipment to that creature?",
+          "effects": [
+            {
+              "attach": "target",
+              "to": "target2"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each combat, you may attach target Aura or Equipment attached to a creature you control to target creature you control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "equipped",
+          "pump": [
+            2,
+            0
+          ],
+          "keywords": [
+            "Vigilance"
+          ]
+        },
+        "text": "Equipped creature gets +2/+0 and has vigilance."
+      },
+      {
+        "trigger": "creatureDies",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "any",
+          "attachedToSource": true
+        },
+        "effects": [
+          {
+            "bounce": "triggered"
+          }
+        ],
+        "text": "Whenever equipped creature dies, return it to its owner's hand."
+      }
+    ]
+  }
+}

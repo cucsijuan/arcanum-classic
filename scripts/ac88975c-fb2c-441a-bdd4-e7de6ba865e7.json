@@ -1,0 +1,50 @@
+{
+  "name": "Wharf Infiltrator",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may draw a card. If you do, discard a card."
+    },
+    {
+      "trigger": "playerDiscards",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mayPay": "Pay {2} to create a 3/2 Eldrazi Horror?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Eldrazi Horror",
+                "types": "Creature — Eldrazi Horror",
+                "power": 3,
+                "toughness": 2,
+                "colors": []
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you discard a creature card, you may pay {2}. If you do, create a 3/2 colorless Eldrazi Horror creature token."
+    }
+  ]
+}

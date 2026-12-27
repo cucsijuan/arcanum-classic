@@ -1,0 +1,30 @@
+{
+  "name": "Holy Justiciar",
+  "abilities": [
+    {
+      "cost": "{2}{W}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "subtype": "Zombie"
+            }
+          },
+          "then": [
+            {
+              "exile": "target"
+            }
+          ]
+        }
+      ],
+      "text": "{2}{W}, {T}: Tap target creature. If that creature is a Zombie, exile it."
+    }
+  ]
+}

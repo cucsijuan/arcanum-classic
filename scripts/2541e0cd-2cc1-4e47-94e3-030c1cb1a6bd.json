@@ -1,0 +1,25 @@
+{
+  "name": "Phytotitan",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "atNextUpkeep": {
+            "effects": [
+              {
+                "reanimate": "self",
+                "tapped": true,
+                "ownerControl": true
+              }
+            ],
+            "text": "Return it to the battlefield tapped under its owner's control."
+          },
+          "player": "sourceOwner",
+          "theirs": true
+        }
+      ],
+      "text": "When this creature dies, return it to the battlefield tapped under its owner's control at the beginning of their next upkeep."
+    }
+  ]
+}

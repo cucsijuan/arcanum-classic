@@ -1,0 +1,58 @@
+{
+  "name": "Lifecraft Awakening",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "text": "target artifact you control"
+      }
+    ],
+    "effects": [
+      {
+        "counters": "X",
+        "what": "target"
+      },
+      {
+        "if": {
+          "not": {
+            "target": "target",
+            "is": {
+              "anyOf": [
+                {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                {
+                  "subtype": "Vehicle"
+                }
+              ]
+            }
+          }
+        },
+        "then": [
+          {
+            "become": "target",
+            "permanent": true,
+            "power": 0,
+            "toughness": 0,
+            "addTypes": [
+              "artifact",
+              "creature"
+            ],
+            "addSubtypes": [
+              "Construct"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Put X +1/+1 counters on target artifact you control. If it isn't a creature or Vehicle, it becomes a 0/0 Construct artifact creature."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Numa, Joraga Chieftain",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "mayPayX": "Pay {X}{X} to distribute X +1/+1 counters among target Elves?",
+          "eachTime": "{2}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "X",
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "any",
+                    "filter": {
+                      "subtype": "Elf"
+                    },
+                    "anyNumber": true,
+                    "text": "any number of target Elves"
+                  }
+                ],
+                "targetRule": "allDifferent",
+                "effects": [
+                  {
+                    "distributeCounters": "triggerAmount"
+                  }
+                ],
+                "text": "When you do, distribute X +1/+1 counters among any number of target Elves."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may pay {X}{X}. When you do, distribute X +1/+1 counters among any number of target Elves."
+    }
+  ]
+}

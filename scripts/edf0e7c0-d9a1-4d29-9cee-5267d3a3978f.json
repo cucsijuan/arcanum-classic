@@ -1,0 +1,31 @@
+{
+  "name": "Moss-Pit Skeleton",
+  "entersWithCounters": 3,
+  "entersWithCountersIf": "kicked",
+  "abilities": [
+    {
+      "trigger": "countersPlaced",
+      "counterKind": "+1/+1",
+      "batched": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "may": "Put this card on top of your library?",
+          "effects": [
+            {
+              "toLibrary": "self",
+              "top": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more +1/+1 counters are put on a creature you control, if this card is in your graveyard, you may put this card on top of your library."
+    }
+  ]
+}

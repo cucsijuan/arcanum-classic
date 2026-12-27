@@ -1,0 +1,116 @@
+{
+  "name": "Niko Aris",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "X",
+          "token": {
+            "name": "Shard",
+            "types": "Enchantment — Shard",
+            "abilities": [
+              {
+                "cost": "{2}, sacrifice",
+                "effects": [
+                  {
+                    "scry": 1
+                  },
+                  {
+                    "draw": 1
+                  }
+                ],
+                "text": "{2}, Sacrifice this token: Scry 1, then draw a card."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When Niko Aris enters, create X Shard tokens."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        },
+        {
+          "whenDealsCombatDamageThisTurn": "target",
+          "anyDamage": true,
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ],
+          "text": "Whenever that creature deals damage this turn, return it to its owner's hand."
+        }
+      ],
+      "text": "+1: Up to one target creature you control can't be blocked this turn. Whenever that creature deals damage this turn, return it to its owner's hand."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "tapped": true
+          },
+          "text": "target tapped creature"
+        }
+      ],
+      "effects": [
+        {
+          "damage": {
+            "quantity": "cardsDrawnThisTurn",
+            "times": 2
+          },
+          "to": "target"
+        }
+      ],
+      "text": "−1: Niko Aris deals 2 damage to target tapped creature for each card you've drawn this turn."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Shard",
+            "types": "Enchantment — Shard",
+            "abilities": [
+              {
+                "cost": "{2}, sacrifice",
+                "effects": [
+                  {
+                    "scry": 1
+                  },
+                  {
+                    "draw": 1
+                  }
+                ],
+                "text": "{2}, Sacrifice this token: Scry 1, then draw a card."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "−1: Create a Shard token."
+    }
+  ]
+}

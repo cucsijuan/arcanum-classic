@@ -1,0 +1,30 @@
+{
+  "name": "Chilling Grasp",
+  "madness": "{3}{U}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "skipNextUntap": "eachTarget"
+      }
+    ],
+    "text": "Tap up to two target creatures. Those creatures don't untap during their controller's next untap step."
+  }
+}

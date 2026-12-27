@@ -1,0 +1,35 @@
+{
+  "name": "Sharktocrab",
+  "abilities": [
+    {
+      "cost": "{2}{G}{U}",
+      "effects": [
+        {
+          "adapt": 1
+        }
+      ],
+      "text": "{2}{G}{U}: Adapt 1."
+    },
+    {
+      "trigger": "countersPlaced",
+      "onSelf": true,
+      "counterKind": "+1/+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "Whenever one or more +1/+1 counters are put on this creature, tap target creature an opponent controls. That creature doesn't untap during its controller's next untap step."
+    }
+  ]
+}

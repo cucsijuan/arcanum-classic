@@ -1,0 +1,29 @@
+{
+  "name": "Glory of Warfare",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          2,
+          0
+        ],
+        "while": "yourTurn"
+      },
+      "text": "During your turn, creatures you control get +2/+0."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          2
+        ],
+        "while": {
+          "not": "yourTurn"
+        }
+      },
+      "text": "During turns other than yours, creatures you control get +0/+2."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Branching Bolt",
+  "spell": {
+    "chooseCount": 2,
+    "upTo": true,
+    "text": "Choose one or both —",
+    "modes": [
+      {
+        "text": "Branching Bolt deals 3 damage to target creature with flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      },
+      {
+        "text": "Branching Bolt deals 3 damage to target creature without flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "without": "Flying"
+            },
+            "text": "target creature without flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

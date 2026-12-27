@@ -1,0 +1,41 @@
+{
+  "name": "Nyx Infusion",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          2,
+          2
+        ],
+        "while": {
+          "attachedIs": {
+            "types": [
+              "enchantment"
+            ]
+          }
+        }
+      },
+      "text": "Enchanted creature gets +2/+2 as long as it's an enchantment. Otherwise, it gets -2/-2."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          -2,
+          -2
+        ],
+        "while": {
+          "not": {
+            "attachedIs": {
+              "types": [
+                "enchantment"
+              ]
+            }
+          }
+        }
+      },
+      "text": "Enchanted creature gets +2/+2 as long as it's an enchantment. Otherwise, it gets -2/-2."
+    }
+  ]
+}

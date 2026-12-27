@@ -1,0 +1,78 @@
+{
+  "name": "Bloodline Keeper // Lord of Lineage",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "{T}: Create a 2/2 black Vampire creature token with flying."
+    },
+    {
+      "cost": "{B}",
+      "activateIf": {
+        "control": {
+          "subtype": "Vampire"
+        },
+        "count": 5
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{B}: Transform this creature. Activate only if you control five or more Vampires."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "other": true,
+          "subtype": "Vampire",
+          "pump": [
+            2,
+            2
+          ]
+        },
+        "text": "Other Vampire creatures you control get +2/+2."
+      },
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Vampire",
+              "types": "Creature — Vampire",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "B"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ],
+        "text": "{T}: Create a 2/2 black Vampire creature token with flying."
+      }
+    ]
+  }
+}

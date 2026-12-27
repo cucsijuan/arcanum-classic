@@ -1,0 +1,56 @@
+{
+  "name": "Crop Sigil",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Mill a card?",
+          "effects": [
+            {
+              "mill": 1,
+              "who": "you"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may mill a card."
+    },
+    {
+      "cost": "{2}{G}, sacrifice",
+      "activateIf": {
+        "cardTypesInGraveyard": 4
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "up to one target creature card"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "up to one target land card"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "Delirium — {2}{G}, Sacrifice this enchantment: Return up to one target creature card and up to one target land card from your graveyard to your hand. Activate only if there are four or more card types among cards in your graveyard."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Nessian Wilds Ravager",
+  "tribute": 6,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "tributeNotPaid",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have this creature fight the target creature?",
+          "effects": [
+            {
+              "fight": "self",
+              "with": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if tribute wasn't paid, you may have this creature fight another target creature."
+    }
+  ]
+}

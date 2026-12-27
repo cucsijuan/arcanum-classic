@@ -1,0 +1,101 @@
+{
+  "name": "Tezzeret the Schemer",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Etherium Cell",
+            "types": "Artifact",
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "{T}, sacrifice",
+                "effects": [
+                  {
+                    "addManaAnyColor": 1
+                  }
+                ],
+                "text": "{T}, Sacrifice this token: Add one mana of any color."
+              }
+            ],
+            "text": "{T}, Sacrifice this token: Add one mana of any color."
+          }
+        }
+      ],
+      "text": "+1: Create a colorless artifact token named Etherium Cell with \"{T}, Sacrifice this token: Add one mana of any color.\""
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "controller": "you",
+                "types": [
+                  "artifact"
+                ]
+              }
+            },
+            {
+              "count": {
+                "controller": "you",
+                "types": [
+                  "artifact"
+                ]
+              },
+              "times": -1
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "−2: Target creature gets +X/-X until end of turn, where X is the number of artifacts you control."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "emblem": "Tezzeret the Schemer emblem",
+          "abilities": [
+            {
+              "trigger": "beginCombat",
+              "targets": [
+                {
+                  "kind": "permanent",
+                  "controller": "you",
+                  "filter": {
+                    "types": [
+                      "artifact"
+                    ]
+                  },
+                  "text": "target artifact you control"
+                }
+              ],
+              "effects": [
+                {
+                  "become": "target",
+                  "addTypes": [
+                    "artifact",
+                    "creature"
+                  ],
+                  "power": 5,
+                  "toughness": 5,
+                  "permanent": true
+                }
+              ],
+              "text": "At the beginning of combat on your turn, target artifact you control becomes an artifact creature with base power and toughness 5/5."
+            }
+          ]
+        }
+      ],
+      "text": "−7: You get an emblem with \"At the beginning of combat on your turn, target artifact you control becomes an artifact creature with base power and toughness 5/5.\""
+    }
+  ]
+}

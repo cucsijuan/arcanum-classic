@@ -1,0 +1,43 @@
+{
+  "name": "Quicksmith Rebel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "abilities": [
+            {
+              "cost": "{T}",
+              "targets": [
+                "any"
+              ],
+              "effects": [
+                {
+                  "damage": 2,
+                  "to": "target"
+                }
+              ],
+              "text": "{T}: This artifact deals 2 damage to any target"
+            }
+          ],
+          "continuous": true,
+          "whileYouControlSource": true
+        }
+      ],
+      "text": "When this creature enters, target artifact you control gains \"{T}: This artifact deals 2 damage to any target\" for as long as you control this creature."
+    }
+  ]
+}

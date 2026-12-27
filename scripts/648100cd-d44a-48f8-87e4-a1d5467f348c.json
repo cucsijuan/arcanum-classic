@@ -1,0 +1,49 @@
+{
+  "name": "Cosima, God of the Voyage // The Omenkeel",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "may": "Exile Cosima?",
+          "effects": [
+            {
+              "exileSelfGaining": {
+                "trigger": "landfall",
+                "effects": [
+                  {
+                    "counterOnExiledSelfOrReturn": "Put a voyage counter on Cosima? If you don't, it returns to the battlefield.",
+                    "kind": "voyage"
+                  }
+                ],
+                "text": "Whenever a land you control enters, if Cosima is exiled, you may put a voyage counter on it. If you don't, return Cosima to the battlefield with X +1/+1 counters on it and draw X cards, where X is the number of voyage counters on it."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may exile Cosima. If you do, it gains \"Whenever a land you control enters, if Cosima is exiled, you may put a voyage counter on it. If you don't, return Cosima to the battlefield with X +1/+1 counters on it and draw X cards, where X is the number of voyage counters on it.\""
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureCombatDamageToPlayer",
+        "filter": {
+          "subtype": "Vehicle",
+          "controller": "you"
+        },
+        "effects": [
+          {
+            "exileTopPlayable": "triggerAmount",
+            "chooseOne": false,
+            "of": "triggeredPlayer",
+            "forever": true,
+            "landsOnly": true
+          }
+        ],
+        "text": "Whenever a Vehicle you control deals combat damage to a player, that player exiles that many cards from the top of their library. You may play lands from among those cards for as long as they remain exiled."
+      }
+    ]
+  }
+}

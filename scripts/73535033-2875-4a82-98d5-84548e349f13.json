@@ -1,0 +1,33 @@
+{
+  "name": "Shell Shield",
+  "spell": {
+    "targets": [
+      "creature:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          3
+        ],
+        "what": "target"
+      },
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Hexproof"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target creature you control gets +0/+3 until end of turn. If this spell was kicked, that creature also gains hexproof until end of turn."
+  }
+}

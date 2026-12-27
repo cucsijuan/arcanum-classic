@@ -1,0 +1,33 @@
+{
+  "name": "Aetherstream Leopard",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "When this creature enters, you get {E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E} for +2/+0?",
+          "energyFrom": 1,
+          "effects": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}. If you do, it gets +2/+0 until end of turn."
+    }
+  ]
+}

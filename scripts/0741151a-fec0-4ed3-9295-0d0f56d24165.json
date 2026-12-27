@@ -1,0 +1,49 @@
+{
+  "name": "Flesh // Blood",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from a graveyard"
+          },
+          "creature"
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "counters": {
+              "power": "target"
+            },
+            "what": "target2"
+          }
+        ],
+        "text": "Exile target creature card from a graveyard. Put X +1/+1 counters on target creature, where X is the power of the card you exiled."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "creature:you",
+          "any"
+        ],
+        "effects": [
+          {
+            "bite": "target",
+            "to": "target2"
+          }
+        ],
+        "text": "Exile target creature card from a graveyard. Put X +1/+1 counters on target creature, where X is the power of the card you exiled."
+      }
+    }
+  ]
+}

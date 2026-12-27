@@ -1,0 +1,29 @@
+{
+  "name": "Angelic Renewal",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "may": "Sacrifice this enchantment to return that card to the battlefield?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "reanimate": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature is put into your graveyard from the battlefield, you may sacrifice this enchantment. If you do, return that card to the battlefield."
+    }
+  ]
+}

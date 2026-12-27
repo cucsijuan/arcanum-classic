@@ -1,0 +1,33 @@
+{
+  "name": "Vedalken Infuser",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Put a charge counter on that artifact?",
+          "effects": [
+            {
+              "counters": 1,
+              "what": "target",
+              "kind": "charge"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may put a charge counter on target artifact."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Wedding Announcement // Wedding Festivity",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "invitation"
+        },
+        {
+          "if": {
+            "attackedWith": 2
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Human",
+                "types": "Creature — Human",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "W"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "counters": 3,
+            "kind": "invitation"
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, put an invitation counter on this enchantment. If you attacked with two or more creatures this turn, draw a card. Otherwise, create a 1/1 white Human creature token. Then if this enchantment has three or more invitation counters on it, transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "pump": [
+            1,
+            1
+          ]
+        },
+        "text": "Creatures you control get +1/+1."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Prison Realm",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ]
+              }
+            ]
+          },
+          "text": "target creature or planeswalker an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this enchantment enters, exile target creature or planeswalker an opponent controls until this enchantment leaves the battlefield."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "When this enchantment enters, scry 1."
+    }
+  ]
+}

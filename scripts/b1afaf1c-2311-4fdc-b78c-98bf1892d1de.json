@@ -1,0 +1,33 @@
+{
+  "name": "Grave Scrabbler",
+  "madness": "{1}{B}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "madnessCostPaid",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the target card to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if its madness cost was paid, you may return target creature card from a graveyard to its owner's hand."
+    }
+  ]
+}

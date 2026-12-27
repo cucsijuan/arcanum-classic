@@ -1,0 +1,38 @@
+{
+  "name": "Azor's Elocutors",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "filibuster"
+        },
+        {
+          "if": {
+            "counters": 5,
+            "kind": "filibuster"
+          },
+          "then": [
+            {
+              "winGame": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a filibuster counter on this creature. Then if this creature has five or more filibuster counters on it, you win the game."
+    },
+    {
+      "trigger": "youAreDealtDamage",
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "self",
+          "kind": "filibuster"
+        }
+      ],
+      "text": "Whenever a source deals damage to you, remove a filibuster counter from this creature."
+    }
+  ]
+}

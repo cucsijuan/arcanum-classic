@@ -1,0 +1,24 @@
+{
+  "name": "Deny Existence",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target",
+        "exileIfCountered": true
+      }
+    ],
+    "text": "Counter target creature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard."
+  }
+}

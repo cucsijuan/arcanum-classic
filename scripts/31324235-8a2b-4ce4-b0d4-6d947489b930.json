@@ -1,0 +1,35 @@
+{
+  "name": "Prowess of the Fair",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "subtype": "Elf",
+        "token": false,
+        "other": true,
+        "controller": "any",
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "may": "Create a 1/1 Elf Warrior?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Elf Warrior",
+                "types": "Creature — Elf Warrior",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken Elf is put into your graveyard from the battlefield, you may create a 1/1 green Elf Warrior creature token."
+    }
+  ]
+}

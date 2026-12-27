@@ -1,0 +1,39 @@
+{
+  "name": "Spiteful Returned",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "attachedToSource": true
+          }
+        ]
+      },
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Whenever this creature or enchanted creature attacks, defending player loses 2 life."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1."
+    }
+  ]
+}

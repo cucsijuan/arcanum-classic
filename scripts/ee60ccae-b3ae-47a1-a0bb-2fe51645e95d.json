@@ -1,0 +1,82 @@
+{
+  "name": "Kazandu Tuskcaller",
+  "abilities": [
+    {
+      "cost": "{1}{G}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {1}{G}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 2,
+          "kind": "level",
+          "atMost": 5
+        },
+        "setPower": 1,
+        "setToughness": 1,
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "tokens": 1,
+                "token": {
+                  "name": "Elephant",
+                  "types": "Creature — Elephant",
+                  "power": 3,
+                  "toughness": 3,
+                  "colors": [
+                    "G"
+                  ]
+                }
+              }
+            ],
+            "text": "{T}: Create a 3/3 green Elephant creature token."
+          }
+        ]
+      },
+      "text": "LEVEL 2-5: 1/1; {T}: Create a 3/3 green Elephant creature token."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 6,
+          "kind": "level"
+        },
+        "setPower": 1,
+        "setToughness": 1,
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "tokens": 2,
+                "token": {
+                  "name": "Elephant",
+                  "types": "Creature — Elephant",
+                  "power": 3,
+                  "toughness": 3,
+                  "colors": [
+                    "G"
+                  ]
+                }
+              }
+            ],
+            "text": "{T}: Create two 3/3 green Elephant creature tokens."
+          }
+        ]
+      },
+      "text": "LEVEL 6+: 1/1; {T}: Create two 3/3 green Elephant creature tokens."
+    }
+  ]
+}

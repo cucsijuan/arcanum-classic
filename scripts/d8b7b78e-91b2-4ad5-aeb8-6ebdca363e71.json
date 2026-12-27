@@ -1,0 +1,31 @@
+{
+  "name": "Rockslide Sorcerer",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "anyOf": [
+          {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          {
+            "subtype": "Wizard"
+          }
+        ]
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever you cast an instant, sorcery, or Wizard spell, this creature deals 1 damage to any target."
+    }
+  ]
+}

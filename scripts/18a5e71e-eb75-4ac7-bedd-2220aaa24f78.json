@@ -1,0 +1,31 @@
+{
+  "name": "Valkyrie Harbinger",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "atLeast": "lifeGained",
+        "value": 4
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Angel",
+            "types": "Creature — Angel",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying",
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each end step, if you gained 4 or more life this turn, create a 4/4 white Angel creature token with flying and vigilance."
+    }
+  ]
+}

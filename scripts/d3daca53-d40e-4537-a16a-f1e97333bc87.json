@@ -1,0 +1,51 @@
+{
+  "name": "Mul Daya Channelers",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          3,
+          3
+        ],
+        "while": {
+          "topOfLibrary": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      "text": "As long as the top card of your library is a creature card, this creature gets +3/+3."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addManaAnyColor": 2
+              }
+            ],
+            "text": "{T}: Add two mana of any one color."
+          }
+        ],
+        "while": {
+          "topOfLibrary": {
+            "types": [
+              "land"
+            ]
+          }
+        }
+      },
+      "text": "As long as the top card of your library is a land card, this creature has \"{T}: Add two mana of any one color.\""
+    }
+  ],
+  "playWithTopCardRevealed": true
+}

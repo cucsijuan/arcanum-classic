@@ -1,0 +1,42 @@
+{
+  "name": "Open the Omenpaths",
+  "spell": {
+    "text": "Choose one — • Add two mana of any one color and two mana of any other color. Spend this mana only to cast creature or enchantment spells. • Creatures you control get +1/+0 until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Add two mana of any one color and two mana of any other color. Spend this mana only to cast creature or enchantment spells.",
+        "effects": [
+          {
+            "addManaOfTwoColors": 2,
+            "onlyFor": {
+              "types": [
+                "creature",
+                "enchantment"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "Creatures you control get +1/+0 until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Magmatic Channeler",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          3,
+          1
+        ],
+        "while": {
+          "atLeast": {
+            "graveyard": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            }
+          },
+          "value": 4
+        }
+      },
+      "text": "As long as there are four or more instant and/or sorcery cards in your graveyard, this creature gets +3/+1."
+    },
+    {
+      "cost": "{T}, discard",
+      "effects": [
+        {
+          "exileTopPlayable": 2,
+          "chooseOne": true
+        }
+      ],
+      "text": "{T}, Discard a card: Exile the top two cards of your library, then choose one of them. You may play that card this turn."
+    }
+  ]
+}

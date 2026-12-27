@@ -23,7 +23,6 @@
         {
           "kind": "creature",
           "controller": "you",
-          "optional": true,
           "filter": {
             "other": true
           },
@@ -32,7 +31,12 @@
       ],
       "effects": [
         {
-          "blink": "target"
+          "may": "Exile it, then return it to the battlefield under its owner's control?",
+          "effects": [
+            {
+              "blink": "target"
+            }
+          ]
         }
       ],
       "text": "At the beginning of your end step, you may exile another target creature you control, then return that card to the battlefield under its owner's control."

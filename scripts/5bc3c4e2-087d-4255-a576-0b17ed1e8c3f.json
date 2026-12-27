@@ -1,0 +1,31 @@
+{
+  "name": "Elite Arcanist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromHand": 1,
+          "upTo": true,
+          "linked": true,
+          "filter": {
+            "types": [
+              "instant"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, you may exile an instant card from your hand."
+    },
+    {
+      "cost": "{X}, {T}",
+      "xIs": "manaValueExiledWithSource",
+      "effects": [
+        {
+          "castCopy": "exiledWithThis"
+        }
+      ],
+      "text": "{X}, {T}: Copy the exiled card. You may cast the copy without paying its mana cost. X is the mana value of the exiled card."
+    }
+  ]
+}

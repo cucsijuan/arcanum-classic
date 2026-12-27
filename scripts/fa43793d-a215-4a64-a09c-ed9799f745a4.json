@@ -1,0 +1,34 @@
+{
+  "name": "Abandon Reason",
+  "madness": "{1}{R}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": "eachTarget",
+        "keywords": [
+          "First strike"
+        ]
+      }
+    ],
+    "text": "Up to two target creatures each get +1/+0 and gain first strike until end of turn."
+  }
+}

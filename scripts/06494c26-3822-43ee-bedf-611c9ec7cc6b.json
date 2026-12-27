@@ -1,0 +1,35 @@
+{
+  "name": "Puppet Conjurer",
+  "abilities": [
+    {
+      "cost": "{U}, {T}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Homunculus",
+            "types": "Artifact Creature — Homunculus",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "U"
+            ]
+          }
+        }
+      ],
+      "text": "{U}, {T}: Create a 0/1 blue Homunculus artifact creature token."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "subtype": "Homunculus"
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, sacrifice a Homunculus."
+    }
+  ]
+}

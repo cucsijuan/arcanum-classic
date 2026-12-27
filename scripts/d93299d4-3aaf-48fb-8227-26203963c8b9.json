@@ -1,0 +1,39 @@
+{
+  "name": "Slayer of the Wicked",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Vampire"
+              },
+              {
+                "subtype": "Werewolf"
+              },
+              {
+                "subtype": "Zombie"
+              }
+            ]
+          },
+          "text": "target Vampire, Werewolf, or Zombie"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Destroy it?",
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may destroy target Vampire, Werewolf, or Zombie."
+    }
+  ]
+}

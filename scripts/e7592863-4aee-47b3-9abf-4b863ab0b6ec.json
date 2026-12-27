@@ -1,0 +1,57 @@
+{
+  "name": "Azorius Charm",
+  "spell": {
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Creatures you control gain lifelink until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Draw a card.",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ]
+      },
+      {
+        "text": "Put target attacking or blocking creature on top of its owner's library.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "inCombat": true
+            },
+            "text": "target attacking or blocking creature"
+          }
+        ],
+        "effects": [
+          {
+            "toLibrary": "target",
+            "top": true
+          }
+        ]
+      }
+    ]
+  }
+}

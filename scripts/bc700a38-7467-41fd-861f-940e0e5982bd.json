@@ -1,0 +1,35 @@
+{
+  "name": "Withercrown",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "setPower": 0,
+        "grants": [
+          {
+            "trigger": "upkeep",
+            "effects": [
+              {
+                "unless": "you",
+                "options": [
+                  {
+                    "sacrifice": {
+                      "self": true
+                    }
+                  }
+                ],
+                "otherwise": [
+                  {
+                    "loseLife": 1
+                  }
+                ]
+              }
+            ],
+            "text": "At the beginning of your upkeep, you lose 1 life unless you sacrifice this creature."
+          }
+        ]
+      },
+      "text": "Enchanted creature has base power 0 and has \"At the beginning of your upkeep, you lose 1 life unless you sacrifice this creature.\""
+    }
+  ]
+}

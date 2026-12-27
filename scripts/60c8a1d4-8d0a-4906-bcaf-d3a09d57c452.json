@@ -1,0 +1,39 @@
+{
+  "name": "Cryptolith Fragment // Aurora of Emrakul",
+  "entersTapped": true,
+  "extraMana": [
+    {
+      "types": "any",
+      "amount": 1,
+      "eachPlayerLosesLife": 1
+    }
+  ],
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "eachPlayerLifeAtMost": 10
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if each player has 10 or less life, transform this artifact."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "loseLife": 3,
+            "who": "opponents"
+          }
+        ],
+        "text": "Whenever this creature attacks, each opponent loses 3 life."
+      }
+    ]
+  }
+}

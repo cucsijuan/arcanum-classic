@@ -1,0 +1,25 @@
+{
+  "name": "Reaper from the Abyss",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": "morbid",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "notSubtype": "Demon"
+          },
+          "text": "target non-Demon creature"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Morbid — At the beginning of each end step, if a creature died this turn, destroy target non-Demon creature."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Hidden Horror",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "discard": 1,
+              "discardFilter": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless you discard a creature card."
+    }
+  ]
+}

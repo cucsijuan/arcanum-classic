@@ -1,0 +1,47 @@
+{
+  "name": "Zulaport Enforcer",
+  "abilities": [
+    {
+      "cost": "{4}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {4}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 2
+        },
+        "setPower": 3,
+        "setToughness": 3
+      },
+      "text": "LEVEL 1-2: 3/3"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "level"
+        },
+        "setPower": 5,
+        "setToughness": 5,
+        "cantBeBlockedBy": {
+          "notColors": [
+            "B"
+          ]
+        }
+      },
+      "text": "LEVEL 3+: 5/5"
+    }
+  ]
+}

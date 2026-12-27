@@ -1,0 +1,41 @@
+{
+  "name": "Elbrus, the Binding Blade // Withengar Unbound",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +1/+0."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "unattach": "self"
+        },
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When equipped creature deals combat damage to a player, unattach Elbrus, then transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "playerLoses",
+        "effects": [
+          {
+            "counters": 13,
+            "what": "self"
+          }
+        ],
+        "text": "Whenever a player loses the game, put thirteen +1/+1 counters on Withengar Unbound."
+      }
+    ]
+  }
+}

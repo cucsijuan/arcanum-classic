@@ -1,0 +1,31 @@
+{
+  "name": "Flame-Wreathed Phoenix",
+  "tribute": 2,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "tributeNotPaid",
+      "effects": [
+        {
+          "become": "self",
+          "permanent": true,
+          "keywords": [
+            "Haste"
+          ],
+          "abilities": [
+            {
+              "trigger": "dies",
+              "effects": [
+                {
+                  "bounce": "self"
+                }
+              ],
+              "text": "When this creature dies, return it to its owner's hand."
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if tribute wasn't paid, it gains haste and \"When this creature dies, return it to its owner's hand.\""
+    }
+  ]
+}

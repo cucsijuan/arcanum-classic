@@ -1,0 +1,42 @@
+{
+  "name": "Kindly Stranger // Demon-Possessed Witch",
+  "abilities": [
+    {
+      "cost": "{2}{B}",
+      "activateIf": {
+        "cardTypesInGraveyard": 4
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Delirium — {2}{B}: Transform this creature. Activate only if there are four or more card types among cards in your graveyard."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Demon-Possessed Witch"
+        },
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "may": "Destroy that creature?",
+            "effects": [
+              {
+                "destroy": "target"
+              }
+            ]
+          }
+        ],
+        "text": "When this creature transforms into Demon-Possessed Witch, you may destroy target creature."
+      }
+    ]
+  }
+}

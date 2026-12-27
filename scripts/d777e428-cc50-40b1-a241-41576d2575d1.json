@@ -1,0 +1,41 @@
+{
+  "name": "Quirion Beastcaller",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a creature spell, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "dies",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target creatures you control"
+        }
+      ],
+      "effects": [
+        {
+          "distributeCounters": {
+            "counters": "+1/+1"
+          }
+        }
+      ],
+      "text": "When this creature dies, distribute X +1/+1 counters among any number of target creatures you control, where X is the number of +1/+1 counters on this creature."
+    }
+  ]
+}

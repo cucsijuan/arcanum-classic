@@ -1,0 +1,47 @@
+{
+  "name": "Relic Robber",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "tokens": 1,
+          "for": "triggeredPlayer",
+          "token": {
+            "name": "Goblin Construct",
+            "types": "Artifact Creature — Goblin Construct",
+            "power": 0,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "pump": [
+                    0,
+                    0
+                  ],
+                  "keywords": [
+                    "Can't block"
+                  ]
+                },
+                "text": "This token can't block."
+              },
+              {
+                "trigger": "upkeep",
+                "effects": [
+                  {
+                    "damage": 1,
+                    "to": "you"
+                  }
+                ],
+                "text": "At the beginning of your upkeep, this token deals 1 damage to you."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, that player creates a 0/1 colorless Goblin Construct artifact creature token with \"This token can't block\" and \"At the beginning of your upkeep, this token deals 1 damage to you.\""
+    }
+  ]
+}

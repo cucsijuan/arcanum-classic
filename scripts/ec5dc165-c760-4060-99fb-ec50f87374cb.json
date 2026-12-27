@@ -1,0 +1,37 @@
+{
+  "name": "Thought Gorger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "counters": "handSize",
+          "what": "self"
+        },
+        {
+          "if": {
+            "atLeast": "countersPutThisWay",
+            "value": 1
+          },
+          "then": [
+            {
+              "discardHand": "you"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, put a +1/+1 counter on it for each card in your hand. If you do, discard your hand."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "draw": {
+            "counters": "+1/+1"
+          }
+        }
+      ],
+      "text": "When this creature leaves the battlefield, draw a card for each +1/+1 counter on it."
+    }
+  ]
+}

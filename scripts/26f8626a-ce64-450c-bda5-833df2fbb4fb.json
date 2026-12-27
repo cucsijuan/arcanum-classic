@@ -1,0 +1,70 @@
+{
+  "name": "Orzhov Charm",
+  "spell": {
+    "text": "Choose one — • Return target creature you control and all Auras you control attached to it to their owner's hand. • Destroy target creature and you lose life equal to its toughness. • Return target creature card with mana value 1 or less from your graveyard to the battlefield.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Return target creature you control and all Auras you control attached to it to their owner's hand.",
+        "targets": [
+          "creature:you"
+        ],
+        "effects": [
+          {
+            "simultaneously": [
+              {
+                "bounce": {
+                  "each": {
+                    "subtype": "Aura",
+                    "controller": "you"
+                  },
+                  "attachedTo": "target"
+                }
+              },
+              {
+                "bounce": "target"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Destroy target creature and you lose life equal to its toughness.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          },
+          {
+            "loseLife": {
+              "toughness": "target"
+            }
+          }
+        ]
+      },
+      {
+        "text": "Return target creature card with mana value 1 or less from your graveyard to the battlefield.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "maxManaValue": 1
+            },
+            "text": "target creature card with mana value 1 or less from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

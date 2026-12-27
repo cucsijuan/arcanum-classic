@@ -1,0 +1,73 @@
+{
+  "name": "Legion's Initiative",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "colors": [
+            "R"
+          ]
+        },
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Red creatures you control get +1/+0."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "colors": [
+            "W"
+          ]
+        },
+        "pump": [
+          0,
+          1
+        ]
+      },
+      "text": "White creatures you control get +0/+1."
+    },
+    {
+      "cost": "{R}{W}, exile",
+      "effects": [
+        {
+          "exile": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "atNextCombatThisTurn": true,
+          "anyTurn": true,
+          "aboutAll": "exiled",
+          "effects": [
+            {
+              "reanimate": "batch",
+              "ownerControl": true
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "enteredThisWay",
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ],
+          "text": "At the beginning of the next combat, return those cards to the battlefield under their owner's control and those creatures gain haste until end of turn."
+        }
+      ],
+      "text": "{R}{W}, Exile this enchantment: Exile all creatures you control. At the beginning of the next combat, return those cards to the battlefield under their owner's control and those creatures gain haste until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Triskaidekaphobia",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Each player with exactly 13 life loses the game, then each player gains 1 life.",
+          "effects": [
+            {
+              "loseGame": true,
+              "who": {
+                "playersWithLife": 13
+              }
+            },
+            {
+              "gainLife": 1,
+              "who": "everyone"
+            }
+          ]
+        },
+        {
+          "text": "Each player with exactly 13 life loses the game, then each player loses 1 life.",
+          "effects": [
+            {
+              "loseGame": true,
+              "who": {
+                "playersWithLife": 13
+              }
+            },
+            {
+              "loseLife": 1,
+              "who": "everyone"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, choose one —\n• Each player with exactly 13 life loses the game, then each player gains 1 life.\n• Each player with exactly 13 life loses the game, then each player loses 1 life."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Spirit of the Aldergard",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "snow"
+          },
+          "count": 1,
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When this creature enters, search your library for a snow land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "supertype": "snow",
+              "controller": "you",
+              "other": true
+            }
+          },
+          0
+        ]
+      },
+      "text": "This creature gets +1/+0 for each other snow permanent you control."
+    }
+  ]
+}

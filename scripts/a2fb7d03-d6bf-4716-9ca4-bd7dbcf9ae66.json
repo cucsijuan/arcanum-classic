@@ -1,0 +1,33 @@
+{
+  "name": "Howlpack Wolf",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "control": {
+              "anyOf": [
+                {
+                  "subtype": "Wolf"
+                },
+                {
+                  "subtype": "Werewolf"
+                }
+              ],
+              "other": true
+            }
+          }
+        }
+      },
+      "text": "This creature can't block unless you control another Wolf or Werewolf."
+    }
+  ]
+}

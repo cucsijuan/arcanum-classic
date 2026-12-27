@@ -1,0 +1,30 @@
+{
+  "name": "Wrench Mind",
+  "spell": {
+    "targets": [
+      "player"
+    ],
+    "effects": [
+      {
+        "unless": "target",
+        "options": [
+          {
+            "discard": 1,
+            "discardFilter": {
+              "types": [
+                "artifact"
+              ]
+            }
+          }
+        ],
+        "otherwise": [
+          {
+            "discard": 2,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target player discards two cards unless they discard an artifact card."
+  }
+}

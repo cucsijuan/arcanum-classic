@@ -1,0 +1,40 @@
+{
+  "name": "Gadwick, the Wizened",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": "X"
+        }
+      ],
+      "text": "When Gadwick enters, draw X cards."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever you cast a blue spell, tap target nonland permanent an opponent controls."
+    }
+  ]
+}

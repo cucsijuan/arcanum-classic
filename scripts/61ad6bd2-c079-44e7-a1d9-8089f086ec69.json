@@ -1,0 +1,36 @@
+{
+  "name": "Pack Guardian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Discard a land card to create a 2/2 Wolf?",
+          "cost": {
+            "discard": 1,
+            "discardFilter": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Wolf",
+                "types": "Creature — Wolf",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may discard a land card. If you do, create a 2/2 green Wolf creature token."
+    }
+  ]
+}

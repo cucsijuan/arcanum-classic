@@ -1,0 +1,74 @@
+{
+  "name": "Vraska the Unseen",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "untilYourNextTurnWhenever": {
+            "trigger": "creatureCombatDamageToThis",
+            "effects": [
+              {
+                "destroy": "triggered"
+              }
+            ],
+            "text": "Whenever a creature deals combat damage to Vraska, destroy that creature."
+          }
+        }
+      ],
+      "text": "+1: Until your next turn, whenever a creature deals combat damage to Vraska, destroy that creature."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−3: Destroy target nonland permanent."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Assassin",
+            "types": "Creature — Assassin",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "abilities": [
+              {
+                "trigger": "combatDamageToPlayer",
+                "effects": [
+                  {
+                    "loseGame": true,
+                    "who": "triggeredPlayer"
+                  }
+                ],
+                "text": "Whenever this token deals combat damage to a player, that player loses the game."
+              }
+            ],
+            "text": "Whenever this token deals combat damage to a player, that player loses the game."
+          }
+        }
+      ],
+      "text": "−7: Create three 1/1 black Assassin creature tokens with \"Whenever this token deals combat damage to a player, that player loses the game.\""
+    }
+  ]
+}

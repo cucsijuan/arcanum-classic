@@ -1,0 +1,50 @@
+{
+  "name": "Wolfhunter's Quiver",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "targets": [
+              "any"
+            ],
+            "effects": [
+              {
+                "damage": 1,
+                "to": "target"
+              }
+            ],
+            "text": "{T}: This creature deals 1 damage to any target."
+          },
+          {
+            "cost": "{T}",
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "any",
+                "filter": {
+                  "subtype": "Werewolf"
+                },
+                "text": "target Werewolf creature"
+              }
+            ],
+            "effects": [
+              {
+                "damage": 3,
+                "to": "target"
+              }
+            ],
+            "text": "{T}: This creature deals 3 damage to target Werewolf creature."
+          }
+        ]
+      },
+      "text": "Equipped creature has \"{T}: This creature deals 1 damage to any target\" and \"{T}: This creature deals 3 damage to target Werewolf creature.\""
+    }
+  ]
+}

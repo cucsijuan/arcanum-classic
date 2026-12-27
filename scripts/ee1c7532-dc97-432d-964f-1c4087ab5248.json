@@ -1,0 +1,51 @@
+{
+  "name": "Embodiment of Insight",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ],
+        "filter": {
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "text": "Land creatures you control have vigilance."
+    },
+    {
+      "trigger": "landfall",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "may": "Have that land become a 3/3 Elemental creature with haste until end of turn?",
+          "effects": [
+            {
+              "become": "target",
+              "power": 3,
+              "toughness": 3,
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Elemental"
+              ],
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may have target land you control become a 3/3 Elemental creature with haste until end of turn. It's still a land."
+    }
+  ]
+}

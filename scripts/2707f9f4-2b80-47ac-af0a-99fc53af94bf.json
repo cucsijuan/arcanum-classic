@@ -1,0 +1,35 @@
+{
+  "name": "Retraction Helix",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "cost": "{T}",
+            "targets": [
+              {
+                "kind": "permanent",
+                "filter": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              }
+            ],
+            "effects": [
+              {
+                "bounce": "target"
+              }
+            ],
+            "text": "{T}: Return target nonland permanent to its owner's hand."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature gains \"{T}: Return target nonland permanent to its owner's hand.\""
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Increasing Vengeance",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "text": "target instant or sorcery spell you control"
+      }
+    ],
+    "effects": [
+      {
+        "if": "castFromGraveyard",
+        "then": [
+          {
+            "copySpell": "target",
+            "count": 2
+          }
+        ],
+        "else": [
+          {
+            "copySpell": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Copy target instant or sorcery spell you control. If this spell was cast from a graveyard, copy that spell twice instead. You may choose new targets for the copies."
+  }
+}

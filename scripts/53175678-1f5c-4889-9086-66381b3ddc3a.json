@@ -1,0 +1,31 @@
+{
+  "name": "Ludevic's Test Subject // Ludevic's Abomination",
+  "abilities": [
+    {
+      "cost": "{1}{U}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "hatchling"
+        },
+        {
+          "if": {
+            "counters": 5,
+            "kind": "hatchling"
+          },
+          "then": [
+            {
+              "removeAllCounters": "self",
+              "kind": "hatchling"
+            },
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{1}{U}: Put a hatchling counter on this creature. Then if there are five or more hatchling counters on it, remove all of them and transform it."
+    }
+  ]
+}

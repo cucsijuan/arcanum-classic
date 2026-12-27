@@ -1,0 +1,30 @@
+{
+  "name": "Cleaving Reaper",
+  "abilities": [
+    {
+      "cost": "life:3, fromGraveyard",
+      "activateIf": {
+        "atLeast": {
+          "enteredThisTurn": {
+            "anyOf": [
+              {
+                "subtype": "Angel"
+              },
+              {
+                "subtype": "Berserker"
+              }
+            ]
+          },
+          "evenIfGone": true
+        },
+        "value": 1
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "Pay 3 life: Return this card from your graveyard to your hand. Activate only if you had an Angel or Berserker enter the battlefield under your control this turn."
+    }
+  ]
+}

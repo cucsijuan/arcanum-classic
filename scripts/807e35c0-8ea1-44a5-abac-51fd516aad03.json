@@ -1,0 +1,76 @@
+{
+  "name": "Invasion of the Giants",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "I — Scry 2."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "mayPay": "Reveal a Giant card from your hand?",
+          "cost": {
+            "revealFromHand": {
+              "subtype": "Giant"
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "playerOrPlaneswalker",
+                    "controller": "any",
+                    "playerOpponent": true,
+                    "text": "target opponent or planeswalker"
+                  }
+                ],
+                "effects": [
+                  {
+                    "damage": 2,
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, this Saga deals 2 damage to target opponent or planeswalker."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "II — Draw a card. Then you may reveal a Giant card from your hand. When you do, this Saga deals 2 damage to target opponent or planeswalker."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "spellsCostLessThisTurn": {
+            "filter": {
+              "subtype": "Giant"
+            },
+            "amount": 2,
+            "next": true
+          }
+        }
+      ],
+      "text": "III — The next Giant spell you cast this turn costs {2} less to cast."
+    }
+  ]
+}

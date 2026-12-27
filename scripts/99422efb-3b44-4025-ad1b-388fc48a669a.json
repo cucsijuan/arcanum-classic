@@ -1,0 +1,74 @@
+{
+  "name": "Lochmere Serpent",
+  "abilities": [
+    {
+      "cost": "{U}, sacrificeAny:Island",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{U}, Sacrifice an Island: This creature can't be blocked this turn."
+    },
+    {
+      "cost": "{B}, sacrificeAny:Swamp",
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{B}, Sacrifice a Swamp: You gain 1 life and draw a card."
+    },
+    {
+      "cost": "{U}{B}, fromGraveyard",
+      "sorcery": true,
+      "targetRule": "sameGraveyard",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "five target cards from an opponent's graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "five target cards from an opponent's graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "five target cards from an opponent's graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "five target cards from an opponent's graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "five target cards from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        },
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "{U}{B}: Exile five target cards from an opponent's graveyard. Return this card from your graveyard to your hand. Activate only as a sorcery."
+    }
+  ]
+}

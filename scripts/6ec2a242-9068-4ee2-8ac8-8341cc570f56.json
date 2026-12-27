@@ -1,0 +1,46 @@
+{
+  "name": "Emeria's Call // Emeria, Shattered Skyclave",
+  "spell": {
+    "effects": [
+      {
+        "tokens": 2,
+        "token": {
+          "name": "Angel Warrior",
+          "types": "Creature — Angel Warrior",
+          "power": 4,
+          "toughness": 4,
+          "colors": [
+            "W"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "notSubtype": "Angel"
+          }
+        },
+        "keywords": [
+          "Indestructible"
+        ],
+        "untilYourNextTurn": true
+      }
+    ],
+    "text": "Create two 4/4 white Angel Warrior creature tokens with flying. Non-Angel creatures you control gain indestructible until your next turn."
+  },
+  "back": {
+    "chooseOnEnter": "payLifeOrTapped",
+    "enterLife": 3
+  }
+}

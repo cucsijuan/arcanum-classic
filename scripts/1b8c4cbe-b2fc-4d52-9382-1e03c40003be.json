@@ -1,0 +1,43 @@
+{
+  "name": "Nissa's Zendikon",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "keywords": [
+          "Reach",
+          "Haste"
+        ]
+      },
+      "text": "Enchanted land is a 4/4 Elemental creature with reach and haste. It's still a land."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "bounce": "triggered"
+        }
+      ],
+      "text": "When enchanted land dies, return that card to its owner's hand."
+    }
+  ]
+}

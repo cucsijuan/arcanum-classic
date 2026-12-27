@@ -1,0 +1,143 @@
+{
+  "name": "Garruk Relentless // Garruk, the Veil-Cursed",
+  "abilities": [
+    {
+      "trigger": "state",
+      "when": {
+        "counters": 0,
+        "kind": "loyalty",
+        "atMost": 2
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When Garruk has two or fewer loyalty counters on him, transform him."
+    },
+    {
+      "cost": "0",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": 3,
+          "to": "target"
+        },
+        {
+          "bite": "target",
+          "to": "self"
+        }
+      ],
+      "text": "0: Garruk deals 3 damage to target creature. That creature deals damage equal to its power to him."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "0: Create a 2/2 green Wolf creature token."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "0",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Wolf",
+              "types": "Creature — Wolf",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "B"
+              ],
+              "keywords": [
+                "Deathtouch"
+              ]
+            }
+          }
+        ],
+        "text": "+1: Create a 1/1 black Wolf creature token with deathtouch."
+      },
+      {
+        "cost": "-1",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          {
+            "if": "youSacrificed",
+            "then": [
+              {
+                "search": {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                "count": 1,
+                "reveal": true,
+                "to": "hand"
+              }
+            ]
+          }
+        ],
+        "text": "−1: Sacrifice a creature. If you do, search your library for a creature card, reveal it, put it into your hand, then shuffle."
+      },
+      {
+        "cost": "-3",
+        "effects": [
+          {
+            "pump": [
+              {
+                "graveyard": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              {
+                "graveyard": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              }
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ],
+        "text": "−3: Creatures you control gain trample and get +X/+X until end of turn, where X is the number of creature cards in your graveyard."
+      }
+    ]
+  }
+}

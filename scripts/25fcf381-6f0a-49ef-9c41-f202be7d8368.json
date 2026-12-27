@@ -1,0 +1,39 @@
+{
+  "name": "Divine Gambit",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment"
+          ]
+        },
+        "text": "target artifact, creature, or enchantment an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "putFromHand": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "one": true,
+        "who": "targetController"
+      }
+    ],
+    "text": "Exile target artifact, creature, or enchantment an opponent controls. That player may put a permanent card from their hand onto the battlefield."
+  }
+}

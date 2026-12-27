@@ -1,0 +1,46 @@
+{
+  "name": "Valkyrie's Sword",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {4}{W} to create a 4/4 Angel Warrior and attach this Equipment to it?",
+          "mana": "{4}{W}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Angel Warrior",
+                "types": "Creature — Angel Warrior",
+                "power": 4,
+                "toughness": 4,
+                "colors": [
+                  "W"
+                ],
+                "keywords": [
+                  "Flying",
+                  "Vigilance"
+                ]
+              }
+            },
+            {
+              "attach": "created"
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment enters, you may pay {4}{W}. If you do, create a 4/4 white Angel Warrior creature token with flying and vigilance, then attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +2/+1."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Well of Ideas",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 2
+        }
+      ],
+      "text": "When this enchantment enters, draw two cards."
+    },
+    {
+      "trigger": "eachDrawStep",
+      "when": {
+        "not": "triggeredPlayerIsYou"
+      },
+      "effects": [
+        {
+          "draw": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each other player's draw step, that player draws an additional card."
+    },
+    {
+      "trigger": "eachDrawStep",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "draw": 2
+        }
+      ],
+      "text": "At the beginning of your draw step, draw two additional cards."
+    }
+  ]
+}

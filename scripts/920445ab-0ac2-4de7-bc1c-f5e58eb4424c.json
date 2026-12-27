@@ -1,0 +1,39 @@
+{
+  "name": "Sangromancer",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "may": "Gain 3 life?",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature an opponent controls dies, you may gain 3 life."
+    },
+    {
+      "trigger": "opponentDiscards",
+      "effects": [
+        {
+          "may": "Gain 3 life?",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an opponent discards a card, you may gain 3 life."
+    }
+  ]
+}

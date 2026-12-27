@@ -1,0 +1,49 @@
+{
+  "name": "Hada Spy Patrol",
+  "abilities": [
+    {
+      "cost": "{2}{U}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {2}{U}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 2
+        },
+        "setPower": 2,
+        "setToughness": 2,
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "LEVEL 1-2: 2/2, Can't be blocked"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 3,
+          "kind": "level"
+        },
+        "setPower": 3,
+        "setToughness": 3,
+        "keywords": [
+          "Shroud",
+          "Can't be blocked"
+        ]
+      },
+      "text": "LEVEL 3+: 3/3, Shroud, Can't be blocked"
+    }
+  ]
+}

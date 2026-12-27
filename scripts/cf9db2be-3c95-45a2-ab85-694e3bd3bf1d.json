@@ -1,0 +1,35 @@
+{
+  "name": "Hoard-Smelter Dragon",
+  "abilities": [
+    {
+      "cost": "{3}{R}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "pump": [
+            {
+              "manaValue": "target"
+            },
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{3}{R}: Destroy target artifact. This creature gets +X/+0 until end of turn, where X is that artifact's mana value."
+    }
+  ]
+}

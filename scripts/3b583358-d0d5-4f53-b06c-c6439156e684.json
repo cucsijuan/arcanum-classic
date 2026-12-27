@@ -1,0 +1,36 @@
+{
+  "name": "Release the Gremlins",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "text": "X target artifacts",
+        "countOf": "X"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      },
+      {
+        "tokens": "X",
+        "token": {
+          "name": "Gremlin",
+          "types": "Creature — Gremlin",
+          "power": 2,
+          "toughness": 2,
+          "colors": [
+            "R"
+          ]
+        }
+      }
+    ],
+    "text": "Destroy X target artifacts. Create X 2/2 red Gremlin creature tokens."
+  }
+}

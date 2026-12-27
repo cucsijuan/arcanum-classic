@@ -1,0 +1,37 @@
+{
+  "name": "Undead Alchemist",
+  "combatDamageToPlayersMillsInstead": {
+    "subtype": "Zombie"
+  },
+  "abilities": [
+    {
+      "trigger": "cardPutIntoAnyGraveyard",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "ownedByOpponent": true
+      },
+      "fromZone": "library",
+      "effects": [
+        {
+          "exile": "triggered"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a creature card is put into an opponent's graveyard from their library, exile that card and create a 2/2 black Zombie creature token."
+    }
+  ]
+}

@@ -6,7 +6,6 @@
       "targets": [
         {
           "kind": "creature",
-          "optional": true,
           "filter": {
             "other": true
           },
@@ -15,8 +14,13 @@
       ],
       "effects": [
         {
-          "exile": "target",
-          "linked": true
+          "may": "Exile that creature?",
+          "effects": [
+            {
+              "exile": "target",
+              "linked": true
+            }
+          ]
         }
       ],
       "text": "When this creature enters, you may exile another target creature."

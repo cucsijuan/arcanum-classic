@@ -1,0 +1,37 @@
+{
+  "name": "Horizon Spellbomb",
+  "abilities": [
+    {
+      "cost": "{2}, {T}, sacrifice",
+      "effects": [
+        {
+          "search": {
+            "supertype": "basic",
+            "types": [
+              "land"
+            ]
+          },
+          "count": 1,
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice this artifact: Search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {G} to draw a card?",
+          "mana": "{G}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact is put into a graveyard from the battlefield, you may pay {G}. If you do, draw a card."
+    }
+  ]
+}

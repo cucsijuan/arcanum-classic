@@ -1,0 +1,33 @@
+{
+  "name": "Carrion Thrash",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "other": true
+          },
+          "text": "another target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {2} to return the target card to your hand?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may pay {2}. If you do, return another target creature card from your graveyard to your hand."
+    }
+  ]
+}

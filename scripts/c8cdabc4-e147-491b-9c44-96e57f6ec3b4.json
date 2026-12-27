@@ -1,0 +1,91 @@
+{
+  "name": "Waking the Trolls",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targets": [
+        "land"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "I — Destroy target land."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "target land card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "II — Put target land card from a graveyard onto the battlefield under your control."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": {
+            "diff": [
+              {
+                "count": {
+                  "controller": "you",
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              {
+                "count": {
+                  "controller": "any",
+                  "types": [
+                    "land"
+                  ]
+                },
+                "controlledBy": "target"
+              }
+            ]
+          },
+          "token": {
+            "name": "Troll Warrior",
+            "types": "Creature — Troll Warrior",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "III — Choose target opponent. If they control fewer lands than you, create a number of 4/4 green Troll Warrior creature tokens with trample equal to the difference."
+    }
+  ]
+}

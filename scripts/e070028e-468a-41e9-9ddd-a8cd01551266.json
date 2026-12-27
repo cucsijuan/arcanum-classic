@@ -1,0 +1,32 @@
+{
+  "name": "Myr Galvanizer",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Myr",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Myr creatures you control get +1/+1."
+    },
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "subtype": "Myr",
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "{1}, {T}: Untap each other Myr you control."
+    }
+  ]
+}

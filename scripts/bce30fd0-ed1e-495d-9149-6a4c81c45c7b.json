@@ -1,0 +1,35 @@
+{
+  "name": "Axgard Armory",
+  "entersTapped": true,
+  "tapForMana": "{W}",
+  "abilities": [
+    {
+      "cost": "{1}{R}{R}{W}, {T}, sacrifice",
+      "effects": [
+        {
+          "search": {
+            "anyOf": [
+              {
+                "subtype": "Aura"
+              },
+              {
+                "subtype": "Equipment"
+              }
+            ]
+          },
+          "each": [
+            {
+              "subtype": "Aura"
+            },
+            {
+              "subtype": "Equipment"
+            }
+          ],
+          "reveal": true,
+          "to": "hand"
+        }
+      ],
+      "text": "{1}{R}{R}{W}, {T}, Sacrifice this land: Search your library for an Aura card and/or an Equipment card, reveal them, put them into your hand, then shuffle."
+    }
+  ]
+}

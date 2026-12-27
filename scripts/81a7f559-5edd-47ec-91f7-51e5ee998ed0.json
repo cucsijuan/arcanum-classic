@@ -1,0 +1,31 @@
+{
+  "name": "Bloodforged Battle-Axe",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "copy": "self"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, create a token that's a copy of this Equipment."
+    }
+  ]
+}

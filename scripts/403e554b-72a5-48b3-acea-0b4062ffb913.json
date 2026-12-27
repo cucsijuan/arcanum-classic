@@ -1,0 +1,41 @@
+{
+  "name": "Built to Last",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "allTypes": [
+              "artifact",
+              "creature"
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets +2/+2 until end of turn. If it's an artifact creature, it gains indestructible until end of turn."
+  }
+}

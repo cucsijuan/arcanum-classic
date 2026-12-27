@@ -1,0 +1,26 @@
+{
+  "name": "Chandra's Phoenix",
+  "abilities": [
+    {
+      "trigger": "yourSourceDealsDamageToPlayer",
+      "fromGraveyard": true,
+      "if": "triggeredPlayerIsOpponent",
+      "filter": {
+        "colors": [
+          "R"
+        ],
+        "types": [
+          "instant",
+          "sorcery",
+          "planeswalker"
+        ]
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "Whenever an opponent is dealt damage by a red instant or sorcery spell you control or by a red planeswalker you control, return this card from your graveyard to your hand."
+    }
+  ]
+}

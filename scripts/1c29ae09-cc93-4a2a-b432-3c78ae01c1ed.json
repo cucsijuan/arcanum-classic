@@ -1,0 +1,32 @@
+{
+  "name": "Midnight Scavengers",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target creature card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return that card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may return target creature card with mana value 3 or less from your graveyard to your hand."
+    }
+  ]
+}

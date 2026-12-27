@@ -1,0 +1,45 @@
+{
+  "name": "Heliod's Emissary",
+  "abilities": [
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "attachedToSource": true
+          }
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever this creature or enchanted creature attacks, tap target creature an opponent controls."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Enchanted creature gets +3/+3."
+    }
+  ]
+}

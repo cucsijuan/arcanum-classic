@@ -1,0 +1,29 @@
+{
+  "name": "Concerted Defense",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target",
+        "unlessPays": {
+          "sum": [
+            1,
+            "partySize"
+          ]
+        }
+      }
+    ],
+    "text": "Counter target noncreature spell unless its controller pays {1} plus an additional {1} for each creature in your party."
+  }
+}

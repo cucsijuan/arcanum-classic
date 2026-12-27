@@ -1,0 +1,51 @@
+{
+  "name": "The Cauldron of Eternity",
+  "costReduction": {
+    "amount": 2,
+    "perGraveyardCard": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "toLibrary": "triggered",
+          "bottom": true
+        }
+      ],
+      "text": "Whenever a creature you control dies, put it on the bottom of its owner's library."
+    },
+    {
+      "cost": "{2}{B}, {T}, life:2",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "{2}{B}, {T}, Pay 2 life: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery."
+    }
+  ]
+}

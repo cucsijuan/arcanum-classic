@@ -1,0 +1,25 @@
+{
+  "name": "Murasa Sproutling",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "kicked",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "hasKicker": true
+          },
+          "text": "target card with a kicker ability from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, if it was kicked, return target card with a kicker ability from your graveyard to your hand."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Scytheclaw",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Phyrexian Germ",
+            "types": "Creature — Phyrexian Germ",
+            "power": 0,
+            "toughness": 0,
+            "colors": [
+              "B"
+            ]
+          }
+        },
+        {
+          "attach": "created"
+        }
+      ],
+      "text": "Living weapon"
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "loseLife": "affectedHalfLife",
+              "who": "you"
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, that player loses half their life, rounded up."
+    }
+  ]
+}

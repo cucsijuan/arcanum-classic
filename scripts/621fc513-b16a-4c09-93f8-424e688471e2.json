@@ -1,0 +1,34 @@
+{
+  "name": "Coralhelm Chronicler",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "kicked": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "Whenever you cast a kicked spell, draw a card, then discard a card."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lookAtTop": 5,
+          "take": 1,
+          "filter": {
+            "hasKicker": true
+          },
+          "reveal": true
+        }
+      ],
+      "text": "When this creature enters, look at the top five cards of your library. You may reveal a card with a kicker ability from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

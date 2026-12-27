@@ -1,0 +1,28 @@
+{
+  "name": "Leonin Iconoclast",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "allTypes": [
+              "enchantment",
+              "creature"
+            ]
+          },
+          "text": "target enchantment creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, destroy target enchantment creature an opponent controls."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Exuberant Firestoker",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "minPower": 5
+        }
+      },
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "may": "Have this creature deal 2 damage to the target?",
+          "effects": [
+            {
+              "damage": 2,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you control a creature with power 5 or greater, you may have this creature deal 2 damage to target player or planeswalker."
+    }
+  ]
+}

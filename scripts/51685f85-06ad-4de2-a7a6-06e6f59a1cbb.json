@@ -1,0 +1,51 @@
+{
+  "name": "Breakneck Rider // Neck Breaker",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "filter": {
+            "attacking": true
+          },
+          "pump": [
+            1,
+            0
+          ],
+          "keywords": [
+            "Trample"
+          ]
+        },
+        "text": "Attacking creatures you control get +1/+0 and have trample."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

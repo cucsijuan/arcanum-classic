@@ -1,0 +1,36 @@
+{
+  "name": "Auriok Champion",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Protection from black",
+          "Protection from red"
+        ]
+      },
+      "text": "Protection from black and from red"
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Gain 1 life?",
+          "effects": [
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature enters, you may gain 1 life."
+    }
+  ]
+}

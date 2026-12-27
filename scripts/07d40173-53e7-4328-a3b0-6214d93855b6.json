@@ -1,0 +1,51 @@
+{
+  "name": "Master of Waves",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Protection from red"
+        ]
+      },
+      "text": "Protection from red"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Elemental"
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Elemental creatures you control get +1/+1."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": {
+            "devotion": "U"
+          },
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "power": 1,
+            "toughness": 0,
+            "colors": [
+              "U"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create a number of 1/0 blue Elemental creature tokens equal to your devotion to blue."
+    }
+  ]
+}

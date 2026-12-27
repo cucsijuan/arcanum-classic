@@ -1,0 +1,44 @@
+{
+  "name": "Sigarda's Aid",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "anyOf": [
+            {
+              "subtype": "Aura"
+            },
+            {
+              "subtype": "Equipment"
+            }
+          ]
+        },
+        "amount": 0,
+        "grantsFlash": true
+      },
+      "text": "You may cast Aura and Equipment spells as though they had flash."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Equipment",
+        "controller": "you"
+      },
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "may": "Attach it to that creature?",
+          "effects": [
+            {
+              "attach": "triggered",
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an Equipment you control enters, you may attach it to target creature you control."
+    }
+  ]
+}

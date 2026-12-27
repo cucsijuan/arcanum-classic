@@ -1,0 +1,27 @@
+{
+  "name": "Sigil of the New Dawn",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "ownedByYou": true
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1}{W} to return that card to your hand?",
+          "mana": "{1}{W}",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature is put into your graveyard from the battlefield, you may pay {1}{W}. If you do, return that card to your hand."
+    }
+  ]
+}

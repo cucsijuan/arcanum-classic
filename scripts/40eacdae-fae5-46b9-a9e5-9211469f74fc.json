@@ -1,0 +1,41 @@
+{
+  "name": "Ezuri, Claw of Progress",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "maxPower": 2
+      },
+      "effects": [
+        {
+          "getExperienceCounter": true
+        }
+      ],
+      "text": "Whenever a creature you control with power 2 or less enters, you get an experience counter."
+    },
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": "experience",
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put X +1/+1 counters on another target creature you control, where X is the number of experience counters you have."
+    }
+  ]
+}

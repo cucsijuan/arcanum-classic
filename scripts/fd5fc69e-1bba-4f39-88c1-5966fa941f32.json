@@ -1,0 +1,30 @@
+{
+  "name": "Falkenrath Exterminator",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, put a +1/+1 counter on it."
+    },
+    {
+      "cost": "{2}{R}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "counters": "+1/+1"
+          },
+          "to": "target"
+        }
+      ],
+      "text": "{2}{R}: This creature deals damage to target creature equal to the number of +1/+1 counters on this creature."
+    }
+  ]
+}

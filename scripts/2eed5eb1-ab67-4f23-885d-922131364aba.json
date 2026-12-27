@@ -1,0 +1,44 @@
+{
+  "name": "Bloodhall Priest",
+  "madness": "{1}{B}{R}",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "not": {
+          "atLeast": "handSize",
+          "value": 1
+        }
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, if you have no cards in hand, this creature deals 2 damage to any target."
+    },
+    {
+      "trigger": "attacks",
+      "if": {
+        "not": {
+          "atLeast": "handSize",
+          "value": 1
+        }
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, if you have no cards in hand, this creature deals 2 damage to any target."
+    }
+  ]
+}

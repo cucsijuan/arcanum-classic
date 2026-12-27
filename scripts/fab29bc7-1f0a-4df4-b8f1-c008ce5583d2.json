@@ -1,0 +1,37 @@
+{
+  "name": "Search for Glory",
+  "spell": {
+    "effects": [
+      {
+        "search": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ],
+              "supertype": "snow"
+            },
+            {
+              "supertype": "legendary"
+            },
+            {
+              "subtype": "Saga"
+            }
+          ]
+        },
+        "count": 1,
+        "reveal": true,
+        "to": "hand"
+      },
+      {
+        "gainLife": "snowManaSpent"
+      }
+    ],
+    "text": "Search your library for a snow permanent card, a legendary card, or a Saga card, reveal it, put it into your hand, then shuffle. You gain 1 life for each {S} spent to cast this spell."
+  }
+}

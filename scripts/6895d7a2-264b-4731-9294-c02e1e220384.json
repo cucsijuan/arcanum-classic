@@ -1,0 +1,34 @@
+{
+  "name": "Miara, Thorn of the Glade",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Elf"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} and 1 life to draw a card?",
+          "mana": "{1}",
+          "cost": {
+            "life": 1
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Miara or another Elf you control dies, you may pay {1} and 1 life. If you do, draw a card."
+    }
+  ]
+}

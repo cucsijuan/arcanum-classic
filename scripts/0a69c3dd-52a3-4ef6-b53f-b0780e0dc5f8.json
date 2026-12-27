@@ -1,0 +1,61 @@
+{
+  "name": "Alrund, God of the Cosmos // Hakka, Whispering Raven",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "sum": [
+              "handSize",
+              "foretoldInExile"
+            ]
+          },
+          {
+            "sum": [
+              "handSize",
+              "foretoldInExile"
+            ]
+          }
+        ]
+      },
+      "text": "Alrund gets +1/+1 for each card in your hand and each foretold card you own in exile."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "chooseCardType": true
+        },
+        {
+          "lookAtTop": 2,
+          "revealAll": true,
+          "filter": {
+            "chosenCardType": true
+          },
+          "take": 2,
+          "required": true,
+          "to": "hand",
+          "rest": "bottomAnyOrder"
+        }
+      ],
+      "text": "At the beginning of your end step, choose a card type, then reveal the top two cards of your library. Put all cards of the chosen type revealed this way into your hand and the rest on the bottom of your library in any order."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "combatDamageToPlayer",
+        "effects": [
+          {
+            "bounce": "self"
+          },
+          {
+            "scry": 2
+          }
+        ],
+        "text": "Whenever Hakka deals combat damage to a player, return it to its owner's hand, then scry 2."
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Expose Evil",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "tap": "eachTarget"
+      },
+      {
+        "tokens": 1,
+        "token": "Clue"
+      }
+    ],
+    "text": "Tap up to two target creatures.\nInvestigate."
+  }
+}

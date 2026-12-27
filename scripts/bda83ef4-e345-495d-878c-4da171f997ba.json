@@ -2,7 +2,7 @@
   "name": "Elvish Warmaster",
   "abilities": [
     {
-      "trigger": "creatureEnters",
+      "trigger": "permanentEnters",
       "effects": [
         {
           "tokens": 1,
@@ -19,9 +19,6 @@
       ],
       "text": "Whenever one or more other Elves you control enter, create a 1/1 green Elf Warrior creature token. This ability triggers only once each turn.",
       "filter": {
-        "types": [
-          "creature"
-        ],
         "subtype": "Elf",
         "other": true
       },
@@ -38,9 +35,6 @@
           ],
           "what": {
             "each": {
-              "types": [
-                "creature"
-              ],
               "controller": "you",
               "subtype": "Elf"
             }

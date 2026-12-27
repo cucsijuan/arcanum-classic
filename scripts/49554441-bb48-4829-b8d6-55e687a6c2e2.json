@@ -1,0 +1,32 @@
+{
+  "name": "Declaration in Stone",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "exile": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "any"
+          },
+          "sameNameAs": "target",
+          "controlledBy": "targetController"
+        }
+      },
+      {
+        "tokens": {
+          "exiled": {
+            "token": false
+          }
+        },
+        "token": "Clue",
+        "for": "targetController"
+      }
+    ],
+    "text": "Exile target creature and all other creatures its controller controls with the same name as that creature. That player investigates for each nontoken creature exiled this way."
+  }
+}

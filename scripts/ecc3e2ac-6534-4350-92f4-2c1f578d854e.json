@@ -1,0 +1,73 @@
+{
+  "name": "Hedron-Field Purists",
+  "abilities": [
+    {
+      "cost": "{2}{W}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {2}{W}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 4
+        },
+        "setPower": 1,
+        "setToughness": 4
+      },
+      "text": "LEVEL 1-4: 1/4"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "preventsFromEachSource": 1,
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 4
+        }
+      },
+      "text": "LEVEL 1-4: If a source would deal damage to you or a creature you control, prevent 1 of that damage."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        },
+        "setPower": 2,
+        "setToughness": 5
+      },
+      "text": "LEVEL 5+: 2/5"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "preventsFromEachSource": 2,
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        }
+      },
+      "text": "LEVEL 5+: If a source would deal damage to you or a creature you control, prevent 2 of that damage."
+    }
+  ]
+}

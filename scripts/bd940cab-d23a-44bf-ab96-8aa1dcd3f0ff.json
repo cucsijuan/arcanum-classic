@@ -1,0 +1,32 @@
+{
+  "name": "Scion of Darkness",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature card from that player's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Put that creature card onto the battlefield under your control?",
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, you may put target creature card from that player's graveyard onto the battlefield under your control."
+    }
+  ]
+}

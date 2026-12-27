@@ -1,0 +1,27 @@
+{
+  "name": "Countersquall",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "target noncreature spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      },
+      {
+        "loseLife": 2,
+        "who": "targetController"
+      }
+    ],
+    "text": "Counter target noncreature spell. Its controller loses 2 life."
+  }
+}

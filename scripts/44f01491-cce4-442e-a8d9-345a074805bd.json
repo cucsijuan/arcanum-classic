@@ -1,0 +1,45 @@
+{
+  "name": "Halimar Wavewatch",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "sorcery": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "level"
+        }
+      ],
+      "text": "Level up {2}"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 1,
+          "kind": "level",
+          "atMost": 4
+        },
+        "setPower": 0,
+        "setToughness": 6
+      },
+      "text": "LEVEL 1-4: 0/6"
+    },
+    {
+      "static": {
+        "affects": "self",
+        "while": {
+          "counters": 5,
+          "kind": "level"
+        },
+        "setPower": 6,
+        "setToughness": 6,
+        "keywords": [
+          "Islandwalk"
+        ]
+      },
+      "text": "LEVEL 5+: 6/6, Islandwalk"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Neonate's Rush",
+  "costReduction": {
+    "amount": 1,
+    "if": {
+      "control": {
+        "subtype": "Vampire"
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "damage": 1,
+            "to": "target"
+          },
+          {
+            "damage": 1,
+            "to": "targetController"
+          }
+        ]
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Neonate's Rush deals 1 damage to target creature and 1 damage to its controller. Draw a card."
+  }
+}

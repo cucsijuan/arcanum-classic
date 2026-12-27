@@ -1,0 +1,56 @@
+{
+  "name": "Ghoulcaller's Chant",
+  "spell": {
+    "text": "Choose one — • Return target creature card from your graveyard to your hand. • Return two target Zombie cards from your graveyard to your hand.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Return target creature card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return two target Zombie cards from your graveyard to your hand.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "subtype": "Zombie"
+            },
+            "text": "two target Zombie cards from your graveyard"
+          },
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "subtype": "Zombie"
+            },
+            "text": "two target Zombie cards from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "eachTarget"
+          }
+        ]
+      }
+    ]
+  }
+}

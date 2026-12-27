@@ -1,0 +1,47 @@
+{
+  "name": "Sweep Away",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "attacking": true
+          }
+        },
+        "then": [
+          {
+            "chooseEffect": [
+              {
+                "text": "Return it to its owner's hand",
+                "effects": [
+                  {
+                    "bounce": "target"
+                  }
+                ]
+              },
+              {
+                "text": "Put it on top of its owner's library",
+                "effects": [
+                  {
+                    "toLibrary": "target",
+                    "top": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand. If that creature is attacking, you may put it on top of its owner's library instead."
+  }
+}

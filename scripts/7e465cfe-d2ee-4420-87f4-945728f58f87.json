@@ -1,0 +1,29 @@
+{
+  "name": "Vengeful Pharaoh",
+  "abilities": [
+    {
+      "trigger": "combatDamageToYouOrPlaneswalker",
+      "fromGraveyard": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "toLibrary": "self",
+          "top": true
+        }
+      ],
+      "text": "Whenever combat damage is dealt to you or a planeswalker you control, if this card is in your graveyard, destroy target attacking creature, then put this card on top of your library."
+    }
+  ]
+}

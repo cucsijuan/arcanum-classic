@@ -1,0 +1,42 @@
+{
+  "name": "Stitcher's Graft",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          3,
+          3
+        ]
+      },
+      "text": "Equipped creature gets +3/+3."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "skipNextUntap": "attached"
+        }
+      ],
+      "text": "Whenever equipped creature attacks, it doesn't untap during its controller's next untap step."
+    },
+    {
+      "trigger": "becomesUnattached",
+      "effects": [
+        {
+          "if": {
+            "triggered": {
+              "controller": "you"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this Equipment becomes unattached from a permanent, sacrifice that permanent."
+    }
+  ]
+}

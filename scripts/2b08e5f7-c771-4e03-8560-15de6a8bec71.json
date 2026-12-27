@@ -1,0 +1,27 @@
+{
+  "name": "Cloven Casting",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "multicolored": true
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to copy that spell?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "copySpell": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a multicolored instant or sorcery spell, you may pay {1}. If you do, copy that spell. You may choose new targets for the copy."
+    }
+  ]
+}

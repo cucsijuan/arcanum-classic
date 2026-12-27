@@ -1,0 +1,49 @@
+{
+  "name": "Drunau Corpse Trawler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 2/2 black Zombie creature token."
+    },
+    {
+      "cost": "{2}{B}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Zombie"
+          },
+          "text": "target Zombie"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "{2}{B}: Target Zombie gains deathtouch until end of turn."
+    }
+  ]
+}

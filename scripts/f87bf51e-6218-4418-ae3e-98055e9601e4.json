@@ -1,0 +1,39 @@
+{
+  "name": "Gruesome Encore",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "opponent",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from an opponent's graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target",
+        "exileIfLeaves": true
+      },
+      {
+        "become": "enteredThisWay",
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      },
+      {
+        "atNextEndStepAbout": "enteredThisWay",
+        "effects": [
+          {
+            "exile": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Put target creature card from an opponent's graveyard onto the battlefield under your control. It gains haste. Exile it at the beginning of the next end step. If that creature would leave the battlefield, exile it instead of putting it anywhere else."
+  }
+}

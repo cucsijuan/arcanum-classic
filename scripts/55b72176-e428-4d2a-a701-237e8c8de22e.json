@@ -1,0 +1,40 @@
+{
+  "name": "Triton Tactics",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "upTo": 2,
+        "text": "up to two target creatures"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          3
+        ],
+        "what": "eachTarget"
+      },
+      {
+        "untap": "eachTarget"
+      },
+      {
+        "atEndOfCombat": true,
+        "thisTurn": true,
+        "aboutAll": "eachTarget",
+        "effects": [
+          {
+            "tap": "blockedByBatchThisTurn"
+          },
+          {
+            "skipNextUntap": "blockedByBatchThisTurn"
+          }
+        ],
+        "text": "At this turn's next end of combat, tap each creature that was blocked by one of those creatures this turn and it doesn't untap during its controller's next untap step."
+      }
+    ],
+    "text": "Up to two target creatures each get +0/+3 until end of turn. Untap those creatures. At this turn's next end of combat, tap each creature that was blocked by one of those creatures this turn and it doesn't untap during its controller's next untap step."
+  }
+}

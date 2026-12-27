@@ -1,0 +1,24 @@
+{
+  "name": "Vexing Devil",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "anyOpponentMay": "Have this creature deal 4 damage to you? (It's then sacrificed.)",
+          "effects": [
+            {
+              "damage": 4,
+              "to": "chosenPlayer"
+            },
+            {
+              "sacrificeIt": "self"
+            }
+          ],
+          "otherwise": []
+        }
+      ],
+      "text": "When this creature enters, any opponent may have it deal 4 damage to them. If a player does, sacrifice this creature."
+    }
+  ]
+}

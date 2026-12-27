@@ -1,0 +1,45 @@
+{
+  "name": "Siege Dragon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "subtype": "Wall",
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, destroy all Walls your opponents control."
+    },
+    {
+      "trigger": "attacks",
+      "if": {
+        "not": {
+          "defendingPlayerControls": {
+            "subtype": "Wall"
+          }
+        }
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "without": "Flying"
+            },
+            "controlledBy": "defendingPlayer"
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks, if defending player controls no Walls, it deals 2 damage to each creature without flying that player controls."
+    }
+  ]
+}

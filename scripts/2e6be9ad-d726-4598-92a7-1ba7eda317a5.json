@@ -1,0 +1,39 @@
+{
+  "name": "Wildfire Cerberus",
+  "abilities": [
+    {
+      "cost": "{5}{R}{R}",
+      "effects": [
+        {
+          "monstrosity": 1
+        }
+      ],
+      "text": "{5}{R}{R}: Monstrosity 1."
+    },
+    {
+      "trigger": "becomesMonstrous",
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "damage": 2,
+              "to": "opponents"
+            },
+            {
+              "damage": 2,
+              "to": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "opponent"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature becomes monstrous, it deals 2 damage to each opponent and each creature they control."
+    }
+  ]
+}

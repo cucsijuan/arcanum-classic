@@ -1,0 +1,36 @@
+{
+  "name": "Origin Spellbomb",
+  "abilities": [
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Myr",
+            "types": "Artifact Creature — Myr",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice this artifact: Create a 1/1 colorless Myr artifact creature token."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {W} to draw a card?",
+          "mana": "{W}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact is put into a graveyard from the battlefield, you may pay {W}. If you do, draw a card."
+    }
+  ]
+}

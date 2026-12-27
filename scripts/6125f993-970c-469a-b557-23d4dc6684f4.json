@@ -1,0 +1,34 @@
+{
+  "name": "Public Execution",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "pump": [
+          -2,
+          0
+        ],
+        "what": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledBy": "targetController",
+          "exceptTargets": true
+        }
+      }
+    ],
+    "text": "Destroy target creature an opponent controls. Each other creature that player controls gets -2/-0 until end of turn."
+  }
+}

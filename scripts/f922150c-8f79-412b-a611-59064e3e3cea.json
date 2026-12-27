@@ -1,0 +1,28 @@
+{
+  "name": "Tethmos High Priest",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 2
+          },
+          "text": "target creature card with mana value 2 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, return target creature card with mana value 2 or less from your graveyard to the battlefield."
+    }
+  ]
+}

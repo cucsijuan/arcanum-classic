@@ -1,0 +1,35 @@
+{
+  "name": "Ring of Xathrid",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "effects": [
+        {
+          "regenerate": "attached"
+        }
+      ],
+      "text": "{2}: Regenerate equipped creature."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "attachedIs": {
+              "colors": [
+                "B"
+              ]
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a +1/+1 counter on equipped creature if it's black."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Riku of Two Reflections",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {U}{R} to copy that spell?",
+          "mana": "{U}{R}",
+          "effects": [
+            {
+              "copySpell": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, you may pay {U}{R}. If you do, copy that spell. You may choose new targets for the copy."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "token": false
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {G}{U} to create a token copy of that creature?",
+          "mana": "{G}{U}",
+          "effects": [
+            {
+              "copy": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another nontoken creature you control enters, you may pay {G}{U}. If you do, create a token that's a copy of that creature."
+    }
+  ]
+}

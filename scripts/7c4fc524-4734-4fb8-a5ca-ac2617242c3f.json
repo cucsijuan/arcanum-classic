@@ -1,0 +1,30 @@
+{
+  "name": "Hissing Iguanar",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "may": "Deal 1 damage to the target?",
+          "effects": [
+            {
+              "damage": 1,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another creature dies, you may have this creature deal 1 damage to target player or planeswalker."
+    }
+  ]
+}

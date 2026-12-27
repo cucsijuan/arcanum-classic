@@ -1,0 +1,26 @@
+{
+  "name": "One Thousand Lashes",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "cantActivate": true
+      },
+      "text": "Enchanted creature can't attack or block, and its activated abilities can't be activated."
+    },
+    {
+      "trigger": "enchantedControllersUpkeep",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of the upkeep of enchanted creature's controller, that player loses 1 life."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Scourge of the Skyclaves",
+  "powerFrom": {
+    "quantity": "highestLifeTotal",
+    "times": -1,
+    "offset": 20
+  },
+  "toughnessFrom": {
+    "quantity": "highestLifeTotal",
+    "times": -1,
+    "offset": 20
+  },
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": "kicked",
+      "effects": [
+        {
+          "loseLife": "affectedHalfLife",
+          "who": "everyone"
+        }
+      ],
+      "text": "When you cast this spell, if it was kicked, each player loses half their life, rounded up."
+    }
+  ]
+}

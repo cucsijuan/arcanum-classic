@@ -1,0 +1,34 @@
+{
+  "name": "Graf Rats",
+  "meldsWith": "Midnight Scavengers",
+  "meldInto": "Chittering Host",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "all": [
+          {
+            "sourceIs": {
+              "ownedByYou": true
+            }
+          },
+          {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "name": "Midnight Scavengers",
+              "ownedByYou": true
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "meld": true
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you both own and control this creature and a creature named Midnight Scavengers, exile them, then meld them into Chittering Host."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Bloodtithe Harvester",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "When this creature enters, create a Blood token."
+    },
+    {
+      "cost": "{T}, sacrifice",
+      "sorcery": true,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "subtype": "Blood",
+                "controller": "you"
+              },
+              "times": -2
+            },
+            {
+              "count": {
+                "subtype": "Blood",
+                "controller": "you"
+              },
+              "times": -2
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{T}, Sacrifice this creature: Target creature gets -X/-X until end of turn, where X is twice the number of Blood tokens you control. Activate only as a sorcery."
+    }
+  ]
+}

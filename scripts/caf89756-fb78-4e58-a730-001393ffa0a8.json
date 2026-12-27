@@ -1,0 +1,91 @@
+{
+  "name": "Deathbringer Liege",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "W"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other white creatures you control get +1/+1."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "colors": [
+            "B"
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other black creatures you control get +1/+1."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "W"
+        ]
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Tap the target creature?",
+          "effects": [
+            {
+              "tap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a white spell, you may tap target creature."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "B"
+        ]
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "tapped": true
+            }
+          },
+          "then": [
+            {
+              "may": "Destroy the target creature?",
+              "effects": [
+                {
+                  "destroy": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a black spell, you may destroy target creature if it's tapped."
+    }
+  ]
+}

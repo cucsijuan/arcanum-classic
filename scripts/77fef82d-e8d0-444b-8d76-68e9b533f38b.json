@@ -1,0 +1,38 @@
+{
+  "name": "Roiling Waters",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to two target creatures your opponents control"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to two target creatures your opponents control"
+      },
+      "player"
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "simultaneously": [
+          {
+            "bounce": "target"
+          },
+          {
+            "bounce": "target2"
+          }
+        ]
+      },
+      {
+        "draw": 2,
+        "who": "target3"
+      }
+    ],
+    "text": "Return up to two target creatures your opponents control to their owners' hands. Target player draws two cards."
+  }
+}

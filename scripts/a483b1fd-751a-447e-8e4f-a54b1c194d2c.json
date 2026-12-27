@@ -1,0 +1,32 @@
+{
+  "name": "Ogre Geargrabber",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "subtype": "Equipment"
+          },
+          "text": "target Equipment an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "attach": "target",
+          "to": "self"
+        },
+        {
+          "unattachWhenControlLost": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, gain control of target Equipment an opponent controls until end of turn. Attach it to this creature. When you lose control of that Equipment, unattach it."
+    }
+  ]
+}

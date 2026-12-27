@@ -1,0 +1,39 @@
+{
+  "name": "Predatory Advantage",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "when": {
+        "all": [
+          {
+            "not": "yourTurn"
+          },
+          {
+            "not": {
+              "triggeredPlayerCastSpellThisTurn": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Lizard",
+            "types": "Creature — Lizard",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of each opponent's end step, if that player didn't cast a creature spell this turn, create a 2/2 green Lizard creature token."
+    }
+  ]
+}

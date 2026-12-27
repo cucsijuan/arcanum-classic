@@ -1,0 +1,37 @@
+{
+  "name": "Turn into a Pumpkin",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "draw": 1
+      },
+      {
+        "if": {
+          "spentToCast": "{U}{U}{U}"
+        },
+        "then": [
+          {
+            "tokens": 1,
+            "token": "Food"
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent to its owner's hand. Draw a card.\nAdamant — If at least three blue mana was spent to cast this spell, create a Food token."
+  }
+}

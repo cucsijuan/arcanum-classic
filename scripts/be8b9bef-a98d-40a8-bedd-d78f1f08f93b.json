@@ -1,0 +1,27 @@
+{
+  "name": "Merfolk Windrobber",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "mill": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, that player mills a card."
+    },
+    {
+      "cost": "sacrifice",
+      "activateIf": {
+        "opponentGraveyard": 8
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Sacrifice this creature: Draw a card. Activate only if an opponent has eight or more cards in their graveyard."
+    }
+  ]
+}

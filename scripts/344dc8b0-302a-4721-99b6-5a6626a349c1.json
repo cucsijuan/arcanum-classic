@@ -1,0 +1,51 @@
+{
+  "name": "Koll, the Forgemaster",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "token": false,
+        "anyOf": [
+          {
+            "enchanted": true
+          },
+          {
+            "equipped": true
+          }
+        ]
+      },
+      "effects": [
+        {
+          "bounce": "triggered"
+        }
+      ],
+      "text": "Whenever another nontoken creature you control dies, if it was enchanted or equipped, return it to its owner's hand."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true,
+          "anyOf": [
+            {
+              "enchanted": true
+            },
+            {
+              "equipped": true
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creature tokens you control that are enchanted or equipped get +1/+1."
+    }
+  ]
+}

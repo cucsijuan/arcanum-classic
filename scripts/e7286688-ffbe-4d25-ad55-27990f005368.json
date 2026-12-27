@@ -1,0 +1,37 @@
+{
+  "name": "Sliver Hive",
+  "extraMana": [
+    {
+      "types": "{C}"
+    },
+    {
+      "types": "any",
+      "onlyFor": {
+        "subtype": "Sliver"
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "cost": "{5}, {T}",
+      "activateIf": {
+        "control": {
+          "subtype": "Sliver"
+        }
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Sliver",
+            "types": "Creature — Sliver",
+            "power": 1,
+            "toughness": 1,
+            "colors": []
+          }
+        }
+      ],
+      "text": "{5}, {T}: Create a 1/1 colorless Sliver creature token. Activate only if you control a Sliver."
+    }
+  ]
+}

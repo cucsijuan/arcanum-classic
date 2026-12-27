@@ -1,0 +1,54 @@
+{
+  "name": "Simic Charm",
+  "spell": {
+    "text": "Choose one — • Target creature gets +3/+3 until end of turn. • Permanents you control gain hexproof until end of turn. • Return target creature to its owner's hand.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target creature gets +3/+3 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              3,
+              3
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "text": "Permanents you control gain hexproof until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Hexproof"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Return target creature to its owner's hand.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

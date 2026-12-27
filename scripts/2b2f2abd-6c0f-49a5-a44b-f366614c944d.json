@@ -1,0 +1,64 @@
+{
+  "name": "Demon of Dark Schemes",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "pump": [
+            -2,
+            -2
+          ],
+          "what": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, all other creatures get -2/-2 until end of turn."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever another creature dies, you get {E}."
+    },
+    {
+      "cost": "{2}{B}, energy:4",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target",
+          "tapped": true
+        }
+      ],
+      "text": "{2}{B}, Pay {E}{E}{E}{E}: Put target creature card from a graveyard onto the battlefield tapped under your control."
+    }
+  ]
+}

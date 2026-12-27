@@ -4,11 +4,18 @@
     {
       "trigger": "creatureDies",
       "filter": {
-        "types": [
-          "creature"
-        ],
-        "controller": "you",
-        "token": false
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "token": false
+          }
+        ]
       },
       "effects": [
         {

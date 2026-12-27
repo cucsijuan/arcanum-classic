@@ -1,0 +1,56 @@
+{
+  "name": "Mortal Obstinacy",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "enchantment"
+            ]
+          },
+          "text": "target enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Sacrifice this Aura to destroy the target enchantment?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "destroy": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever enchanted creature deals combat damage to a player, you may sacrifice this Aura. If you do, destroy target enchantment."
+    }
+  ]
+}

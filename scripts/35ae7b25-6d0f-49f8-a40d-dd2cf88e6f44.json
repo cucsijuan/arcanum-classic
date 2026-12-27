@@ -1,0 +1,50 @@
+{
+  "name": "Reidane, God of the Worthy // Valkmira, Protector's Shield",
+  "opponentsPermanentsEnterTapped": {
+    "types": [
+      "land"
+    ],
+    "supertype": "snow"
+  },
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "not": [
+            "creature"
+          ],
+          "minManaValue": 4,
+          "controller": "opponent"
+        },
+        "amount": 2
+      },
+      "text": "Noncreature spells your opponents cast with mana value 4 or greater cost {2} more to cast."
+    }
+  ],
+  "back": {
+    "preventsFromEachOpponentSource": 1,
+    "abilities": [
+      {
+        "trigger": "youBecomeTargetOfOpponent",
+        "effects": [
+          {
+            "counterTriggeringUnlessPays": "{1}"
+          }
+        ],
+        "text": "Whenever you or another permanent you control becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays {1}."
+      },
+      {
+        "trigger": "permanentBecomesTarget",
+        "filter": {
+          "controller": "you"
+        },
+        "effects": [
+          {
+            "counterTriggeringUnlessPays": "{1}"
+          }
+        ],
+        "text": "Whenever you or another permanent you control becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays {1}."
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Attended Healer",
+  "abilities": [
+    {
+      "trigger": "gainLife",
+      "nth": 1,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Cat",
+            "types": "Creature — Cat",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you gain life for the first time each turn, create a 1/1 white Cat creature token."
+    },
+    {
+      "cost": "{2}{W}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "Cleric",
+            "other": true
+          },
+          "text": "another target Cleric"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "{2}{W}: Another target Cleric gains lifelink until end of turn."
+    }
+  ]
+}

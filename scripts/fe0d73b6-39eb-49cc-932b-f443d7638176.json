@@ -1,0 +1,63 @@
+{
+  "name": "Sludge Strider",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1} to have the target player lose 1 life and you gain 1 life?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "loseLife": 1,
+              "who": "target"
+            },
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another artifact you control enters or leaves the battlefield, you may pay {1}. If you do, target player loses 1 life and you gain 1 life."
+    },
+    {
+      "trigger": "permanentLeaves",
+      "filter": {
+        "types": [
+          "artifact"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1} to have the target player lose 1 life and you gain 1 life?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "loseLife": 1,
+              "who": "target"
+            },
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another artifact you control enters or leaves the battlefield, you may pay {1}. If you do, target player loses 1 life and you gain 1 life."
+    }
+  ]
+}

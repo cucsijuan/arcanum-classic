@@ -1,0 +1,41 @@
+{
+  "name": "Reaper of Night // Harvest Fear",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "not": {
+          "atLeast": "defendingPlayerHandSize",
+          "value": 3
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, if defending player has two or fewer cards in hand, it gains flying until end of turn."
+    }
+  ],
+  "adventure": {
+    "spell": {
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discard": 2,
+          "who": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, if defending player has two or fewer cards in hand, it gains flying until end of turn."
+    }
+  }
+}

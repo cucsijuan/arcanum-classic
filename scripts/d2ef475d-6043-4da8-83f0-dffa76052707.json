@@ -1,0 +1,31 @@
+{
+  "name": "Manic Scribe",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3,
+          "who": "opponents"
+        }
+      ],
+      "text": "When this creature enters, each opponent mills three cards."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "when": {
+        "not": "yourTurn"
+      },
+      "if": {
+        "cardTypesInGraveyard": 4
+      },
+      "effects": [
+        {
+          "mill": 3,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Delirium — At the beginning of each opponent's upkeep, if there are four or more card types among cards in your graveyard, that player mills three cards."
+    }
+  ]
+}

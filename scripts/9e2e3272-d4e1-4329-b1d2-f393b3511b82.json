@@ -1,0 +1,53 @@
+{
+  "name": "Subira, Tulzidi Caravanner",
+  "abilities": [
+    {
+      "cost": "{1}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true,
+            "maxPower": 2
+          },
+          "text": "another target creature with power 2 or less"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{1}: Another target creature with power 2 or less can't be blocked this turn."
+    },
+    {
+      "cost": "{1}{R}, {T}, discardHand",
+      "effects": [
+        {
+          "wheneverCreatureDealsCombatDamageThisTurn": [
+            {
+              "draw": 1
+            }
+          ],
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "maxPower": 2
+          },
+          "text": "Whenever a creature you control with power 2 or less deals combat damage to a player, draw a card."
+        }
+      ],
+      "text": "{1}{R}, {T}, Discard your hand: Until end of turn, whenever a creature you control with power 2 or less deals combat damage to a player, draw a card."
+    }
+  ]
+}

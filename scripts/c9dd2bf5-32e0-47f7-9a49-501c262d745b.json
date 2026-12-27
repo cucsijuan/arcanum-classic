@@ -1,0 +1,39 @@
+{
+  "name": "Traverse the Ulvenwald",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "cardTypesInGraveyard": 4
+        },
+        "then": [
+          {
+            "search": {
+              "types": [
+                "creature",
+                "land"
+              ]
+            },
+            "count": 1,
+            "reveal": true,
+            "to": "hand"
+          }
+        ],
+        "else": [
+          {
+            "search": {
+              "supertype": "basic",
+              "types": [
+                "land"
+              ]
+            },
+            "count": 1,
+            "reveal": true,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "text": "Search your library for a basic land card, reveal it, put it into your hand, then shuffle.\nDelirium — If there are four or more card types among cards in your graveyard, instead search your library for a creature or land card, reveal it, put it into your hand, then shuffle."
+  }
+}

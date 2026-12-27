@@ -1,0 +1,37 @@
+{
+  "name": "Reclaim the Wastes",
+  "spell": {
+    "effects": [
+      {
+        "if": "kicked",
+        "then": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic"
+            },
+            "count": 2,
+            "reveal": true,
+            "to": "hand"
+          }
+        ],
+        "else": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic"
+            },
+            "count": 1,
+            "reveal": true,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "text": "Search your library for a basic land card, reveal it, put it into your hand, then shuffle. If this spell was kicked, search your library for two basic land cards instead of one."
+  }
+}

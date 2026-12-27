@@ -1,0 +1,27 @@
+{
+  "name": "Gluttonous Guest",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "When this creature enters, create a Blood token."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Blood"
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever you sacrifice a Blood token, you gain 1 life."
+    }
+  ]
+}

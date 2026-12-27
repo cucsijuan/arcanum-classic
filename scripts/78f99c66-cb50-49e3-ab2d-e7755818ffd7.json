@@ -1,0 +1,98 @@
+{
+  "name": "The Trickster-God's Heist",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "text": "two target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "text": "two target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exchange control of those permanents?",
+          "effects": [
+            {
+              "exchangeControl": "target",
+              "with": "target2"
+            }
+          ]
+        }
+      ],
+      "text": "I — You may exchange control of two target creatures."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "targetRule": "shareCardType",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ],
+            "notSupertype": "basic"
+          },
+          "text": "two target nonbasic, noncreature permanents that share a card type"
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ],
+            "notSupertype": "basic"
+          },
+          "text": "two target nonbasic, noncreature permanents that share a card type"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exchange control of those permanents?",
+          "effects": [
+            {
+              "exchangeControl": "target",
+              "with": "target2"
+            }
+          ]
+        }
+      ],
+      "text": "II — You may exchange control of two target nonbasic, noncreature permanents that share a card type."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "target"
+        },
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "III — Target player loses 3 life and you gain 3 life."
+    }
+  ]
+}

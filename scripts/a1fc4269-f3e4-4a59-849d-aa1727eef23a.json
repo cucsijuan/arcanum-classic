@@ -1,0 +1,48 @@
+{
+  "name": "From Under the Floorboards",
+  "madness": "{X}{B}{B}",
+  "spell": {
+    "effects": [
+      {
+        "if": "madnessCostPaid",
+        "then": [
+          {
+            "tokens": "X",
+            "token": {
+              "name": "Zombie",
+              "types": "Creature — Zombie",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "B"
+              ]
+            },
+            "tapped": true
+          },
+          {
+            "gainLife": "X"
+          }
+        ],
+        "else": [
+          {
+            "tokens": 3,
+            "token": {
+              "name": "Zombie",
+              "types": "Creature — Zombie",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "B"
+              ]
+            },
+            "tapped": true
+          },
+          {
+            "gainLife": 3
+          }
+        ]
+      }
+    ],
+    "text": "Create three tapped 2/2 black Zombie creature tokens and you gain 3 life. If this spell's madness cost was paid, instead create X of those tokens and you gain X life."
+  }
+}

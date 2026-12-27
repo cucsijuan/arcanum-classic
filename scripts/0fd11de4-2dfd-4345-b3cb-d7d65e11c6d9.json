@@ -1,0 +1,32 @@
+{
+  "name": "Triton Cavalry",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "enchantment"
+            ]
+          },
+          "text": "target enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the target enchantment to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets this creature, you may return target enchantment to its owner's hand."
+    }
+  ]
+}

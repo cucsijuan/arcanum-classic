@@ -1,0 +1,55 @@
+{
+  "name": "Lyev Decree",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to one target creature an opponent controls"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to one target creature an opponent controls"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "untilYourNextTurn": true
+      },
+      {
+        "cantActivateThisTurn": "target",
+        "untilYourNextTurn": true
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target2",
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "untilYourNextTurn": true
+      },
+      {
+        "cantActivateThisTurn": "target2",
+        "untilYourNextTurn": true
+      }
+    ],
+    "text": "Detain up to two target creatures your opponents control."
+  }
+}

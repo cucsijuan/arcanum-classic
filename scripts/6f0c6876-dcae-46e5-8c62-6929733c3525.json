@@ -1,0 +1,26 @@
+{
+  "name": "Feasting Troll King",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "castFromHand",
+      "effects": [
+        {
+          "tokens": 3,
+          "token": "Food"
+        }
+      ],
+      "text": "When this creature enters, if you cast it from your hand, create three Food tokens."
+    },
+    {
+      "cost": "sacrificeAny:Food*3, fromGraveyard",
+      "activateIf": "yourTurn",
+      "effects": [
+        {
+          "reanimate": "self"
+        }
+      ],
+      "text": "Sacrifice three Foods: Return this card from your graveyard to the battlefield. Activate only during your turn."
+    }
+  ]
+}

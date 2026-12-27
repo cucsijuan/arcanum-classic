@@ -1,0 +1,68 @@
+{
+  "name": "Druidic Satchel",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "revealTop": {},
+          "effects": [
+            {
+              "if": {
+                "foundHas": {
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Saproling",
+                    "types": "Creature — Saproling",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": [
+                      "G"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "if": {
+                "foundHas": {
+                  "types": [
+                    "land"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "reanimate": "found"
+                }
+              ]
+            },
+            {
+              "if": {
+                "foundHas": {
+                  "not": [
+                    "creature",
+                    "land"
+                  ]
+                }
+              },
+              "then": [
+                {
+                  "gainLife": 2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Reveal the top card of your library. If it's a creature card, create a 1/1 green Saproling creature token. If it's a land card, put that card onto the battlefield under your control. If it's a noncreature, nonland card, you gain 2 life."
+    }
+  ]
+}

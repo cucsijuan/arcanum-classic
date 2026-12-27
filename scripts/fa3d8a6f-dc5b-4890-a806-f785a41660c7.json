@@ -1,0 +1,44 @@
+{
+  "name": "Helvault",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "{1}, {T}: Exile target creature you control."
+    },
+    {
+      "cost": "{7}, {T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "{7}, {T}: Exile target creature you don't control."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "returnLinkedExiled": true
+        }
+      ],
+      "text": "When Helvault is put into a graveyard from the battlefield, return all cards exiled with it to the battlefield under their owners' control."
+    }
+  ]
+}

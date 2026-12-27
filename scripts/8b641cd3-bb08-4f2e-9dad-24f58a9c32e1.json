@@ -1,0 +1,27 @@
+{
+  "name": "Restock",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "text": "target card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "text": "another target card from your graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "bounce": "eachTarget"
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return two target cards from your graveyard to your hand. Exile Restock."
+  }
+}

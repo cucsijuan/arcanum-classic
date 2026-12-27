@@ -1,0 +1,64 @@
+{
+  "name": "Duskwatch Recruiter // Krallenhorde Howler",
+  "abilities": [
+    {
+      "cost": "{2}{G}",
+      "effects": [
+        {
+          "lookAtTop": 3,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "take": 1,
+          "reveal": true,
+          "to": "hand",
+          "rest": "bottomAnyOrder"
+        }
+      ],
+      "text": "{2}{G}: Look at the top three cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library in any order."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "if": {
+        "not": {
+          "spellsCastLastTurn": 1
+        }
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of each upkeep, if no spells were cast last turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "spellCost": {
+          "spells": {
+            "types": [
+              "creature"
+            ]
+          },
+          "amount": 1
+        },
+        "text": "Creature spells you cast cost {1} less to cast."
+      },
+      {
+        "trigger": "eachUpkeep",
+        "if": {
+          "spellsCastLastTurn": 2
+        },
+        "effects": [
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "At the beginning of each upkeep, if a player cast two or more spells last turn, transform this creature."
+      }
+    ]
+  }
+}

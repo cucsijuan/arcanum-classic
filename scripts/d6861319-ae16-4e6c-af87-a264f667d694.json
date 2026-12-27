@@ -1,0 +1,34 @@
+{
+  "name": "Valakut Exploration",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "chooseOne": false,
+          "forever": true,
+          "linked": true
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, exile the top card of your library. You may play that card for as long as it remains exiled."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "atLeast": "cardsExiledWithSource",
+        "value": 1
+      },
+      "effects": [
+        {
+          "toGraveyard": "exiledWithThis"
+        },
+        {
+          "damage": "putIntoGraveyardThisWay",
+          "to": "opponents"
+        }
+      ],
+      "text": "At the beginning of your end step, if there are cards exiled with this enchantment, put them into their owner's graveyard, then this enchantment deals that much damage to each opponent."
+    }
+  ]
+}

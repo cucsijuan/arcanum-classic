@@ -1,0 +1,31 @@
+{
+  "name": "Immerwolf",
+  "cantTransform": {
+    "subtype": "Werewolf",
+    "notSubtype": "Human",
+    "controller": "you"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Wolf"
+            },
+            {
+              "subtype": "Werewolf"
+            }
+          ]
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Each other creature you control that's a Wolf or a Werewolf gets +1/+1."
+    }
+  ]
+}

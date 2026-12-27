@@ -1,0 +1,30 @@
+{
+  "name": "Kuldotha Phoenix",
+  "abilities": [
+    {
+      "cost": "{4}, fromGraveyard",
+      "activateIf": {
+        "all": [
+          "yourTurn",
+          {
+            "step": "Upkeep"
+          },
+          {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "count": 3
+          }
+        ]
+      },
+      "effects": [
+        {
+          "reanimate": "self"
+        }
+      ],
+      "text": "Metalcraft — {4}: Return this card from your graveyard to the battlefield. Activate only during your upkeep and only if you control three or more artifacts."
+    }
+  ]
+}

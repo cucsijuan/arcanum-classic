@@ -1,0 +1,25 @@
+{
+  "name": "Daxos of Meletis",
+  "cantBeBlockedBy": {
+    "minPower": 3
+  },
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "of": "triggeredPlayer",
+          "castOnly": true,
+          "anyColorMana": true
+        },
+        {
+          "gainLife": {
+            "manaValue": "exiled"
+          }
+        }
+      ],
+      "text": "Whenever Daxos deals combat damage to a player, exile the top card of that player's library. You gain life equal to that card's mana value. Until end of turn, you may cast that card and you may spend mana as though it were mana of any color to cast that spell."
+    }
+  ]
+}

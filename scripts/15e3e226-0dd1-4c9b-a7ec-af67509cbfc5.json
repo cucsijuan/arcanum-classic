@@ -1,0 +1,82 @@
+{
+  "name": "Nissa of Shadowed Boughs",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "loyalty"
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, put a loyalty counter on Nissa."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "untap": "target"
+        },
+        {
+          "may": "Have it become a 3/3 Elemental creature with haste and menace until end of turn?",
+          "effects": [
+            {
+              "become": "target",
+              "power": 3,
+              "toughness": 3,
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Elemental"
+              ],
+              "keywords": [
+                "Haste",
+                "Menace"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "+1: Untap target land you control. You may have it become a 3/3 Elemental creature with haste and menace until end of turn. It's still a land."
+    },
+    {
+      "cost": "-5",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ]
+          },
+          "one": true,
+          "orGraveyard": true,
+          "maxManaValue": {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "controller": "you"
+            }
+          },
+          "enterCountersIf": [
+            {
+              "kind": "+1/+1",
+              "count": 2,
+              "if": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "−5: You may put a creature card with mana value less than or equal to the number of lands you control onto the battlefield from your hand or graveyard with two +1/+1 counters on it."
+    }
+  ]
+}

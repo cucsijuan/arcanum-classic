@@ -1,0 +1,30 @@
+{
+  "name": "Tezzeret's Touch",
+  "aura": "artifact",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "addTypes": [
+          "creature"
+        ],
+        "setPower": 5,
+        "setToughness": 5
+      },
+      "text": "Enchanted artifact is a creature with base power and toughness 5/5 in addition to its other types."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "bounce": "triggered"
+        }
+      ],
+      "text": "When enchanted artifact is put into a graveyard, return that card to its owner's hand."
+    }
+  ]
+}

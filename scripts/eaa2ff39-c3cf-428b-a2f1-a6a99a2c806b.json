@@ -1,0 +1,29 @@
+{
+  "name": "Unlicensed Disintegration",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "control": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        "then": [
+          {
+            "damage": 3,
+            "to": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target creature. If you control an artifact, Unlicensed Disintegration deals 3 damage to that creature's controller."
+  }
+}

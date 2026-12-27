@@ -1,0 +1,45 @@
+{
+  "name": "Blue Elemental Blast",
+  "spell": {
+    "text": "Choose one — • Counter target red spell. • Destroy target red permanent.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Counter target red spell.",
+        "targets": [
+          {
+            "kind": "spell",
+            "filter": {
+              "colors": [
+                "R"
+              ]
+            }
+          }
+        ],
+        "effects": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target red permanent.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "filter": {
+              "colors": [
+                "R"
+              ]
+            }
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

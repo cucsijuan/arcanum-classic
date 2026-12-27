@@ -1,0 +1,29 @@
+{
+  "name": "Forever Young",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "anyNumber": true,
+        "text": "any number of target creature cards from your graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "toLibrary": "eachTarget",
+        "top": true
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Put any number of target creature cards from your graveyard on top of your library.\nDraw a card."
+  }
+}

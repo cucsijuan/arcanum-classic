@@ -1,0 +1,86 @@
+{
+  "name": "Ascendant Spirit",
+  "abilities": [
+    {
+      "cost": "{S}{S}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 2,
+          "toughness": 3,
+          "setSubtypes": [
+            "Spirit",
+            "Warrior"
+          ],
+          "permanent": true
+        }
+      ],
+      "text": "{S}{S}: This creature becomes a Spirit Warrior with base power and toughness 2/3."
+    },
+    {
+      "cost": "{S}{S}{S}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Warrior"
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "flying"
+            },
+            {
+              "become": "self",
+              "power": 4,
+              "toughness": 4,
+              "setSubtypes": [
+                "Spirit",
+                "Warrior",
+                "Angel"
+              ],
+              "permanent": true
+            }
+          ]
+        }
+      ],
+      "text": "{S}{S}{S}: If this creature is a Warrior, put a flying counter on it and it becomes a Spirit Warrior Angel with base power and toughness 4/4."
+    },
+    {
+      "cost": "{S}{S}{S}{S}",
+      "effects": [
+        {
+          "if": {
+            "sourceIs": {
+              "subtype": "Angel"
+            }
+          },
+          "then": [
+            {
+              "counters": 2,
+              "what": "self"
+            },
+            {
+              "become": "self",
+              "permanent": true,
+              "abilities": [
+                {
+                  "trigger": "combatDamageToPlayer",
+                  "effects": [
+                    {
+                      "draw": 1
+                    }
+                  ],
+                  "text": "Whenever this creature deals combat damage to a player, draw a card."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{S}{S}{S}{S}: If this creature is an Angel, put two +1/+1 counters on it and it gains \"Whenever this creature deals combat damage to a player, draw a card.\""
+    }
+  ]
+}

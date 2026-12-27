@@ -1,0 +1,39 @@
+{
+  "name": "Maulfist Doorbuster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {E} so target creature can't block this turn?",
+          "energyFrom": 1,
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Can't block"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}. If you do, target creature can't block this turn."
+    }
+  ]
+}

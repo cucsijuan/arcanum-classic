@@ -1,0 +1,75 @@
+{
+  "name": "Banish into Fable",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Knight",
+          "types": "Creature — Knight",
+          "power": 2,
+          "toughness": 2,
+          "colors": [
+            "W"
+          ],
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      }
+    ],
+    "text": "Return target nonland permanent to its owner's hand. You create a 2/2 white Knight creature token with vigilance."
+  },
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "when": "castFromHand",
+      "effects": [
+        {
+          "if": {
+            "control": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "then": [
+            {
+              "copySpell": "self"
+            }
+          ]
+        },
+        {
+          "if": {
+            "control": {
+              "types": [
+                "enchantment"
+              ]
+            }
+          },
+          "then": [
+            {
+              "copySpell": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell from your hand, copy it if you control an artifact, then copy it if you control an enchantment. You may choose new targets for the copies."
+    }
+  ]
+}

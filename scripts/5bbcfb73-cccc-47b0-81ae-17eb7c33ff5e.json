@@ -1,0 +1,26 @@
+{
+  "name": "Infinite Reflection",
+  "nontokenCreaturesEnterAsEnchanted": true,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "becomeCopy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "token": false,
+              "notAttachedToSource": true
+            }
+          },
+          "target": "attached",
+          "lasting": true
+        }
+      ],
+      "text": "When this Aura enters attached to a creature, each other nontoken creature you control becomes a copy of that creature."
+    }
+  ]
+}

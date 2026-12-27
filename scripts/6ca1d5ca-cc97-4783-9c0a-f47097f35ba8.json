@@ -1,0 +1,92 @@
+{
+  "name": "Kardur's Vicious Return",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "mayPay": "Sacrifice a creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": 3,
+                    "to": "target"
+                  }
+                ],
+                "text": "When you do, this Saga deals 3 damage to any target."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "I — You may sacrifice a creature. When you do, this Saga deals 3 damage to any target."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "everyone"
+        }
+      ],
+      "text": "II — Each player discards a card."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        },
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "III — Return target creature card from your graveyard to the battlefield. Put a +1/+1 counter on it. It gains haste until your next turn."
+    }
+  ]
+}

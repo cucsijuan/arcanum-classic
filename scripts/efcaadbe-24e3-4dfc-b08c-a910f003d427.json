@@ -1,0 +1,31 @@
+{
+  "name": "Liesa, Forgotten Archangel",
+  "replaces": [
+    "OpponentsCreaturesExiledInsteadOfDying"
+  ],
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true,
+        "token": false
+      },
+      "effects": [
+        {
+          "atNextEndStepAbout": "triggered",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ],
+          "text": "Return that card to its owner's hand."
+        }
+      ],
+      "text": "Whenever another nontoken creature you control dies, return that card to its owner's hand at the beginning of the next end step."
+    }
+  ]
+}

@@ -1,16 +1,19 @@
 {
   "name": "Headless Rider",
-  "generated": true,
   "abilities": [
     {
-      "trigger": "creatureDies",
+      "trigger": "permanentDies",
       "filter": {
-        "types": [
-          "creature"
-        ],
-        "controller": "you",
-        "subtype": "Zombie",
-        "token": false
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "controller": "you",
+            "subtype": "Zombie",
+            "token": false
+          }
+        ]
       },
       "effects": [
         {

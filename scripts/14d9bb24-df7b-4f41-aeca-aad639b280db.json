@@ -1,0 +1,37 @@
+{
+  "name": "Relic Golem",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "opponentGraveyard": 8
+          }
+        }
+      },
+      "text": "This creature can't attack or block unless an opponent has eight or more cards in their graveyard."
+    },
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": 2,
+          "who": "target"
+        }
+      ],
+      "text": "{2}, {T}: Target player mills two cards."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Pattern of Rebirth",
+  "aura": "creature",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "search": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "to": "battlefield",
+              "optional": true
+            }
+          ],
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "When enchanted creature dies, that creature's controller may search their library for a creature card, put that card onto the battlefield, then shuffle."
+    }
+  ]
+}

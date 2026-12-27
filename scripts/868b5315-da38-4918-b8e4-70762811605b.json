@@ -1,0 +1,39 @@
+{
+  "name": "Graveyard Shovel",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "exileFromGraveyardChosen": {}
+            }
+          ],
+          "who": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Target player exiles a card from their graveyard. If it's a creature card, you gain 2 life."
+    }
+  ]
+}

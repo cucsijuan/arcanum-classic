@@ -1,0 +1,39 @@
+{
+  "name": "Flight Spellbomb",
+  "abilities": [
+    {
+      "cost": "{T}, sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{T}, Sacrifice this artifact: Target creature gains flying until end of turn."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "mayPay": "Pay {U} to draw a card?",
+          "mana": "{U}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When this artifact is put into a graveyard from the battlefield, you may pay {U}. If you do, draw a card."
+    }
+  ]
+}

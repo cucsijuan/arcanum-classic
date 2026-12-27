@@ -1,0 +1,28 @@
+{
+  "name": "Autumnal Gloom // Ancient of the Equinox",
+  "abilities": [
+    {
+      "cost": "{B}",
+      "effects": [
+        {
+          "mill": 1,
+          "who": "you"
+        }
+      ],
+      "text": "{B}: Mill a card."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "cardTypesInGraveyard": 4
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Delirium — At the beginning of your end step, if there are four or more card types among cards in your graveyard, transform this enchantment."
+    }
+  ],
+  "back": {}
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Inscription of Insight",
+  "spell": {
+    "modes": [
+      {
+        "text": "Return up to two target creatures to their owners' hands.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target creatures"
+          },
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "eachTarget"
+          }
+        ]
+      },
+      {
+        "text": "Scry 2, then draw two cards.",
+        "effects": [
+          {
+            "scry": 2
+          },
+          {
+            "draw": 2
+          }
+        ]
+      },
+      {
+        "text": "Target player creates an X/X blue Illusion creature token, where X is the number of cards in their hand.",
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "tokens": 1,
+            "for": "target",
+            "size": "affectedHandSize",
+            "token": {
+              "name": "Illusion",
+              "types": "Creature — Illusion",
+              "power": 0,
+              "toughness": 0,
+              "colors": [
+                "U"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "chooseCount": 1,
+    "text": "Choose one.",
+    "whenKicked": {
+      "modes": [
+        {
+          "text": "Return up to two target creatures to their owners' hands.",
+          "targetRule": "allDifferent",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "any",
+              "optional": true,
+              "text": "up to two target creatures"
+            },
+            {
+              "kind": "creature",
+              "controller": "any",
+              "optional": true,
+              "text": "up to two target creatures"
+            }
+          ],
+          "effects": [
+            {
+              "bounce": "eachTarget"
+            }
+          ]
+        },
+        {
+          "text": "Scry 2, then draw two cards.",
+          "effects": [
+            {
+              "scry": 2
+            },
+            {
+              "draw": 2
+            }
+          ]
+        },
+        {
+          "text": "Target player creates an X/X blue Illusion creature token, where X is the number of cards in their hand.",
+          "targets": [
+            "player"
+          ],
+          "effects": [
+            {
+              "tokens": 1,
+              "for": "target",
+              "size": "affectedHandSize",
+              "token": {
+                "name": "Illusion",
+                "types": "Creature — Illusion",
+                "power": 0,
+                "toughness": 0,
+                "colors": [
+                  "U"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "chooseCount": 3,
+      "upTo": true,
+      "text": "Choose any number."
+    }
+  }
+}

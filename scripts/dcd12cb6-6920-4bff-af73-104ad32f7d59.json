@@ -1,0 +1,36 @@
+{
+  "name": "Ruthless Disposal",
+  "additionalCost": {
+    "discard": 1,
+    "sacrifice": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "text": "two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "text": "two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          -13,
+          -13
+        ],
+        "what": "eachTarget"
+      }
+    ],
+    "text": "Two target creatures each get -13/-13 until end of turn."
+  }
+}

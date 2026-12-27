@@ -1,0 +1,49 @@
+{
+  "name": "Avarice Amulet",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ],
+        "grants": [
+          {
+            "trigger": "upkeep",
+            "effects": [
+              {
+                "draw": 1
+              }
+            ],
+            "text": "At the beginning of your upkeep, draw a card."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +2/+0 and has vigilance and \"At the beginning of your upkeep, draw a card.\""
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "gainControl": "self",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever equipped creature dies, target opponent gains control of this Equipment."
+    }
+  ]
+}

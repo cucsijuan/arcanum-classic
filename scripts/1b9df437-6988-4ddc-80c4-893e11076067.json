@@ -1,0 +1,39 @@
+{
+  "name": "Charmbreaker Devils",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "returnRandomToHand": 1,
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, return an instant or sorcery card at random from your graveyard to your hand."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "pump": [
+            4,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, this creature gets +4/+0 until end of turn."
+    }
+  ]
+}

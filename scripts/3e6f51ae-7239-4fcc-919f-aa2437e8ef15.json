@@ -1,0 +1,30 @@
+{
+  "name": "Veteran Motorist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "scry": 2
+        }
+      ],
+      "text": "When this creature enters, scry 2."
+    },
+    {
+      "trigger": "crewsOrSaddles",
+      "filter": {
+        "subtype": "Vehicle"
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever this creature crews a Vehicle, that Vehicle gets +1/+1 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Haunted Dead",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create a 1/1 white Spirit creature token with flying."
+    },
+    {
+      "cost": "{1}{B}, discard:2",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true
+        }
+      ],
+      "text": "{1}{B}, Discard two cards: Return this card from your graveyard to the battlefield tapped."
+    }
+  ]
+}

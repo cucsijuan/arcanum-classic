@@ -1,0 +1,41 @@
+{
+  "name": "Glint-Sleeve Siphoner",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, you get {E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "getEnergy": 1
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, you get {E}."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E} to draw a card and lose 1 life?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "loseLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may pay {E}{E}. If you do, you draw a card and you lose 1 life."
+    }
+  ]
+}

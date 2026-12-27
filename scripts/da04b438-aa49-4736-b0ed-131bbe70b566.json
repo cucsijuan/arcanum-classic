@@ -1,0 +1,41 @@
+{
+  "name": "Kragma Warcaller",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Minotaur"
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Minotaur creatures you control have haste."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "subtype": "Minotaur"
+      },
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever a Minotaur you control attacks, it gets +2/+0 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Inventor's Goggles",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          2
+        ]
+      },
+      "text": "Equipped creature gets +1/+2."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Artificer",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Attach Inventor's Goggles to it?",
+          "effects": [
+            {
+              "attach": "self",
+              "to": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever an Artificer you control enters, you may attach this Equipment to it."
+    }
+  ]
+}

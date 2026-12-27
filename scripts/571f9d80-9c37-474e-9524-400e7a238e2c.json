@@ -1,0 +1,21 @@
+{
+  "name": "Shatterskull Charger",
+  "entersWithCounters": 1,
+  "entersWithCountersIf": "kicked",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "not": {
+          "counters": 1
+        }
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if this creature doesn't have a +1/+1 counter on it, return it to its owner's hand."
+    }
+  ]
+}

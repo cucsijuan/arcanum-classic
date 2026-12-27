@@ -1,0 +1,56 @@
+{
+  "name": "Dark Intimations",
+  "spell": {
+    "effects": [
+      {
+        "sacrifice": 1,
+        "filter": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        },
+        "who": "opponents"
+      },
+      {
+        "discard": 1,
+        "who": "opponents"
+      },
+      {
+        "returnFromGraveyard": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        }
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Each opponent sacrifices a creature or planeswalker of their choice, then discards a card. You return a creature or planeswalker card from your graveyard to your hand, then draw a card."
+  },
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "planeswalker"
+        ],
+        "subtype": "Bolas"
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "exile": "self"
+        },
+        {
+          "entersWithAdditionalCounters": "triggered",
+          "count": 1,
+          "kind": "loyalty"
+        }
+      ],
+      "text": "When you cast a Bolas planeswalker spell, exile this card from your graveyard. That planeswalker enters with an additional loyalty counter on it."
+    }
+  ]
+}

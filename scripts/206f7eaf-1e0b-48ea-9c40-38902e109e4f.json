@@ -1,0 +1,36 @@
+{
+  "name": "Living Twister",
+  "abilities": [
+    {
+      "cost": "{1}{R}, discard:land",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": "target"
+        }
+      ],
+      "text": "{1}{R}, Discard a land card: This creature deals 2 damage to any target."
+    },
+    {
+      "cost": "{G}",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "land"
+            ],
+            "controller": "you",
+            "tapped": true
+          }
+        },
+        {
+          "bounce": "chosen"
+        }
+      ],
+      "text": "{G}: Return a tapped land you control to its owner's hand."
+    }
+  ]
+}

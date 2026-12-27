@@ -1,0 +1,45 @@
+{
+  "name": "Elven Bow",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Pay {2} to create a 1/1 Elf Warrior and attach this Equipment to it?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Elf Warrior",
+                "types": "Creature — Elf Warrior",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            },
+            {
+              "attach": "created"
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment enters, you may pay {2}. If you do, create a 1/1 green Elf Warrior creature token, then attach this Equipment to it."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          2
+        ],
+        "keywords": [
+          "Reach"
+        ]
+      },
+      "text": "Equipped creature gets +1/+2 and has reach."
+    }
+  ]
+}

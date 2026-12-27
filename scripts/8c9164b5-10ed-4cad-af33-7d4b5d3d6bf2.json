@@ -1,0 +1,39 @@
+{
+  "name": "Specter's Shriek",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "discardChosen": "target",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "optional": true,
+        "exileInstead": true
+      },
+      {
+        "if": {
+          "atLeast": {
+            "exiled": {
+              "notColors": [
+                "B"
+              ]
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "exileFromOwnHand": 1,
+            "who": "you"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals their hand. You may choose a nonland card from it. If you do, that player exiles that card. If a nonblack card is exiled this way, exile a card from your hand."
+  }
+}

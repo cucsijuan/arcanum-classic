@@ -1,0 +1,41 @@
+{
+  "name": "Ob Nixilis, Unshackled",
+  "abilities": [
+    {
+      "trigger": "opponentSearchesLibrary",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "triggeredPlayer"
+        },
+        {
+          "loseLife": 10,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent searches their library, that player sacrifices a creature of their choice and loses 10 life."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another creature dies, put a +1/+1 counter on Ob Nixilis."
+    }
+  ]
+}

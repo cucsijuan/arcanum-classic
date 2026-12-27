@@ -1,0 +1,31 @@
+{
+  "name": "Vish Kal, Blood Arbiter",
+  "abilities": [
+    {
+      "cost": "sacrificeAny:creature",
+      "effects": [
+        {
+          "counters": "sacrificedPower",
+          "what": "self"
+        }
+      ],
+      "text": "Sacrifice a creature: Put X +1/+1 counters on Vish Kal, where X is the sacrificed creature's power."
+    },
+    {
+      "cost": "removeCounters:all",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            "-X",
+            "-X"
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Remove all +1/+1 counters from Vish Kal: Target creature gets -1/-1 until end of turn for each +1/+1 counter removed this way."
+    }
+  ]
+}

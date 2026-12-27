@@ -1,0 +1,89 @@
+{
+  "name": "Nissa, Vital Force",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "untap": "target"
+        },
+        {
+          "become": "target",
+          "power": 5,
+          "toughness": 5,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Elemental"
+          ],
+          "keywords": [
+            "Haste"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Untap target land you control. Until your next turn, it becomes a 5/5 Elemental creature with haste. It's still a land."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "land",
+              "planeswalker",
+              "battle"
+            ]
+          },
+          "text": "target permanent card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "−3: Return target permanent card from your graveyard to your hand."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Nissa, Vital Force emblem",
+          "abilities": [
+            {
+              "trigger": "permanentEnters",
+              "filter": {
+                "types": [
+                  "land"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "may": "Draw a card?",
+                  "effects": [
+                    {
+                      "draw": 1
+                    }
+                  ]
+                }
+              ],
+              "text": "Whenever a land you control enters, you may draw a card."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"Whenever a land you control enters, you may draw a card.\""
+    }
+  ]
+}

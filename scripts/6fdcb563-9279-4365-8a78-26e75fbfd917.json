@@ -3,40 +3,46 @@
   "abilities": [
     {
       "trigger": "beginCombat",
-      "may": true,
       "targets": [
         {
           "kind": "creature",
           "controller": "you",
-          "other": true
+          "filter": {
+            "other": true
+          }
         }
       ],
       "effects": [
         {
-          "becomeCopy": "self",
-          "target": "target",
-          "exceptName": "Gogo, Mysterious Mime"
-        },
-        {
-          "pump": [
-            2,
-            0
-          ],
-          "what": "self",
-          "keywords": [
-            "Haste",
-            "AttacksEachCombat"
-          ]
-        },
-        {
-          "pump": [
-            2,
-            0
-          ],
-          "what": "target",
-          "keywords": [
-            "Haste",
-            "AttacksEachCombat"
+          "may": "Become a copy of the target creature until end of turn?",
+          "effects": [
+            {
+              "becomeCopy": "self",
+              "target": "target",
+              "exceptName": "Gogo, Mysterious Mime"
+            },
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "self",
+              "keywords": [
+                "Haste",
+                "AttacksEachCombat"
+              ]
+            },
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Haste",
+                "AttacksEachCombat"
+              ]
+            }
           ]
         }
       ],

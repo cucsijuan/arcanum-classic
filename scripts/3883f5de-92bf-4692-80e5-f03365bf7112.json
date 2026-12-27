@@ -1,0 +1,32 @@
+{
+  "name": "Topple the Statue",
+  "spell": {
+    "targets": [
+      "permanent"
+    ],
+    "effects": [
+      {
+        "tap": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "artifact"
+            ]
+          }
+        },
+        "then": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Tap target permanent. If it's an artifact, destroy it.\nDraw a card."
+  }
+}

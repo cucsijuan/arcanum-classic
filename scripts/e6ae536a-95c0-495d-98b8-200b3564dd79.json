@@ -1,0 +1,42 @@
+{
+  "name": "Destructive Tampering",
+  "spell": {
+    "text": "Choose one — • Destroy target artifact. • Creatures without flying can't block this turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Creatures without flying can't block this turn.",
+        "effects": [
+          {
+            "cantBlockThisTurn": {
+              "types": [
+                "creature"
+              ],
+              "without": "Flying"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

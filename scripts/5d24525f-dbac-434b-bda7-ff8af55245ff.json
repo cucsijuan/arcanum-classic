@@ -1,0 +1,28 @@
+{
+  "name": "Glint Hawk",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "returnToHand": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless you return an artifact you control to its owner's hand."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Maze of Ith",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "untap": "target"
+        },
+        {
+          "preventDamage": true,
+          "combatOnly": true,
+          "to": "target"
+        },
+        {
+          "preventDamage": true,
+          "combatOnly": true,
+          "dealtBy": "target"
+        }
+      ],
+      "text": "{T}: Untap target attacking creature. Prevent all combat damage that would be dealt to and dealt by that creature this turn."
+    }
+  ]
+}

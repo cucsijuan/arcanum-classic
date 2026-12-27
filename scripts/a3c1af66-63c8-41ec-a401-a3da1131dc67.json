@@ -1,0 +1,80 @@
+{
+  "name": "Invasion of Innistrad // Deluge of the Dead",
+  "defense": 5,
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature:opponent"
+      ],
+      "effects": [
+        {
+          "pump": [
+            -13,
+            -13
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "When this Siege enters, target creature an opponent controls gets -13/-13 until end of turn."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "enters",
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Zombie",
+              "types": "Creature — Zombie",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "B"
+              ]
+            }
+          }
+        ],
+        "text": "When this enchantment enters, create two 2/2 black Zombie creature tokens."
+      },
+      {
+        "cost": "{2}{B}",
+        "targets": [
+          "graveyardCard"
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "if": {
+              "target": "target",
+              "is": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "then": [
+              {
+                "tokens": 1,
+                "token": {
+                  "name": "Zombie",
+                  "types": "Creature — Zombie",
+                  "power": 2,
+                  "toughness": 2,
+                  "colors": [
+                    "B"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "text": "{2}{B}: Exile target card from a graveyard. If it was a creature card, create a 2/2 black Zombie creature token."
+      }
+    ]
+  }
+}

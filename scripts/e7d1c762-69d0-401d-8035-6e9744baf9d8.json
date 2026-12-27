@@ -1,0 +1,66 @@
+{
+  "name": "Brood Birthing",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "allSubtypes": [
+              "Eldrazi",
+              "Spawn"
+            ]
+          }
+        },
+        "then": [
+          {
+            "tokens": 3,
+            "token": {
+              "name": "Eldrazi Spawn",
+              "types": "Creature — Eldrazi Spawn",
+              "power": 0,
+              "toughness": 1,
+              "colors": [],
+              "abilities": [
+                {
+                  "cost": "sacrifice",
+                  "effects": [
+                    {
+                      "addMana": "{C}"
+                    }
+                  ],
+                  "text": "Sacrifice this token: Add {C}."
+                }
+              ],
+              "text": "Sacrifice this token: Add {C}."
+            }
+          }
+        ],
+        "else": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Eldrazi Spawn",
+              "types": "Creature — Eldrazi Spawn",
+              "power": 0,
+              "toughness": 1,
+              "colors": [],
+              "abilities": [
+                {
+                  "cost": "sacrifice",
+                  "effects": [
+                    {
+                      "addMana": "{C}"
+                    }
+                  ],
+                  "text": "Sacrifice this token: Add {C}."
+                }
+              ],
+              "text": "Sacrifice this token: Add {C}."
+            }
+          }
+        ]
+      }
+    ],
+    "text": "If you control an Eldrazi Spawn, create three 0/1 colorless Eldrazi Spawn creature tokens. They have \"Sacrifice this token: Add {C}.\" Otherwise, create one of those tokens."
+  }
+}

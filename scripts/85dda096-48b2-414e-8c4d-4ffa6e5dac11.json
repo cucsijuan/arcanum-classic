@@ -1,0 +1,30 @@
+{
+  "name": "Thriving Turtle",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "getEnergy": 2
+        }
+      ],
+      "text": "When this creature enters, you get {E}{E}."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Pay {E}{E} to put a +1/+1 counter on this creature?",
+          "energyFrom": 2,
+          "effects": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {E}{E}. If you do, put a +1/+1 counter on it."
+    }
+  ]
+}

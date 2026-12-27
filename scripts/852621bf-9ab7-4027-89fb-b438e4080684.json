@@ -1,0 +1,36 @@
+{
+  "name": "Sage of the Falls",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "notSubtype": "Human"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature or another non-Human creature you control enters, you may draw a card. If you do, discard a card."
+    }
+  ]
+}

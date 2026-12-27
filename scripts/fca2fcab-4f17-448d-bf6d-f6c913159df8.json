@@ -1,0 +1,30 @@
+{
+  "name": "Where Ancients Tread",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "minPower": 5
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "may": "Deal 5 damage to the target?",
+          "effects": [
+            {
+              "damage": 5,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control with power 5 or greater enters, you may have this enchantment deal 5 damage to any target."
+    }
+  ]
+}

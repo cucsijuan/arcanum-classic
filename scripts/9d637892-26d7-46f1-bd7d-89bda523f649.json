@@ -1,0 +1,49 @@
+{
+  "name": "Necrotic Plague",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "grants": [
+          {
+            "trigger": "upkeep",
+            "effects": [
+              {
+                "sacrificeIt": "self"
+              }
+            ],
+            "text": "At the beginning of your upkeep, sacrifice this creature."
+          }
+        ]
+      },
+      "text": "Enchanted creature has \"At the beginning of your upkeep, sacrifice this creature.\""
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "targetsChosenByTriggeredPlayer": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "opponentOfTriggeredPlayer": true,
+          "text": "target creature one of their opponents controls"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "self",
+          "attachTo": "target"
+        }
+      ],
+      "text": "When enchanted creature dies, its controller chooses target creature one of their opponents controls. Return this card from its owner's graveyard to the battlefield attached to that creature."
+    }
+  ]
+}

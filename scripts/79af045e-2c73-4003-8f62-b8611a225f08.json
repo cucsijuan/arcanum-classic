@@ -1,0 +1,41 @@
+{
+  "name": "Bonds of Faith",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          2,
+          2
+        ],
+        "while": {
+          "attachedIs": {
+            "subtype": "Human"
+          }
+        }
+      },
+      "text": "Enchanted creature gets +2/+2 as long as it's a Human. Otherwise, it can't attack or block."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "attachedIs": {
+              "subtype": "Human"
+            }
+          }
+        }
+      },
+      "text": "Enchanted creature gets +2/+2 as long as it's a Human. Otherwise, it can't attack or block."
+    }
+  ]
+}

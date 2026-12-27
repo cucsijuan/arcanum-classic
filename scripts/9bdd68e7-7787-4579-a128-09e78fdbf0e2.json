@@ -1,0 +1,38 @@
+{
+  "name": "Berg Strider",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "if": {
+            "atLeast": "snowManaSpent",
+            "value": 1
+          },
+          "then": [
+            {
+              "skipNextUntap": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, tap target artifact or creature an opponent controls. If {S} was spent to cast this spell, that permanent doesn't untap during its controller's next untap step."
+    }
+  ]
+}

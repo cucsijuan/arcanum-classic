@@ -1,0 +1,33 @@
+{
+  "name": "Mindwrack Demon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 4,
+          "who": "you"
+        }
+      ],
+      "text": "When this creature enters, mill four cards."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "cardTypesInGraveyard": 4
+            }
+          },
+          "then": [
+            {
+              "loseLife": 4
+            }
+          ]
+        }
+      ],
+      "text": "Delirium — At the beginning of your upkeep, you lose 4 life unless there are four or more card types among cards in your graveyard."
+    }
+  ]
+}

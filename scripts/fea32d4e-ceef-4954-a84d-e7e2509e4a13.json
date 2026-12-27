@@ -1,0 +1,92 @@
+{
+  "name": "Firja's Retribution",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Angel Warrior",
+            "types": "Creature — Angel Warrior",
+            "power": 4,
+            "toughness": 4,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying",
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "I — Create a 4/4 white Angel Warrior creature token with flying and vigilance."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "subtype": "Angel",
+              "controller": "you"
+            }
+          },
+          "abilities": [
+            {
+              "cost": "{T}",
+              "targets": [
+                {
+                  "kind": "creature",
+                  "controller": "any",
+                  "filter": {
+                    "lesserPower": true
+                  },
+                  "text": "target creature with power less than this creature's power"
+                }
+              ],
+              "effects": [
+                {
+                  "destroy": "target"
+                }
+              ],
+              "text": "{T}: Destroy target creature with power less than this creature's power."
+            }
+          ]
+        }
+      ],
+      "text": "II — Until end of turn, Angels you control gain \"{T}: Destroy target creature with power less than this creature's power.\""
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "subtype": "Angel",
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Double strike"
+          ]
+        }
+      ],
+      "text": "III — Angels you control gain double strike until end of turn."
+    }
+  ]
+}

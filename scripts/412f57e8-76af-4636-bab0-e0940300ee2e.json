@@ -1,0 +1,39 @@
+{
+  "name": "Ring of Valkas",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "text": "Equipped creature has haste."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "attachedIs": {
+              "colors": [
+                "R"
+              ]
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, put a +1/+1 counter on equipped creature if it's red."
+    }
+  ]
+}

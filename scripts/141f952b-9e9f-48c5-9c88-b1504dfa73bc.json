@@ -1,0 +1,36 @@
+{
+  "name": "Anthousa, Setessan Hero",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "targetsSource": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "upTo": 3,
+          "text": "up to three target lands you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "eachTarget",
+          "power": 2,
+          "toughness": 2,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Warrior"
+          ]
+        }
+      ],
+      "text": "Heroic — Whenever you cast a spell that targets Anthousa, up to three target lands you control each become 2/2 Warrior creatures until end of turn. They're still lands."
+    }
+  ]
+}

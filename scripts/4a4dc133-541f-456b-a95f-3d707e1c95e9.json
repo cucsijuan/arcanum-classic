@@ -1,0 +1,53 @@
+{
+  "name": "Jace, Memory Adept",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "mill": 1,
+          "who": "target"
+        }
+      ],
+      "text": "+1: Draw a card. Target player mills a card."
+    },
+    {
+      "cost": "0",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": 10,
+          "who": "target"
+        }
+      ],
+      "text": "0: Target player mills ten cards."
+    },
+    {
+      "cost": "-7",
+      "targets": [
+        {
+          "kind": "player",
+          "controller": "any",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target players"
+        }
+      ],
+      "effects": [
+        {
+          "draw": 20,
+          "who": "eachTarget"
+        }
+      ],
+      "text": "−7: Any number of target players each draw twenty cards."
+    }
+  ]
+}

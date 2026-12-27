@@ -1,0 +1,58 @@
+{
+  "name": "Niko Defies Destiny",
+  "abilities": [
+    {
+      "trigger": "chapter",
+      "chapters": [
+        1
+      ],
+      "effects": [
+        {
+          "gainLife": {
+            "quantity": "foretoldInExile",
+            "times": 2
+          }
+        }
+      ],
+      "text": "I — You gain 2 life for each foretold card you own in exile."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        2
+      ],
+      "effects": [
+        {
+          "addMana": "{W}{U}",
+          "onlyFor": {
+            "hasForetell": true
+          },
+          "forForetell": true
+        }
+      ],
+      "text": "II — Add {W}{U}. Spend this mana only to foretell cards or cast spells that have foretell."
+    },
+    {
+      "trigger": "chapter",
+      "chapters": [
+        3
+      ],
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "hasForetell": true
+          },
+          "text": "target card with foretell from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "III — Return target card with foretell from your graveyard to your hand."
+    }
+  ]
+}

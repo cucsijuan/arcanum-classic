@@ -1,0 +1,62 @@
+{
+  "name": "Silverback Elder",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Destroy target artifact or enchantment.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "types": [
+                  "artifact",
+                  "enchantment"
+                ]
+              },
+              "text": "target artifact or enchantment"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "Look at the top five cards of your library. You may put a land card from among them onto the battlefield tapped. Put the rest on the bottom of your library in a random order.",
+          "effects": [
+            {
+              "lookAtTop": 5,
+              "filter": {
+                "types": [
+                  "land"
+                ]
+              },
+              "take": 1,
+              "to": "battlefield",
+              "tapped": true
+            }
+          ]
+        },
+        {
+          "text": "You gain 4 life.",
+          "effects": [
+            {
+              "gainLife": 4
+            }
+          ]
+        }
+      ],
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "text": "Whenever you cast a creature spell, choose one —\n• Destroy target artifact or enchantment.\n• Look at the top five cards of your library. You may put a land card from among them onto the battlefield tapped. Put the rest on the bottom of your library in a random order.\n• You gain 4 life."
+    }
+  ]
+}

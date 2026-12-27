@@ -1,0 +1,28 @@
+{
+  "name": "Medomai the Ageless",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "extraTurn": true
+        }
+      ],
+      "text": "Whenever Medomai deals combat damage to a player, take an extra turn after this one."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack"
+        ],
+        "while": "extraTurn"
+      },
+      "text": "Medomai can't attack during extra turns."
+    }
+  ]
+}
