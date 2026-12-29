@@ -1,0 +1,40 @@
+{
+  "name": "Flame Channeler // Embodiment of Flame",
+  "abilities": [
+    {
+      "trigger": "yourSpellDealsDamage",
+      "batched": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When a spell you control deals damage, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "yourSpellDealsDamage",
+        "batched": true,
+        "effects": [
+          {
+            "counters": 1,
+            "what": "self",
+            "kind": "flame"
+          }
+        ],
+        "text": "Whenever a spell you control deals damage, put a flame counter on this creature."
+      },
+      {
+        "cost": "{1}, removeCounters:1:flame",
+        "effects": [
+          {
+            "exileTopPlayable": 1
+          }
+        ],
+        "text": "{1}, Remove a flame counter from this creature: Exile the top card of your library. You may play that card this turn."
+      }
+    ]
+  }
+}

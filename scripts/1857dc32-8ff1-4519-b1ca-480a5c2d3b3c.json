@@ -1,0 +1,38 @@
+{
+  "name": "Savior of Ollenbock",
+  "abilities": [
+    {
+      "trigger": "trains",
+      "targets": [
+        {
+          "kind": "creatureOrGraveyardCreatureCard",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "other": true
+          },
+          "text": "up to one other target creature from the battlefield or creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        }
+      ],
+      "text": "Whenever this creature trains, exile up to one other target creature from the battlefield or creature card from a graveyard."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnExiledWithThis": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, put the exiled cards onto the battlefield under their owners' control."
+    }
+  ]
+}

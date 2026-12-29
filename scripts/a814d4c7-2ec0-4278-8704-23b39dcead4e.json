@@ -1,0 +1,54 @@
+{
+  "name": "Howling Moon",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Wolf"
+              },
+              {
+                "subtype": "Werewolf"
+              }
+            ]
+          },
+          "text": "target Wolf or Werewolf you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, target Wolf or Werewolf you control gets +2/+2 until end of turn."
+    },
+    {
+      "trigger": "opponentCastsSpell",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "nth": 2,
+      "text": "Whenever an opponent casts their second spell each turn, create a 2/2 green Wolf creature token."
+    }
+  ]
+}

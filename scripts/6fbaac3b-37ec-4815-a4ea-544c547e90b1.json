@@ -1,0 +1,36 @@
+{
+  "name": "Hour of Eternity",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "X target creature cards from your graveyard",
+        "countOf": "X"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "eachTarget"
+      },
+      {
+        "copy": "exiled",
+        "each": true,
+        "setPower": 4,
+        "setToughness": 4,
+        "setColors": [
+          "B"
+        ],
+        "setSubtypes": [
+          "Zombie"
+        ]
+      }
+    ],
+    "text": "Exile X target creature cards from your graveyard. For each card exiled this way, create a token that's a copy of that card, except it's a 4/4 black Zombie."
+  }
+}

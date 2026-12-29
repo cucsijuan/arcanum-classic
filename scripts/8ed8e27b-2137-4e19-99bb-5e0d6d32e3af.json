@@ -1,0 +1,44 @@
+{
+  "name": "Jace's Defeat",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "filter": {
+          "colors": [
+            "U"
+          ]
+        },
+        "text": "target blue spell"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Jace"
+          }
+        },
+        "then": [
+          {
+            "counter": "target"
+          },
+          {
+            "scry": 2
+          }
+        ],
+        "else": [
+          {
+            "counter": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Counter target blue spell. If it was a Jace planeswalker spell, scry 2."
+  }
+}

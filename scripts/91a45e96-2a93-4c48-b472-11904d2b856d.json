@@ -1,0 +1,33 @@
+{
+  "name": "Vampire Socialite",
+  "othersEnterWithCounters": 1,
+  "othersEnterFilter": {
+    "types": [
+      "creature"
+    ],
+    "subtype": "Vampire"
+  },
+  "othersEnterIf": "opponentLostLife",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "opponentLostLife",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Vampire",
+              "controller": "you",
+              "other": true
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, if an opponent lost life this turn, put a +1/+1 counter on each other Vampire you control."
+    }
+  ]
+}

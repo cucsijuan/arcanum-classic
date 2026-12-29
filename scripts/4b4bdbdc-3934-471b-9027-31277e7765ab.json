@@ -1,0 +1,32 @@
+{
+  "name": "Winterthorn Blessing",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "up to one target creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to one target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "counters": 1,
+        "what": "target"
+      },
+      {
+        "tap": "target2"
+      },
+      {
+        "skipNextUntap": "target2"
+      }
+    ],
+    "text": "Put a +1/+1 counter on up to one target creature you control. Tap up to one target creature you don't control, and that creature doesn't untap during its controller's next untap step."
+  }
+}

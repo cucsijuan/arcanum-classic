@@ -1,0 +1,41 @@
+{
+  "name": "Cartouche of Ambition",
+  "aura": {
+    "kind": "creature",
+    "controller": "you"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Put a -1/-1 counter on it?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "-1/-1",
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this Aura enters, you may put a -1/-1 counter on target creature."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 and has lifelink."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Nurturing Presence",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "creatureEnters",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            },
+            "effects": [
+              {
+                "pump": [
+                  1,
+                  1
+                ],
+                "what": "self"
+              }
+            ],
+            "text": "Whenever a creature you control enters, this creature gets +1/+1 until end of turn."
+          }
+        ]
+      },
+      "text": "Enchanted creature has \"Whenever a creature you control enters, this creature gets +1/+1 until end of turn.\""
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "When this Aura enters, create a 1/1 white Spirit creature token with flying."
+    }
+  ]
+}

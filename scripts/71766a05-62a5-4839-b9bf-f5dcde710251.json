@@ -1,0 +1,77 @@
+{
+  "name": "Millicent, Restless Revenant",
+  "costReduction": {
+    "amount": 1,
+    "perPermanent": {
+      "subtype": "Spirit"
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Spirit",
+            "token": false
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Millicent or another nontoken Spirit you control dies or deals combat damage to a player, create a 1/1 white Spirit creature token with flying."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Spirit",
+            "token": false
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Millicent or another nontoken Spirit you control dies or deals combat damage to a player, create a 1/1 white Spirit creature token with flying."
+    }
+  ]
+}

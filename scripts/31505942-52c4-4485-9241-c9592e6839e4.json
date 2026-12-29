@@ -1,0 +1,44 @@
+{
+  "name": "Soulstinger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put two -1/-1 counters on target creature you control."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Put -1/-1 counters on it?",
+          "effects": [
+            {
+              "counters": {
+                "counters": "-1/-1"
+              },
+              "kind": "-1/-1",
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may put a -1/-1 counter on target creature for each -1/-1 counter on this creature."
+    }
+  ]
+}

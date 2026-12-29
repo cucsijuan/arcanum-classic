@@ -1,0 +1,33 @@
+{
+  "name": "Cruel Reality",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "enchantedPlayersTurn",
+      "effects": [
+        {
+          "unless": "activePlayer",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature",
+                  "planeswalker"
+                ]
+              }
+            }
+          ],
+          "must": true,
+          "otherwise": [
+            {
+              "loseLife": 5,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of enchanted player's upkeep, that player sacrifices a creature or planeswalker of their choice. If the player can't, they lose 5 life."
+    }
+  ]
+}

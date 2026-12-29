@@ -1,0 +1,54 @@
+{
+  "name": "Kirtar's Wrath",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "graveyard": 7
+        },
+        "then": [
+          {
+            "destroy": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "noRegeneration": true
+          },
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ],
+        "else": [
+          {
+            "destroy": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "noRegeneration": true
+          }
+        ]
+      }
+    ],
+    "text": "Destroy all creatures. They can't be regenerated.\nThreshold — If there are seven or more cards in your graveyard, instead destroy all creatures, then create two 1/1 white Spirit creature tokens with flying. Creatures destroyed this way can't be regenerated."
+  }
+}

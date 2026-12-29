@@ -1,0 +1,48 @@
+{
+  "name": "Spectral Adversary",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPayX": "How many times do you pay {1}{U}? That many +1/+1 counters.",
+          "eachTime": "{1}{U}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "X",
+                "effects": [
+                  {
+                    "counters": "triggerAmount",
+                    "what": "self"
+                  },
+                  {
+                    "phaseOut": "eachTarget"
+                  }
+                ],
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "any",
+                    "optional": true,
+                    "filter": {
+                      "types": [
+                        "artifact",
+                        "creature",
+                        "enchantment"
+                      ],
+                      "other": true
+                    },
+                    "upTo": "triggerAmount",
+                    "text": "up to that many other target artifacts, creatures, and/or enchantments"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {1}{U} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many other target artifacts, creatures, and/or enchantments phase out."
+    }
+  ]
+}

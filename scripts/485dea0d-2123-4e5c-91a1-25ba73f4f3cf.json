@@ -1,0 +1,45 @@
+{
+  "name": "Hordewing Skaab",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Zombie",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Other Zombies you control have flying."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Zombie",
+        "controller": "you"
+      },
+      "batched": true,
+      "effects": [
+        {
+          "may": "Draw cards equal to the number of opponents dealt damage, then discard that many?",
+          "effects": [
+            {
+              "draw": "triggeredPlayers"
+            },
+            {
+              "discard": "triggeredPlayers"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever one or more Zombies you control deal combat damage to one or more of your opponents, you may draw cards equal to the number of opponents dealt damage this way. If you do, discard that many cards."
+    }
+  ]
+}

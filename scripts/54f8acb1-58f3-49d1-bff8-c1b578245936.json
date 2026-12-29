@@ -1,0 +1,82 @@
+{
+  "name": "Kessig Naturalist // Lord of the Ulvenwald",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Add {R}. It stays until end of turn.",
+              "effects": [
+                {
+                  "addManaUntilEndOfTurn": "{R}"
+                }
+              ]
+            },
+            {
+              "text": "Add {G}. It stays until end of turn.",
+              "effects": [
+                {
+                  "addManaUntilEndOfTurn": "{G}"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, add {R} or {G}. Until end of turn, you don't lose this mana as steps and phases end."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "other": true,
+          "filter": {
+            "anyOf": [
+              {
+                "subtype": "Wolf"
+              },
+              {
+                "subtype": "Werewolf"
+              }
+            ]
+          },
+          "pump": [
+            1,
+            1
+          ]
+        },
+        "text": "Other Wolves and Werewolves you control get +1/+1."
+      },
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "chooseEffect": [
+              {
+                "text": "Add {R}. It stays until end of turn.",
+                "effects": [
+                  {
+                    "addManaUntilEndOfTurn": "{R}"
+                  }
+                ]
+              },
+              {
+                "text": "Add {G}. It stays until end of turn.",
+                "effects": [
+                  {
+                    "addManaUntilEndOfTurn": "{G}"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "text": "Whenever this creature attacks, add {R} or {G}. Until end of turn, you don't lose this mana as steps and phases end."
+      }
+    ]
+  }
+}

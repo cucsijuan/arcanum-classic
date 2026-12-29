@@ -1,0 +1,54 @@
+{
+  "name": "Necrosynthesis",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "creatureDies",
+            "filter": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "other": true
+            },
+            "effects": [
+              {
+                "counters": 1,
+                "what": "self"
+              }
+            ],
+            "text": "Whenever another creature dies, put a +1/+1 counter on this creature."
+          }
+        ]
+      },
+      "text": "Enchanted creature has \"Whenever another creature dies, put a +1/+1 counter on this creature.\""
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "lookAtTop": "triggeredPower",
+          "take": 1,
+          "required": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When enchanted creature dies, look at the top X cards of your library, where X is its power. Put one of those cards into your hand and the rest on the bottom of your library in a random order."
+    }
+  ]
+}

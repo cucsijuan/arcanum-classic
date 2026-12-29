@@ -1,0 +1,46 @@
+{
+  "name": "Hour of Devastation",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "loseKeywords": [
+          "Indestructible"
+        ]
+      },
+      {
+        "damage": 5,
+        "to": {
+          "each": {
+            "anyOf": [
+              {
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "planeswalker"
+                ],
+                "notSubtype": "Bolas"
+              }
+            ],
+            "controller": "any"
+          }
+        }
+      }
+    ],
+    "text": "All creatures lose indestructible until end of turn. Hour of Devastation deals 5 damage to each creature and each non-Bolas planeswalker."
+  }
+}

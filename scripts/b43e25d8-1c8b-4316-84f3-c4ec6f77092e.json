@@ -1,0 +1,36 @@
+{
+  "name": "Thraben Exorcism",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Spirit"
+            },
+            {
+              "types": [
+                "creature"
+              ],
+              "hasDisturb": true
+            },
+            {
+              "types": [
+                "enchantment"
+              ]
+            }
+          ]
+        },
+        "text": "target Spirit, creature with disturb, or enchantment"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      }
+    ],
+    "text": "Exile target Spirit, creature with disturb, or enchantment."
+  }
+}

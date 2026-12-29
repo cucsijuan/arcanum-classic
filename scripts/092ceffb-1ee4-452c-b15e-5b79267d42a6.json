@@ -1,0 +1,75 @@
+{
+  "name": "Angrath, the Flame-Chained",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "opponents"
+        },
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        }
+      ],
+      "text": "+1: Each opponent discards a card and loses 2 life."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        },
+        {
+          "atNextEndStepAbout": "target",
+          "effects": [
+            {
+              "if": {
+                "triggered": {
+                  "maxManaValue": 3
+                }
+              },
+              "then": [
+                {
+                  "sacrificeIt": "triggered"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "−3: Gain control of target creature until end of turn. Untap it. It gains haste until end of turn. Sacrifice it at the beginning of the next end step if it has mana value 3 or less."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "loseLife": {
+            "graveyard": {},
+            "of": "affected"
+          },
+          "who": "opponents"
+        }
+      ],
+      "text": "−8: Each opponent loses life equal to the number of cards in their graveyard."
+    }
+  ]
+}

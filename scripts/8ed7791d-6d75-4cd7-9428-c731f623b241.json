@@ -1,0 +1,54 @@
+{
+  "name": "Dreamcaller Siren",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can block only creatures with flying"
+        ]
+      },
+      "text": "This creature can block only creatures with flying."
+    },
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "if": {
+        "control": {
+          "subtype": "Pirate",
+          "other": true
+        }
+      },
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to two target nonland permanents"
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to two target nonland permanents"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, if you control another Pirate, tap up to two target nonland permanents."
+    }
+  ]
+}

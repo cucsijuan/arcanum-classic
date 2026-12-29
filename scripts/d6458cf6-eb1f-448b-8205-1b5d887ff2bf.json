@@ -1,0 +1,38 @@
+{
+  "name": "Forerunner of the Coalition",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a Pirate card?",
+          "effects": [
+            {
+              "search": {
+                "subtype": "Pirate"
+              },
+              "to": "top",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a Pirate card, reveal it, then shuffle and put that card on top."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Pirate",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever another Pirate you control enters, each opponent loses 1 life."
+    }
+  ]
+}

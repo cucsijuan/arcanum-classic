@@ -1,0 +1,46 @@
+{
+  "name": "Tainted Adversary",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPayX": "How many times do you pay {2}{B}? That many +1/+1 counters and twice that many Zombies.",
+          "eachTime": "{2}{B}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "X",
+                "effects": [
+                  {
+                    "counters": "triggerAmount",
+                    "what": "self"
+                  },
+                  {
+                    "tokens": {
+                      "quantity": "triggerAmount",
+                      "times": 2
+                    },
+                    "token": {
+                      "name": "Zombie",
+                      "types": "Creature — Zombie",
+                      "power": 2,
+                      "toughness": 2,
+                      "colors": [
+                        "B"
+                      ],
+                      "keywords": [
+                        "Decayed"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {2}{B} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then create twice that many 2/2 black Zombie creature tokens with decayed."
+    }
+  ]
+}

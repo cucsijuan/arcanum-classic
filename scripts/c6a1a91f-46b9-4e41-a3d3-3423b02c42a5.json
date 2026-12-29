@@ -1,0 +1,54 @@
+{
+  "name": "Arm the Cathars",
+  "spell": {
+    "targets": [
+      "creature",
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one other target creature"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one other target creature"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          3,
+          3
+        ],
+        "what": "target",
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target2",
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      {
+        "pump": [
+          1,
+          1
+        ],
+        "what": "target3",
+        "keywords": [
+          "Vigilance"
+        ]
+      }
+    ],
+    "text": "Until end of turn, target creature gets +3/+3, up to one other target creature gets +2/+2, and up to one other target creature gets +1/+1. Those creatures gain vigilance until end of turn."
+  }
+}

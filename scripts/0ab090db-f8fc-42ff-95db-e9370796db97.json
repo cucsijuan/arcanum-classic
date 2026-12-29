@@ -1,0 +1,41 @@
+{
+  "name": "Perilous Voyage",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "maxManaValue": 2
+          }
+        },
+        "then": [
+          {
+            "bounce": "target"
+          },
+          {
+            "scry": 2
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent you don't control to its owner's hand. If its mana value was 2 or less, scry 2."
+  }
+}

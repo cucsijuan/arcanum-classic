@@ -121,6 +121,8 @@ def load_cards(path):
     with gzip.open(path, "rt", encoding="utf-8") as f:
         for line in f:
             c = json.loads(line)
+            if c.get("type_line", "").startswith(("Token", "Emblem")) or c.get("layout") in ("token", "double_faced_token", "emblem", "art_series"):
+                continue  # a token can have a card's name (an embalmed copy) and come first
             out.setdefault(c["name"], c)
             out.setdefault(front(c["name"]), c)
     return out

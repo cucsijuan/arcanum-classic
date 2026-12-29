@@ -1,0 +1,44 @@
+{
+  "name": "Forerunner of the Legion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a Vampire card?",
+          "effects": [
+            {
+              "search": {
+                "subtype": "Vampire"
+              },
+              "to": "top",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a Vampire card, reveal it, then shuffle and put that card on top."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Vampire",
+        "controller": "you",
+        "other": true
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever another Vampire you control enters, target creature gets +1/+1 until end of turn."
+    }
+  ]
+}

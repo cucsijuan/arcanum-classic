@@ -1,0 +1,26 @@
+{
+  "name": "Crimson Honor Guard",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "triggeredPlayerControls": {
+                "commander": true
+              }
+            }
+          },
+          "then": [
+            {
+              "damage": 4,
+              "to": "activePlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each player's end step, this creature deals 4 damage to that player unless they control a commander."
+    }
+  ]
+}

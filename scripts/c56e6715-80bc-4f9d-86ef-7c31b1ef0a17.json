@@ -1,0 +1,53 @@
+{
+  "name": "Decimator Beetle",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put a -1/-1 counter on target creature you control."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "controlledByDefendingPlayer": true,
+          "text": "up to one target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "target",
+          "kind": "-1/-1"
+        },
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "target2"
+        }
+      ],
+      "text": "Whenever this creature attacks, remove a -1/-1 counter from target creature you control and put a -1/-1 counter on up to one target creature defending player controls."
+    }
+  ]
+}

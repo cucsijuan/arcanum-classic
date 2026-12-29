@@ -1,0 +1,43 @@
+{
+  "name": "Innocent Traveler // Malicious Invader",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "opponentMaySacrifice": {
+            "types": [
+              "creature"
+            ]
+          },
+          "effects": [],
+          "otherwise": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, any opponent may sacrifice a creature of their choice. If no one does, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            2,
+            0
+          ],
+          "while": {
+            "opponentControls": {
+              "subtype": "Human"
+            }
+          }
+        },
+        "text": "This creature gets +2/+0 as long as an opponent controls a Human."
+      }
+    ]
+  }
+}

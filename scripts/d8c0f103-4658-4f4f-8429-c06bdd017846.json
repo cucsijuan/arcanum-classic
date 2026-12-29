@@ -1,0 +1,50 @@
+{
+  "name": "Foreboding Statue // Forsaken Thresher",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "omen"
+        }
+      ],
+      "text": "{T}: Add one mana of any color. Put an omen counter on this creature."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "atLeast": {
+          "counters": "omen"
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "untap": "self"
+        },
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if there are three or more omen counters on this creature, untap it, then transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "precombatMain",
+        "effects": [
+          {
+            "addManaAnyColor": 1
+          }
+        ],
+        "text": "At the beginning of your first main phase, add one mana of any color."
+      }
+    ]
+  }
+}

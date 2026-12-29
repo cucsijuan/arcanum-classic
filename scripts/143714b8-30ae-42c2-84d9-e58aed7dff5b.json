@@ -1,0 +1,44 @@
+{
+  "name": "Geistflame Reservoir",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, put a charge counter on this artifact."
+    },
+    {
+      "cost": "{1}{R}, {T}, removeCounters:X:charge",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": "X",
+          "to": "target"
+        }
+      ],
+      "text": "{1}{R}, {T}, Remove any number of charge counters from this artifact: It deals that much damage to any target."
+    },
+    {
+      "cost": "{1}{R}, {T}",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "{1}{R}, {T}: Exile the top card of your library. You may play that card this turn."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Blessed Defiance",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "text": "target creature you control"
+      }
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Lifelink"
+        ]
+      },
+      {
+        "whenDiesThisTurn": "target",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Target creature you control gets +2/+0 and gains lifelink until end of turn. When that creature dies this turn, create a 1/1 white Spirit creature token with flying."
+  }
+}

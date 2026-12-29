@@ -1,0 +1,129 @@
+{
+  "name": "Cemetery Desecrator",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {
+            "other": true
+          },
+          "oneFromAnyGraveyard": true
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {}
+              },
+              "value": 1
+            },
+            "amount": {
+              "manaValue": "exiled"
+            },
+            "modes": [
+              {
+                "text": "Remove X counters from target permanent, where X is the mana value of the exiled card.",
+                "targets": [
+                  "permanent"
+                ],
+                "effects": [
+                  {
+                    "removeUpToCounters": "triggerAmount",
+                    "from": "target",
+                    "exactly": true
+                  }
+                ]
+              },
+              {
+                "text": "Target creature an opponent controls gets -X/-X until end of turn, where X is the mana value of the exiled card.",
+                "targets": [
+                  "creature:opponent"
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      {
+                        "quantity": "triggerAmount",
+                        "times": -1
+                      },
+                      {
+                        "quantity": "triggerAmount",
+                        "times": -1
+                      }
+                    ],
+                    "what": "target"
+                  }
+                ]
+              }
+            ],
+            "effects": []
+          }
+        }
+      ],
+      "text": "When this creature enters or dies, exile another card from a graveyard. When you do, choose one —"
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {
+            "other": true
+          },
+          "oneFromAnyGraveyard": true
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {}
+              },
+              "value": 1
+            },
+            "amount": {
+              "manaValue": "exiled"
+            },
+            "modes": [
+              {
+                "text": "Remove X counters from target permanent, where X is the mana value of the exiled card.",
+                "targets": [
+                  "permanent"
+                ],
+                "effects": [
+                  {
+                    "removeUpToCounters": "triggerAmount",
+                    "from": "target",
+                    "exactly": true
+                  }
+                ]
+              },
+              {
+                "text": "Target creature an opponent controls gets -X/-X until end of turn, where X is the mana value of the exiled card.",
+                "targets": [
+                  "creature:opponent"
+                ],
+                "effects": [
+                  {
+                    "pump": [
+                      {
+                        "quantity": "triggerAmount",
+                        "times": -1
+                      },
+                      {
+                        "quantity": "triggerAmount",
+                        "times": -1
+                      }
+                    ],
+                    "what": "target"
+                  }
+                ]
+              }
+            ],
+            "effects": []
+          }
+        }
+      ],
+      "text": "When this creature enters or dies, exile another card from a graveyard. When you do, choose one —"
+    }
+  ]
+}

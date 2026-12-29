@@ -1,0 +1,34 @@
+{
+  "name": "Heronblade Elite",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Human",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Human you control enters, put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": {
+            "power": "self"
+          }
+        }
+      ],
+      "text": "{T}: Add X mana of any one color, where X is this creature's power."
+    }
+  ]
+}

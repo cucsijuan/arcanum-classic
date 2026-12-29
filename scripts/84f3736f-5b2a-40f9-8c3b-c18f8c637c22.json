@@ -1,0 +1,32 @@
+{
+  "name": "Empty the Laboratory",
+  "spell": {
+    "effects": [
+      {
+        "sacrifice": "X",
+        "filter": {
+          "subtype": "Zombie"
+        }
+      },
+      {
+        "if": {
+          "atLeast": "sacrificedThisWay",
+          "value": 1
+        },
+        "then": [
+          {
+            "revealUntil": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Zombie"
+            },
+            "count": "sacrificedThisWay",
+            "to": "battlefield"
+          }
+        ]
+      }
+    ],
+    "text": "Sacrifice X Zombies, then reveal cards from the top of your library until you reveal a number of Zombie creature cards equal to the number of Zombies sacrificed this way. Put those cards onto the battlefield and the rest on the bottom of your library in a random order."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Trial of Strength",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Beast",
+            "types": "Creature — Beast",
+            "power": 4,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create a 4/2 green Beast creature token."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Cartouche",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "When a Cartouche you control enters, return this enchantment to its owner's hand."
+    }
+  ]
+}

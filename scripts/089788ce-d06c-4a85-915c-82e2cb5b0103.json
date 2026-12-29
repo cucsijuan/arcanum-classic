@@ -1,0 +1,30 @@
+{
+  "name": "Candletrap",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Defender"
+        ],
+        "preventDamage": "CombatDealtBy"
+      },
+      "text": "Enchanted creature has defender."
+    },
+    {
+      "cost": "{2}{W}, sacrifice",
+      "activateIf": "coven",
+      "effects": [
+        {
+          "exile": "attached"
+        }
+      ],
+      "text": "Prevent all combat damage that would be dealt by enchanted creature."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Consuming Blob",
+  "powerFrom": "cardTypesInGraveyard",
+  "toughnessFrom": {
+    "sum": [
+      "cardTypesInGraveyard",
+      1
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Ooze",
+            "types": "Creature — Ooze",
+            "power": 0,
+            "toughness": 0,
+            "colors": [
+              "G"
+            ],
+            "text": "This token's power is equal to the number of card types among cards in your graveyard and its toughness is equal to that number plus 1.",
+            "powerFrom": "cardTypesInGraveyard",
+            "toughnessFrom": {
+              "sum": [
+                "cardTypesInGraveyard",
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, create a green Ooze creature token with \"This token's power is equal to the number of card types among cards in your graveyard and its toughness is equal to that number plus 1.\""
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Volatile Arsonist // Dire-Strain Anarchist",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        },
+        {
+          "kind": "player",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target player"
+        },
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "types": [
+              "planeswalker"
+            ]
+          },
+          "text": "up to one target planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "eachTarget"
+        }
+      ],
+      "text": "Whenever this creature attacks, it deals 1 damage to each of up to one target creature, up to one target player, and/or up to one target planeswalker."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to one target creature"
+          },
+          {
+            "kind": "player",
+            "controller": "any",
+            "optional": true,
+            "text": "up to one target player"
+          },
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "optional": true,
+            "filter": {
+              "types": [
+                "planeswalker"
+              ]
+            },
+            "text": "up to one target planeswalker"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 2,
+            "to": "eachTarget"
+          }
+        ],
+        "text": "Whenever this creature attacks, it deals 2 damage to each of up to one target creature, up to one target player, and/or up to one target planeswalker."
+      }
+    ]
+  }
+}

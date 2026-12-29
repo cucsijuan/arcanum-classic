@@ -1,0 +1,149 @@
+{
+  "name": "Old Rutstein",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Insect",
+                "types": "Creature — Insect",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "not": [
+                  "creature",
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Blood"
+            }
+          ]
+        }
+      ],
+      "text": "When Old Rutstein enters and at the beginning of your upkeep, mill a card. If a land card is milled this way, create a Treasure token. If a creature card is milled this way, create a 1/1 green Insect creature token. If a noncreature, nonland card is milled this way, create a Blood token."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mill": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Insect",
+                "types": "Creature — Insect",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "if": {
+            "atLeast": {
+              "milled": {
+                "not": [
+                  "creature",
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": "Blood"
+            }
+          ]
+        }
+      ],
+      "text": "When Old Rutstein enters and at the beginning of your upkeep, mill a card. If a land card is milled this way, create a Treasure token. If a creature card is milled this way, create a 1/1 green Insect creature token. If a noncreature, nonland card is milled this way, create a Blood token."
+    }
+  ]
+}

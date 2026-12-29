@@ -1,0 +1,177 @@
+{
+  "name": "Graveyard Trespasser // Graveyard Glutton",
+  "wardCost": {
+    "discard": 1
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "loseLife": 1,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, exile up to one target card from a graveyard. If a creature card was exiled this way, each opponent loses 1 life and you gain 1 life."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "loseLife": 1,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, exile up to one target card from a graveyard. If a creature card was exiled this way, each opponent loses 1 life and you gain 1 life."
+    }
+  ],
+  "back": {
+    "wardCost": {
+      "discard": 1
+    },
+    "abilities": [
+      {
+        "trigger": "enters",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target cards from graveyards"
+          },
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target cards from graveyards"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "eachTarget"
+          },
+          {
+            "loseLife": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "who": "opponents"
+          },
+          {
+            "gainLife": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ],
+        "text": "Whenever this creature enters or attacks, exile up to two target cards from graveyards. For each creature card exiled this way, each opponent loses 1 life and you gain 1 life."
+      },
+      {
+        "trigger": "attacks",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target cards from graveyards"
+          },
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target cards from graveyards"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "eachTarget"
+          },
+          {
+            "loseLife": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "who": "opponents"
+          },
+          {
+            "gainLife": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ],
+        "text": "Whenever this creature enters or attacks, exile up to two target cards from graveyards. For each creature card exiled this way, each opponent loses 1 life and you gain 1 life."
+      }
+    ]
+  }
+}

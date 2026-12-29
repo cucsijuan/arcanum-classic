@@ -1,0 +1,63 @@
+{
+  "name": "Stensia Uprising",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ]
+          }
+        },
+        {
+          "if": {
+            "all": [
+              {
+                "control": {},
+                "count": 13
+              },
+              {
+                "not": {
+                  "control": {},
+                  "count": 14
+                }
+              }
+            ]
+          },
+          "then": [
+            {
+              "may": "Sacrifice this enchantment to deal 7 damage to any target?",
+              "effects": [
+                {
+                  "sacrificeIt": "self"
+                },
+                {
+                  "whenYouDo": {
+                    "if": "youSacrificed",
+                    "targets": [
+                      "any"
+                    ],
+                    "effects": [
+                      {
+                        "damage": 7,
+                        "to": "target"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, create a 1/1 red Human creature token. Then if you control exactly thirteen permanents, you may sacrifice this enchantment. When you do, it deals 7 damage to any target."
+    }
+  ]
+}

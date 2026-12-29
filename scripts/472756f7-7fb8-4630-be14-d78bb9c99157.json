@@ -1,0 +1,50 @@
+{
+  "name": "Sigardian Paladin",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Trample",
+          "Lifelink"
+        ],
+        "while": {
+          "atLeast": "plusOneCountersPutOnYourCreaturesThisTurn",
+          "value": 1
+        }
+      },
+      "text": "As long as you've put one or more +1/+1 counters on a creature this turn, this creature has trample and lifelink."
+    },
+    {
+      "cost": "{1}{G}{W}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "hasCounterKind": "+1/+1"
+          },
+          "text": "target creature you control with a +1/+1 counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample",
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "{1}{G}{W}: Target creature you control with a +1/+1 counter on it gains trample and lifelink until end of turn."
+    }
+  ]
+}

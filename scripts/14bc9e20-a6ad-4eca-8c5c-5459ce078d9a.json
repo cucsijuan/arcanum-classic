@@ -1,0 +1,42 @@
+{
+  "name": "Sigardian Savior",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "if": "wasCast",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 2
+          },
+          "text": "up to two target creature cards with mana value 2 or less from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 2
+          },
+          "text": "up to two target creature cards with mana value 2 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, if you cast it, return up to two target creature cards with mana value 2 or less from your graveyard to the battlefield."
+    }
+  ]
+}

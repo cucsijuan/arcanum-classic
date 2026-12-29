@@ -1,0 +1,28 @@
+{
+  "name": "Fear of Death",
+  "aura": "creature",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 2
+        }
+      ],
+      "text": "When this Aura enters, mill two cards."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          {
+            "graveyard": {},
+            "times": -1
+          },
+          0
+        ]
+      },
+      "text": "Enchanted creature gets -X/-0, where X is the number of cards in your graveyard."
+    }
+  ]
+}

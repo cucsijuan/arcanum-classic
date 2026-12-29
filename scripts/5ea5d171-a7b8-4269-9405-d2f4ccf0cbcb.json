@@ -1,0 +1,29 @@
+{
+  "name": "Screaming Swarm",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "mill": "triggerAmount",
+          "who": "target"
+        }
+      ],
+      "text": "Whenever you attack with one or more creatures, target player mills that many cards."
+    },
+    {
+      "cost": "{2}{U}",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "toLibrary": "self",
+          "position": 2
+        }
+      ],
+      "text": "{2}{U}: Put this card from your graveyard into your library second from the top."
+    }
+  ]
+}

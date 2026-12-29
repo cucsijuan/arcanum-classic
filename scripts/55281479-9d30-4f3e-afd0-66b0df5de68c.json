@@ -1,0 +1,70 @@
+{
+  "name": "Dire-Strain Rampage",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "artifact",
+            "enchantment",
+            "land"
+          ]
+        },
+        "text": "target artifact, enchantment, or land"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "land"
+            ]
+          }
+        },
+        "then": [
+          {
+            "eachPlayer": [
+              {
+                "search": {
+                  "types": [
+                    "land"
+                  ],
+                  "supertype": "basic"
+                },
+                "count": 2,
+                "to": "battlefield",
+                "tapped": true
+              }
+            ],
+            "who": "targetController"
+          }
+        ],
+        "else": [
+          {
+            "eachPlayer": [
+              {
+                "search": {
+                  "types": [
+                    "land"
+                  ],
+                  "supertype": "basic"
+                },
+                "to": "battlefield",
+                "tapped": true
+              }
+            ],
+            "who": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target artifact, enchantment, or land. If a land was destroyed this way, its controller may search their library for up to two basic land cards, put them onto the battlefield tapped, then shuffle. Otherwise, its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle."
+  }
+}

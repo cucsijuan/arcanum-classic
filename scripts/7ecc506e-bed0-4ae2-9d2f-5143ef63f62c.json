@@ -1,0 +1,39 @@
+{
+  "name": "Shadow Kin",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mill": 3,
+          "who": "everyone"
+        },
+        {
+          "exileFromMilled": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {}
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "becomeCopy": "self",
+              "target": "exiled",
+              "ofExiledCard": true,
+              "lasting": true,
+              "keepThisAbility": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, each player mills three cards. You may exile a creature card from among the cards milled this way. If you do, this creature becomes a copy of that card, except it has this ability."
+    }
+  ]
+}

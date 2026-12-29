@@ -1,0 +1,39 @@
+{
+  "name": "Form of the Dinosaur",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "lifeBecomes": 15,
+          "who": "you"
+        }
+      ],
+      "text": "When this enchantment enters, your life total becomes 15."
+    },
+    {
+      "trigger": "upkeep",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 15,
+          "to": "target"
+        },
+        {
+          "damage": {
+            "power": "target"
+          },
+          "to": "you",
+          "from": "target"
+        }
+      ],
+      "text": "At the beginning of your upkeep, this enchantment deals 15 damage to target creature an opponent controls and that creature deals damage equal to its power to you."
+    }
+  ]
+}

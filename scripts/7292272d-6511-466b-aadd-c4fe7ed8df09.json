@@ -1,0 +1,36 @@
+{
+  "name": "Bloodvial Purveyor",
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood",
+          "for": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, that player creates a Blood token."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "subtype": "Blood",
+                "token": true,
+                "controller": "any"
+              },
+              "controlledBy": "defendingPlayer"
+            },
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature attacks, it gets +1/+0 until end of turn for each Blood token defending player controls."
+    }
+  ]
+}

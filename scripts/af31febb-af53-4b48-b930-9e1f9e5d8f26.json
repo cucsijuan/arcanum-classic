@@ -1,0 +1,46 @@
+{
+  "name": "Umbris, Fear Manifest",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          "opponentsOwnedInExile",
+          "opponentsOwnedInExile"
+        ]
+      },
+      "text": "Umbris gets +1/+1 for each card your opponents own in exile."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Nightmare"
+          },
+          {
+            "subtype": "Horror"
+          }
+        ]
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileUntilLinked": {
+            "types": [
+              "land"
+            ]
+          },
+          "who": "target"
+        }
+      ],
+      "text": "Whenever Umbris or another Nightmare or Horror you control enters, target opponent exiles cards from the top of their library until they exile a land card."
+    }
+  ]
+}

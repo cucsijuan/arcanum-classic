@@ -1,0 +1,35 @@
+{
+  "name": "Gorex, the Tombshell",
+  "additionalExileAnyFromGraveyard": {
+    "filter": {
+      "types": [
+        "creature"
+      ]
+    },
+    "reducesEach": 2
+  },
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "putRandomExiledWithThis": {
+            "toHand": true
+          }
+        }
+      ],
+      "text": "Whenever Gorex attacks or dies, choose a card at random exiled with Gorex and put that card into its owner's hand."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "putRandomExiledWithThis": {
+            "toHand": true
+          }
+        }
+      ],
+      "text": "Whenever Gorex attacks or dies, choose a card at random exiled with Gorex and put that card into its owner's hand."
+    }
+  ]
+}

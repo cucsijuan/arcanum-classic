@@ -1,0 +1,34 @@
+{
+  "name": "Pyramid of the Pantheon",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "brick"
+        }
+      ],
+      "text": "{2}, {T}: Add one mana of any color. Put a brick counter on this artifact."
+    },
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "atLeast": {
+          "counters": "brick"
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "addManaAnyColor": 3
+        }
+      ],
+      "text": "{T}: Add three mana of any one color. Activate only if there are three or more brick counters on this artifact."
+    }
+  ]
+}

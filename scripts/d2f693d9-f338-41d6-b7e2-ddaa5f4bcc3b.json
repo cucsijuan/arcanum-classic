@@ -1,0 +1,45 @@
+{
+  "name": "Lunar Rejection",
+  "cleave": "{3}{U}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Wolf"
+            },
+            {
+              "subtype": "Werewolf"
+            }
+          ]
+        },
+        "text": "target Wolf or Werewolf creature"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Return target [Wolf or Werewolf] creature to its owner's hand.\nDraw a card."
+  },
+  "cleaved": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "draw": 1
+      }
+    ]
+  }
+}

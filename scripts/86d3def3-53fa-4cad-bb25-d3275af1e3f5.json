@@ -1,0 +1,33 @@
+{
+  "name": "Drake Haven",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mayPay": "Pay {1} to create a 2/2 Drake?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Drake",
+                "types": "Creature — Drake",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "U"
+                ],
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle or discard a card, you may pay {1}. If you do, create a 2/2 blue Drake creature token with flying."
+    }
+  ]
+}

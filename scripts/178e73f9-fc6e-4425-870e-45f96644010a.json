@@ -1,0 +1,31 @@
+{
+  "name": "Lurking Chupacabra",
+  "abilities": [
+    {
+      "trigger": "creatureExplores",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -2,
+            -2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever a creature you control explores, target creature an opponent controls gets -2/-2 until end of turn."
+    }
+  ]
+}

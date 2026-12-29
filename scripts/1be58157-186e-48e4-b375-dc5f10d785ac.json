@@ -1,0 +1,53 @@
+{
+  "name": "Dormant Grove // Gnarled Grovestrider",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "minToughness": 6
+            }
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if that creature has toughness 6 or greater, transform this enchantment."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "other": true,
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Vigilance"
+          ]
+        },
+        "text": "Other creatures you control have vigilance."
+      }
+    ]
+  }
+}

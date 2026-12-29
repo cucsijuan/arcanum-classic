@@ -1,0 +1,38 @@
+{
+  "name": "Falkenrath Forebear",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, create a Blood token."
+    },
+    {
+      "cost": "{B}, sacrificeAny:Blood*2",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "reanimate": "self"
+        }
+      ],
+      "text": "{B}, Sacrifice two Blood tokens: Return this card from your graveyard to the battlefield."
+    }
+  ]
+}

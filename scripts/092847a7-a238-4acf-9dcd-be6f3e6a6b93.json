@@ -1,0 +1,47 @@
+{
+  "name": "Neheb, the Worthy",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Minotaur",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "First strike"
+        ]
+      },
+      "text": "Other Minotaurs you control have first strike."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Minotaur",
+        "pump": [
+          2,
+          0
+        ],
+        "while": {
+          "not": {
+            "atLeast": "handSize",
+            "value": 2
+          }
+        }
+      },
+      "text": "As long as you have one or fewer cards in hand, Minotaurs you control get +2/+0."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "everyone"
+        }
+      ],
+      "text": "Whenever Neheb deals combat damage to a player, each player discards a card."
+    }
+  ]
+}

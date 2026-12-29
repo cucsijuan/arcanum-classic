@@ -1,0 +1,64 @@
+{
+  "name": "Legion's Landing // Adanto, the First Fort",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "When Legion's Landing enters, create a 1/1 white Vampire creature token with lifelink."
+    },
+    {
+      "trigger": "youAttack",
+      "when": {
+        "attackers": 3
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When you attack with three or more creatures, transform Legion's Landing."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{W}, {T}",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Vampire",
+              "types": "Creature — Vampire",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Lifelink"
+              ]
+            }
+          }
+        ],
+        "text": "{2}{W}, {T}: Create a 1/1 white Vampire creature token with lifelink."
+      }
+    ],
+    "tapForMana": "{W}"
+  }
+}

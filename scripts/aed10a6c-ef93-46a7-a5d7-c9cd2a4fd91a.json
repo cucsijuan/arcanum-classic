@@ -1,0 +1,30 @@
+{
+  "name": "Atzocan Archer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have it fight that creature?",
+          "effects": [
+            {
+              "fight": "self",
+              "with": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may have it fight another target creature."
+    }
+  ]
+}

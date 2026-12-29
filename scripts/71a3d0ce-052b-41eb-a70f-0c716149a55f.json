@@ -1,0 +1,45 @@
+{
+  "name": "Sigarda's Splendor",
+  "notesLifeAsItEnters": true,
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "atLeast": {
+              "diff": [
+                "life",
+                "notedLifeTotal"
+              ]
+            },
+            "value": 0
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        },
+        {
+          "noteLifeTotal": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, draw a card if your life total is greater than or equal to the last noted life total for this enchantment. Then note your life total."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "W"
+        ]
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever you cast a white spell, you gain 1 life."
+    }
+  ]
+}

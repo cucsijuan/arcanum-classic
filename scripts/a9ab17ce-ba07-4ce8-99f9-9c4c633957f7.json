@@ -1,0 +1,30 @@
+{
+  "name": "Vadrik, Astral Archmage",
+  "becomesDayAsItEnters": true,
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": {
+          "power": "self"
+        }
+      },
+      "text": "Instant and sorcery spells you cast cost {X} less to cast, where X is Vadrik's power."
+    },
+    {
+      "trigger": "dayNightChanges",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever day becomes night or night becomes day, put a +1/+1 counter on Vadrik."
+    }
+  ]
+}

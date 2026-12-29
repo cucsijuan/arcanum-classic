@@ -1,0 +1,43 @@
+{
+  "name": "Diregraf Scavenger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "loseLife": 2,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, exile up to one target card from a graveyard. If a creature card was exiled this way, each opponent loses 2 life and you gain 2 life."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Gideon's Defeat",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "colors": [
+            "W"
+          ],
+          "inCombat": true
+        },
+        "text": "target white creature that's attacking or blocking"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Gideon"
+          }
+        },
+        "then": [
+          {
+            "gainLife": 5
+          }
+        ]
+      }
+    ],
+    "text": "Exile target white creature that's attacking or blocking. If it was a Gideon planeswalker, you gain 5 life."
+  }
+}

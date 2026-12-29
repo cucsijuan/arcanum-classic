@@ -1,0 +1,64 @@
+{
+  "name": "Alluring Suitor // Deadly Dancer",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "when": {
+        "attackersExactly": 2
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When you attack with exactly two creatures, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Deadly Dancer"
+        },
+        "effects": [
+          {
+            "addManaUntilEndOfTurn": "{R}{R}"
+          }
+        ],
+        "text": "When this creature transforms into Deadly Dancer, add {R}{R}. Until end of turn, you don't lose this mana as steps and phases end."
+      },
+      {
+        "cost": "{R}{R}",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "other": true
+            },
+            "text": "another target creature"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": "self"
+          },
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": "target"
+          }
+        ],
+        "text": "{R}{R}: This creature and another target creature each get +1/+0 until end of turn."
+      }
+    ]
+  }
+}

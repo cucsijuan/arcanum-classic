@@ -1,0 +1,46 @@
+{
+  "name": "Patchwork Crawler",
+  "abilities": [
+    {
+      "cost": "{2}{U}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "{2}{U}: Exile target creature card from your graveyard and put a +1/+1 counter on this creature."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "exiledCardAbilities": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "text": "This creature has all activated abilities of all creature cards exiled with it."
+    }
+  ]
+}

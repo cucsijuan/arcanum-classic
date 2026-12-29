@@ -1,0 +1,47 @@
+{
+  "name": "Start // Finish",
+  "split": [
+    {
+      "spell": {
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Warrior",
+              "types": "Creature — Warrior",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          }
+        ],
+        "text": "Create two 1/1 white Warrior creature tokens with vigilance."
+      }
+    },
+    {
+      "additionalCost": {
+        "sacrifice": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "Destroy target creature."
+      }
+    }
+  ]
+}

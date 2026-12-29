@@ -1,0 +1,39 @@
+{
+  "name": "Aim for the Head",
+  "spell": {
+    "text": "Choose one — • Exile target Zombie. • Target opponent exiles two cards from their hand.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Exile target Zombie.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "subtype": "Zombie"
+            },
+            "text": "target Zombie"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Target opponent exiles two cards from their hand.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "exileFromOwnHand": 2,
+            "who": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

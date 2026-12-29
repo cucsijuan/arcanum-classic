@@ -1,0 +1,60 @@
+{
+  "name": "Sinister Waltz",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "three target creature cards in your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "three target creature cards in your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "three target creature cards in your graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "choose": {
+          "types": [
+            "creature"
+          ],
+          "controller": "any",
+          "zone": "graveyard"
+        },
+        "among": "eachTarget",
+        "count": 2,
+        "atRandom": true
+      },
+      {
+        "reanimate": "chosen"
+      },
+      {
+        "toLibrary": "targetsNotChosen",
+        "bottom": true
+      }
+    ],
+    "text": "Choose three target creature cards in your graveyard. Return two of them at random to the battlefield and put the other on the bottom of your library."
+  }
+}

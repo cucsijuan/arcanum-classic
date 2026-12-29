@@ -1,0 +1,42 @@
+{
+  "name": "Wolfkin Outcast // Wedding Crasher",
+  "costReduction": {
+    "amount": 2,
+    "if": {
+      "control": {
+        "anyOf": [
+          {
+            "subtype": "Wolf"
+          },
+          {
+            "subtype": "Werewolf"
+          }
+        ]
+      }
+    }
+  },
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureDies",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Wolf"
+            },
+            {
+              "subtype": "Werewolf"
+            }
+          ],
+          "controller": "you"
+        },
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Whenever this creature or another Wolf or Werewolf you control dies, draw a card."
+      }
+    ]
+  }
+}

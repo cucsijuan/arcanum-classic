@@ -1,0 +1,45 @@
+{
+  "name": "Oketra's Monument",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "W"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "White creature spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Warrior",
+            "types": "Creature — Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast a creature spell, create a 1/1 white Warrior creature token with vigilance."
+    }
+  ]
+}

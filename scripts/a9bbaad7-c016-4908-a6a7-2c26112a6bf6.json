@@ -1,0 +1,60 @@
+{
+  "name": "Gideon of the Trials",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        "permanent"
+      ],
+      "effects": [
+        {
+          "preventDamage": true,
+          "dealtBy": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Until your next turn, prevent all damage target permanent would deal."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Human",
+            "Soldier"
+          ],
+          "power": 4,
+          "toughness": 4,
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "preventDamage": true,
+          "to": "self"
+        }
+      ],
+      "text": "0: Until end of turn, Gideon becomes a 4/4 Human Soldier creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "emblem": "Gideon of the Trials emblem",
+          "youCantLoseWhileControlling": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Gideon"
+          },
+          "emblemText": "As long as you control a Gideon planeswalker, you can't lose the game and your opponents can't win the game."
+        }
+      ],
+      "text": "0: You get an emblem with \"As long as you control a Gideon planeswalker, you can't lose the game and your opponents can't win the game.\""
+    }
+  ]
+}

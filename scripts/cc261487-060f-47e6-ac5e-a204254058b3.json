@@ -1,0 +1,44 @@
+{
+  "name": "Riddleform",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Have this enchantment become a 3/3 Sphinx creature?",
+          "effects": [
+            {
+              "become": "self",
+              "power": 3,
+              "toughness": 3,
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Sphinx"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, you may have this enchantment become a 3/3 Sphinx creature with flying in addition to its other types until end of turn."
+    },
+    {
+      "cost": "{2}{U}",
+      "effects": [
+        {
+          "scry": 1
+        }
+      ],
+      "text": "{2}{U}: Scry 1."
+    }
+  ]
+}

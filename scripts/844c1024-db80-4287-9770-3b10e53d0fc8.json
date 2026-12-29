@@ -1,0 +1,85 @@
+{
+  "name": "Glorious Sunrise",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Creatures you control get +1/+1 and gain trample until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                1,
+                1
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              },
+              "keywords": [
+                "Trample"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Target land gains \"{T}: Add {G}{G}{G}\" until end of turn.",
+          "targets": [
+            "land"
+          ],
+          "effects": [
+            {
+              "become": "target",
+              "abilities": [
+                {
+                  "cost": "{T}",
+                  "effects": [
+                    {
+                      "addMana": "{G}{G}{G}"
+                    }
+                  ],
+                  "text": "{T}: Add {G}{G}{G}."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Draw a card if you control a creature with power 3 or greater.",
+          "effects": [
+            {
+              "if": {
+                "control": {
+                  "types": [
+                    "creature"
+                  ],
+                  "minPower": 3
+                }
+              },
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "You gain 3 life.",
+          "effects": [
+            {
+              "gainLife": 3
+            }
+          ]
+        }
+      ],
+      "effects": [],
+      "text": "At the beginning of combat on your turn, choose one —"
+    }
+  ]
+}

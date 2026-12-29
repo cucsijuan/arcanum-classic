@@ -1,0 +1,36 @@
+{
+  "name": "Trial of Ambition",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "who": "target"
+        }
+      ],
+      "text": "When this enchantment enters, target opponent sacrifices a creature of their choice."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Cartouche",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "When a Cartouche you control enters, return this enchantment to its owner's hand."
+    }
+  ]
+}

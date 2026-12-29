@@ -1,0 +1,36 @@
+{
+  "name": "Revel in Riches",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever a creature an opponent controls dies, create a Treasure token."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "control": {
+          "subtype": "Treasure"
+        },
+        "count": 10
+      },
+      "effects": [
+        {
+          "winGame": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, if you control ten or more Treasures, you win the game."
+    }
+  ]
+}

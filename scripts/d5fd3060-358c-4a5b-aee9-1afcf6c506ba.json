@@ -1,0 +1,29 @@
+{
+  "name": "Raiders' Wake",
+  "abilities": [
+    {
+      "trigger": "opponentDiscards",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent discards a card, that player loses 2 life."
+    },
+    {
+      "trigger": "endStep",
+      "if": "raid",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "target"
+        }
+      ],
+      "text": "Raid — At the beginning of your end step, if you attacked this turn, target opponent discards a card."
+    }
+  ]
+}

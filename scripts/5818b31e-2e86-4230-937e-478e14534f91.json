@@ -1,0 +1,36 @@
+{
+  "name": "Scion of Opulence",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Vampire",
+            "token": false
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever this creature or another nontoken Vampire you control dies, create a Treasure token."
+    },
+    {
+      "cost": "{R}, sacrificeAny:artifact*2",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        }
+      ],
+      "text": "{R}, Sacrifice two artifacts: Exile the top card of your library. You may play that card this turn."
+    }
+  ]
+}

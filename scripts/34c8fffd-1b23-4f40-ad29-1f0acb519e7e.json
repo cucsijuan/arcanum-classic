@@ -1,0 +1,58 @@
+{
+  "name": "Cemetery Protector",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {},
+          "oneFromAnyGraveyard": true,
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, exile a card from a graveyard."
+    },
+    {
+      "trigger": "youPlayLand",
+      "filter": {
+        "sharesCardTypeWithExiledWithSource": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you play a land or cast a spell, if it shares a card type with the exiled card, create a 1/1 white Human creature token."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "sharesCardTypeWithExiledWithSource": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you play a land or cast a spell, if it shares a card type with the exiled card, create a 1/1 white Human creature token."
+    }
+  ]
+}

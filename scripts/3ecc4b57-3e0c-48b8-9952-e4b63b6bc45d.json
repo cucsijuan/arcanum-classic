@@ -1,0 +1,81 @@
+{
+  "name": "Appeal // Authority",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              {
+                "count": {
+                  "controller": "you",
+                  "types": [
+                    "creature"
+                  ]
+                }
+              },
+              {
+                "count": {
+                  "controller": "you",
+                  "types": [
+                    "creature"
+                  ]
+                }
+              }
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ],
+        "text": "Until end of turn, target creature gains trample and gets +X/+X, where X is the number of creatures you control."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "optional": true,
+            "text": "up to two target creatures your opponents control"
+          },
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "optional": true,
+            "text": "up to two target creatures your opponents control"
+          }
+        ],
+        "targetRule": "allDifferent",
+        "effects": [
+          {
+            "tap": "eachTarget"
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        ],
+        "text": "Tap up to two target creatures your opponents control. Creatures you control gain vigilance until end of turn."
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Midnight Arsonist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "hasManaAbility": false
+          },
+          "upTo": {
+            "count": {
+              "controller": "you",
+              "subtype": "Vampire"
+            }
+          },
+          "text": "up to X target artifacts without mana abilities"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "eachTarget"
+        }
+      ],
+      "text": "When this creature enters, destroy up to X target artifacts without mana abilities, where X is the number of Vampires you control."
+    }
+  ]
+}

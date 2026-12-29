@@ -1,0 +1,40 @@
+{
+  "name": "Kefnet's Monument",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "creature"
+          ],
+          "colors": [
+            "U"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Blue creature spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "Whenever you cast a creature spell, target creature an opponent controls doesn't untap during its controller's next untap step."
+    }
+  ]
+}

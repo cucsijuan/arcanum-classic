@@ -1,0 +1,51 @@
+{
+  "name": "Strefan, Maurer Progenitor",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "tokens": "playersWhoLostLifeThisTurn",
+          "token": "Blood"
+        }
+      ],
+      "text": "At the beginning of your end step, create a Blood token for each player who lost life this turn."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPay": "Sacrifice two Blood tokens to put a Vampire card from your hand onto the battlefield?",
+          "cost": {
+            "sacrifice": {
+              "subtype": "Blood",
+              "token": true
+            },
+            "sacrificeCount": 2
+          },
+          "effects": [
+            {
+              "putFromHand": {
+                "subtype": "Vampire"
+              },
+              "one": true,
+              "tapped": true,
+              "attacking": true
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "enteredThisWay",
+              "keywords": [
+                "Indestructible"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Strefan attacks, you may sacrifice two Blood tokens. If you do, you may put a Vampire card from your hand onto the battlefield tapped and attacking. It gains indestructible until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Angrath, Minotaur Pirate",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "controller": "opponent",
+          "text": "target opponent or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "damage": 1,
+              "to": "target"
+            },
+            {
+              "damage": 1,
+              "to": {
+                "each": {
+                  "controller": "any",
+                  "types": [
+                    "creature"
+                  ]
+                },
+                "controlledBy": "targetController"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "+2: Angrath deals 1 damage to target opponent or planeswalker and each creature that player or that planeswalker's controller controls."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "subtype": "Pirate"
+          },
+          "text": "target Pirate card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "target"
+        }
+      ],
+      "text": "−3: Return target Pirate card from your graveyard to the battlefield."
+    },
+    {
+      "cost": "-11",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "noteAmount": {
+            "totalPowerOf": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ]
+              },
+              "controlledBy": "target"
+            }
+          }
+        },
+        {
+          "destroy": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            },
+            "controlledBy": "target"
+          }
+        },
+        {
+          "damage": "notedAmount",
+          "to": "target"
+        }
+      ],
+      "text": "−11: Destroy all creatures target opponent controls. Angrath deals damage to that player equal to their total power."
+    }
+  ]
+}

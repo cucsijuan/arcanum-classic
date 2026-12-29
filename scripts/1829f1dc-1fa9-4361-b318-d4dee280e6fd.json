@@ -1,0 +1,47 @@
+{
+  "name": "Anje, Maid of Dishonor",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Vampire",
+        "controller": "you"
+      },
+      "oncePerTurn": true,
+      "batched": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "Whenever Anje and/or one or more other Vampires you control enter, create a Blood token. This ability triggers only once each turn."
+    },
+    {
+      "cost": "{2}, sacrifice:creature",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "sacrificeFilter": {
+        "anyOf": [
+          {
+            "types": [
+              "creature"
+            ]
+          },
+          {
+            "subtype": "Blood",
+            "token": true
+          }
+        ]
+      },
+      "text": "{2}, Sacrifice another creature or a Blood token: Each opponent loses 2 life and you gain 2 life."
+    }
+  ]
+}

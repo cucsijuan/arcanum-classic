@@ -1,0 +1,27 @@
+{
+  "name": "Tilonalli's Skinshifter",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true,
+            "attacking": true,
+            "notSupertype": "legendary"
+          },
+          "text": "another target nonlegendary attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "becomeCopy": "self",
+          "target": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, it becomes a copy of another target nonlegendary attacking creature until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Heirloom Mirror // Inherited Fiend",
+  "abilities": [
+    {
+      "cost": "{1}, {T}, life:1, discard:1",
+      "sorcery": true,
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "mill": 1
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "ritual"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "counters": "ritual"
+            },
+            "value": 3
+          },
+          "then": [
+            {
+              "removeAllCounters": "self",
+              "kind": "ritual"
+            },
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{1}, {T}, Pay 1 life, Discard a card: Draw a card, mill a card, then put a ritual counter on this artifact. Then if it has three or more ritual counters on it, remove them and transform it. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{B}",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from a graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "counters": 1,
+            "what": "self"
+          }
+        ],
+        "text": "{2}{B}: Exile target creature card from a graveyard. Put a +1/+1 counter on this creature."
+      }
+    ]
+  }
+}

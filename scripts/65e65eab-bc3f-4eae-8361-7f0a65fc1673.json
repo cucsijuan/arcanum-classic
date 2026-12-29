@@ -1,0 +1,34 @@
+{
+  "name": "Eloise, Nephalia Sleuth",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever another creature you control dies, investigate."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "token": true
+      },
+      "effects": [
+        {
+          "surveil": 1
+        }
+      ],
+      "text": "Whenever you sacrifice a token, surveil 1."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Liliana's Defeat",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ],
+              "colors": [
+                "B"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ],
+              "colors": [
+                "B"
+              ]
+            }
+          ]
+        },
+        "text": "target black creature or black planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Liliana"
+          }
+        },
+        "then": [
+          {
+            "loseLife": 3,
+            "who": "targetController"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target black creature or black planeswalker. If that permanent was a Liliana planeswalker, her controller loses 3 life."
+  }
+}

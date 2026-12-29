@@ -1,0 +1,37 @@
+{
+  "name": "Lynde, Cheerful Tormentor",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "filter": {
+        "subtype": "Curse"
+      },
+      "fromZone": "battlefield",
+      "effects": [
+        {
+          "atNextEndStepAbout": "triggered",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "attachTo": "you"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Curse is put into your graveyard from the battlefield, return it to the battlefield attached to you at the beginning of the next end step."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "moveCurseToOpponent": [
+            {
+              "draw": 2
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may attach a Curse attached to you to one of your opponents. If you do, draw two cards."
+    }
+  ]
+}

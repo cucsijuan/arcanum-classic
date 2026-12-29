@@ -1,0 +1,32 @@
+{
+  "name": "Manticore of the Gauntlet",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        },
+        {
+          "kind": "playerOrPlaneswalker",
+          "controller": "opponent",
+          "text": "target opponent or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "target"
+        },
+        {
+          "damage": 3,
+          "to": "target2"
+        }
+      ],
+      "text": "When this creature enters, put a -1/-1 counter on target creature you control. This creature deals 3 damage to target opponent or planeswalker."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Radiant Grace // Radiant Restraints",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          0
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+0 and has vigilance."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "reanimate": "self",
+          "transformed": true,
+          "attachTo": "target"
+        }
+      ],
+      "text": "When enchanted creature dies, return this card to the battlefield transformed under your control attached to target opponent."
+    }
+  ],
+  "back": {
+    "aura": "player",
+    "enchantedPlayersCreaturesEnterTapped": true
+  }
+}

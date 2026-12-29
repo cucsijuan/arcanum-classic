@@ -1,0 +1,103 @@
+{
+  "name": "Path of Mettle // Metzali, Tower of Triumph",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "damage": 1,
+          "to": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "without": [
+                "First strike",
+                "Double strike",
+                "Vigilance",
+                "Haste"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "When Path of Mettle enters, it deals 1 damage to each creature that doesn't have first strike, double strike, vigilance, or haste."
+    },
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "anyOf": [
+          {
+            "keyword": "First strike"
+          },
+          {
+            "keyword": "Double strike"
+          },
+          {
+            "keyword": "Vigilance"
+          },
+          {
+            "keyword": "Haste"
+          }
+        ]
+      },
+      "if": {
+        "atLeast": "triggerAmount",
+        "value": 2
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "Whenever you attack with at least two creatures that have first strike, double strike, vigilance, and/or haste, transform Path of Mettle."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": 1
+          }
+        ],
+        "text": "{T}: Add one mana of any color."
+      },
+      {
+        "cost": "{1}{R}, {T}",
+        "effects": [
+          {
+            "damage": 2,
+            "to": "opponents"
+          }
+        ],
+        "text": "{1}{R}, {T}: Metzali deals 2 damage to each opponent."
+      },
+      {
+        "cost": "{2}{W}, {T}",
+        "effects": [
+          {
+            "choose": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "attackedThisTurn": true
+            },
+            "atRandom": true
+          },
+          {
+            "destroy": "chosen"
+          }
+        ],
+        "text": "{2}{W}, {T}: Choose a creature at random that attacked this turn. Destroy that creature."
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Benevolent Offering",
+  "spell": {
+    "effects": [
+      {
+        "chooseOpponent": true
+      },
+      {
+        "tokens": 3,
+        "token": {
+          "name": "Spirit",
+          "types": "Creature — Spirit",
+          "power": 1,
+          "toughness": 1,
+          "colors": [
+            "W"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        }
+      },
+      {
+        "tokens": 3,
+        "token": {
+          "name": "Spirit",
+          "types": "Creature — Spirit",
+          "power": 1,
+          "toughness": 1,
+          "colors": [
+            "W"
+          ],
+          "keywords": [
+            "Flying"
+          ]
+        },
+        "for": "chosenPlayer"
+      },
+      {
+        "chooseOpponent": true
+      },
+      {
+        "gainLife": {
+          "count": {
+            "types": [
+              "creature"
+            ]
+          },
+          "times": 2
+        }
+      },
+      {
+        "eachPlayer": [
+          {
+            "gainLife": {
+              "count": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "times": 2
+            }
+          }
+        ],
+        "who": "chosenPlayer"
+      }
+    ],
+    "text": "Choose an opponent. You and that player each create three 1/1 white Spirit creature tokens with flying.\nChoose an opponent. You gain 2 life for each creature you control and that player gains 2 life for each creature they control."
+  }
+}

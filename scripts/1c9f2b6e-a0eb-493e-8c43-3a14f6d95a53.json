@@ -1,0 +1,32 @@
+{
+  "name": "Donal, Herald of Wings",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "notSupertype": "legendary",
+        "keyword": "Flying"
+      },
+      "effects": [
+        {
+          "may": "Copy it?",
+          "effects": [
+            {
+              "copySpell": "triggered",
+              "setPower": 1,
+              "setToughness": 1,
+              "addSubtypes": [
+                "Spirit"
+              ]
+            }
+          ],
+          "oncePerTurn": true
+        }
+      ],
+      "text": "Whenever you cast a nonlegendary creature spell with flying, you may copy it, except the copy is a 1/1 Spirit in addition to its other types. Do this only once each turn."
+    }
+  ]
+}

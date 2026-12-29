@@ -1,0 +1,41 @@
+{
+  "name": "Sidewinder Naga",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          1,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ],
+        "while": {
+          "not": {
+            "all": [
+              {
+                "not": {
+                  "control": {
+                    "subtype": "Desert"
+                  }
+                }
+              },
+              {
+                "not": {
+                  "atLeast": {
+                    "graveyard": {
+                      "subtype": "Desert"
+                    }
+                  },
+                  "value": 1
+                }
+              }
+            ]
+          }
+        }
+      },
+      "text": "As long as you control a Desert or there is a Desert card in your graveyard, this creature gets +1/+0 and has trample."
+    }
+  ]
+}

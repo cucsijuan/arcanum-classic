@@ -1,0 +1,52 @@
+{
+  "name": "Witness the Future",
+  "spell": {
+    "targets": [
+      "player",
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "ownedByTarget": "target",
+        "optional": true,
+        "text": "up to four target cards from their graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "ownedByTarget": "target",
+        "optional": true,
+        "text": "up to four target cards from their graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "ownedByTarget": "target",
+        "optional": true,
+        "text": "up to four target cards from their graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "ownedByTarget": "target",
+        "optional": true,
+        "text": "up to four target cards from their graveyard"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "shuffleIntoLibrary": "eachTarget2"
+      },
+      {
+        "shuffle": "target"
+      },
+      {
+        "lookAtTop": 4,
+        "take": 1,
+        "required": true,
+        "to": "hand"
+      }
+    ],
+    "text": "Target player shuffles up to four target cards from their graveyard into their library. You look at the top four cards of your library, then put one of those cards into your hand and the rest on the bottom of your library in a random order."
+  }
+}

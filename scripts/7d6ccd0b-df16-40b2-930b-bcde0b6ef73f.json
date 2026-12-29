@@ -1,0 +1,60 @@
+{
+  "name": "Journey to Eternity // Atzal, Cave of Eternity",
+  "aura": "creature:you",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "reanimate": "triggered"
+        },
+        {
+          "reanimate": "self",
+          "transformed": true
+        }
+      ],
+      "text": "When enchanted creature dies, return it to the battlefield under your control, then return this card to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": 1
+          }
+        ],
+        "text": "{T}: Add one mana of any color."
+      },
+      {
+        "cost": "{3}{B}{G}, {T}",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ],
+        "text": "{3}{B}{G}, {T}: Return target creature card from your graveyard to the battlefield."
+      }
+    ]
+  }
+}

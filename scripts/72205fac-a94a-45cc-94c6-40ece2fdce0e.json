@@ -1,0 +1,68 @@
+{
+  "name": "Storm the Vault // Vault of Catlacan",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, create a Treasure token."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "control": {
+          "types": [
+            "artifact"
+          ]
+        },
+        "count": 5
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you control five or more artifacts, transform Storm the Vault."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": 1
+          }
+        ],
+        "text": "{T}: Add one mana of any color."
+      },
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addMana": "{U}",
+            "times": {
+              "count": {
+                "types": [
+                  "artifact"
+                ]
+              }
+            }
+          }
+        ],
+        "text": "{T}: Add {U} for each artifact you control."
+      }
+    ]
+  }
+}

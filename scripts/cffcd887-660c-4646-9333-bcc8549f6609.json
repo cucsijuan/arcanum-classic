@@ -1,0 +1,26 @@
+{
+  "name": "Fathom Fleet Boarder",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "control": {
+                "subtype": "Pirate",
+                "other": true
+              }
+            }
+          },
+          "then": [
+            {
+              "loseLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you lose 2 life unless you control another Pirate."
+    }
+  ]
+}

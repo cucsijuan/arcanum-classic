@@ -1,0 +1,26 @@
+{
+  "name": "Ominous Sphinx",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -2,
+            0
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you cycle or discard a card, target creature an opponent controls gets -2/-0 until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Wasp of the Bitter End",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "planeswalker"
+        ],
+        "subtype": "Bolas"
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Sacrifice this creature to destroy the target creature?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "destroy": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a Bolas planeswalker spell, you may sacrifice this creature. If you do, destroy target creature."
+    }
+  ]
+}

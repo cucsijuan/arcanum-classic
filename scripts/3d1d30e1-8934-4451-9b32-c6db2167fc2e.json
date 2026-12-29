@@ -1,0 +1,27 @@
+{
+  "name": "Rowdy Crew",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 3
+        },
+        {
+          "discard": 2,
+          "random": true
+        },
+        {
+          "if": "discardedSharingCardType",
+          "then": [
+            {
+              "counters": 2,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, draw three cards, then discard two cards at random. If two cards that share a card type are discarded this way, put two +1/+1 counters on this creature."
+    }
+  ]
+}

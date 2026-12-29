@@ -1,0 +1,52 @@
+{
+  "name": "Desert's Hold",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "not": {
+          "all": [
+            {
+              "not": {
+                "control": {
+                  "subtype": "Desert"
+                }
+              }
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "graveyard": {
+                    "subtype": "Desert"
+                  }
+                },
+                "value": 1
+              }
+            }
+          ]
+        }
+      },
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "When this Aura enters, if you control a Desert or there is a Desert card in your graveyard, you gain 3 life."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "cantActivate": true
+      },
+      "text": "Enchanted creature can't attack or block, and its activated abilities can't be activated."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Vraska, Scheming Gorgon",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "+2: Creatures you control get +1/+0 until end of turn."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−3: Destroy target creature."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "become": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Deathtouch"
+          ],
+          "abilities": [
+            {
+              "trigger": "dealsDamageToOpponent",
+              "effects": [
+                {
+                  "loseGame": true,
+                  "who": "triggeredPlayer"
+                }
+              ],
+              "text": "Whenever this creature deals damage to an opponent, that player loses the game."
+            }
+          ]
+        }
+      ],
+      "text": "−10: Until end of turn, creatures you control gain deathtouch and \"Whenever this creature deals damage to an opponent, that player loses the game.\""
+    }
+  ]
+}

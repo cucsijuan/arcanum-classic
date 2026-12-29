@@ -1,0 +1,33 @@
+{
+  "name": "Devious Cover-Up",
+  "spell": {
+    "targets": [
+      "spell",
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "upTo": 4,
+        "text": "up to four target cards from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target",
+        "exileIfCountered": true
+      },
+      {
+        "may": "Shuffle the target cards into your library?",
+        "effects": [
+          {
+            "shuffleIntoLibrary": {
+              "eachTarget": {
+                "zone": "graveyard"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Counter target spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. You may shuffle up to four target cards from your graveyard into your library."
+  }
+}

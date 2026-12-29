@@ -1,0 +1,27 @@
+{
+  "name": "Kurbis, Harvest Celebrant",
+  "entersWithCounters": "manaSpentOnThis",
+  "abilities": [
+    {
+      "cost": "removeCounters:1:+1/+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "other": true,
+            "hasCounterKind": "+1/+1"
+          },
+          "text": "another target creature with a +1/+1 counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "preventDamage": "all",
+          "to": "target"
+        }
+      ],
+      "text": "Remove a +1/+1 counter from Kurbis: Prevent all damage that would be dealt this turn to another target creature with a +1/+1 counter on it."
+    }
+  ]
+}

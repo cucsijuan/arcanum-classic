@@ -1,0 +1,35 @@
+{
+  "name": "Sigarda, Champion of Light",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Humans you control get +1/+1."
+    },
+    {
+      "trigger": "attacks",
+      "if": "coven",
+      "effects": [
+        {
+          "lookAtTop": 5,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Human"
+          },
+          "take": 1,
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "Coven — Whenever Sigarda attacks, if you control three or more creatures with different powers, look at the top five cards of your library. You may reveal a Human creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

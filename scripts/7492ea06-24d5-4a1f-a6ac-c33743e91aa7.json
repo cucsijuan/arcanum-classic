@@ -1,0 +1,29 @@
+{
+  "name": "Unesh, Criosphinx Sovereign",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "subtype": "Sphinx"
+        },
+        "amount": 2
+      },
+      "text": "Sphinx spells you cast cost {2} less to cast."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Sphinx",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "piles": 4,
+          "opponentSeparates": true,
+          "revealed": true
+        }
+      ],
+      "text": "Whenever Unesh or another Sphinx you control enters, reveal the top four cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard."
+    }
+  ]
+}

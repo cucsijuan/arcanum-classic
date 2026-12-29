@@ -1,0 +1,41 @@
+{
+  "name": "Hazoret's Favor",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Give it +2/+0 and haste, and sacrifice it at the next end step?",
+          "effects": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Haste"
+              ]
+            },
+            {
+              "atNextEndStepAbout": "target",
+              "effects": [
+                {
+                  "sacrificeIt": "triggered"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may have target creature you control get +2/+0 and gain haste until end of turn. If you do, sacrifice it at the beginning of the next end step."
+    }
+  ]
+}

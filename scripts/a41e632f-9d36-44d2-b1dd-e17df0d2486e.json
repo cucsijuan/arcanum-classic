@@ -1,0 +1,36 @@
+{
+  "name": "Breathkeeper Seraph",
+  "abilities": [
+    {
+      "static": {
+        "affects": "selfAndPaired",
+        "grants": [
+          {
+            "trigger": "dies",
+            "effects": [
+              {
+                "atNextUpkeep": {
+                  "effects": [
+                    {
+                      "may": "Return it to the battlefield under its owner's control?",
+                      "effects": [
+                        {
+                          "reanimate": "triggered",
+                          "ownerControl": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "yours": true,
+                "about": "self"
+              }
+            ],
+            "text": "When this creature dies, you may return it to the battlefield under its owner's control at the beginning of your next upkeep."
+          }
+        ]
+      },
+      "text": "As long as Breathkeeper Seraph is paired with another creature, each of those creatures has \"When this creature dies, you may return it to the battlefield under its owner's control at the beginning of your next upkeep.\""
+    }
+  ]
+}

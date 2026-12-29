@@ -1,0 +1,41 @@
+{
+  "name": "Insult // Injury",
+  "split": [
+    {
+      "spell": {
+        "effects": [
+          {
+            "damageCantBePrevented": true
+          },
+          {
+            "doubleDamageOfYourSources": true
+          }
+        ],
+        "text": "Damage can't be prevented this turn. If a source you control would deal damage this turn, it deals double that damage instead."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "creature",
+          "playerOrPlaneswalker"
+        ],
+        "effects": [
+          {
+            "simultaneously": [
+              {
+                "damage": 2,
+                "to": "target"
+              },
+              {
+                "damage": 2,
+                "to": "target2"
+              }
+            ]
+          }
+        ],
+        "text": "Injury deals 2 damage to target creature and 2 damage to target player or planeswalker."
+      }
+    }
+  ]
+}

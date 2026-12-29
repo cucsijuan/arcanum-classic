@@ -1,0 +1,37 @@
+{
+  "name": "Obelisk Spider",
+  "abilities": [
+    {
+      "trigger": "dealsCombatDamageToCreature",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "triggered"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a creature, put a -1/-1 counter on that creature."
+    },
+    {
+      "trigger": "countersPlaced",
+      "counterKind": "-1/-1",
+      "placedByYou": true,
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever you put one or more -1/-1 counters on a creature, each opponent loses 1 life and you gain 1 life."
+    }
+  ]
+}

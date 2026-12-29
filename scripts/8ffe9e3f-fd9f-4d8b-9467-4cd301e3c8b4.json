@@ -1,0 +1,46 @@
+{
+  "name": "Voltaic Visionary // Volt-Charged Berserker",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "effects": [
+        {
+          "damage": 2,
+          "to": "you"
+        },
+        {
+          "exileTopPlayable": 1,
+          "linked": true
+        }
+      ],
+      "text": "{T}: This creature deals 2 damage to you. Exile the top card of your library. You may play that card this turn. Activate only as a sorcery."
+    },
+    {
+      "trigger": "youPlayExiledWithThis",
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When you play a card exiled with this creature, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "self",
+          "pump": [
+            0,
+            0
+          ],
+          "keywords": [
+            "Can't block"
+          ]
+        },
+        "text": "This creature can't block."
+      }
+    ]
+  }
+}

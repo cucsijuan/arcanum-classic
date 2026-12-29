@@ -1,0 +1,28 @@
+{
+  "name": "Willow Geist",
+  "abilities": [
+    {
+      "trigger": "leavesGraveyard",
+      "filter": {
+        "controller": "you"
+      },
+      "batched": true,
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever one or more cards leave your graveyard, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "gainLife": "triggeredPower"
+        }
+      ],
+      "text": "When this creature dies, you gain life equal to its power."
+    }
+  ]
+}

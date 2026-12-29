@@ -1,0 +1,58 @@
+{
+  "name": "Rekindling Phoenix",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "power": 0,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "text": "At the beginning of your upkeep, sacrifice this token and return target card named Rekindling Phoenix from your graveyard to the battlefield. It gains haste until end of turn.",
+            "abilities": [
+              {
+                "trigger": "upkeep",
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "name": "Rekindling Phoenix"
+                    },
+                    "text": "target card named Rekindling Phoenix from your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "sacrificeIt": "self"
+                  },
+                  {
+                    "reanimate": "target"
+                  },
+                  {
+                    "pump": [
+                      0,
+                      0
+                    ],
+                    "what": "enteredThisWay",
+                    "keywords": [
+                      "Haste"
+                    ]
+                  }
+                ],
+                "text": "At the beginning of your upkeep, sacrifice this token and return target card named Rekindling Phoenix from your graveyard to the battlefield. It gains haste until end of turn."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When this creature dies, create a 0/1 red Elemental creature token with \"At the beginning of your upkeep, sacrifice this token and return target card named Rekindling Phoenix from your graveyard to the battlefield. It gains haste until end of turn.\""
+    }
+  ]
+}

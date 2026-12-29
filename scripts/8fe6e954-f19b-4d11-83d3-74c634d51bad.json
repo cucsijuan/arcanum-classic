@@ -1,0 +1,30 @@
+{
+  "name": "Briarbridge Tracker",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "When this creature enters, investigate."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          2,
+          0
+        ],
+        "while": {
+          "control": {
+            "token": true
+          }
+        }
+      },
+      "text": "As long as you control a token, this creature gets +2/+0."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Fell Flagship",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Pirate"
+        },
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Pirates you control get +1/+0."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "discard": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever this Vehicle deals combat damage to a player, that player discards a card."
+    }
+  ]
+}

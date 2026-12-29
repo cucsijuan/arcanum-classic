@@ -1,0 +1,33 @@
+{
+  "name": "Anointed Deacon",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Vampire"
+          },
+          "text": "target Vampire"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Give it +2/+0?",
+          "effects": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, you may have target Vampire get +2/+0 until end of turn."
+    }
+  ]
+}

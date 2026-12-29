@@ -1,0 +1,66 @@
+{
+  "name": "Distracting Geist // Clever Distraction",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledByDefendingPlayer": true,
+          "text": "target creature defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, tap target creature defending player controls."
+    }
+  ],
+  "back": {
+    "aura": "creature",
+    "abilities": [
+      {
+        "static": {
+          "affects": "enchanted",
+          "pump": [
+            0,
+            0
+          ],
+          "grants": [
+            {
+              "trigger": "attacks",
+              "targets": [
+                {
+                  "kind": "creature",
+                  "controller": "any",
+                  "filter": {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  "controlledByDefendingPlayer": true,
+                  "text": "target creature defending player controls"
+                }
+              ],
+              "effects": [
+                {
+                  "tap": "target"
+                }
+              ],
+              "text": "Whenever this creature attacks, tap target creature defending player controls."
+            }
+          ]
+        },
+        "text": "Enchanted creature has \"Whenever this creature attacks, tap target creature defending player controls.\""
+      }
+    ]
+  }
+}

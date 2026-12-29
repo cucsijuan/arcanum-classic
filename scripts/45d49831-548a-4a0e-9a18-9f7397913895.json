@@ -1,0 +1,118 @@
+{
+  "name": "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "anyOf": [
+          {
+            "subtype": "Wolf"
+          },
+          {
+            "subtype": "Werewolf"
+          }
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a Wolf or Werewolf you control deals combat damage to a player, draw a card."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "control": {
+          "anyOf": [
+            {
+              "subtype": "Wolf"
+            },
+            {
+              "subtype": "Werewolf"
+            }
+          ]
+        },
+        "count": 3
+      },
+      "effects": [
+        {
+          "itBecomes": "night"
+        },
+        {
+          "choose": {
+            "allSubtypes": [
+              "Human",
+              "Werewolf"
+            ],
+            "controller": "you"
+          },
+          "count": 99,
+          "optional": true
+        },
+        {
+          "transform": "chosen"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if you control three or more Wolves and/or Werewolves, it becomes night. Then transform any number of Human Werewolves you control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureCombatDamageToPlayer",
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Wolf"
+            },
+            {
+              "subtype": "Werewolf"
+            }
+          ],
+          "controller": "you"
+        },
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Whenever a Wolf or Werewolf you control deals combat damage to a player, draw a card."
+      },
+      {
+        "cost": "{X}{R}{G}",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "filter": {
+              "anyOf": [
+                {
+                  "subtype": "Wolf"
+                },
+                {
+                  "subtype": "Werewolf"
+                }
+              ]
+            },
+            "text": "target Wolf or Werewolf you control"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              "X",
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ],
+        "text": "{X}{R}{G}: Target Wolf or Werewolf you control gets +X/+0 and gains trample until end of turn."
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Huatli, Radiant Champion",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "counters": {
+            "count": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "kind": "loyalty",
+          "what": "self"
+        }
+      ],
+      "text": "+1: Put a loyalty counter on Huatli for each creature you control."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "−1: Target creature gets +X/+X until end of turn, where X is the number of creatures you control."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Huatli, Radiant Champion",
+          "abilities": [
+            {
+              "trigger": "creatureEnters",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "may": "Draw a card?",
+                  "effects": [
+                    {
+                      "draw": 1
+                    }
+                  ]
+                }
+              ],
+              "text": "Whenever a creature you control enters, you may draw a card."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"Whenever a creature you control enters, you may draw a card.\""
+    }
+  ]
+}

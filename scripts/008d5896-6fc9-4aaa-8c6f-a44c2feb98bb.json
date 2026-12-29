@@ -1,0 +1,39 @@
+{
+  "name": "Vizier of Deferment",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "anyOf": [
+                {
+                  "attackedThisTurn": true
+                },
+                {
+                  "blockedThisTurn": true
+                }
+              ]
+            }
+          },
+          "then": [
+            {
+              "may": "Exile it?",
+              "effects": [
+                {
+                  "flicker": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may exile target creature if it attacked or blocked this turn. Return that card to the battlefield under its owner's control at the beginning of the next end step."
+    }
+  ]
+}

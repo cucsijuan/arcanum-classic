@@ -1,0 +1,65 @@
+{
+  "name": "Primal Amulet // Primal Wellspring",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "amount": 1
+      },
+      "text": "Instant and sorcery spells you cast cost {1} less to cast."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        },
+        {
+          "if": {
+            "counters": 4,
+            "kind": "charge"
+          },
+          "then": [
+            {
+              "may": "Remove the charge counters and transform it?",
+              "effects": [
+                {
+                  "removeCounters": {
+                    "counters": "charge"
+                  },
+                  "kind": "charge",
+                  "what": "self"
+                },
+                {
+                  "transform": "self"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, put a charge counter on this artifact. Then if there are four or more charge counters on it, you may remove those counters and transform it."
+    }
+  ],
+  "back": {
+    "extraMana": [
+      {
+        "types": "any",
+        "rider": "CopyInstantOrSorcery"
+      }
+    ]
+  }
+}

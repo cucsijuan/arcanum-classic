@@ -1,0 +1,26 @@
+{
+  "name": "Dead Man's Chest",
+  "aura": "creature:opponent",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "exileTopPlayable": "triggeredPower",
+          "of": "triggeredOwner",
+          "castOnly": true,
+          "forever": true,
+          "anyMana": true
+        }
+      ],
+      "text": "When enchanted creature dies, exile cards equal to its power from the top of its owner's library. You may cast spells from among those cards for as long as they remain exiled, and mana of any type can be spent to cast them."
+    }
+  ]
+}

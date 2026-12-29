@@ -1,0 +1,25 @@
+{
+  "name": "Faith of the Devoted",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mayPay": "Pay {1} to drain each opponent?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "loseLife": 2,
+              "who": "opponents"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle or discard a card, you may pay {1}. If you do, each opponent loses 2 life and you gain 2 life."
+    }
+  ]
+}

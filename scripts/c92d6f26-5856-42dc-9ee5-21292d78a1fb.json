@@ -1,0 +1,68 @@
+{
+  "name": "Deathbonnet Sprout // Deathbonnet Hulk",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mill": 1
+        },
+        {
+          "if": {
+            "atLeast": {
+              "graveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 3
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, mill a card. Then if there are three or more creature cards in your graveyard, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "may": "Exile a card from a graveyard?",
+            "effects": [
+              {
+                "exileFromGraveyardChosen": {},
+                "oneFromAnyGraveyard": true
+              },
+              {
+                "if": {
+                  "atLeast": {
+                    "exiled": {
+                      "types": [
+                        "creature"
+                      ]
+                    }
+                  },
+                  "value": 1
+                },
+                "then": [
+                  {
+                    "counters": 1,
+                    "what": "self"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "text": "At the beginning of your upkeep, you may exile a card from a graveyard. If a creature card was exiled this way, put a +1/+1 counter on this creature."
+      }
+    ]
+  }
+}

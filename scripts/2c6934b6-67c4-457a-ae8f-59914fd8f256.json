@@ -1,0 +1,37 @@
+{
+  "name": "Hazoret the Fervent",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "not": {
+              "atLeast": "handSize",
+              "value": 2
+            }
+          }
+        }
+      },
+      "text": "Hazoret can't attack or block unless you have one or fewer cards in hand."
+    },
+    {
+      "cost": "{2}{R}, discard",
+      "effects": [
+        {
+          "damage": 2,
+          "to": "opponents"
+        }
+      ],
+      "text": "{2}{R}, Discard a card: Hazoret deals 2 damage to each opponent."
+    }
+  ]
+}

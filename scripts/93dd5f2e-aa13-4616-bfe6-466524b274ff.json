@@ -1,0 +1,47 @@
+{
+  "name": "Gilded Cerodon",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "not": {
+          "all": [
+            {
+              "not": {
+                "control": {
+                  "subtype": "Desert"
+                }
+              }
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "graveyard": {
+                    "subtype": "Desert"
+                  }
+                },
+                "value": 1
+              }
+            }
+          ]
+        }
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, if you control a Desert or there is a Desert card in your graveyard, target creature can't block this turn."
+    }
+  ]
+}

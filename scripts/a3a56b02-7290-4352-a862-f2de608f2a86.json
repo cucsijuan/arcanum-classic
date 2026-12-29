@@ -1,0 +1,47 @@
+{
+  "name": "Concealing Curtains // Revealing Eye",
+  "abilities": [
+    {
+      "cost": "{2}{B}",
+      "sorcery": true,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{2}{B}: Transform this creature. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "transforms",
+        "onSelf": true,
+        "filter": {
+          "name": "Revealing Eye"
+        },
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "optional": true,
+            "then": [
+              {
+                "draw": 1,
+                "who": "target"
+              }
+            ]
+          }
+        ],
+        "text": "When this creature transforms into Revealing Eye, target opponent reveals their hand. You may choose a nonland card from it. If you do, that player discards that card, then draws a card."
+      }
+    ]
+  }
+}

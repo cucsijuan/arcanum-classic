@@ -1,0 +1,51 @@
+{
+  "name": "Markov Enforcer",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Vampire"
+          }
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        }
+      ],
+      "text": "Whenever this creature or another Vampire you control enters, this creature fights up to one target creature an opponent controls."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "damagedBySource": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "Whenever a creature dealt damage by this creature this turn dies, create a Blood token."
+    }
+  ]
+}

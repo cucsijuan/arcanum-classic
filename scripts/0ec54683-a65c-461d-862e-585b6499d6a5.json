@@ -1,0 +1,69 @@
+{
+  "name": "Burn Down the House",
+  "spell": {
+    "text": "Choose one — • Burn Down the House deals 5 damage to each creature and each planeswalker. • Create three 1/1 red Devil creature tokens with \"When this token dies, it deals 1 damage to any target.\" They gain haste until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Burn Down the House deals 5 damage to each creature and each planeswalker.",
+        "effects": [
+          {
+            "damage": 5,
+            "to": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature",
+                  "planeswalker"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Create three 1/1 red Devil creature tokens with \"When this token dies, it deals 1 damage to any target.\" They gain haste until end of turn.",
+        "effects": [
+          {
+            "tokens": 3,
+            "token": {
+              "name": "Devil",
+              "types": "Creature — Devil",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "R"
+              ],
+              "abilities": [
+                {
+                  "trigger": "dies",
+                  "targets": [
+                    "any"
+                  ],
+                  "effects": [
+                    {
+                      "damage": 1,
+                      "to": "target"
+                    }
+                  ],
+                  "text": "When this token dies, it deals 1 damage to any target."
+                }
+              ],
+              "text": "When this token dies, it deals 1 damage to any target."
+            }
+          },
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "created",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

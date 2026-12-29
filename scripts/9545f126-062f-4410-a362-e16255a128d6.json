@@ -1,0 +1,76 @@
+{
+  "name": "Outland Liberator // Frenzied Trapbreaker",
+  "abilities": [
+    {
+      "cost": "{1}, sacrifice",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{1}, Sacrifice this creature: Destroy target artifact or enchantment."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{1}, sacrifice",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            },
+            "text": "target artifact or enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "{1}, Sacrifice this creature: Destroy target artifact or enchantment."
+      },
+      {
+        "trigger": "attacks",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            },
+            "controlledByDefendingPlayer": true,
+            "text": "target artifact or enchantment defending player controls"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "Whenever this creature attacks, destroy target artifact or enchantment defending player controls."
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Markov Retribution",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Creatures you control get +1/+0 until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Target Vampire you control deals damage equal to its power to another target creature.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "you",
+            "filter": {
+              "subtype": "Vampire"
+            },
+            "text": "target Vampire you control"
+          },
+          {
+            "kind": "creature",
+            "controller": "any",
+            "text": "another target creature"
+          }
+        ],
+        "effects": [
+          {
+            "bite": "target",
+            "to": "target2"
+          }
+        ]
+      }
+    ]
+  }
+}

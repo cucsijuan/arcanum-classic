@@ -1,0 +1,39 @@
+{
+  "name": "Kyler, Sigardian Emissary",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Human",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Human you control enters, put a +1/+1 counter on Kyler."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Human",
+        "pump": [
+          {
+            "counters": "any"
+          },
+          {
+            "counters": "any"
+          }
+        ]
+      },
+      "text": "Other Humans you control get +1/+1 for each counter on Kyler."
+    }
+  ]
+}

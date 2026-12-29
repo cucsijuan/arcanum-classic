@@ -1,0 +1,49 @@
+{
+  "name": "Katilda, Dawnhart Prime",
+  "protectionFromSubtypes": [
+    "Werewolf"
+  ],
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Human",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addManaColorsAmong": {
+                  "self": true
+                }
+              }
+            ],
+            "text": "{T}: Add one mana of any of this creature's colors."
+          }
+        ]
+      },
+      "text": "Human creatures you control have \"{T}: Add one mana of any of this creature's colors.\""
+    },
+    {
+      "cost": "{4}{G}{W}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{4}{G}{W}, {T}: Put a +1/+1 counter on each creature you control."
+    }
+  ]
+}

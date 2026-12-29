@@ -1,0 +1,35 @@
+{
+  "name": "Oracle's Vault",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "exileTopPlayable": 1
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "brick"
+        }
+      ],
+      "text": "{2}, {T}: Exile the top card of your library. Until end of turn, you may play that card. Put a brick counter on this artifact."
+    },
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "atLeast": {
+          "counters": "brick"
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "free": true
+        }
+      ],
+      "text": "{T}: Exile the top card of your library. Until end of turn, you may play that card without paying its mana cost. Activate only if there are three or more brick counters on this artifact."
+    }
+  ]
+}

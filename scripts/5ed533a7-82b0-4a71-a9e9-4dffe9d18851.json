@@ -1,0 +1,46 @@
+{
+  "name": "Dreadhound",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 3
+        }
+      ],
+      "text": "When this creature enters, mill three cards."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever a creature dies or a creature card is put into a graveyard from a library, each opponent loses 1 life."
+    },
+    {
+      "trigger": "cardPutIntoAnyGraveyard",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "fromZone": "library",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "Whenever a creature dies or a creature card is put into a graveyard from a library, each opponent loses 1 life."
+    }
+  ]
+}

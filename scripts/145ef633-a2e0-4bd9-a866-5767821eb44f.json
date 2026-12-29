@@ -1,0 +1,41 @@
+{
+  "name": "Dominating Vampire",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "maxManaValueCount": {
+              "subtype": "Vampire",
+              "controller": "you"
+            }
+          },
+          "text": "target creature with mana value less than or equal to the number of Vampires you control"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "target",
+          "untilEndOfTurn": true
+        },
+        {
+          "untap": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "When this creature enters, gain control of target creature with mana value less than or equal to the number of Vampires you control until end of turn. Untap that creature. It gains haste until end of turn."
+    }
+  ]
+}

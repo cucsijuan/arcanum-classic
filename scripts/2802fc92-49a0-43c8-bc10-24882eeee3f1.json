@@ -1,0 +1,63 @@
+{
+  "name": "Sludge Monster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "slime",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, put a slime counter on up to one other target creature."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "other": true
+          },
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "slime",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, put a slime counter on up to one other target creature."
+    },
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "hasCounterKind": "slime",
+          "notSubtype": "Horror",
+          "controller": "any"
+        },
+        "losesAbilities": true,
+        "setPower": 2,
+        "setToughness": 2
+      },
+      "text": "Non-Horror creatures with slime counters on them lose all abilities and have base power and toughness 2/2."
+    }
+  ]
+}

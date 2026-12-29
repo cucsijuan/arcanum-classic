@@ -1,0 +1,96 @@
+{
+  "name": "Tovolar's Huntmaster // Tovolar's Packleader",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 2/2 green Wolf creature tokens."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "enters",
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Wolf",
+              "types": "Creature — Wolf",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "G"
+              ]
+            }
+          }
+        ],
+        "text": "Whenever this creature enters or attacks, create two 2/2 green Wolf creature tokens."
+      },
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Wolf",
+              "types": "Creature — Wolf",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "G"
+              ]
+            }
+          }
+        ],
+        "text": "Whenever this creature enters or attacks, create two 2/2 green Wolf creature tokens."
+      },
+      {
+        "cost": "{2}{G}{G}",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "filter": {
+              "anyOf": [
+                {
+                  "subtype": "Wolf"
+                },
+                {
+                  "subtype": "Werewolf"
+                }
+              ],
+              "other": true
+            },
+            "text": "another target Wolf or Werewolf you control"
+          },
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "text": "target creature you don't control"
+          }
+        ],
+        "effects": [
+          {
+            "fight": "target",
+            "with": "target2"
+          }
+        ],
+        "text": "{2}{G}{G}: Another target Wolf or Werewolf you control fights target creature you don't control."
+      }
+    ]
+  }
+}

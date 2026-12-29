@@ -1,0 +1,29 @@
+{
+  "name": "Phantom Carriage",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a card with flashback or disturb?",
+          "effects": [
+            {
+              "search": {
+                "anyOf": [
+                  {
+                    "hasFlashback": true
+                  },
+                  {
+                    "hasDisturb": true
+                  }
+                ]
+              },
+              "to": "graveyard"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a card with flashback or disturb, put it into your graveyard, then shuffle."
+    }
+  ]
+}

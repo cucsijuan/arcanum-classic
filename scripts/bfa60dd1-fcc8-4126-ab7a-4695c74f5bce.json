@@ -1,0 +1,49 @@
+{
+  "name": "Bereaved Survivor // Dauntless Avenger",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "When another creature you control dies, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "maxManaValue": 2
+            },
+            "text": "target creature card with mana value 2 or less from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target",
+            "tapped": true,
+            "attacking": true
+          }
+        ],
+        "text": "Whenever this creature attacks, return target creature card with mana value 2 or less from your graveyard to the battlefield tapped and attacking."
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Blood Fountain",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Blood"
+        }
+      ],
+      "text": "When this artifact enters, create a Blood token."
+    },
+    {
+      "cost": "{3}{B}, {T}, sacrifice",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "up to two target creature cards from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "up to two target creature cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "{3}{B}, {T}, Sacrifice this artifact: Return up to two target creature cards from your graveyard to your hand."
+    }
+  ]
+}

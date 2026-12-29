@@ -1,0 +1,44 @@
+{
+  "name": "Prowling Geistcatcher",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "other": true
+      },
+      "effects": [
+        {
+          "exile": "triggered",
+          "linked": true
+        },
+        {
+          "if": {
+            "triggered": {
+              "token": true
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice another creature, exile it. If that creature was a token, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "leaves",
+      "effects": [
+        {
+          "returnExiledWithThis": true,
+          "underYourControl": true
+        }
+      ],
+      "text": "When this creature leaves the battlefield, return each card exiled with it to the battlefield under your control."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "name": "Gideon, Martial Paragon",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "+2: Untap all creatures you control. Those creatures get +1/+1 until end of turn."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Human",
+            "Soldier"
+          ],
+          "power": 5,
+          "toughness": 5,
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "preventDamage": true,
+          "to": "self"
+        }
+      ],
+      "text": "0: Until end of turn, Gideon becomes a 5/5 Human Soldier creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "pump": [
+            2,
+            2
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        },
+        {
+          "tap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "−10: Creatures you control get +2/+2 until end of turn. Tap all creatures your opponents control."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Jace, Cunning Castaway",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "emblem": "Jace, Cunning Castaway",
+          "untilEndOfTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureCombatDamageToPlayer",
+              "batchedPerPlayer": true,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "draw": 1
+                },
+                {
+                  "discard": 1
+                }
+              ],
+              "text": "Whenever one or more creatures you control deal combat damage to a player this turn, draw a card, then discard a card."
+            }
+          ]
+        }
+      ],
+      "text": "+1: Whenever one or more creatures you control deal combat damage to a player this turn, draw a card, then discard a card."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Illusion",
+            "types": "Creature — Illusion",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "U"
+            ],
+            "abilities": [
+              {
+                "trigger": "becomesTargetOfSpell",
+                "effects": [
+                  {
+                    "sacrificeIt": "self"
+                  }
+                ],
+                "text": "When this token becomes the target of a spell, sacrifice it."
+              }
+            ],
+            "text": "When this token becomes the target of a spell, sacrifice it."
+          }
+        }
+      ],
+      "text": "−2: Create a 2/2 blue Illusion creature token with \"When this token becomes the target of a spell, sacrifice it.\""
+    },
+    {
+      "cost": "-5",
+      "effects": [
+        {
+          "copy": "self",
+          "count": 2,
+          "notLegendary": true
+        }
+      ],
+      "text": "−5: Create two tokens that are copies of Jace, except they're not legendary."
+    }
+  ]
+}

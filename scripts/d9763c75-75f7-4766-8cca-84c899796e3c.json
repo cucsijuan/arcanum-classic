@@ -1,0 +1,40 @@
+{
+  "name": "Parasitic Grasp",
+  "cleave": "{1}{B}{B}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "subtype": "Human"
+        },
+        "text": "target Human creature"
+      }
+    ],
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "gainLife": 3
+      }
+    ],
+    "text": "Parasitic Grasp deals 3 damage to target [Human] creature. You gain 3 life."
+  },
+  "cleaved": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "damage": 3,
+        "to": "target"
+      },
+      {
+        "gainLife": 3
+      }
+    ]
+  }
+}

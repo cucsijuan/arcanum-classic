@@ -1,0 +1,48 @@
+{
+  "name": "Vance's Blasting Cannons // Spitfire Bastion",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "castOnly": true
+        }
+      ],
+      "text": "At the beginning of your upkeep, exile the top card of your library. If it's a nonland card, you may cast that card this turn."
+    },
+    {
+      "trigger": "castSpell",
+      "nth": 3,
+      "effects": [
+        {
+          "may": "Transform it?",
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast your third spell in a turn, you may transform Vance's Blasting Cannons."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{R}, {T}",
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ],
+        "text": "{2}{R}, {T}: Spitfire Bastion deals 3 damage to any target."
+      }
+    ],
+    "tapForMana": "{R}"
+  }
+}

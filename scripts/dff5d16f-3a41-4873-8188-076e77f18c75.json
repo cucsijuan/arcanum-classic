@@ -1,0 +1,41 @@
+{
+  "name": "Leave // Chance",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "ownedByYou": true
+            },
+            "anyNumber": true,
+            "text": "any number of target permanents you own"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "eachTarget"
+          }
+        ],
+        "text": "Return any number of target permanents you own to your hand."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "discardAnyNumber": true
+          },
+          {
+            "draw": {
+              "discarded": {}
+            }
+          }
+        ],
+        "text": "Discard any number of cards, then draw that many cards."
+      }
+    }
+  ]
+}

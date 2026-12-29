@@ -1,0 +1,46 @@
+{
+  "name": "Rootcoil Creeper",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 2,
+          "onlyFor": {
+            "fromGraveyard": true
+          }
+        }
+      ],
+      "text": "{T}: Add two mana of any one color. Spend this mana only to cast spells from your graveyard."
+    },
+    {
+      "cost": "{G}{U}, {T}, exile",
+      "targets": [
+        {
+          "kind": "exiledCard",
+          "controller": "any",
+          "filter": {
+            "hasFlashback": true,
+            "ownedByYou": true
+          },
+          "text": "target card with flashback you own from exile"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{G}{U}, {T}, Exile this creature: Return target card with flashback you own from exile to your hand."
+    }
+  ]
+}

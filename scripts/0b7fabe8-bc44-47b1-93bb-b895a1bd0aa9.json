@@ -1,0 +1,44 @@
+{
+  "name": "Bloodline Culling",
+  "spell": {
+    "text": "Choose one — • Target creature gets -5/-5 until end of turn. • Creature tokens get -2/-2 until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target creature gets -5/-5 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              -5,
+              -5
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "text": "Creature tokens get -2/-2 until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              -2,
+              -2
+            ],
+            "what": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ],
+                "token": true
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Diregraf Horde",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Decayed"
+            ]
+          }
+        },
+        {
+          "whenYouDo": {
+            "targets": [
+              {
+                "kind": "graveyardCard",
+                "controller": "any",
+                "optional": true,
+                "text": "up to two target cards from graveyards"
+              },
+              {
+                "kind": "graveyardCard",
+                "controller": "any",
+                "optional": true,
+                "text": "up to two target cards from graveyards"
+              }
+            ],
+            "targetRule": "allDifferent",
+            "effects": [
+              {
+                "exile": "eachTarget"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 2/2 black Zombie creature tokens with decayed. When you do, exile up to two target cards from graveyards."
+    }
+  ]
+}

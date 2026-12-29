@@ -1,0 +1,48 @@
+{
+  "name": "Claim // Fame",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "maxManaValue": 2
+            },
+            "text": "target creature card with mana value 2 or less from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "reanimate": "target"
+          }
+        ],
+        "text": "Return target creature card with mana value 2 or less from your graveyard to the battlefield."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              2,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ],
+        "text": "Target creature gets +2/+0 and gains haste until end of turn."
+      }
+    }
+  ]
+}

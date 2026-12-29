@@ -1,0 +1,64 @@
+{
+  "name": "Conqueror's Galleon // Conqueror's Foothold",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "atEndOfCombat": true,
+          "thisTurn": true,
+          "effects": [
+            {
+              "blink": "self",
+              "transformed": true,
+              "underYourControl": true
+            }
+          ]
+        }
+      ],
+      "text": "When this Vehicle attacks, exile it at end of combat, then return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}, {T}",
+        "effects": [
+          {
+            "draw": 1
+          },
+          {
+            "discard": 1
+          }
+        ],
+        "text": "{2}, {T}: Draw a card, then discard a card."
+      },
+      {
+        "cost": "{4}, {T}",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "{4}, {T}: Draw a card."
+      },
+      {
+        "cost": "{6}, {T}",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "text": "target card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ],
+        "text": "{6}, {T}: Return target card from your graveyard to your hand."
+      }
+    ],
+    "tapForMana": "{C}"
+  }
+}

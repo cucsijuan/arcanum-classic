@@ -1,0 +1,38 @@
+{
+  "name": "Cleansing Ray",
+  "spell": {
+    "text": "Choose one — • Destroy target Vampire. • Destroy target enchantment.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target Vampire.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "subtype": "Vampire"
+            },
+            "text": "target Vampire"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target enchantment.",
+        "targets": [
+          "enchantment"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Curse of Unbinding",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "enchantedPlayersTurn",
+      "effects": [
+        {
+          "revealUntil": {
+            "types": [
+              "creature"
+            ]
+          },
+          "from": "enchantedPlayer",
+          "to": "battlefield",
+          "rest": "graveyard"
+        }
+      ],
+      "text": "At the beginning of enchanted player's upkeep, that player reveals cards from the top of their library until they reveal a creature card. Put that card onto the battlefield under your control. That player puts the rest of the revealed cards into their graveyard."
+    }
+  ]
+}

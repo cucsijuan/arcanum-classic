@@ -1,0 +1,44 @@
+{
+  "name": "Geralf, Visionary Stitcher",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Zombie",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Zombies you control have flying."
+    },
+    {
+      "cost": "{U}, {T}, sacrifice:creature",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 0,
+            "toughness": 0,
+            "colors": [
+              "U"
+            ]
+          },
+          "size": "sacrificedToughness"
+        }
+      ],
+      "sacrificeFilter": {
+        "types": [
+          "creature"
+        ],
+        "token": false
+      },
+      "text": "{U}, {T}, Sacrifice another nontoken creature: Create an X/X blue Zombie creature token, where X is the sacrificed creature's toughness."
+    }
+  ]
+}

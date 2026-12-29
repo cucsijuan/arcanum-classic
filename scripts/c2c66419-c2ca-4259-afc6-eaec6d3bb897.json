@@ -1,0 +1,44 @@
+{
+  "name": "Rags // Riches",
+  "split": [
+    {
+      "spell": {
+        "effects": [
+          {
+            "pump": [
+              -2,
+              -2
+            ],
+            "what": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ],
+        "text": "All creatures get -2/-2 until end of turn."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "choose": {
+              "types": [
+                "creature"
+              ]
+            },
+            "chooser": "opponents"
+          },
+          {
+            "gainControl": "chosen"
+          }
+        ],
+        "text": "Each opponent chooses a creature they control. You gain control of those creatures."
+      }
+    }
+  ]
+}

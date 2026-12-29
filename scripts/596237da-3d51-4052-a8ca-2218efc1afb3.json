@@ -1,0 +1,60 @@
+{
+  "name": "Dovin, Grand Arbiter",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "wheneverCreatureDealsCombatDamageThisTurn": [
+            {
+              "counters": 1,
+              "what": "self",
+              "kind": "loyalty"
+            }
+          ],
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      ],
+      "text": "+1: Until end of turn, whenever a creature you control deals combat damage to a player, put a loyalty counter on Dovin."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Thopter",
+            "types": "Artifact Creature — Thopter",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "−1: Create a 1/1 colorless Thopter artifact creature token with flying. You gain 1 life."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "lookAtTop": 10,
+          "take": 3,
+          "required": true,
+          "to": "hand"
+        }
+      ],
+      "text": "−7: Look at the top ten cards of your library. Put three of them into your hand and the rest on the bottom of your library in a random order."
+    }
+  ]
+}

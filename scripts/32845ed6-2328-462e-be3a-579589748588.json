@@ -1,0 +1,42 @@
+{
+  "name": "Blood Hypnotist",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Blood"
+      },
+      "oncePerTurn": true,
+      "batched": true,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice one or more Blood tokens, target creature can't block this turn. This ability triggers only once each turn."
+    }
+  ]
+}

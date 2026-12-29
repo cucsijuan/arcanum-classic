@@ -1,0 +1,43 @@
+{
+  "name": "Banewhip Punisher",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Put a -1/-1 counter on it?",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "-1/-1",
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may put a -1/-1 counter on target creature."
+    },
+    {
+      "cost": "{B}, sacrifice",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "hasCounterKind": "-1/-1"
+          },
+          "text": "target creature that has a -1/-1 counter on it"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{B}, Sacrifice this creature: Destroy target creature that has a -1/-1 counter on it."
+    }
+  ]
+}

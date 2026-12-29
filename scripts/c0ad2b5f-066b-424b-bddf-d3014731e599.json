@@ -1,0 +1,45 @@
+{
+  "name": "The Celestus",
+  "becomesDayAsItEnters": true,
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addManaAnyColor": 1
+        }
+      ],
+      "text": "{T}: Add one mana of any color."
+    },
+    {
+      "cost": "{3}, {T}",
+      "sorcery": true,
+      "effects": [
+        {
+          "itBecomes": "other"
+        }
+      ],
+      "text": "{3}, {T}: If it's night, it becomes day. Otherwise, it becomes night. Activate only as a sorcery."
+    },
+    {
+      "trigger": "dayNightChanges",
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "may": "Draw a card, then discard a card?",
+          "effects": [
+            {
+              "draw": 1
+            },
+            {
+              "discard": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever day becomes night or night becomes day, you gain 1 life. You may draw a card. If you do, discard a card."
+    }
+  ]
+}

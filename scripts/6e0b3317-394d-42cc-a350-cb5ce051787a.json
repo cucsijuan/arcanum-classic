@@ -1,0 +1,64 @@
+{
+  "name": "Ill-Tempered Loner // Howlpack Avenger",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": "triggerAmount",
+          "to": "target"
+        }
+      ],
+      "text": "Whenever this creature is dealt damage, it deals that much damage to any target."
+    },
+    {
+      "cost": "{1}{R}",
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{1}{R}: This creature gets +2/+0 until end of turn."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "permanentDealtDamage",
+        "filter": {
+          "controller": "you"
+        },
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "damage": "triggerAmount",
+            "to": "target"
+          }
+        ],
+        "text": "Whenever a permanent you control is dealt damage, this creature deals that much damage to any target."
+      },
+      {
+        "cost": "{1}{R}",
+        "effects": [
+          {
+            "pump": [
+              2,
+              0
+            ],
+            "what": "self"
+          }
+        ],
+        "text": "{1}{R}: This creature gets +2/+0 until end of turn."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Nissa, Genesis Mage",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target creatures"
+        },
+        {
+          "kind": "land",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target lands"
+        },
+        {
+          "kind": "land",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target lands"
+        }
+      ],
+      "effects": [
+        {
+          "untap": "eachTarget"
+        }
+      ],
+      "text": "+2: Untap up to two target creatures and up to two target lands."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            5,
+            5
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "−3: Target creature gets +5/+5 until end of turn."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "lookAtTop": 10,
+          "filter": {
+            "types": [
+              "creature",
+              "land"
+            ]
+          },
+          "take": -1,
+          "to": "battlefield"
+        }
+      ],
+      "text": "−10: Look at the top ten cards of your library. You may put any number of creature and/or land cards from among them onto the battlefield. Put the rest on the bottom of your library in a random order."
+    }
+  ]
+}

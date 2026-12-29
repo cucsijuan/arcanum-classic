@@ -1,0 +1,47 @@
+{
+  "name": "Arguel's Blood Fast // Temple of Aclazotz",
+  "abilities": [
+    {
+      "cost": "{1}{B}, life:2",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}{B}, Pay 2 life: Draw a card."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "not": {
+          "life": 6
+        }
+      },
+      "effects": [
+        {
+          "may": "Transform it?",
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if you have 5 or less life, you may transform Arguel's Blood Fast."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}, sacrificeAny:creature",
+        "effects": [
+          {
+            "gainLife": "sacrificedToughness"
+          }
+        ],
+        "text": "{T}, Sacrifice a creature: You gain life equal to the sacrificed creature's toughness."
+      }
+    ],
+    "tapForMana": "{B}"
+  }
+}

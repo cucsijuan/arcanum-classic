@@ -1,0 +1,64 @@
+{
+  "name": "Sorin the Mirthless",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "revealTop": {},
+          "optional": true,
+          "lookFirst": true,
+          "effects": [
+            {
+              "bounce": "found"
+            },
+            {
+              "loseLife": {
+                "manaValue": "found"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "+1: Look at the top card of your library. You may reveal that card and put it into your hand. If you do, you lose life equal to its mana value."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vampire",
+            "types": "Creature — Vampire",
+            "power": 2,
+            "toughness": 3,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Flying",
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "−2: Create a 2/3 black Vampire creature token with flying and lifelink."
+    },
+    {
+      "cost": "-7",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 13,
+          "to": "target"
+        },
+        {
+          "gainLife": 13
+        }
+      ],
+      "text": "−7: Sorin deals 13 damage to any target. You gain 13 life."
+    }
+  ]
+}

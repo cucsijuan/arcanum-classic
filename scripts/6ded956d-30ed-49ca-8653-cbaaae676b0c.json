@@ -1,0 +1,30 @@
+{
+  "name": "Imminent Doom",
+  "entersWithCounters": 1,
+  "entersWithCounterKind": "doom",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "manaValueIsSourceCounters": "doom"
+      },
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "manaValue": "triggered"
+          },
+          "to": "target"
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "doom"
+        }
+      ],
+      "text": "Whenever you cast a spell with mana value equal to the number of doom counters on this enchantment, this enchantment deals that much damage to any target. Then put a doom counter on this enchantment."
+    }
+  ]
+}

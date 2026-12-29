@@ -1,0 +1,36 @@
+{
+  "name": "Ammit Eternal",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "loseLife": 3,
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Afflict 3"
+    },
+    {
+      "trigger": "opponentCastsSpell",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "-1/-1",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, put a -1/-1 counter on this creature."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "removeAllCounters": "self",
+          "kind": "-1/-1"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, remove all -1/-1 counters from it."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Smoldering Egg // Ashmouth Dragon",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "counters": "manaSpent",
+          "kind": "ember",
+          "what": "self"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "counters": "ember"
+            },
+            "value": 7
+          },
+          "then": [
+            {
+              "removeAllCounters": "self",
+              "kind": "ember"
+            },
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, put a number of ember counters on this creature equal to the amount of mana spent to cast that spell. Then if this creature has seven or more ember counters on it, remove them and transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "castSpell",
+        "filter": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "targets": [
+          "any"
+        ],
+        "effects": [
+          {
+            "damage": 2,
+            "to": "target"
+          }
+        ],
+        "text": "Whenever you cast an instant or sorcery spell, this creature deals 2 damage to any target."
+      }
+    ]
+  }
+}

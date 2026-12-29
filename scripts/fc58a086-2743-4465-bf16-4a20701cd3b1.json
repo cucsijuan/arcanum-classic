@@ -1,0 +1,68 @@
+{
+  "name": "Panicked Bystander // Cackling Culprit",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever this creature or another creature you control dies, you gain 1 life."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "atLeast": "lifeGained",
+        "value": 3
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you gained 3 or more life this turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "creatureDies",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "controller": "you"
+        },
+        "effects": [
+          {
+            "gainLife": 1
+          }
+        ],
+        "text": "Whenever this creature or another creature you control dies, you gain 1 life."
+      },
+      {
+        "cost": "{1}{B}",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "self",
+            "keywords": [
+              "Deathtouch"
+            ]
+          }
+        ],
+        "text": "{1}{B}: This creature gains deathtouch until end of turn."
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Priest of the Wakening Sun",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Reveal a Dinosaur card from your hand to gain 2 life?",
+          "cost": {
+            "revealFromHand": {
+              "subtype": "Dinosaur"
+            }
+          },
+          "effects": [
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may reveal a Dinosaur card from your hand. If you do, you gain 2 life."
+    },
+    {
+      "cost": "{3}{W}{W}, sacrifice",
+      "effects": [
+        {
+          "search": {
+            "subtype": "Dinosaur"
+          },
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "{3}{W}{W}, Sacrifice this creature: Search your library for a Dinosaur card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Intrepid Adversary",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPayX": "How many times do you pay {1}{W}? That many valor counters.",
+          "eachTime": "{1}{W}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "X",
+                "effects": [
+                  {
+                    "counters": "triggerAmount",
+                    "what": "self",
+                    "kind": "valor"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {1}{W} any number of times. When you pay this cost one or more times, put that many valor counters on this creature."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          {
+            "counters": "valor"
+          },
+          {
+            "counters": "valor"
+          }
+        ]
+      },
+      "text": "Creatures you control get +1/+1 for each valor counter on this creature."
+    }
+  ]
+}

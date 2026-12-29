@@ -1,0 +1,38 @@
+{
+  "name": "Curse of Clinging Webs",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "token": false,
+        "controlledByEnchantedPlayer": true
+      },
+      "effects": [
+        {
+          "exile": "triggered"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spider",
+            "types": "Creature — Spider",
+            "power": 1,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a nontoken creature enchanted player controls dies, exile it and you create a 1/2 green Spider creature token with reach."
+    }
+  ]
+}

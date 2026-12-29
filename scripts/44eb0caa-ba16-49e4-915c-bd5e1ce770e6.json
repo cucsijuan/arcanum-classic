@@ -1,0 +1,26 @@
+{
+  "name": "Curse of Leeches // Leeching Lurker",
+  "aura": "player",
+  "asTransformsInto": [
+    {
+      "attachToChosenPlayer": true
+    }
+  ],
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "enchantedPlayersTurn",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "activePlayer"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "At the beginning of enchanted player's upkeep, they lose 1 life and you gain 1 life."
+    }
+  ],
+  "back": {}
+}

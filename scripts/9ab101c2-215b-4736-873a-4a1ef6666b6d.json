@@ -1,0 +1,56 @@
+{
+  "name": "Nature's Embrace",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "filter": {
+      "types": [
+        "creature",
+        "land"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "pump": [
+          2,
+          2
+        ]
+      },
+      "text": "As long as enchanted permanent is a creature, it gets +2/+2."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addManaAnyColor": 2
+              }
+            ],
+            "text": "{T}: Add two mana of any one color."
+          }
+        ]
+      },
+      "text": "As long as enchanted permanent is a land, it has \"{T}: Add two mana of any one color.\""
+    }
+  ]
+}

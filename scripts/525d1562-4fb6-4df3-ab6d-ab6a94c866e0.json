@@ -1,0 +1,41 @@
+{
+  "name": "Wretched Camel",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "if": {
+        "not": {
+          "all": [
+            {
+              "not": {
+                "control": {
+                  "subtype": "Desert"
+                }
+              }
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "graveyard": {
+                    "subtype": "Desert"
+                  }
+                },
+                "value": 1
+              }
+            }
+          ]
+        }
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "discard": 1,
+          "who": "target"
+        }
+      ],
+      "text": "When this creature dies, if you control a Desert or there is a Desert card in your graveyard, target player discards a card."
+    }
+  ]
+}

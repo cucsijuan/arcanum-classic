@@ -1,0 +1,38 @@
+{
+  "name": "Gryffwing Cavalry",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true,
+            "without": "Flying"
+          },
+          "text": "target attacking creature without flying"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1}{W} to give the target creature flying?",
+          "mana": "{1}{W}",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Flying"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {1}{W}. If you do, target attacking creature without flying gains flying until end of turn."
+    }
+  ]
+}

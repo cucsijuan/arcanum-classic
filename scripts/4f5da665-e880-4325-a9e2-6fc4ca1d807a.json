@@ -1,0 +1,68 @@
+{
+  "name": "Baneblade Scoundrel // Baneclaw Marauder",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "pump": [
+            -1,
+            -1
+          ],
+          "what": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "blockingSource": true
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature becomes blocked, each creature blocking it gets -1/-1 until end of turn."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "becomesBlocked",
+        "effects": [
+          {
+            "pump": [
+              -1,
+              -1
+            ],
+            "what": {
+              "each": {
+                "controller": "any",
+                "types": [
+                  "creature"
+                ],
+                "blockingSource": true
+              }
+            }
+          }
+        ],
+        "text": "Whenever this creature becomes blocked, each creature blocking it gets -1/-1 until end of turn."
+      },
+      {
+        "trigger": "creatureDies",
+        "filter": {
+          "controller": "any",
+          "types": [
+            "creature"
+          ],
+          "blockingSource": true
+        },
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "triggeredController"
+          }
+        ],
+        "text": "Whenever a creature blocking this creature dies, that creature's controller loses 1 life."
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Primal Adversary",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPayX": "How many times do you pay {1}{G}? That many +1/+1 counters.",
+          "eachTime": "{1}{G}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "amount": "X",
+                "effects": [
+                  {
+                    "counters": "triggerAmount",
+                    "what": "self"
+                  },
+                  {
+                    "become": "eachTarget",
+                    "permanent": true,
+                    "addTypes": [
+                      "creature"
+                    ],
+                    "addSubtypes": [
+                      "Wolf"
+                    ],
+                    "power": 3,
+                    "toughness": 3,
+                    "keywords": [
+                      "Haste"
+                    ]
+                  }
+                ],
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "you",
+                    "optional": true,
+                    "filter": {
+                      "types": [
+                        "land"
+                      ]
+                    },
+                    "upTo": "triggerAmount",
+                    "text": "up to that many target lands you control"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may pay {1}{G} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many target lands you control become 3/3 Wolf creatures with haste that are still lands."
+    }
+  ]
+}

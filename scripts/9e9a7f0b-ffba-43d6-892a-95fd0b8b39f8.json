@@ -1,0 +1,38 @@
+{
+  "name": "Torment of Venom",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "counters": 3,
+        "kind": "-1/-1",
+        "what": "target"
+      },
+      {
+        "unless": "targetController",
+        "options": [
+          {
+            "sacrifice": {
+              "not": [
+                "land"
+              ]
+            }
+          },
+          {
+            "discard": 1
+          }
+        ],
+        "otherwise": [
+          {
+            "loseLife": 3,
+            "who": "triggeredPlayer"
+          }
+        ],
+        "notTheTarget": true
+      }
+    ],
+    "text": "Put three -1/-1 counters on target creature. Its controller loses 3 life unless they sacrifice another nonland permanent of their choice or discard a card."
+  }
+}

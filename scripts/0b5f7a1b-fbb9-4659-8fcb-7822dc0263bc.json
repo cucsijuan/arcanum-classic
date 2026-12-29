@@ -1,0 +1,34 @@
+{
+  "name": "Curse of the Restless Dead",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "controller": "any",
+        "controlledByEnchantedPlayer": true
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Decayed"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a land enchanted player controls enters, you create a 2/2 black Zombie creature token with decayed."
+    }
+  ]
+}

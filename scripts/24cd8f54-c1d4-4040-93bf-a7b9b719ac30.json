@@ -1,0 +1,33 @@
+{
+  "name": "Consuming Tide",
+  "spell": {
+    "effects": [
+      {
+        "choose": {
+          "not": [
+            "land"
+          ],
+          "controller": "you"
+        },
+        "chooser": "everyone"
+      },
+      {
+        "bounce": {
+          "each": {
+            "controller": "any",
+            "not": [
+              "land"
+            ]
+          },
+          "exceptChosen": true
+        }
+      },
+      {
+        "draw": {
+          "opponentsWithMore": "cards"
+        }
+      }
+    ],
+    "text": "Each player chooses a nonland permanent they control. Return all nonland permanents not chosen this way to their owners' hands. Then you draw a card for each opponent who has more cards in their hand than you."
+  }
+}

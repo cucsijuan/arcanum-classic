@@ -1,0 +1,28 @@
+{
+  "name": "Dreadfeast Demon",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "sacrifice": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "notSubtype": "Demon"
+          }
+        },
+        {
+          "if": "youSacrificed",
+          "then": [
+            {
+              "copy": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, sacrifice a non-Demon creature. If you do, create a token that's a copy of this creature."
+    }
+  ]
+}

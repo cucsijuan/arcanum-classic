@@ -1,0 +1,28 @@
+{
+  "name": "Courier Bat",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": "gainedLife",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "up to one target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "When this creature enters, if you gained life this turn, return up to one target creature card from your graveyard to your hand."
+    }
+  ]
+}

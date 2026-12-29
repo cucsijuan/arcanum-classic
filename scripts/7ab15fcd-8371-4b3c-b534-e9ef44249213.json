@@ -1,0 +1,41 @@
+{
+  "name": "Wall of Forgotten Pharaohs",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "not": {
+          "all": [
+            {
+              "not": {
+                "control": {
+                  "subtype": "Desert"
+                }
+              }
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "graveyard": {
+                    "subtype": "Desert"
+                  }
+                },
+                "value": 1
+              }
+            }
+          ]
+        }
+      },
+      "targets": [
+        "playerOrPlaneswalker"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "{T}: This creature deals 1 damage to target player or planeswalker. Activate only if you control a Desert or there is a Desert card in your graveyard."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ravenous Rotbelly",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "sacrificeAnyNumber": {
+            "subtype": "Zombie"
+          },
+          "max": 3
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": "sacrificedThisWay",
+              "value": 1
+            },
+            "amount": "sacrificedThisWay",
+            "effects": [
+              {
+                "sacrifice": "triggerAmount",
+                "filter": {
+                  "types": [
+                    "creature"
+                  ]
+                },
+                "who": "opponents"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice up to three Zombies. When you sacrifice one or more Zombies this way, each opponent sacrifices that many creatures of their choice."
+    }
+  ]
+}

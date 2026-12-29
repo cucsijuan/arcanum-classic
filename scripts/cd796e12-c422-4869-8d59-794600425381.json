@@ -1,0 +1,37 @@
+{
+  "name": "Packsong Pup",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "control": {
+          "anyOf": [
+            {
+              "subtype": "Wolf"
+            },
+            {
+              "subtype": "Werewolf"
+            }
+          ],
+          "other": true
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control another Wolf or Werewolf, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "gainLife": "triggeredPower"
+        }
+      ],
+      "text": "When this creature dies, you gain life equal to its power."
+    }
+  ]
+}

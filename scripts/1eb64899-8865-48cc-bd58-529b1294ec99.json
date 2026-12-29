@@ -1,0 +1,34 @@
+{
+  "name": "Luxa River Shrine",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "effects": [
+        {
+          "gainLife": 1
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "brick"
+        }
+      ],
+      "text": "{1}, {T}: You gain 1 life. Put a brick counter on this artifact."
+    },
+    {
+      "cost": "{T}",
+      "activateIf": {
+        "atLeast": {
+          "counters": "brick"
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "{T}: You gain 2 life. Activate only if there are three or more brick counters on this artifact."
+    }
+  ]
+}

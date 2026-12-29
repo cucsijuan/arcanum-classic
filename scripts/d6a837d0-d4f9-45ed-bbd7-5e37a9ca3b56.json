@@ -1,0 +1,21 @@
+{
+  "name": "Ruin Raider",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "raid",
+      "effects": [
+        {
+          "lookAtTop": 1,
+          "take": 1,
+          "required": true,
+          "revealAll": true
+        },
+        {
+          "loseLife": "foundManaValue"
+        }
+      ],
+      "text": "Raid — At the beginning of your end step, if you attacked this turn, reveal the top card of your library and put that card into your hand. You lose life equal to the card's mana value."
+    }
+  ]
+}

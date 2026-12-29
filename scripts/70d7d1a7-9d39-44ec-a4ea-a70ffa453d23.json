@@ -1,0 +1,107 @@
+{
+  "name": "Runo Stromkirk // Krothuss, Lord of the Deep",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "up to one target creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "toLibrary": "target",
+          "top": true
+        }
+      ],
+      "text": "When Runo enters, put up to one target creature card from your graveyard on top of your library."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "revealTop": {
+            "types": [
+              "creature"
+            ],
+            "minManaValue": 6
+          },
+          "optional": true,
+          "lookFirst": true,
+          "revealAny": true,
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, look at the top card of your library. You may reveal that card. If a creature card with mana value 6 or greater is revealed this way, transform Runo."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "attacking": true,
+              "other": true
+            },
+            "text": "another target attacking creature"
+          }
+        ],
+        "effects": [
+          {
+            "if": {
+              "target": "target",
+              "is": {
+                "anyOf": [
+                  {
+                    "subtype": "Kraken"
+                  },
+                  {
+                    "subtype": "Leviathan"
+                  },
+                  {
+                    "subtype": "Octopus"
+                  },
+                  {
+                    "subtype": "Serpent"
+                  }
+                ]
+              }
+            },
+            "then": [
+              {
+                "copy": "target",
+                "count": 2,
+                "tapped": true,
+                "attacking": true
+              }
+            ],
+            "else": [
+              {
+                "copy": "target",
+                "tapped": true,
+                "attacking": true
+              }
+            ]
+          }
+        ],
+        "text": "Whenever Krothuss attacks, create a tapped and attacking token that's a copy of another target attacking creature. If that creature is a Kraken, Leviathan, Octopus, or Serpent, create two of those tokens instead."
+      }
+    ]
+  }
+}

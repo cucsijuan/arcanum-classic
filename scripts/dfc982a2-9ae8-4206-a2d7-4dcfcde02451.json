@@ -1,0 +1,58 @@
+{
+  "name": "Arterial Alchemy",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "opponentCount",
+          "token": "Blood"
+        }
+      ],
+      "text": "When this enchantment enters, create a Blood token for each opponent you have."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Blood",
+          "token": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "addSubtypes": [
+          "Equipment"
+        ],
+        "grants": [
+          {
+            "static": {
+              "affects": "equipped",
+              "pump": [
+                2,
+                0
+              ]
+            },
+            "text": "Equipped creature gets +2/+0."
+          },
+          {
+            "cost": "{2}",
+            "sorcery": true,
+            "equip": true,
+            "targets": [
+              "creature:you"
+            ],
+            "effects": [
+              {
+                "attach": "target"
+              }
+            ],
+            "text": "Equip {2}"
+          }
+        ]
+      },
+      "text": "Blood tokens you control are Equipment in addition to their other types and have \"Equipped creature gets +2/+0\" and equip {2}."
+    }
+  ]
+}

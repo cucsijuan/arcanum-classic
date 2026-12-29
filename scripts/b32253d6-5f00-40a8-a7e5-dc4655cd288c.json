@@ -1,0 +1,45 @@
+{
+  "name": "Mysterious Tome // Chilling Chronicle",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "{2}, {T}: Draw a card. Transform this artifact."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{1}, {T}",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent"
+          }
+        ],
+        "effects": [
+          {
+            "tap": "target"
+          },
+          {
+            "transform": "self"
+          }
+        ],
+        "text": "{1}, {T}: Tap target nonland permanent. Transform this artifact."
+      }
+    ]
+  }
+}

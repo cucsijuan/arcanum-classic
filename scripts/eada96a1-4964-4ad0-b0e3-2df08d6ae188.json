@@ -1,0 +1,54 @@
+{
+  "name": "Wilhelt, the Rotcleaver",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "subtype": "Zombie",
+        "controller": "you",
+        "other": true,
+        "without": "Decayed"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Decayed"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever another Zombie you control dies, if it didn't have decayed, create a 2/2 black Zombie creature token with decayed."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "mayPay": "Sacrifice a Zombie to draw a card?",
+          "cost": {
+            "sacrifice": {
+              "subtype": "Zombie"
+            }
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, you may sacrifice a Zombie. If you do, draw a card."
+    }
+  ]
+}

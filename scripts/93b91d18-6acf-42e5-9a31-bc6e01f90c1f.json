@@ -1,0 +1,78 @@
+{
+  "name": "Hadana's Climb // Winged Temple of Orazca",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "countersAtLeast": {
+                "kind": "+1/+1",
+                "count": 3
+              }
+            }
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if that creature has three or more +1/+1 counters on it, transform Hadana's Climb."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": 1
+          }
+        ],
+        "text": "{T}: Add one mana of any color."
+      },
+      {
+        "cost": "{1}{G}{U}, {T}",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "text": "target creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              {
+                "power": "target"
+              },
+              {
+                "power": "target"
+              }
+            ],
+            "what": "target",
+            "keywords": [
+              "Flying"
+            ]
+          }
+        ],
+        "text": "{1}{G}{U}, {T}: Target creature you control gains flying and gets +X/+X until end of turn, where X is its power."
+      }
+    ]
+  }
+}

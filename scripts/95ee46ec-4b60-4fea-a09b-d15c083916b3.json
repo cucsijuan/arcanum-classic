@@ -1,0 +1,43 @@
+{
+  "name": "Unconventional Tactics",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          3,
+          3
+        ],
+        "what": "target",
+        "keywords": [
+          "Flying"
+        ]
+      }
+    ],
+    "text": "Target creature gets +3/+3 and gains flying until end of turn."
+  },
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Zombie",
+        "controller": "you"
+      },
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "mayPay": "Pay {W} to return this card to your hand?",
+          "mana": "{W}",
+          "effects": [
+            {
+              "bounce": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Zombie you control enters, you may pay {W}. If you do, return this card from your graveyard to your hand."
+    }
+  ]
+}

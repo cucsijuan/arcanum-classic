@@ -1,0 +1,75 @@
+{
+  "name": "Vengeful Strangler // Strangling Grasp",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "dies",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ]
+          },
+          "text": "target creature or planeswalker an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "self",
+          "transformed": true,
+          "attachTo": "target"
+        }
+      ],
+      "text": "When this creature dies, return it to the battlefield transformed under your control attached to target creature or planeswalker an opponent controls."
+    }
+  ],
+  "back": {
+    "aura": {
+      "kind": "permanent",
+      "controller": "opponent",
+      "filter": {
+        "types": [
+          "creature",
+          "planeswalker"
+        ]
+      }
+    },
+    "abilities": [
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "who": "attachedController"
+          },
+          {
+            "loseLife": 1,
+            "who": "attachedController"
+          }
+        ],
+        "text": "At the beginning of your upkeep, enchanted permanent's controller sacrifices a nonland permanent of their choice, then that player loses 1 life."
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Hallowed Respite",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "notSupertype": "legendary"
+        },
+        "text": "target nonlegendary creature"
+      }
+    ],
+    "effects": [
+      {
+        "blink": "target"
+      },
+      {
+        "if": {
+          "enteredThisWay": {
+            "controller": "you"
+          }
+        },
+        "then": [
+          {
+            "counters": 1,
+            "what": "enteredThisWay"
+          }
+        ],
+        "else": [
+          {
+            "tap": "enteredThisWay"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target nonlegendary creature, then return it to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on it. Otherwise, tap it."
+  }
+}

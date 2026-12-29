@@ -1,0 +1,85 @@
+{
+  "name": "Poppet Stitcher // Poppet Factory",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Decayed"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, create a 2/2 black Zombie creature token with decayed."
+    },
+    {
+      "trigger": "upkeep",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "token": true
+        },
+        "count": 3
+      },
+      "effects": [
+        {
+          "may": "Transform it?",
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, if you control three or more creature tokens, you may transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "static": {
+          "affects": "creatures:you",
+          "filter": {
+            "token": true
+          },
+          "losesAbilities": true,
+          "setPower": 3,
+          "setToughness": 3
+        },
+        "text": "Creature tokens you control lose all abilities and have base power and toughness 3/3."
+      },
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "may": "Transform it?",
+            "effects": [
+              {
+                "transform": "self"
+              }
+            ]
+          }
+        ],
+        "text": "At the beginning of your upkeep, you may transform this artifact."
+      }
+    ]
+  }
+}

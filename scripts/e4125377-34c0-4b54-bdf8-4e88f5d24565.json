@@ -1,0 +1,30 @@
+{
+  "name": "Approach of the Second Sun",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "all": [
+            "castFromHand",
+            "castAnotherSpellOfThisNameThisGame"
+          ]
+        },
+        "then": [
+          {
+            "winGame": true
+          }
+        ],
+        "else": [
+          {
+            "toLibrary": "self",
+            "position": 7
+          },
+          {
+            "gainLife": 7
+          }
+        ]
+      }
+    ],
+    "text": "If this spell was cast from your hand and you've cast another spell named Approach of the Second Sun this game, you win the game. Otherwise, put Approach of the Second Sun into its owner's library seventh from the top and you gain 7 life."
+  }
+}

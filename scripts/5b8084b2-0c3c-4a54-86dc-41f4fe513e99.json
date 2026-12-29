@@ -1,0 +1,35 @@
+{
+  "name": "Apocalypse Demon",
+  "powerFrom": {
+    "graveyard": {}
+  },
+  "toughnessFrom": {
+    "graveyard": {}
+  },
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "unless": "you",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ],
+                "other": true
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "tap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, tap this creature unless you sacrifice another creature."
+    }
+  ]
+}

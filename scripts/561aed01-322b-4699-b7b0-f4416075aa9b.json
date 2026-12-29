@@ -1,0 +1,25 @@
+{
+  "name": "Divert",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "singleTarget": true,
+        "text": "target spell with a single target"
+      }
+    ],
+    "effects": [
+      {
+        "playerMayPay": 2,
+        "who": "targetController",
+        "ifNot": [
+          {
+            "changeTarget": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Change the target of target spell with a single target unless that spell's controller pays {2}."
+  }
+}

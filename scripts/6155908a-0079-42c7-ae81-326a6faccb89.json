@@ -1,0 +1,30 @@
+{
+  "name": "Trial of Knowledge",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 3
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "When this enchantment enters, draw three cards, then discard a card."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Cartouche",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "When a Cartouche you control enters, return this enchantment to its owner's hand."
+    }
+  ]
+}

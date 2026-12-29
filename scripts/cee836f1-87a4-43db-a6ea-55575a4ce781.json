@@ -1,0 +1,74 @@
+{
+  "name": "Slogurk, the Overslime",
+  "abilities": [
+    {
+      "trigger": "cardPutIntoYourGraveyard",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a land card is put into your graveyard from anywhere, put a +1/+1 counter on Slogurk."
+    },
+    {
+      "cost": "removeCounters:3:+1/+1",
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "Remove three +1/+1 counters from Slogurk: Return it to its owner's hand."
+    },
+    {
+      "trigger": "leaves",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "up to three target land cards from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "up to three target land cards from your graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "land"
+            ]
+          },
+          "text": "up to three target land cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "eachTarget"
+        }
+      ],
+      "text": "When Slogurk leaves the battlefield, return up to three target land cards from your graveyard to your hand."
+    }
+  ]
+}

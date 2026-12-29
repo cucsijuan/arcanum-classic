@@ -1,0 +1,27 @@
+{
+  "name": "Eternal of Harsh Truths",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Afflict 2"
+    },
+    {
+      "trigger": "creatureAttacksUnblocked",
+      "filter": {
+        "self": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever this creature attacks and isn't blocked, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Trespasser's Curse",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "controlledByEnchantedPlayer": true
+      },
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "triggeredController"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever a creature enchanted player controls enters, that player loses 1 life and you gain 1 life."
+    }
+  ]
+}

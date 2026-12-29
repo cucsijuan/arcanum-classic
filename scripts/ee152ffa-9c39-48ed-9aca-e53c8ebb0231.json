@@ -1,0 +1,48 @@
+{
+  "name": "Defiant Greatmaw",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put two -1/-1 counters on target creature you control."
+    },
+    {
+      "trigger": "countersPlaced",
+      "counterKind": "-1/-1",
+      "onSelf": true,
+      "placedByYou": true,
+      "batched": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "removeCounters": 1,
+          "what": "target",
+          "kind": "-1/-1"
+        }
+      ],
+      "text": "Whenever you put one or more -1/-1 counters on this creature, remove a -1/-1 counter from another target creature you control."
+    }
+  ]
+}

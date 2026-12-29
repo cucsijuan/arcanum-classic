@@ -1,0 +1,71 @@
+{
+  "name": "Ludevic, Necrogenius // Olag, Ludevic's Hubris",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 1
+        }
+      ],
+      "text": "Whenever Ludevic enters or attacks, mill a card."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mill": 1
+        }
+      ],
+      "text": "Whenever Ludevic enters or attacks, mill a card."
+    },
+    {
+      "cost": "{X}{U}{U}{B}{B}, exileGraveyardCards:X:creature",
+      "minX": 1,
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "exileLinked": true,
+      "text": "{X}{U}{U}{B}{B}, Exile X creature cards from your graveyard: Transform Ludevic. X can't be 0. Activate only as a sorcery."
+    }
+  ],
+  "back": {
+    "asTransformsInto": [
+      {
+        "chooseExiledWithThis": {
+          "types": [
+            "creature"
+          ]
+        }
+      },
+      {
+        "becomeCopy": "self",
+        "lasting": true,
+        "exceptName": "Olag, Ludevic's Hubris",
+        "addLegendary": true,
+        "addColors": [
+          "U",
+          "B"
+        ],
+        "addSubtypes": [
+          "Zombie"
+        ],
+        "setPower": 4,
+        "setToughness": 4,
+        "ofChosenExiledCard": true
+      },
+      {
+        "counters": {
+          "cardsExiledWithSource": {
+            "types": [
+              "creature"
+            ]
+          }
+        },
+        "what": "self"
+      }
+    ]
+  }
+}

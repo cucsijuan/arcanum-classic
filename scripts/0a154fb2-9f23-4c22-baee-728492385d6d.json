@@ -1,0 +1,35 @@
+{
+  "name": "Devoted Grafkeeper // Departed Soulkeeper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mill": 2
+        }
+      ],
+      "text": "When this creature enters, mill two cards."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "fromGraveyard": true,
+        "ownedByYou": true
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "Whenever you cast a spell from your graveyard, tap target creature you don't control."
+    }
+  ],
+  "back": {}
+}

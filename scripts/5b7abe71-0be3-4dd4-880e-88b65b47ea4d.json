@@ -1,0 +1,47 @@
+{
+  "name": "Pack's Betrayal",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "if": {
+          "control": {
+            "anyOf": [
+              {
+                "subtype": "Wolf"
+              },
+              {
+                "subtype": "Werewolf"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "scry": 2
+          }
+        ]
+      }
+    ],
+    "text": "Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. If you control a Wolf or Werewolf, scry 2."
+  }
+}

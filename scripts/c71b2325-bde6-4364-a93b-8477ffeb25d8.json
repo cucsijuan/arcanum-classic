@@ -1,0 +1,76 @@
+{
+  "name": "Toxrill, the Corrosive",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "slime",
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of each end step, put a slime counter on each creature you don't control."
+    },
+    {
+      "static": {
+        "affects": "creatures:opponents",
+        "filter": {
+          "hasCounterKind": "slime"
+        },
+        "pump": [
+          {
+            "countersOnAffected": "slime",
+            "times": -1
+          },
+          {
+            "countersOnAffected": "slime",
+            "times": -1
+          }
+        ]
+      },
+      "text": "Creatures you don't control get -1/-1 for each slime counter on them."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent",
+        "hasCounterKind": "slime"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Slug",
+            "types": "Creature — Slug",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever a creature you don't control with a slime counter on it dies, create a 1/1 black Slug creature token."
+    },
+    {
+      "cost": "{U}{B}, sacrificeAny:Slug",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{U}{B}, Sacrifice a Slug: Draw a card."
+    }
+  ]
+}

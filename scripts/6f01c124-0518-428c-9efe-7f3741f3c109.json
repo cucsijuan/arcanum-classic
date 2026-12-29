@@ -1,0 +1,35 @@
+{
+  "name": "Induced Amnesia",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileHand": "target",
+          "faceDown": true,
+          "linked": true
+        },
+        {
+          "draw": {
+            "exiled": {}
+          },
+          "who": "target"
+        }
+      ],
+      "text": "When this enchantment enters, target player exiles all cards from their hand face down, then draws that many cards."
+    },
+    {
+      "trigger": "putIntoGraveyard",
+      "effects": [
+        {
+          "returnLinkedExiled": true,
+          "to": "hand"
+        }
+      ],
+      "text": "When this enchantment is put into a graveyard from the battlefield, return the exiled cards to their owner's hand."
+    }
+  ]
+}

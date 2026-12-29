@@ -1,0 +1,66 @@
+{
+  "name": "Vraska, Relic Seeker",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Pirate",
+            "types": "Creature — Pirate",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Menace"
+            ]
+          }
+        }
+      ],
+      "text": "+2: Create a 2/2 black Pirate creature token with menace."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "enchantment"
+            ]
+          },
+          "text": "target artifact, creature, or enchantment"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "−3: Destroy target artifact, creature, or enchantment. Create a Treasure token."
+    },
+    {
+      "cost": "-10",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "lifeBecomes": 1,
+          "who": "target"
+        }
+      ],
+      "text": "−10: Target player's life total becomes 1."
+    }
+  ]
+}

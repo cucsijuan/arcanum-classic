@@ -1,0 +1,46 @@
+{
+  "name": "Curse of Hospitality",
+  "aura": "player",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures",
+        "filter": {
+          "controller": "any",
+          "attackingEnchantedPlayer": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Creatures attacking enchanted player have trample."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ]
+      },
+      "when": "triggeredPlayerIsEnchanted",
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "exileTopPlayable": 1,
+              "of": "enchantedPlayer",
+              "anyMana": true
+            }
+          ],
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever a creature deals combat damage to enchanted player, that player exiles the top card of their library. Until end of turn, that creature's controller may play that card and they may spend mana as though it were mana of any color to cast that spell."
+    }
+  ]
+}

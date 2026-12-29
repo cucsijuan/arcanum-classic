@@ -1,0 +1,45 @@
+{
+  "name": "Exemplar of Strength",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 3,
+          "kind": "-1/-1",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put three -1/-1 counters on target creature you control."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "if": {
+            "counters": 1,
+            "kind": "-1/-1"
+          },
+          "then": [
+            {
+              "removeCounters": 1,
+              "what": "self",
+              "kind": "-1/-1"
+            },
+            {
+              "gainLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, remove a -1/-1 counter from it. If you do, you gain 1 life."
+    }
+  ]
+}

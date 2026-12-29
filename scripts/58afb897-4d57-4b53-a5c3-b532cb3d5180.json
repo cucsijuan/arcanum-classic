@@ -1,0 +1,64 @@
+{
+  "name": "Golden Guardian // Gold-Forge Garrison",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        },
+        {
+          "whenDiesThisTurn": "self",
+          "text": "When this creature dies this turn, return it to the battlefield transformed under your control.",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "transformed": true
+            }
+          ]
+        }
+      ],
+      "text": "{2}: This creature fights another target creature you control. When this creature dies this turn, return it to the battlefield transformed under your control."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaOneColor": 2
+          }
+        ],
+        "text": "{T}: Add two mana of any one color."
+      },
+      {
+        "cost": "{4}, {T}",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Golem",
+              "types": "Artifact Creature — Golem",
+              "power": 4,
+              "toughness": 4,
+              "colors": []
+            }
+          }
+        ],
+        "text": "{4}, {T}: Create a 4/4 colorless Golem artifact creature token."
+      }
+    ]
+  }
+}

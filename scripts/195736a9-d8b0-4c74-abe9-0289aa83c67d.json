@@ -1,0 +1,32 @@
+{
+  "name": "Wildfire Eternal",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "loseLife": 4,
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Afflict 4"
+    },
+    {
+      "trigger": "creatureAttacksUnblocked",
+      "filter": {
+        "self": true
+      },
+      "effects": [
+        {
+          "castFromHandFree": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature attacks and isn't blocked, you may cast an instant or sorcery spell from your hand without paying its mana cost."
+    }
+  ]
+}

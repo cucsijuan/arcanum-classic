@@ -1,0 +1,35 @@
+{
+  "name": "Ragged Recluse // Odious Witch",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "atLeast": "discardedThisTurn",
+        "value": 1
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you discarded a card this turn, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "trigger": "attacks",
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "defendingPlayer"
+          },
+          {
+            "gainLife": 1
+          }
+        ],
+        "text": "Whenever this creature attacks, defending player loses 1 life and you gain 1 life."
+      }
+    ]
+  }
+}

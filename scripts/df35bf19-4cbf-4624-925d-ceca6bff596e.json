@@ -1,0 +1,67 @@
+{
+  "name": "Somberwald Beastmaster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "simultaneously": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Wolf",
+                "types": "Creature — Wolf",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "G"
+                ]
+              }
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Beast",
+                "types": "Creature — Beast",
+                "power": 3,
+                "toughness": 3,
+                "colors": [
+                  "G"
+                ]
+              }
+            },
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Beast",
+                "types": "Creature — Beast",
+                "power": 4,
+                "toughness": 4,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, create a 2/2 green Wolf creature token, a 3/3 green Beast creature token, and a 4/4 green Beast creature token."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "token": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Creature tokens you control have deathtouch."
+    }
+  ]
+}

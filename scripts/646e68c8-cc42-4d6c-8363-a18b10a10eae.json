@@ -1,0 +1,51 @@
+{
+  "name": "Oketra the True",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't attack",
+          "Can't block"
+        ],
+        "while": {
+          "not": {
+            "control": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            },
+            "count": 3
+          }
+        }
+      },
+      "text": "Oketra can't attack or block unless you control at least three other creatures."
+    },
+    {
+      "cost": "{3}{W}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Warrior",
+            "types": "Creature — Warrior",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Vigilance"
+            ]
+          }
+        }
+      ],
+      "text": "{3}{W}: Create a 1/1 white Warrior creature token with vigilance."
+    }
+  ]
+}

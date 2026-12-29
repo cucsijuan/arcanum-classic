@@ -1,0 +1,48 @@
+{
+  "name": "Supernatural Rescue",
+  "aura": {
+    "kind": "creature",
+    "controller": "you"
+  },
+  "flashIf": {
+    "control": {
+      "subtype": "Spirit"
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to two target creatures you don't control"
+        },
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to two target creatures you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "eachTarget"
+        }
+      ],
+      "text": "When you cast this spell, tap up to two target creatures you don't control."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          2
+        ]
+      },
+      "text": "Enchanted creature gets +1/+2."
+    }
+  ]
+}

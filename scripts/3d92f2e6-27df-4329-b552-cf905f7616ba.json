@@ -1,0 +1,39 @@
+{
+  "name": "Flood of Tears",
+  "spell": {
+    "effects": [
+      {
+        "bounce": {
+          "each": {
+            "controller": "any",
+            "not": [
+              "land"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "atLeast": "yourNontokenPermanentsReturned",
+          "value": 4
+        },
+        "then": [
+          {
+            "putFromHand": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ]
+            },
+            "one": true
+          }
+        ]
+      }
+    ],
+    "text": "Return all nonland permanents to their owners' hands. If you return four or more nontoken permanents you control this way, you may put a permanent card from your hand onto the battlefield."
+  }
+}

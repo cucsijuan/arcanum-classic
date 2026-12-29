@@ -1,0 +1,44 @@
+{
+  "name": "Cartouche of Strength",
+  "aura": {
+    "kind": "creature",
+    "controller": "you"
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have enchanted creature fight it?",
+          "effects": [
+            {
+              "fight": "attached",
+              "with": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this Aura enters, you may have enchanted creature fight target creature an opponent controls."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          1
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+1 and has trample."
+    }
+  ]
+}

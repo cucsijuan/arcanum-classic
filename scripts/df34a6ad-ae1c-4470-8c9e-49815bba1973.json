@@ -1,0 +1,74 @@
+{
+  "name": "Dowsing Dagger // Lost Vale",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Plant",
+            "types": "Creature — Plant",
+            "power": 0,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Defender"
+            ]
+          },
+          "for": "target"
+        }
+      ],
+      "text": "When this Equipment enters, target opponent creates two 0/2 green Plant creature tokens with defender."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +2/+1."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "may": "Transform it?",
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, you may transform this Equipment."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": 3
+          }
+        ],
+        "text": "{T}: Add three mana of any one color."
+      }
+    ]
+  }
+}

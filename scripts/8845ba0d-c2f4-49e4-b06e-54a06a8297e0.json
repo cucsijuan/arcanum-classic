@@ -1,0 +1,107 @@
+{
+  "name": "Brine Comber // Brinebound Gift",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature enters or becomes the target of an Aura spell, create a 1/1 white Spirit creature token with flying."
+    },
+    {
+      "trigger": "becomesTargetOfAny",
+      "targetedBySpell": {
+        "subtype": "Aura"
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Spirit",
+            "types": "Creature — Spirit",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature enters or becomes the target of an Aura spell, create a 1/1 white Spirit creature token with flying."
+    }
+  ],
+  "back": {
+    "aura": "creature",
+    "abilities": [
+      {
+        "trigger": "enters",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ],
+        "text": "Whenever this Aura enters or enchanted creature becomes the target of an Aura spell, create a 1/1 white Spirit creature token with flying."
+      },
+      {
+        "trigger": "permanentBecomesTargetOfAny",
+        "filter": {
+          "controller": "any",
+          "types": [
+            "creature"
+          ],
+          "attachedToSource": true
+        },
+        "targetedBySpell": {
+          "subtype": "Aura"
+        },
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Spirit",
+              "types": "Creature — Spirit",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          }
+        ],
+        "text": "Whenever this Aura enters or enchanted creature becomes the target of an Aura spell, create a 1/1 white Spirit creature token with flying."
+      }
+    ]
+  }
+}

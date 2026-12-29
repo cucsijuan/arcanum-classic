@@ -1,0 +1,33 @@
+{
+  "name": "Curse of Surveillance",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "enchantedPlayersTurn",
+      "targets": [
+        {
+          "kind": "player",
+          "controller": "any",
+          "optional": true,
+          "anyNumber": true,
+          "text": "any number of target players other than that player",
+          "notTriggeredPlayer": true
+        }
+      ],
+      "effects": [
+        {
+          "draw": {
+            "count": {
+              "controller": "any",
+              "subtype": "Curse",
+              "attachedToEnchantedPlayer": true
+            }
+          },
+          "who": "eachTarget"
+        }
+      ],
+      "text": "At the beginning of enchanted player's upkeep, any number of target players other than that player each draw cards equal to the number of Curses attached to that player."
+    }
+  ]
+}

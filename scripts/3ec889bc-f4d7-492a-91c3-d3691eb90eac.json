@@ -1,0 +1,68 @@
+{
+  "name": "Huatli, Warrior Poet",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "gainLife": "greatestPower"
+        }
+      ],
+      "text": "+2: You gain life equal to the greatest power among creatures you control."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dinosaur",
+            "types": "Creature — Dinosaur",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "0: Create a 3/3 green Dinosaur creature token with trample."
+    },
+    {
+      "cost": "-X",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "anyNumber": true,
+          "text": "any number of target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "divideDamage": "X"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "damagedThisWay": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "−X: Huatli deals X damage divided as you choose among any number of target creatures. Creatures dealt damage this way can't block this turn."
+    }
+  ]
+}

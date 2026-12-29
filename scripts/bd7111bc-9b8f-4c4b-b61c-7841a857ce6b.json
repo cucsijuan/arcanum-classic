@@ -1,0 +1,56 @@
+{
+  "name": "Cherished Hatchling",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "spellsFlashThisTurn": {
+            "subtype": "Dinosaur"
+          }
+        },
+        {
+          "wheneverYouCastThisTurn": {
+            "spells": {
+              "subtype": "Dinosaur"
+            },
+            "effects": [
+              {
+                "spellGainsAbilities": "triggered",
+                "abilities": [
+                  {
+                    "trigger": "enters",
+                    "targets": [
+                      {
+                        "kind": "creature",
+                        "controller": "any",
+                        "filter": {
+                          "other": true
+                        },
+                        "text": "another target creature"
+                      }
+                    ],
+                    "effects": [
+                      {
+                        "may": "Have it fight that creature?",
+                        "effects": [
+                          {
+                            "fight": "self",
+                            "with": "target"
+                          }
+                        ]
+                      }
+                    ],
+                    "text": "When this creature enters, you may have it fight another target creature."
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever you cast a Dinosaur spell this turn, it gains \"When this creature enters, you may have it fight another target creature.\""
+          }
+        }
+      ],
+      "text": "When this creature dies, you may cast Dinosaur spells this turn as though they had flash, and whenever you cast a Dinosaur spell this turn, it gains \"When this creature enters, you may have it fight another target creature.\""
+    }
+  ]
+}

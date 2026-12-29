@@ -1,0 +1,60 @@
+{
+  "name": "Jace, Ingenious Mind-Mage",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "+1: Draw a card."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "+1: Untap all creatures you control."
+    },
+    {
+      "cost": "-9",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to three target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to three target creatures"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to three target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "gainControl": "eachTarget"
+        }
+      ],
+      "text": "−9: Gain control of up to three target creatures."
+    }
+  ]
+}

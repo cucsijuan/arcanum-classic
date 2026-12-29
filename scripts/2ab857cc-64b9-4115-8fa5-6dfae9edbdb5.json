@@ -1,0 +1,38 @@
+{
+  "name": "Farm // Market",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "inCombat": true
+            },
+            "text": "target attacking or blocking creature"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "Destroy target attacking or blocking creature."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "draw": 2
+          },
+          {
+            "discard": 2
+          }
+        ],
+        "text": "Draw two cards, then discard two cards."
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Tilonalli's Summoner",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPayX": "Pay {X}{R} to create X attacking Elementals?",
+          "plus": "{R}",
+          "effects": [
+            {
+              "tokens": "X",
+              "token": {
+                "name": "Elemental",
+                "types": "Creature — Elemental",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "R"
+                ]
+              },
+              "tapped": true,
+              "attacking": true
+            },
+            {
+              "atNextEndStepAbout": "created",
+              "effects": [
+                {
+                  "if": {
+                    "not": "citysBlessing"
+                  },
+                  "then": [
+                    {
+                      "exile": "triggered"
+                    }
+                  ]
+                }
+              ],
+              "text": "At the beginning of the next end step, exile that token unless you have the city's blessing."
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may pay {X}{R}. If you do, create X 1/1 red Elemental creature tokens that are tapped and attacking. At the beginning of the next end step, exile those tokens unless you have the city's blessing."
+    }
+  ]
+}

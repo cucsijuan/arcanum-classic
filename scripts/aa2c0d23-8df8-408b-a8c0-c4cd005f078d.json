@@ -1,0 +1,40 @@
+{
+  "name": "Catapult Fodder // Catapult Captain",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "if": {
+        "control": {
+          "types": [
+            "creature"
+          ],
+          "toughnessAbovePower": true
+        },
+        "count": 3
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you control three or more creatures that each have toughness greater than their power, transform this creature."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{2}{B}, {T}, sacrifice:creature",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "loseLife": "sacrificedToughness",
+            "who": "target"
+          }
+        ],
+        "text": "{2}{B}, {T}, Sacrifice another creature: Target opponent loses life equal to the sacrificed creature's toughness."
+      }
+    ]
+  }
+}

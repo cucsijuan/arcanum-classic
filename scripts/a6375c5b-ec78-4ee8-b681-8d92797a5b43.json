@@ -1,0 +1,78 @@
+{
+  "name": "Bloodsworn Squire // Bloodsworn Knight",
+  "abilities": [
+    {
+      "cost": "{1}{B}, discard",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "tap": "self"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "graveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 4
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{1}{B}, Discard a card: This creature gains indestructible until end of turn. Tap it. Then if there are four or more creature cards in your graveyard, transform this creature."
+    }
+  ],
+  "back": {
+    "powerFrom": {
+      "graveyard": {
+        "types": [
+          "creature"
+        ]
+      }
+    },
+    "toughnessFrom": {
+      "graveyard": {
+        "types": [
+          "creature"
+        ]
+      }
+    },
+    "abilities": [
+      {
+        "cost": "{1}{B}, discard",
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "self",
+            "keywords": [
+              "Indestructible"
+            ]
+          },
+          {
+            "tap": "self"
+          }
+        ],
+        "text": "{1}{B}, Discard a card: This creature gains indestructible until end of turn. Tap it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Buccaneer's Bravado",
+  "spell": {
+    "text": "Choose one — • Target creature gets +1/+1 and gains first strike until end of turn. • Target Pirate gets +1/+1 and gains double strike until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Target creature gets +1/+1 and gains first strike until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "First strike"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Target Pirate gets +1/+1 and gains double strike until end of turn.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "subtype": "Pirate"
+            },
+            "text": "target Pirate"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "Double strike"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

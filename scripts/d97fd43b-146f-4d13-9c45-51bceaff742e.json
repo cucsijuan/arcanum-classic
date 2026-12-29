@@ -1,0 +1,27 @@
+{
+  "name": "Hour of Glory",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "subtype": "God"
+          }
+        },
+        "then": [
+          {
+            "revealHandExileNamesakes": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target creature. If that creature was a God, its controller reveals their hand and exiles all cards from it with the same name as that creature."
+  }
+}

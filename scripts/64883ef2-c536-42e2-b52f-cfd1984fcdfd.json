@@ -1,0 +1,32 @@
+{
+  "name": "Fading Hope",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "maxManaValue": 3
+          }
+        },
+        "then": [
+          {
+            "bounce": "target"
+          },
+          {
+            "scry": 1
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target creature to its owner's hand. If its mana value was 3 or less, scry 1."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Defend the Celestus",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "text": "target creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "target creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "you",
+        "optional": true,
+        "text": "target creature you control"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "distributeCounters": 3
+      }
+    ],
+    "text": "Distribute three +1/+1 counters among one, two, or three target creatures you control."
+  }
+}

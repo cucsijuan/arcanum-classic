@@ -1,0 +1,29 @@
+{
+  "name": "Croaking Counterpart",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "notSubtype": "Frog"
+        },
+        "text": "target non-Frog creature"
+      }
+    ],
+    "effects": [
+      {
+        "copy": "target",
+        "setPower": 1,
+        "setToughness": 1,
+        "setColors": [
+          "G"
+        ],
+        "setSubtypes": [
+          "Frog"
+        ]
+      }
+    ],
+    "text": "Create a token that's a copy of target non-Frog creature, except it's a 1/1 green Frog."
+  }
+}

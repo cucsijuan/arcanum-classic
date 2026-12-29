@@ -1,0 +1,42 @@
+{
+  "name": "Curse of Silence",
+  "aura": "player",
+  "chooseOnEnter": "cardName",
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "chosenName": true
+        },
+        "amount": 2,
+        "enchantedPlayer": true
+      },
+      "text": "Spells with the chosen name enchanted player casts cost {2} more to cast."
+    },
+    {
+      "trigger": "enchantedPlayerCastsSpell",
+      "filter": {
+        "chosenName": true
+      },
+      "effects": [
+        {
+          "may": "Sacrifice this Aura to draw a card?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "draw": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever enchanted player casts a spell with the chosen name, you may sacrifice this Aura. If you do, draw a card."
+    }
+  ]
+}

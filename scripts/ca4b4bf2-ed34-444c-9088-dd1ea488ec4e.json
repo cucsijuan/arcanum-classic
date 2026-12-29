@@ -1,0 +1,27 @@
+{
+  "name": "Curse of Obsession",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "eachDrawStep",
+      "when": "triggeredPlayerIsEnchanted",
+      "effects": [
+        {
+          "draw": 2,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of enchanted player's draw step, that player draws two additional cards."
+    },
+    {
+      "trigger": "eachEndStep",
+      "when": "enchantedPlayersTurn",
+      "effects": [
+        {
+          "discardHand": "activePlayer"
+        }
+      ],
+      "text": "At the beginning of enchanted player's end step, that player discards their hand."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Verity Circle",
+  "abilities": [
+    {
+      "trigger": "permanentBecomesTapped",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "notAsAttacker": true,
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature an opponent controls becomes tapped, if it isn't being declared as an attacker, you may draw a card."
+    },
+    {
+      "cost": "{4}{U}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "without": "Flying"
+          },
+          "text": "target creature without flying"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        }
+      ],
+      "text": "{4}{U}: Tap target creature without flying."
+    }
+  ]
+}

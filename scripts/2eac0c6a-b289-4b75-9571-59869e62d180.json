@@ -1,0 +1,41 @@
+{
+  "name": "Solitary Camel",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Lifelink"
+        ],
+        "while": {
+          "not": {
+            "all": [
+              {
+                "not": {
+                  "control": {
+                    "subtype": "Desert"
+                  }
+                }
+              },
+              {
+                "not": {
+                  "atLeast": {
+                    "graveyard": {
+                      "subtype": "Desert"
+                    }
+                  },
+                  "value": 1
+                }
+              }
+            ]
+          }
+        }
+      },
+      "text": "This creature has lifelink as long as you control a Desert or there is a Desert card in your graveyard."
+    }
+  ]
+}

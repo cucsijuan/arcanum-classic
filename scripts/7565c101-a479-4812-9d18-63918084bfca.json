@@ -1,0 +1,40 @@
+{
+  "name": "Tetzimoc, Primal Death",
+  "abilities": [
+    {
+      "cost": "{B}, revealFromHand",
+      "activateIf": "yourTurn",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "prey",
+          "what": "target"
+        }
+      ],
+      "text": "{B}, Reveal this card from your hand: Put a prey counter on target creature. Activate only during your turn."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "destroy": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent",
+              "countersAtLeast": {
+                "kind": "prey",
+                "count": 1
+              }
+            }
+          }
+        }
+      ],
+      "text": "When Tetzimoc enters, destroy each creature your opponents control with a prey counter on it."
+    }
+  ]
+}

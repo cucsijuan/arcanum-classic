@@ -1,0 +1,49 @@
+{
+  "name": "Baffling End",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "maxManaValue": 3
+          },
+          "text": "target creature an opponent controls with mana value 3 or less"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "When this enchantment enters, exile target creature an opponent controls with mana value 3 or less."
+    },
+    {
+      "trigger": "leaves",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dinosaur",
+            "types": "Creature — Dinosaur",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          },
+          "for": "target"
+        }
+      ],
+      "text": "When this enchantment leaves the battlefield, target opponent creates a 3/3 green Dinosaur creature token with trample."
+    }
+  ]
+}

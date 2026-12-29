@@ -1,0 +1,63 @@
+{
+  "name": "Chandra's Defeat",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "creature"
+              ],
+              "colors": [
+                "R"
+              ]
+            },
+            {
+              "types": [
+                "planeswalker"
+              ],
+              "colors": [
+                "R"
+              ]
+            }
+          ]
+        },
+        "text": "target red creature or red planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "damage": 5,
+        "to": "target"
+      },
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Chandra"
+          }
+        },
+        "then": [
+          {
+            "mayPay": "Discard a card to draw a card?",
+            "cost": {
+              "discard": 1
+            },
+            "effects": [
+              {
+                "draw": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Chandra's Defeat deals 5 damage to target red creature or red planeswalker. If that permanent is a Chandra planeswalker, you may discard a card. If you do, draw a card."
+  }
+}

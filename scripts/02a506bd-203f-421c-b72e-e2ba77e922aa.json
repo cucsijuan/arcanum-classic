@@ -1,0 +1,26 @@
+{
+  "name": "Ruthless Sniper",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1} to put a -1/-1 counter on it?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "counters": 1,
+              "kind": "-1/-1",
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle or discard a card, you may pay {1}. If you do, put a -1/-1 counter on target creature."
+    }
+  ]
+}

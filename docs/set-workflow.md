@@ -198,6 +198,7 @@ Sets with scenes so far: ltr, hob, hoc, ltc.
      A card's score is its win rate in the archetype, plus a synergy bonus for how much more the archetype's stronger players
      play it than the neighboring two-color archetypes that share a color with it. Cards that the neighbors play much more are
      left out. A creature type that the archetype's decks play heavily is its tribe: its creatures and the cards naming it get a bonus.
+     `tools/build_archetype_decks.py` skips tokens that share a card's name.
   A set without 17Lands public data (m19, ori, m10; step 7 comes first, since an old set can have public data after all) gets its decks from a ratings file made by hand (a JSON object of card name
   to rating, from draftsim.com pick orders for m19 and ori; m10 uses an expert review's per-color pick order), passed with
   `--ratings <json> --archetypes WU,UB,... --source <text>`. `--max-color N --max-colorless N` of `tools/build_archetype_decks.py` limit the copies of one color's cards and of colorless cards, so a pair's deck really plays both colors (16 and 10 were used for som, mbs and roe). For a set without public data or pick order, the ratings can come from the bot-draft grades in `ratings/<code>.json`, ranked by win rate (shrunk toward the mean for cards with few games). Its theme file, `tools/themes/<code>.json` (archetype -> note, card text

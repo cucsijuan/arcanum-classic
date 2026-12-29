@@ -1,0 +1,36 @@
+{
+  "name": "Wolf Strike",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "you",
+        "text": "target creature you control"
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "if": "itsNight",
+        "then": [
+          {
+            "pump": [
+              2,
+              0
+            ],
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "bite": "target",
+        "to": "target2"
+      }
+    ],
+    "text": "Target creature you control gets +2/+0 until end of turn if it's night. Then it deals damage equal to its power to target creature you don't control."
+  }
+}

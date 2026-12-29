@@ -1,0 +1,51 @@
+{
+  "name": "Expel from Orazca",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "if": "citysBlessing",
+        "then": [
+          {
+            "chooseEffect": [
+              {
+                "text": "Return it to its owner's hand",
+                "effects": [
+                  {
+                    "bounce": "target"
+                  }
+                ]
+              },
+              {
+                "text": "Put it on top of its owner's library",
+                "effects": [
+                  {
+                    "toLibrary": "target",
+                    "top": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "else": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Return target nonland permanent to its owner's hand. If you have the city's blessing, you may put that permanent on top of its owner's library instead."
+  }
+}

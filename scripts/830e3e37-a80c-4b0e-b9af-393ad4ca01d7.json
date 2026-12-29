@@ -1,0 +1,73 @@
+{
+  "name": "Faithbound Judge // Sinner's Judgment",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "not": {
+          "atLeast": {
+            "counters": "judgment"
+          },
+          "value": 3
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "judgment"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if this creature has two or fewer judgment counters on it, put a judgment counter on it."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can attack as though it didn't have defender"
+        ],
+        "while": {
+          "atLeast": {
+            "counters": "judgment"
+          },
+          "value": 3
+        }
+      },
+      "text": "As long as this creature has three or more judgment counters on it, it can attack as though it didn't have defender."
+    }
+  ],
+  "back": {
+    "aura": "player",
+    "abilities": [
+      {
+        "trigger": "upkeep",
+        "effects": [
+          {
+            "counters": 1,
+            "what": "self",
+            "kind": "judgment"
+          },
+          {
+            "if": {
+              "atLeast": {
+                "counters": "judgment"
+              },
+              "value": 3
+            },
+            "then": [
+              {
+                "loseGame": true,
+                "who": "enchantedPlayer"
+              }
+            ]
+          }
+        ],
+        "text": "At the beginning of your upkeep, put a judgment counter on this Aura. Then if there are three or more judgment counters on it, enchanted player loses the game."
+      }
+    ]
+  }
+}

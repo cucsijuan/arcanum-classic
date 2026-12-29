@@ -1,0 +1,37 @@
+{
+  "name": "Cemetery Prowler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {},
+          "oneFromAnyGraveyard": true,
+          "linked": true
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, exile a card from a graveyard."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {},
+          "oneFromAnyGraveyard": true,
+          "linked": true
+        }
+      ],
+      "text": "Whenever this creature enters or attacks, exile a card from a graveyard."
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "sharesCardTypeWithExiledWithSource": true
+        },
+        "amount": 1,
+        "perTypeSharedWithExiled": true
+      },
+      "text": "Spells you cast cost {1} less to cast for each card type they share with cards exiled with this creature."
+    }
+  ]
+}

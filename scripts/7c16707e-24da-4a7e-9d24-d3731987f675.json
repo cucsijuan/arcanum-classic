@@ -1,0 +1,60 @@
+{
+  "name": "Edifice of Authority",
+  "abilities": [
+    {
+      "cost": "{1}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't attack"
+          ]
+        },
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "brick"
+        }
+      ],
+      "text": "{1}, {T}: Target creature can't attack this turn. Put a brick counter on this artifact."
+    },
+    {
+      "cost": "{1}, {T}",
+      "activateIf": {
+        "atLeast": {
+          "counters": "brick"
+        },
+        "value": 3
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        },
+        {
+          "cantActivateThisTurn": "target",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "{1}, {T}: Until your next turn, target creature can't attack or block and its activated abilities can't be activated. Activate only if there are three or more brick counters on this artifact."
+    }
+  ]
+}

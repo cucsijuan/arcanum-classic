@@ -1,0 +1,34 @@
+{
+  "name": "Malevolent Hermit // Benevolent Geist",
+  "abilities": [
+    {
+      "cost": "{U}, sacrifice",
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature spell"
+        }
+      ],
+      "effects": [
+        {
+          "counter": "target",
+          "unlessPays": 3
+        }
+      ],
+      "text": "{U}, Sacrifice this creature: Counter target noncreature spell unless its controller pays {3}."
+    }
+  ],
+  "back": {
+    "yourMatchingSpellsCantBeCountered": {
+      "not": [
+        "creature"
+      ]
+    }
+  }
+}

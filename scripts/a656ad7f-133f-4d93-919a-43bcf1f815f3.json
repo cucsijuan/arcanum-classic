@@ -1,0 +1,58 @@
+{
+  "name": "Profane Procession // Tomb of the Dusk Rose",
+  "abilities": [
+    {
+      "cost": "{3}{W}{B}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "if": {
+            "atLeast": {
+              "cardsExiledWithSource": {}
+            },
+            "value": 3
+          },
+          "then": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "{3}{W}{B}: Exile target creature. Then if there are three or more cards exiled with Profane Procession, transform it."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "effects": [
+          {
+            "addManaAnyColor": 1
+          }
+        ],
+        "text": "{T}: Add one mana of any color."
+      },
+      {
+        "cost": "{2}{W}{B}, {T}",
+        "effects": [
+          {
+            "putExiledWithThis": {
+              "types": [
+                "creature"
+              ]
+            },
+            "required": true
+          }
+        ],
+        "text": "{2}{W}{B}, {T}: Put a creature card exiled with this permanent onto the battlefield under your control."
+      }
+    ]
+  }
+}

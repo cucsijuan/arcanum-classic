@@ -1,0 +1,27 @@
+{
+  "name": "Curse of Shaken Faith",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "enchantedPlayerCastsSpell",
+      "notFirstOfTurn": true,
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever enchanted player casts a spell other than the first spell they cast each turn or copies a spell, this Aura deals 2 damage to them."
+    },
+    {
+      "trigger": "enchantedPlayerCopiesSpell",
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever enchanted player casts a spell other than the first spell they cast each turn or copies a spell, this Aura deals 2 damage to them."
+    }
+  ]
+}

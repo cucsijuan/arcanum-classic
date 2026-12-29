@@ -1,0 +1,30 @@
+{
+  "name": "Vizier of the Anointed",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "creature"
+            ],
+            "hasEmbalmOrEternalize": true
+          },
+          "to": "graveyard",
+          "optional": true
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a creature card with eternalize or embalm, put that card into your graveyard, then shuffle."
+    },
+    {
+      "trigger": "youActivateEmbalmOrEternalize",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever you activate an eternalize or embalm ability, draw a card."
+    }
+  ]
+}

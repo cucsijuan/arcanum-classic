@@ -1,0 +1,48 @@
+{
+  "name": "Component Collector",
+  "becomesDayAsItEnters": true,
+  "abilities": [
+    {
+      "trigger": "dayNightChanges",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Tap it",
+              "effects": [
+                {
+                  "tap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Untap it",
+              "effects": [
+                {
+                  "untap": "target"
+                }
+              ]
+            },
+            {
+              "text": "Neither",
+              "effects": []
+            }
+          ]
+        }
+      ],
+      "text": "Whenever day becomes night or night becomes day, you may tap or untap target nonland permanent."
+    }
+  ]
+}

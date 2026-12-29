@@ -1,0 +1,36 @@
+{
+  "name": "Elaborate Firecannon",
+  "doesntUntap": true,
+  "abilities": [
+    {
+      "cost": "{4}, {T}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 2,
+          "to": "target"
+        }
+      ],
+      "text": "{4}, {T}: This artifact deals 2 damage to any target."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "mayPay": "Discard a card to untap this artifact?",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "untap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you may discard a card. If you do, untap this artifact."
+    }
+  ]
+}

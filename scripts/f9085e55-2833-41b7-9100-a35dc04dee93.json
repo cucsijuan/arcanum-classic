@@ -1,0 +1,65 @@
+{
+  "name": "Thaumatic Compass // Spires of Orazca",
+  "abilities": [
+    {
+      "cost": "{3}, {T}",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "land"
+            ],
+            "supertype": "basic"
+          },
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "{3}, {T}: Search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "control": {
+          "types": [
+            "land"
+          ]
+        },
+        "count": 7
+      },
+      "effects": [
+        {
+          "transform": "self"
+        }
+      ],
+      "text": "At the beginning of your end step, if you control seven or more lands, transform this artifact."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "{T}",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "opponent",
+            "filter": {
+              "attacking": true
+            },
+            "text": "target attacking creature an opponent controls"
+          }
+        ],
+        "effects": [
+          {
+            "untap": "target"
+          },
+          {
+            "removeFromCombat": "target"
+          }
+        ],
+        "text": "{T}: Untap target attacking creature an opponent controls and remove it from combat."
+      }
+    ],
+    "tapForMana": "{C}"
+  }
+}

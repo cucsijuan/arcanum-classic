@@ -1,0 +1,49 @@
+{
+  "name": "Light Up the Night",
+  "flashback": "{3}{R}",
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ]
+          }
+        },
+        "then": [
+          {
+            "damage": {
+              "sum": [
+                "X",
+                1
+              ]
+            },
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": "X",
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Light Up the Night deals X damage to any target. It deals X plus 1 damage instead if that target is a creature or planeswalker."
+  },
+  "flashbackExtra": {
+    "removeCountersX": true,
+    "removeCountersFrom": {
+      "types": [
+        "planeswalker"
+      ]
+    },
+    "removeCountersKind": "loyalty"
+  }
+}

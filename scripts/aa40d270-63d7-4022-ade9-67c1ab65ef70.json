@@ -1,0 +1,35 @@
+{
+  "name": "Dreamshackle Geist",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "chooseUpTo": 1,
+      "modes": [
+        {
+          "text": "Tap target creature.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "tap": "target"
+            }
+          ]
+        },
+        {
+          "text": "Target creature doesn't untap during its controller's next untap step.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "skipNextUntap": "target"
+            }
+          ]
+        }
+      ],
+      "effects": [],
+      "text": "At the beginning of combat on your turn, choose up to one —"
+    }
+  ]
+}

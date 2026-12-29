@@ -1,0 +1,46 @@
+{
+  "name": "Retrieve",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "up to one target creature card from your graveyard"
+      },
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ],
+          "not": [
+            "creature"
+          ]
+        },
+        "text": "up to one target noncreature permanent card from your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "eachTarget"
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Return up to one target creature card and up to one target noncreature permanent card from your graveyard to your hand. Exile Retrieve."
+  }
+}

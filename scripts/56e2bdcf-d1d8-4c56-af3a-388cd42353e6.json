@@ -1,0 +1,38 @@
+{
+  "name": "Forerunner of the Heralds",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a Merfolk card?",
+          "effects": [
+            {
+              "search": {
+                "subtype": "Merfolk"
+              },
+              "to": "top",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a Merfolk card, reveal it, then shuffle and put that card on top."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Merfolk",
+        "controller": "you",
+        "other": true
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever another Merfolk you control enters, put a +1/+1 counter on this creature."
+    }
+  ]
+}

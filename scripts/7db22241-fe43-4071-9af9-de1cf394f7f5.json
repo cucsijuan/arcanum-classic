@@ -1,0 +1,44 @@
+{
+  "name": "Refuse // Cooperate",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "spell"
+        ],
+        "effects": [
+          {
+            "damage": {
+              "manaValue": "target"
+            },
+            "to": "targetController"
+          }
+        ],
+        "text": "Refuse deals damage to target spell's controller equal to that spell's mana value."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "spell",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            },
+            "text": "target instant or sorcery spell"
+          }
+        ],
+        "effects": [
+          {
+            "copySpell": "target"
+          }
+        ],
+        "text": "Copy target instant or sorcery spell. You may choose new targets for the copy."
+      }
+    }
+  ]
+}

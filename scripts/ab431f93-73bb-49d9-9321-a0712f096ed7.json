@@ -1,0 +1,40 @@
+{
+  "name": "Slaughter Specialist",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          },
+          "for": "opponents"
+        }
+      ],
+      "text": "When this creature enters, each opponent creates a 1/1 white Human creature token."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "opponent"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature an opponent controls dies, put a +1/+1 counter on this creature."
+    }
+  ]
+}

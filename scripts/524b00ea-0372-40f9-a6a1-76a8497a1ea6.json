@@ -1,0 +1,60 @@
+{
+  "name": "Nicol Bolas, the Deceiver",
+  "abilities": [
+    {
+      "cost": "+3",
+      "effects": [
+        {
+          "unless": "opponents",
+          "options": [
+            {
+              "sacrifice": {
+                "not": [
+                  "land"
+                ]
+              }
+            },
+            {
+              "discard": 1
+            }
+          ],
+          "otherwise": [
+            {
+              "loseLife": 3,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "+3: Each opponent loses 3 life unless that player sacrifices a nonland permanent of their choice or discards a card."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "−3: Destroy target creature. Draw a card."
+    },
+    {
+      "cost": "-11",
+      "effects": [
+        {
+          "damage": 7,
+          "to": "opponents"
+        },
+        {
+          "draw": 7
+        }
+      ],
+      "text": "−11: Nicol Bolas deals 7 damage to each opponent. You draw seven cards."
+    }
+  ]
+}

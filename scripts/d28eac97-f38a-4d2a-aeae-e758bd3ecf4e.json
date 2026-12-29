@@ -1,0 +1,21 @@
+{
+  "name": "Markov Purifier",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "gainedLife",
+      "effects": [
+        {
+          "mayPay": "Pay {2} to draw a card?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you gained life this turn, you may pay {2}. If you do, draw a card."
+    }
+  ]
+}

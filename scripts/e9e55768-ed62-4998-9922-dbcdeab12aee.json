@@ -1,0 +1,56 @@
+{
+  "name": "March of the Drowned",
+  "spell": {
+    "text": "Choose one — • Return target creature card from your graveyard to your hand. • Return two target Pirate cards from your graveyard to your hand.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Return target creature card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "text": "target creature card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Return two target Pirate cards from your graveyard to your hand.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "subtype": "Pirate"
+            },
+            "text": "two target Pirate cards from your graveyard"
+          },
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "subtype": "Pirate"
+            },
+            "text": "two target Pirate cards from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "eachTarget"
+          }
+        ]
+      }
+    ]
+  }
+}

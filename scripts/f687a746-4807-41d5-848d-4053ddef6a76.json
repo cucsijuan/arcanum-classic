@@ -1,0 +1,25 @@
+{
+  "name": "Moorland Rescuer",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "returnWithTotalPower": {
+            "types": [
+              "creature"
+            ],
+            "other": true
+          },
+          "atMost": {
+            "power": "self"
+          }
+        },
+        {
+          "exile": "self"
+        }
+      ],
+      "text": "When this creature dies, return any number of other creature cards with total power X or less from your graveyard to the battlefield, where X is this creature's power. Exile this card."
+    }
+  ]
+}

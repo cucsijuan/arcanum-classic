@@ -1,0 +1,38 @@
+{
+  "name": "Azor, the Lawbringer",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "cantCastDuringNextTurn": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "who": "opponents"
+        }
+      ],
+      "text": "When Azor enters, each opponent can't cast instant or sorcery spells during that player's next turn."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "mayPayX": "Pay {X}{W}{U}{U} to gain X life and draw X cards?",
+          "plus": "{W}{U}{U}",
+          "effects": [
+            {
+              "gainLife": "X"
+            },
+            {
+              "draw": "X"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Azor attacks, you may pay {X}{W}{U}{U}. If you do, you gain X life and draw X cards."
+    }
+  ]
+}

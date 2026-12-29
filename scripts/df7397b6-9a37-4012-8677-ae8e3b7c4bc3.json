@@ -1,0 +1,52 @@
+{
+  "name": "Sawblade Slinger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseUpTo": 1,
+      "modes": [
+        {
+          "text": "Destroy target artifact an opponent controls.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "opponent",
+              "filter": {
+                "types": [
+                  "artifact"
+                ]
+              },
+              "text": "target artifact an opponent controls"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "This creature fights target Zombie an opponent controls.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "opponent",
+              "filter": {
+                "subtype": "Zombie"
+              },
+              "text": "target Zombie an opponent controls"
+            }
+          ],
+          "effects": [
+            {
+              "fight": "self",
+              "with": "target"
+            }
+          ]
+        }
+      ],
+      "effects": [],
+      "text": "When this creature enters, choose up to one —"
+    }
+  ]
+}

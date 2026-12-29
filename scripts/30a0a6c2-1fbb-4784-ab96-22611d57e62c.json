@@ -1,0 +1,34 @@
+{
+  "name": "Torment of Hailfire",
+  "spell": {
+    "effects": [
+      {
+        "repeat": "X",
+        "effects": [
+          {
+            "unless": "opponents",
+            "options": [
+              {
+                "sacrifice": {
+                  "not": [
+                    "land"
+                  ]
+                }
+              },
+              {
+                "discard": 1
+              }
+            ],
+            "otherwise": [
+              {
+                "loseLife": 3,
+                "who": "triggeredPlayer"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Repeat the following process X times. Each opponent loses 3 life unless that player sacrifices a nonland permanent of their choice or discards a card."
+  }
+}

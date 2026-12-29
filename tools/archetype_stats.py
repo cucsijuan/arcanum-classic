@@ -39,8 +39,11 @@ def summarize(args):
         deck = [col["deck_" + n] for n in names]
         hand = [col["opening_hand_" + n] for n in names]
         drawn = [col["drawn_" + n] for n in names]
-        i_colors, i_won, i_bucket = col["main_colors"], col["won"], col["user_game_win_rate_bucket"]
+        i_colors, i_won, i_bucket = col["main_colors"], col["won"], next(
+            i for h, i in col.items() if h.endswith(("user_game_win_rate_bucket", "user_win_rate_bucket")))  # the oldest files name it without "game", after an archive header
         for row in reader:
+            if len(row) < len(head):
+                continue  # the padding at the end of the oldest files, which are archives
             colors = row[i_colors]
             if len(colors) not in (2, 3):
                 continue

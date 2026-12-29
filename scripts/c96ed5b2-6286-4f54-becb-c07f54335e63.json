@@ -1,0 +1,47 @@
+{
+  "name": "Haunting Imitation",
+  "spell": {
+    "effects": [
+      {
+        "revealTopOf": "everyone"
+      },
+      {
+        "if": {
+          "atLeast": {
+            "found": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "copy": "found",
+            "each": true,
+            "onlyMatching": {
+              "types": [
+                "creature"
+              ]
+            },
+            "setPower": 1,
+            "setToughness": 1,
+            "addSubtypes": [
+              "Spirit"
+            ],
+            "addKeywords": [
+              "Flying"
+            ]
+          }
+        ],
+        "else": [
+          {
+            "thisSpellToHand": true
+          }
+        ]
+      }
+    ],
+    "text": "Each player reveals the top card of their library. For each creature card revealed this way, create a token that's a copy of that card, except it's 1/1, it's a Spirit in addition to its other types, and it has flying. If no creature cards were revealed this way, return Haunting Imitation to its owner's hand."
+  }
+}

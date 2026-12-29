@@ -1,0 +1,33 @@
+{
+  "name": "Synchronized Strike",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "untap": "eachTarget"
+      },
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "eachTarget"
+      }
+    ],
+    "text": "Untap up to two target creatures. They each get +2/+2 until end of turn."
+  }
+}

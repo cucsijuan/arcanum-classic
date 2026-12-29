@@ -1,0 +1,49 @@
+{
+  "name": "Forerunner of the Empire",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "may": "Search your library for a Dinosaur card?",
+          "effects": [
+            {
+              "search": {
+                "subtype": "Dinosaur"
+              },
+              "to": "top",
+              "reveal": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may search your library for a Dinosaur card, reveal it, then shuffle and put that card on top."
+    },
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "subtype": "Dinosaur",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Have it deal 1 damage to each creature?",
+          "effects": [
+            {
+              "damage": 1,
+              "to": {
+                "each": {
+                  "controller": "any",
+                  "types": [
+                    "creature"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a Dinosaur you control enters, you may have this creature deal 1 damage to each creature."
+    }
+  ]
+}

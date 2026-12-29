@@ -1,0 +1,32 @@
+{
+  "name": "Dire Fleet Poisoner",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Pirate",
+            "attacking": true
+          },
+          "text": "target attacking Pirate you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "target",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "When this creature enters, target attacking Pirate you control gets +1/+1 and gains deathtouch until end of turn."
+    }
+  ]
+}

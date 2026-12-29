@@ -1,0 +1,52 @@
+{
+  "name": "Aquatic Incursion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Merfolk",
+            "types": "Creature — Merfolk",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "U"
+            ],
+            "keywords": [
+              "Hexproof"
+            ]
+          }
+        }
+      ],
+      "text": "When this enchantment enters, create two 1/1 blue Merfolk creature tokens with hexproof."
+    },
+    {
+      "cost": "{3}{U}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "Merfolk"
+          },
+          "text": "target Merfolk"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "{3}{U}: Target Merfolk can't be blocked this turn."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Dorothea, Vengeful Victim // Dorothea's Retribution",
+  "abilities": [
+    {
+      "trigger": "attacksOrBlocks",
+      "effects": [
+        {
+          "atEndOfCombat": true,
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When Dorothea attacks or blocks, sacrifice it at end of combat."
+    }
+  ],
+  "back": {
+    "aura": "creature",
+    "abilities": [
+      {
+        "static": {
+          "affects": "enchanted",
+          "pump": [
+            0,
+            0
+          ],
+          "grants": [
+            {
+              "trigger": "attacks",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Spirit",
+                    "types": "Creature — Spirit",
+                    "power": 4,
+                    "toughness": 4,
+                    "colors": [
+                      "W"
+                    ],
+                    "keywords": [
+                      "Flying"
+                    ]
+                  },
+                  "tapped": true,
+                  "attacking": true,
+                  "sacrificeAtEndOfCombat": true
+                }
+              ],
+              "text": "Whenever this creature attacks, create a 4/4 white Spirit creature token with flying that's tapped and attacking. Sacrifice that token at end of combat."
+            }
+          ]
+        },
+        "text": "Enchanted creature has \"Whenever this creature attacks, create a 4/4 white Spirit creature token with flying that's tapped and attacking. Sacrifice that token at end of combat.\""
+      }
+    ]
+  }
+}

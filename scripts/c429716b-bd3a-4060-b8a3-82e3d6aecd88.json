@@ -1,0 +1,46 @@
+{
+  "name": "Sand Strangler",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "not": {
+          "all": [
+            {
+              "not": {
+                "control": {
+                  "subtype": "Desert"
+                }
+              }
+            },
+            {
+              "not": {
+                "atLeast": {
+                  "graveyard": {
+                    "subtype": "Desert"
+                  }
+                },
+                "value": 1
+              }
+            }
+          ]
+        }
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Have it deal 3 damage to the target?",
+          "effects": [
+            {
+              "damage": 3,
+              "to": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, if you control a Desert or there is a Desert card in your graveyard, you may have this creature deal 3 damage to target creature."
+    }
+  ]
+}

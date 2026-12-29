@@ -1,0 +1,55 @@
+{
+  "name": "Cemetery Gatekeeper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileFromGraveyardChosen": {},
+          "oneFromAnyGraveyard": true,
+          "linked": true
+        }
+      ],
+      "text": "When this creature enters, exile a card from a graveyard."
+    },
+    {
+      "trigger": "youPlayLand",
+      "filter": {
+        "sharesCardTypeWithExiledWithSource": true
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "you"
+        }
+      ],
+      "text": "Whenever a player plays a land or casts a spell, if it shares a card type with the exiled card, this creature deals 2 damage to that player."
+    },
+    {
+      "trigger": "opponentPlaysLand",
+      "filter": {
+        "sharesCardTypeWithExiledWithSource": true
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player plays a land or casts a spell, if it shares a card type with the exiled card, this creature deals 2 damage to that player."
+    },
+    {
+      "trigger": "anyPlayerCastsSpell",
+      "filter": {
+        "sharesCardTypeWithExiledWithSource": true
+      },
+      "effects": [
+        {
+          "damage": 2,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever a player plays a land or casts a spell, if it shares a card type with the exiled card, this creature deals 2 damage to that player."
+    }
+  ]
+}

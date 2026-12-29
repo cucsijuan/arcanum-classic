@@ -1,0 +1,69 @@
+{
+  "name": "Huatli, Dinosaur Knight",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "subtype": "Dinosaur"
+          },
+          "text": "up to one target Dinosaur you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "+2: Put two +1/+1 counters on up to one target Dinosaur you control."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Dinosaur"
+          },
+          "text": "target Dinosaur you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "bite": "target",
+          "to": "target2"
+        }
+      ],
+      "text": "−3: Target Dinosaur you control deals damage equal to its power to target creature you don't control."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "pump": [
+            4,
+            4
+          ],
+          "what": {
+            "each": {
+              "subtype": "Dinosaur",
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "−7: Dinosaurs you control get +4/+4 until end of turn."
+    }
+  ]
+}

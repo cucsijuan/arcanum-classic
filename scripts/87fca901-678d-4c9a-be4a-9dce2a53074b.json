@@ -1,0 +1,68 @@
+{
+  "name": "Driven // Despair",
+  "split": [
+    {
+      "spell": {
+        "effects": [
+          {
+            "become": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Trample"
+            ],
+            "abilities": [
+              {
+                "trigger": "combatDamageToPlayer",
+                "effects": [
+                  {
+                    "draw": 1
+                  }
+                ],
+                "text": "Whenever this creature deals combat damage to a player, draw a card."
+              }
+            ]
+          }
+        ],
+        "text": "Until end of turn, creatures you control gain trample and \"Whenever this creature deals combat damage to a player, draw a card.\""
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "become": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Menace"
+            ],
+            "abilities": [
+              {
+                "trigger": "combatDamageToPlayer",
+                "effects": [
+                  {
+                    "discard": 1,
+                    "who": "triggeredPlayer"
+                  }
+                ],
+                "text": "Whenever this creature deals combat damage to a player, that player discards a card."
+              }
+            ]
+          }
+        ],
+        "text": "Until end of turn, creatures you control gain menace and \"Whenever this creature deals combat damage to a player, that player discards a card.\""
+      }
+    }
+  ]
+}

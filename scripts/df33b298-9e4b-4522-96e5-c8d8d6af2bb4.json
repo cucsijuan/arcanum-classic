@@ -1,0 +1,38 @@
+{
+  "name": "Unnatural Moonrise",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "itBecomes": "night"
+      },
+      {
+        "pump": [
+          1,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Trample"
+        ]
+      },
+      {
+        "become": "target",
+        "abilities": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "draw": 1
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, draw a card."
+          }
+        ]
+      }
+    ],
+    "text": "It becomes night. Until end of turn, target creature gets +1/+0 and gains trample and \"Whenever this creature deals combat damage to a player, draw a card.\""
+  }
+}

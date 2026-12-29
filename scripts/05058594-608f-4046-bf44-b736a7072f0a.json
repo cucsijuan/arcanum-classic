@@ -1,0 +1,32 @@
+{
+  "name": "Bishop of Rebirth",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target creature card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return it to the battlefield?",
+          "effects": [
+            {
+              "reanimate": "target"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may return target creature card with mana value 3 or less from your graveyard to the battlefield."
+    }
+  ]
+}

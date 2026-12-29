@@ -1,0 +1,34 @@
+{
+  "name": "Torment of Scarabs",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "eachUpkeep",
+      "when": "enchantedPlayersTurn",
+      "effects": [
+        {
+          "unless": "activePlayer",
+          "options": [
+            {
+              "sacrifice": {
+                "not": [
+                  "land"
+                ]
+              }
+            },
+            {
+              "discard": 1
+            }
+          ],
+          "otherwise": [
+            {
+              "loseLife": 3,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of enchanted player's upkeep, that player loses 3 life unless they sacrifice a nonland permanent of their choice or discard a card."
+    }
+  ]
+}

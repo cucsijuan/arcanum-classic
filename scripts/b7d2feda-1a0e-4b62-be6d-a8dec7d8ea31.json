@@ -1,0 +1,35 @@
+{
+  "name": "Groom's Finery",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +2/+0. It gets an additional +0/+2 and has deathtouch as long as an Equipment named Bride's Gown is attached to a creature you control."
+    },
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          2
+        ],
+        "keywords": [
+          "Deathtouch"
+        ],
+        "while": {
+          "control": {
+            "subtype": "Equipment",
+            "name": "Bride's Gown",
+            "controller": "any",
+            "attachedToYours": true
+          }
+        }
+      }
+    }
+  ]
+}

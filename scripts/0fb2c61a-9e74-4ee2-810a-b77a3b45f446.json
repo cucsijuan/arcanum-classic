@@ -1,0 +1,46 @@
+{
+  "name": "Tomb Tyrant",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "subtype": "Zombie",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Zombies you control get +1/+1."
+    },
+    {
+      "cost": "{2}{B}, {T}, sacrificeAny:creature",
+      "activateIf": {
+        "all": [
+          "yourTurn",
+          {
+            "graveyard": 3,
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "subtype": "Zombie"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "reanimateRandom": 1,
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Zombie"
+          }
+        }
+      ],
+      "text": "{2}{B}, {T}, Sacrifice a creature: Return a Zombie creature card at random from your graveyard to the battlefield. Activate only during your turn and only if there are at least three Zombie creature cards in your graveyard."
+    }
+  ]
+}

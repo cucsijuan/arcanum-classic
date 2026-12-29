@@ -1,0 +1,119 @@
+{
+  "name": "Jerren, Corrupted Bishop // Ormendahl, the Corrupter",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "loseLife": 1
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Jerren enters or another nontoken Human you control dies, you lose 1 life and create a 1/1 white Human creature token."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "subtype": "Human",
+        "token": false,
+        "other": true,
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "loseLife": 1
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Human",
+            "types": "Creature — Human",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever Jerren enters or another nontoken Human you control dies, you lose 1 life and create a 1/1 white Human creature token."
+    },
+    {
+      "cost": "{2}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "subtype": "Human"
+          },
+          "text": "target Human you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "{2}: Target Human you control gains lifelink until end of turn."
+    },
+    {
+      "trigger": "endStep",
+      "if": {
+        "all": [
+          {
+            "life": 13
+          },
+          {
+            "not": {
+              "life": 14
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {4}{B}{B} to transform it?",
+          "mana": "{4}{B}{B}",
+          "effects": [
+            {
+              "transform": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if you have exactly 13 life, you may pay {4}{B}{B}. If you do, transform Jerren."
+    }
+  ],
+  "back": {
+    "abilities": [
+      {
+        "cost": "sacrifice:creature",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Sacrifice another creature: Draw a card."
+      }
+    ]
+  }
+}
