@@ -1,0 +1,42 @@
+{
+  "name": "Farideh's Fireball",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creatureOrPlaneswalker",
+        "controller": "any",
+        "text": "target creature or planeswalker"
+      }
+    ],
+    "effects": [
+      {
+        "damage": 5,
+        "to": "target"
+      },
+      {
+        "rollDie": 20,
+        "table": [
+          {
+            "max": 9,
+            "effects": [
+              {
+                "damage": 2,
+                "to": "everyone"
+              }
+            ]
+          },
+          {
+            "min": 10,
+            "effects": [
+              {
+                "damage": 2,
+                "to": "opponents"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Farideh's Fireball deals 5 damage to target creature or planeswalker. Roll a d20."
+  }
+}

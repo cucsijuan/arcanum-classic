@@ -1,0 +1,374 @@
+[
+  {
+    "name": "Lost Mine of Phandelver",
+    "image": "1a9f4382-38fc-4fc7-b177-dc6e643738c2",
+    "rooms": [
+      {
+        "name": "Cave Entrance",
+        "text": "Scry 1.",
+        "leadsTo": [
+          "Goblin Lair",
+          "Mine Tunnels"
+        ],
+        "effects": [
+          {
+            "scry": 1
+          }
+        ]
+      },
+      {
+        "name": "Goblin Lair",
+        "text": "Create a 1/1 red Goblin creature token.",
+        "leadsTo": [
+          "Storeroom",
+          "Dark Pool"
+        ],
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Goblin",
+              "types": "Creature — Goblin",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "R"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mine Tunnels",
+        "text": "Create a Treasure token.",
+        "leadsTo": [
+          "Dark Pool",
+          "Fungi Cavern"
+        ],
+        "effects": [
+          {
+            "tokens": 1,
+            "token": "Treasure"
+          }
+        ]
+      },
+      {
+        "name": "Storeroom",
+        "text": "Put a +1/+1 counter on target creature.",
+        "leadsTo": [
+          "Temple of Dumathoin"
+        ],
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "counters": 1,
+            "what": "target"
+          }
+        ]
+      },
+      {
+        "name": "Dark Pool",
+        "text": "Each opponent loses 1 life and you gain 1 life.",
+        "leadsTo": [
+          "Temple of Dumathoin"
+        ],
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "opponents"
+          },
+          {
+            "gainLife": 1
+          }
+        ]
+      },
+      {
+        "name": "Fungi Cavern",
+        "text": "Target creature gets -4/-0 until your next turn.",
+        "leadsTo": [
+          "Temple of Dumathoin"
+        ],
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              -4,
+              0
+            ],
+            "what": "target",
+            "untilYourNextTurn": true
+          }
+        ]
+      },
+      {
+        "name": "Temple of Dumathoin",
+        "text": "Draw a card.",
+        "effects": [
+          {
+            "draw": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dungeon of the Mad Mage",
+    "image": "0202cf00-cbdd-499f-809d-cb0b8c085550",
+    "rooms": [
+      {
+        "name": "Yawning Portal",
+        "text": "You gain 1 life.",
+        "leadsTo": [
+          "Dungeon Level"
+        ],
+        "effects": [
+          {
+            "gainLife": 1
+          }
+        ]
+      },
+      {
+        "name": "Dungeon Level",
+        "text": "Scry 1.",
+        "leadsTo": [
+          "Goblin Bazaar",
+          "Twisted Caverns"
+        ],
+        "effects": [
+          {
+            "scry": 1
+          }
+        ]
+      },
+      {
+        "name": "Goblin Bazaar",
+        "text": "Create a Treasure token.",
+        "leadsTo": [
+          "Lost Level"
+        ],
+        "effects": [
+          {
+            "tokens": 1,
+            "token": "Treasure"
+          }
+        ]
+      },
+      {
+        "name": "Twisted Caverns",
+        "text": "Target creature can't attack until your next turn.",
+        "leadsTo": [
+          "Lost Level"
+        ],
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Can't attack"
+            ],
+            "untilYourNextTurn": true
+          }
+        ]
+      },
+      {
+        "name": "Lost Level",
+        "text": "Scry 2.",
+        "leadsTo": [
+          "Runestone Caverns",
+          "Muiral's Graveyard"
+        ],
+        "effects": [
+          {
+            "scry": 2
+          }
+        ]
+      },
+      {
+        "name": "Runestone Caverns",
+        "text": "Exile the top two cards of your library. You may play them.",
+        "leadsTo": [
+          "Deep Mines"
+        ],
+        "effects": [
+          {
+            "exileTop": 2
+          },
+          {
+            "playExiledNow": true
+          }
+        ]
+      },
+      {
+        "name": "Muiral's Graveyard",
+        "text": "Create two 1/1 black Skeleton creature tokens.",
+        "leadsTo": [
+          "Deep Mines"
+        ],
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Skeleton",
+              "types": "Creature — Skeleton",
+              "power": 1,
+              "toughness": 1,
+              "colors": [
+                "B"
+              ],
+              "keywords": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "Deep Mines",
+        "text": "Scry 3.",
+        "leadsTo": [
+          "Mad Wizard's Lair"
+        ],
+        "effects": [
+          {
+            "scry": 3
+          }
+        ]
+      },
+      {
+        "name": "Mad Wizard's Lair",
+        "text": "Draw three cards and reveal them. You may cast one of them without paying its mana cost.",
+        "effects": [
+          {
+            "draw": 3,
+            "reveal": true
+          },
+          {
+            "castFreeNow": "found"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tomb of Annihilation",
+    "image": "cd019600-9c91-4a23-a337-c50237aa2950",
+    "rooms": [
+      {
+        "name": "Trapped Entry",
+        "text": "Each player loses 1 life.",
+        "leadsTo": [
+          "Veils of Fear",
+          "Oubliette"
+        ],
+        "effects": [
+          {
+            "loseLife": 1,
+            "who": "everyone"
+          }
+        ]
+      },
+      {
+        "name": "Veils of Fear",
+        "text": "Each player loses 2 life unless they discard a card.",
+        "leadsTo": [
+          "Sandfall Cell"
+        ],
+        "effects": [
+          {
+            "unless": "everyone",
+            "options": [
+              {
+                "discard": 1
+              }
+            ],
+            "otherwise": [
+              {
+                "loseLife": 2,
+                "who": "triggeredPlayer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Oubliette",
+        "text": "Discard a card and sacrifice a creature, an artifact, and a land.",
+        "leadsTo": [
+          "Cradle of the Death God"
+        ],
+        "effects": [
+          {
+            "discard": 1,
+            "who": "you"
+          },
+          {
+            "sacrificeOneOfEach": [
+              "creature",
+              "artifact",
+              "land"
+            ],
+            "who": "you"
+          }
+        ]
+      },
+      {
+        "name": "Sandfall Cell",
+        "text": "Each player loses 2 life unless they sacrifice a creature, artifact, or land of their choice.",
+        "leadsTo": [
+          "Cradle of the Death God"
+        ],
+        "effects": [
+          {
+            "unless": "everyone",
+            "options": [
+              {
+                "sacrifice": {
+                  "types": [
+                    "creature",
+                    "artifact",
+                    "land"
+                  ]
+                }
+              }
+            ],
+            "otherwise": [
+              {
+                "loseLife": 2,
+                "who": "triggeredPlayer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cradle of the Death God",
+        "text": "Create The Atropal, a legendary 4/4 black God Horror creature token with deathtouch.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "The Atropal",
+              "types": "Legendary Creature — God Horror",
+              "power": 4,
+              "toughness": 4,
+              "colors": [
+                "B"
+              ],
+              "keywords": [
+                "Deathtouch"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
