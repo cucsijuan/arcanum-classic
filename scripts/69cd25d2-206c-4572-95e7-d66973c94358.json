@@ -1,0 +1,25 @@
+{
+  "name": "Dust Stalker",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "not": {
+          "control": {
+            "types": [
+              "creature"
+            ],
+            "colorless": true,
+            "other": true
+          }
+        }
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "At the beginning of each end step, if you control no other colorless creatures, return this creature to its owner's hand."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Cyclone Sire",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "may": "Put three +1/+1 counters on the target land and make it a creature?",
+          "effects": [
+            {
+              "counters": 3,
+              "what": "target"
+            },
+            {
+              "become": "target",
+              "power": 0,
+              "toughness": 0,
+              "addTypes": [
+                "creature"
+              ],
+              "addSubtypes": [
+                "Elemental"
+              ],
+              "keywords": [
+                "Haste"
+              ],
+              "permanent": true
+            }
+          ]
+        }
+      ],
+      "text": "When this creature dies, you may put three +1/+1 counters on target land you control. If you do, that land becomes a 0/0 Elemental creature with haste that's still a land."
+    }
+  ]
+}

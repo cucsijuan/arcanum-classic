@@ -1,0 +1,53 @@
+{
+  "name": "Press into Service",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one target creature to put a +1/+1 counter on"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one other target creature to put a +1/+1 counter on",
+        "distinctFrom": 0
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "text": "target creature to gain control of"
+      }
+    ],
+    "text": "Support 2.",
+    "effects": [
+      {
+        "counters": 1,
+        "what": "target"
+      },
+      {
+        "counters": 1,
+        "what": "target2"
+      },
+      {
+        "gainControl": "target3",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target3"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target3",
+        "keywords": [
+          "Haste"
+        ]
+      }
+    ]
+  }
+}

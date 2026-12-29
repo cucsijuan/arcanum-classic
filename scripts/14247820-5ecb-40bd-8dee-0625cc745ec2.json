@@ -1,0 +1,49 @@
+{
+  "name": "Nissa's Judgment",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one target creature"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one other target creature",
+        "distinctFrom": 0
+      },
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "optional": true,
+        "text": "up to one target creature an opponent controls"
+      }
+    ],
+    "text": "Support 2.",
+    "effects": [
+      {
+        "counters": 1,
+        "what": "target"
+      },
+      {
+        "counters": 1,
+        "what": "target2"
+      },
+      {
+        "bite": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "hasCounterKind": "+1/+1"
+          }
+        },
+        "to": "target3"
+      }
+    ]
+  }
+}

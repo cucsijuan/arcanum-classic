@@ -1,0 +1,92 @@
+{
+  "name": "Ondu Rising",
+  "spell": {
+    "effects": [
+      {
+        "emblem": "Ondu Rising",
+        "untilEndOfTurn": true,
+        "abilities": [
+          {
+            "trigger": "creatureAttacks",
+            "filter": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            },
+            "effects": [
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "triggered",
+                "keywords": [
+                  "Lifelink"
+                ]
+              }
+            ],
+            "text": "Whenever a creature attacks this turn, it gains lifelink until end of turn."
+          }
+        ]
+      }
+    ],
+    "text": "Whenever a creature attacks this turn, it gains lifelink until end of turn."
+  },
+  "awaken": "{4}{W}",
+  "awakened": {
+    "targets": [
+      "land:you"
+    ],
+    "effects": [
+      {
+        "emblem": "Ondu Rising",
+        "untilEndOfTurn": true,
+        "abilities": [
+          {
+            "trigger": "creatureAttacks",
+            "filter": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            },
+            "effects": [
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "triggered",
+                "keywords": [
+                  "Lifelink"
+                ]
+              }
+            ],
+            "text": "Whenever a creature attacks this turn, it gains lifelink until end of turn."
+          }
+        ]
+      },
+      {
+        "counters": 4,
+        "what": "target"
+      },
+      {
+        "become": "target",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Whenever a creature attacks this turn, it gains lifelink until end of turn. Put four +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

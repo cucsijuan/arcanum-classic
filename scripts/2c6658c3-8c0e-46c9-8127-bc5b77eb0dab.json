@@ -1,0 +1,46 @@
+{
+  "name": "Clutch of Currents",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      }
+    ],
+    "text": "Return target creature to its owner's hand."
+  },
+  "awaken": "{4}{U}",
+  "awakened": {
+    "targets": [
+      "creature",
+      "land:you"
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "counters": 3,
+        "what": "target2"
+      },
+      {
+        "become": "target2",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Return target creature to its owner's hand. Put three +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

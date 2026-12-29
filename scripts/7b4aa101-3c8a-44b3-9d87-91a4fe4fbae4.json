@@ -1,0 +1,46 @@
+{
+  "name": "Ruinous Path",
+  "spell": {
+    "targets": [
+      "creatureOrPlaneswalker"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      }
+    ],
+    "text": "Destroy target creature or planeswalker."
+  },
+  "awaken": "{5}{B}{B}",
+  "awakened": {
+    "targets": [
+      "creatureOrPlaneswalker",
+      "land:you"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "counters": 4,
+        "what": "target2"
+      },
+      {
+        "become": "target2",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Destroy target creature or planeswalker. Put four +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

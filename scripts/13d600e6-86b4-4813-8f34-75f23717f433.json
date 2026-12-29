@@ -1,0 +1,46 @@
+{
+  "name": "Scatter to the Winds",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      }
+    ],
+    "text": "Counter target spell."
+  },
+  "awaken": "{4}{U}{U}",
+  "awakened": {
+    "targets": [
+      "spell",
+      "land:you"
+    ],
+    "effects": [
+      {
+        "counter": "target"
+      },
+      {
+        "counters": 3,
+        "what": "target2"
+      },
+      {
+        "become": "target2",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Counter target spell. Put three +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

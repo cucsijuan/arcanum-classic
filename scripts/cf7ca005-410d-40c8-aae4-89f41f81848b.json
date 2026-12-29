@@ -1,0 +1,39 @@
+{
+  "name": "Hedron Blade",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +1/+1."
+    },
+    {
+      "trigger": "equippedBlockedByCreature",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "colorless": true
+      },
+      "batched": true,
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "attached",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature becomes blocked by one or more colorless creatures, it gains deathtouch until end of turn."
+    }
+  ]
+}

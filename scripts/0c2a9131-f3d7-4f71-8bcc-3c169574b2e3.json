@@ -1,0 +1,66 @@
+{
+  "name": "Chandra, Flamecaller",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Elemental",
+            "types": "Creature — Elemental",
+            "power": 3,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Haste"
+            ]
+          }
+        },
+        {
+          "atNextEndStepAbout": "created",
+          "effects": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "+1: Create two 3/1 red Elemental creature tokens with haste. Exile them at the beginning of the next end step."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "discardHand": "you"
+        },
+        {
+          "draw": {
+            "discarded": {},
+            "offset": 1
+          }
+        }
+      ],
+      "text": "0: Discard all the cards in your hand, then draw that many cards plus one."
+    },
+    {
+      "cost": "-X",
+      "effects": [
+        {
+          "damage": "X",
+          "to": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "−X: Chandra deals X damage to each creature."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Akoum Stonewaker",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "mayPay": "Pay {2}{R} to create a 3/1 Elemental?",
+          "mana": "{2}{R}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Elemental",
+                "types": "Creature — Elemental",
+                "power": 3,
+                "toughness": 1,
+                "colors": [
+                  "R"
+                ],
+                "keywords": [
+                  "Trample",
+                  "Haste"
+                ]
+              }
+            },
+            {
+              "atNextEndStepAbout": "created",
+              "effects": [
+                {
+                  "exile": "triggered"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you may pay {2}{R}. If you do, create a 3/1 red Elemental creature token with trample and haste. Exile that token at the beginning of the next end step."
+    }
+  ]
+}

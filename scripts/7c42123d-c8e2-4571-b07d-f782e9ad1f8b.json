@@ -1,0 +1,60 @@
+{
+  "name": "Sheer Drop",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "tapped": true
+        },
+        "text": "target tapped creature"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      }
+    ],
+    "text": "Destroy target tapped creature."
+  },
+  "awaken": "{5}{W}",
+  "awakened": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "tapped": true
+        },
+        "text": "target tapped creature"
+      },
+      "land:you"
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "counters": 3,
+        "what": "target2"
+      },
+      {
+        "become": "target2",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Destroy target tapped creature. Put three +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

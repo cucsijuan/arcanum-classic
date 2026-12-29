@@ -1,0 +1,52 @@
+{
+  "name": "Rush of Ice",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "tap": "target"
+      },
+      {
+        "skipNextUntap": "target"
+      }
+    ],
+    "text": "Tap target creature. It doesn't untap during its controller's next untap step."
+  },
+  "awaken": "{4}{U}",
+  "awakened": {
+    "targets": [
+      "creature",
+      "land:you"
+    ],
+    "effects": [
+      {
+        "tap": "target"
+      },
+      {
+        "skipNextUntap": "target"
+      },
+      {
+        "counters": 3,
+        "what": "target2"
+      },
+      {
+        "become": "target2",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Tap target creature. It doesn't untap during its controller's next untap step. Put three +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

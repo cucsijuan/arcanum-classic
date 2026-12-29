@@ -1,0 +1,41 @@
+{
+  "name": "Consuming Sinkhole",
+  "spell": {
+    "text": "Choose one — • Exile target land creature. • Consuming Sinkhole deals 4 damage to target player or planeswalker.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Exile target land creature.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "land"
+              ]
+            },
+            "text": "target land creature"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          }
+        ]
+      },
+      {
+        "text": "Consuming Sinkhole deals 4 damage to target player or planeswalker.",
+        "targets": [
+          "playerOrPlaneswalker"
+        ],
+        "effects": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

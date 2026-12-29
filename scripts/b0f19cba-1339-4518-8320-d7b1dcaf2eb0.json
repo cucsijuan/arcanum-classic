@@ -1,0 +1,58 @@
+{
+  "name": "General Tazri",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "types": [
+              "creature"
+            ],
+            "subtype": "Ally"
+          },
+          "reveal": true,
+          "optional": true
+        }
+      ],
+      "text": "When General Tazri enters, you may search your library for an Ally creature card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{W}{U}{B}{R}{G}",
+      "effects": [
+        {
+          "pump": [
+            {
+              "colorsAmong": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "subtype": "Ally"
+              }
+            },
+            {
+              "colorsAmong": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you",
+                "subtype": "Ally"
+              }
+            }
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "subtype": "Ally"
+            }
+          }
+        }
+      ],
+      "text": "{W}{U}{B}{R}{G}: Ally creatures you control get +X/+X until end of turn, where X is the number of colors among those creatures."
+    }
+  ]
+}

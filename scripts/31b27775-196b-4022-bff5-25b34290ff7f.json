@@ -1,0 +1,45 @@
+{
+  "name": "From Beyond",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Eldrazi Scion",
+            "types": "Creature — Eldrazi Scion",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "abilities": [
+              {
+                "cost": "sacrifice",
+                "effects": [
+                  {
+                    "addMana": "{C}"
+                  }
+                ],
+                "text": "Sacrifice this token: Add {C}."
+              }
+            ],
+            "text": "Sacrifice this token: Add {C}."
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, create a 1/1 colorless Eldrazi Scion creature token. It has \"Sacrifice this token: Add {C}.\""
+    },
+    {
+      "cost": "{1}{G}, sacrifice",
+      "effects": [
+        {
+          "search": {
+            "subtype": "Eldrazi"
+          },
+          "reveal": true
+        }
+      ],
+      "text": "{1}{G}, Sacrifice this enchantment: Search your library for an Eldrazi card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

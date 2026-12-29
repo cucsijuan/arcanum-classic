@@ -1,0 +1,33 @@
+{
+  "name": "Tandem Tactics",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      },
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to two target creatures"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          1,
+          2
+        ],
+        "what": "eachTarget"
+      },
+      {
+        "gainLife": 2
+      }
+    ],
+    "text": "Up to two target creatures each get +1/+2 until end of turn. You gain 2 life."
+  }
+}

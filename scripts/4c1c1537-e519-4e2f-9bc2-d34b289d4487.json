@@ -1,0 +1,44 @@
+{
+  "name": "Kozilek, the Great Distortion",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "if": {
+        "not": {
+          "atLeast": "handSize",
+          "value": 7
+        }
+      },
+      "effects": [
+        {
+          "draw": {
+            "quantity": "handSize",
+            "times": -1,
+            "offset": 7
+          }
+        }
+      ],
+      "text": "When you cast this spell, if you have fewer than seven cards in hand, draw cards equal to the difference."
+    },
+    {
+      "cost": "discard",
+      "xFromDiscardedManaValue": true,
+      "targets": [
+        {
+          "kind": "spell",
+          "controller": "any",
+          "filter": {
+            "manaValueIsX": true
+          },
+          "text": "target spell with mana value X"
+        }
+      ],
+      "effects": [
+        {
+          "counter": "target"
+        }
+      ],
+      "text": "Discard a card with mana value X: Counter target spell with mana value X."
+    }
+  ]
+}

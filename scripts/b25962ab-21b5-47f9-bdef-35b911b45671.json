@@ -1,0 +1,44 @@
+{
+  "name": "Grave Birthing",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "eachPlayer": [
+          {
+            "exileFromGraveyardChosen": {}
+          }
+        ],
+        "who": "target"
+      },
+      {
+        "tokens": 1,
+        "token": {
+          "name": "Eldrazi Scion",
+          "types": "Creature — Eldrazi Scion",
+          "power": 1,
+          "toughness": 1,
+          "colors": [],
+          "abilities": [
+            {
+              "cost": "sacrifice",
+              "effects": [
+                {
+                  "addMana": "{C}"
+                }
+              ],
+              "text": "Sacrifice this token: Add {C}."
+            }
+          ],
+          "text": "Sacrifice this token: Add {C}."
+        }
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Target opponent exiles a card from their graveyard. You create a 1/1 colorless Eldrazi Scion creature token. It has \"Sacrifice this token: Add {C}.\""
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Rising Miasma",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          -2,
+          -2
+        ],
+        "what": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "All creatures get -2/-2 until end of turn."
+  },
+  "awaken": "{5}{B}{B}",
+  "awakened": {
+    "targets": [
+      "land:you"
+    ],
+    "effects": [
+      {
+        "pump": [
+          -2,
+          -2
+        ],
+        "what": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      },
+      {
+        "counters": 3,
+        "what": "target"
+      },
+      {
+        "become": "target",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "All creatures get -2/-2 until end of turn. Put three +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

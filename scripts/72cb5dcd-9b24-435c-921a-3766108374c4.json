@@ -1,0 +1,37 @@
+{
+  "name": "Sanctum of Ugin",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colorless": true,
+        "minManaValue": 7
+      },
+      "effects": [
+        {
+          "may": "Sacrifice this land to search for a colorless creature card?",
+          "effects": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "if": "youSacrificed",
+              "then": [
+                {
+                  "search": {
+                    "types": [
+                      "creature"
+                    ],
+                    "colorless": true
+                  },
+                  "reveal": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast a colorless spell with mana value 7 or greater, you may sacrifice this land. If you do, search your library for a colorless creature card, reveal it, put it into your hand, then shuffle."
+    }
+  ]
+}

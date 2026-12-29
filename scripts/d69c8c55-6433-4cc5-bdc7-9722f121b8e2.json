@@ -1,0 +1,42 @@
+{
+  "name": "Bearer of Silence",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "This creature can't block."
+    },
+    {
+      "trigger": "castThis",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {1}{C} to have the target opponent sacrifice a creature?",
+          "mana": "{1}{C}",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "who": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When you cast this spell, you may pay {1}{C}. If you do, target opponent sacrifices a creature."
+    }
+  ]
+}

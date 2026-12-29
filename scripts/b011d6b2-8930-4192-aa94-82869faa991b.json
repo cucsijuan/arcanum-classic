@@ -1,0 +1,36 @@
+{
+  "name": "Titan's Presence",
+  "additionalCost": {
+    "revealFromHand": {
+      "types": [
+        "creature"
+      ],
+      "colorless": true
+    }
+  },
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "not": {
+            "lessThan": [
+              "revealedForCostPower",
+              {
+                "power": "target"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "exile": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Exile target creature if its power is less than or equal to the revealed card's power."
+  }
+}

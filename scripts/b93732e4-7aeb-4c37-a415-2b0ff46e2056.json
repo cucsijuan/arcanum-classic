@@ -1,0 +1,40 @@
+{
+  "name": "Dimensional Infiltrator",
+  "abilities": [
+    {
+      "cost": "{1}{C}",
+      "targets": [
+        "opponent"
+      ],
+      "effects": [
+        {
+          "exileTopOfLibrary": 1,
+          "who": "target"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "land"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "may": "Return this creature to its owner's hand?",
+              "effects": [
+                {
+                  "bounce": "self"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{1}{C}: Target opponent exiles the top card of their library. If it's a land card, you may return this creature to its owner's hand."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Bonds of Mortality",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "When this enchantment enters, draw a card."
+    },
+    {
+      "cost": "{G}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          },
+          "loseKeywords": [
+            "Hexproof",
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "{G}: Creatures your opponents control lose hexproof and indestructible until end of turn."
+    }
+  ]
+}

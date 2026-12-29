@@ -1,0 +1,48 @@
+{
+  "name": "Roil Spout",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "toLibrary": "target",
+        "top": true
+      }
+    ],
+    "text": "Put target creature on top of its owner's library."
+  },
+  "awaken": "{4}{W}{U}",
+  "awakened": {
+    "targets": [
+      "creature",
+      "land:you"
+    ],
+    "effects": [
+      {
+        "toLibrary": "target",
+        "top": true
+      },
+      {
+        "counters": 4,
+        "what": "target2"
+      },
+      {
+        "become": "target2",
+        "power": 0,
+        "toughness": 0,
+        "addTypes": [
+          "creature"
+        ],
+        "addSubtypes": [
+          "Elemental"
+        ],
+        "keywords": [
+          "Haste"
+        ],
+        "permanent": true
+      }
+    ],
+    "text": "Put target creature on top of its owner's library. Put four +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land."
+  }
+}

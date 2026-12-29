@@ -1,0 +1,52 @@
+{
+  "name": "Guul Draz Overseer",
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "if": {
+            "triggered": {
+              "subtype": "Swamp"
+            }
+          },
+          "then": [
+            {
+              "pump": [
+                2,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "other": true
+                }
+              }
+            }
+          ],
+          "else": [
+            {
+              "pump": [
+                1,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you",
+                  "other": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, other creatures you control get +1/+0 until end of turn. If that land is a Swamp, those creatures get +2/+0 until end of turn instead."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Remorseless Punishment",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "unless": "target",
+        "options": [
+          {
+            "discard": 2
+          },
+          {
+            "sacrifice": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ]
+            }
+          }
+        ],
+        "otherwise": [
+          {
+            "loseLife": 5,
+            "who": "target"
+          }
+        ]
+      },
+      {
+        "unless": "target",
+        "options": [
+          {
+            "discard": 2
+          },
+          {
+            "sacrifice": {
+              "types": [
+                "creature",
+                "planeswalker"
+              ]
+            }
+          }
+        ],
+        "otherwise": [
+          {
+            "loseLife": 5,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent loses 5 life unless that player discards two cards or sacrifices a creature or planeswalker of their choice. Repeat this process once."
+  }
+}

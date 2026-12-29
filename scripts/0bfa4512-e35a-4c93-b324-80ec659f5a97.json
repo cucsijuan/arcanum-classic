@@ -1,0 +1,29 @@
+{
+  "name": "Ulamog, the Ceaseless Hunger",
+  "abilities": [
+    {
+      "trigger": "castThis",
+      "targetRule": "allDifferent",
+      "targets": [
+        "permanent",
+        "permanent"
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        }
+      ],
+      "text": "When you cast this spell, exile two target permanents."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "exileTopOfLibrary": 20,
+          "who": "defendingPlayer"
+        }
+      ],
+      "text": "Whenever Ulamog attacks, defending player exiles the top twenty cards of their library."
+    }
+  ]
+}

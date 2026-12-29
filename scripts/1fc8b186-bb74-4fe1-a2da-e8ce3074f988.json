@@ -1,0 +1,33 @@
+{
+  "name": "Grovetender Druids",
+  "abilities": [
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "subtype": "Ally",
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "mayPay": "Pay {1} to create a 1/1 Plant?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Plant",
+                "types": "Creature — Plant",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "G"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Rally — Whenever this creature or another Ally you control enters, you may pay {1}. If you do, create a 1/1 green Plant creature token."
+    }
+  ]
+}

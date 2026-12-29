@@ -1,0 +1,35 @@
+{
+  "name": "Captain's Claws",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ]
+      },
+      "text": "Equipped creature gets +1/+0."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Kor Ally",
+            "types": "Creature — Kor Ally",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          },
+          "tapped": true,
+          "attacking": true
+        }
+      ],
+      "text": "Whenever equipped creature attacks, create a 1/1 white Kor Ally creature token that's tapped and attacking."
+    }
+  ]
+}

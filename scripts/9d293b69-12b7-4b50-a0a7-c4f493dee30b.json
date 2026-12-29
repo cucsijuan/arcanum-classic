@@ -1,0 +1,32 @@
+{
+  "name": "Ally Encampment",
+  "extraMana": [
+    {
+      "types": "{W}{U}{B}{R}{G}",
+      "onlyFor": {
+        "subtype": "Ally"
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "cost": "{1}, {T}, sacrifice",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Ally"
+          },
+          "text": "target Ally you control"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "{1}, {T}, Sacrifice this land: Return target Ally you control to its owner's hand."
+    }
+  ]
+}

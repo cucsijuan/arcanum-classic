@@ -1,0 +1,101 @@
+{
+  "name": "Kiora, Master of the Depths",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        },
+        {
+          "kind": "land",
+          "controller": "any",
+          "text": "up to one target land",
+          "optional": true
+        }
+      ],
+      "effects": [
+        {
+          "untap": "target"
+        },
+        {
+          "untap": "target2"
+        }
+      ],
+      "text": "+1: Untap up to one target creature and up to one target land."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "revealAll": true,
+          "eachOf": [
+            {
+              "types": [
+                "creature"
+              ]
+            },
+            {
+              "types": [
+                "land"
+              ]
+            }
+          ],
+          "rest": "graveyard"
+        }
+      ],
+      "text": "−2: Reveal the top four cards of your library. You may put a creature card and/or a land card from among them into your hand. Put the rest into your graveyard."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Kiora, Master of the Depths emblem",
+          "abilities": [
+            {
+              "trigger": "creatureEnters",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "targets": [
+                "creature"
+              ],
+              "effects": [
+                {
+                  "may": "Have that creature fight the target creature?",
+                  "effects": [
+                    {
+                      "fight": "triggered",
+                      "with": "target"
+                    }
+                  ]
+                }
+              ],
+              "text": "Whenever a creature you control enters, you may have it fight target creature."
+            }
+          ]
+        },
+        {
+          "tokens": 3,
+          "token": {
+            "name": "Octopus",
+            "types": "Creature — Octopus",
+            "power": 8,
+            "toughness": 8,
+            "colors": [
+              "U"
+            ]
+          }
+        }
+      ],
+      "text": "−8: You get an emblem with \"Whenever a creature you control enters, you may have it fight target creature.\" Then create three 8/8 blue Octopus creature tokens."
+    }
+  ]
+}

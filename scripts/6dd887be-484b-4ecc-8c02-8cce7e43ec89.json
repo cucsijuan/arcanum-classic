@@ -1,0 +1,29 @@
+{
+  "name": "Reaver Drone",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "control": {
+                "types": [
+                  "creature"
+                ],
+                "colorless": true,
+                "other": true
+              }
+            }
+          },
+          "then": [
+            {
+              "loseLife": 1
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, you lose 1 life unless you control another colorless creature."
+    }
+  ]
+}

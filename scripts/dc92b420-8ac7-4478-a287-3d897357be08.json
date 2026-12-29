@@ -1,0 +1,33 @@
+{
+  "name": "Oath of Jace",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 3
+        },
+        {
+          "discard": 2
+        }
+      ],
+      "text": "When Oath of Jace enters, draw three cards, then discard two cards."
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "scry": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "planeswalker"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, scry X, where X is the number of planeswalkers you control."
+    }
+  ]
+}

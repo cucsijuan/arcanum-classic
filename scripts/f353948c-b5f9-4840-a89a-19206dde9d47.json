@@ -1,0 +1,30 @@
+{
+  "name": "Slab Hammer",
+  "abilities": [
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "mayPay": "Return a land you control to its owner's hand to give the creature +2/+2?",
+          "cost": {
+            "returnToHand": {
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "pump": [
+                2,
+                2
+              ],
+              "what": "attached"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature attacks, you may return a land you control to its owner's hand. If you do, the creature gets +2/+2 until end of turn."
+    }
+  ]
+}

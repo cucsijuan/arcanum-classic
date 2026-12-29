@@ -1,0 +1,31 @@
+{
+  "name": "Quarantine Field",
+  "entersWithCounters": "X",
+  "entersWithCounterKind": "isolation",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "upTo": {
+            "counters": "isolation"
+          },
+          "text": "up to X target nonland permanents an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "eachTarget"
+        }
+      ],
+      "text": "When this enchantment enters, for each isolation counter on it, exile up to one target nonland permanent an opponent controls until this enchantment leaves the battlefield."
+    }
+  ]
+}

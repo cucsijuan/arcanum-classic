@@ -1,0 +1,36 @@
+{
+  "name": "Crush of Tentacles",
+  "alternativeCost": {
+    "cost": "{3}{U}{U}",
+    "if": "castAnotherSpellThisTurn"
+  },
+  "spell": {
+    "effects": [
+      {
+        "bounceAll": {
+          "not": [
+            "land"
+          ]
+        }
+      },
+      {
+        "if": "alternativeCostPaid",
+        "then": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Octopus",
+              "types": "Creature — Octopus",
+              "power": 8,
+              "toughness": 8,
+              "colors": [
+                "U"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Return all nonland permanents to their owners' hands. If this spell's surge cost was paid, create an 8/8 blue Octopus creature token."
+  }
+}

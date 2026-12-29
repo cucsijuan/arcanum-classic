@@ -1,0 +1,28 @@
+{
+  "name": "Visions of Brutality",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't block"
+        ]
+      },
+      "text": "Enchanted creature can't block."
+    },
+    {
+      "trigger": "enchantedDealsDamage",
+      "effects": [
+        {
+          "loseLife": "triggerAmount",
+          "who": "triggeredController"
+        }
+      ],
+      "text": "Whenever enchanted creature deals damage, its controller loses that much life."
+    }
+  ]
+}

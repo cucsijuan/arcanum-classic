@@ -1,0 +1,58 @@
+{
+  "name": "Deceiver of Form",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "revealTop": {
+            "types": [
+              "creature"
+            ]
+          },
+          "effects": [
+            {
+              "may": "Have your other creatures become copies of that card until end of turn?",
+              "effects": [
+                {
+                  "becomeCopy": {
+                    "each": {
+                      "types": [
+                        "creature"
+                      ],
+                      "controller": "you",
+                      "other": true
+                    }
+                  },
+                  "target": "found",
+                  "ofLibraryCard": true
+                }
+              ]
+            },
+            {
+              "may": "Put that card on the bottom of your library?",
+              "effects": [
+                {
+                  "toLibrary": "found",
+                  "bottom": true
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "may": "Put that card on the bottom of your library?",
+              "effects": [
+                {
+                  "toLibrary": "found",
+                  "bottom": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, reveal the top card of your library. If a creature card is revealed this way, you may have creatures you control other than this creature become copies of that card until end of turn. You may put that card on the bottom of your library."
+    }
+  ]
+}

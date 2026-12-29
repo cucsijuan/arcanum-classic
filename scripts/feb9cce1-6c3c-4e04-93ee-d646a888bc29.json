@@ -1,0 +1,28 @@
+{
+  "name": "Exert Influence",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "not": {
+            "lessThan": [
+              "colorsSpentToCast",
+              {
+                "power": "target"
+              }
+            ]
+          }
+        },
+        "then": [
+          {
+            "gainControl": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Converge — Gain control of target creature if its power is less than or equal to the number of colors of mana spent to cast this spell."
+  }
+}

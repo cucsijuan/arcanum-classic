@@ -1,0 +1,47 @@
+{
+  "name": "Halimar Tidecaller",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "hasAwaken": true
+          },
+          "text": "target card with awaken from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the target card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may return target card with awaken from your graveyard to your hand."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "types": [
+            "land"
+          ]
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Flying"
+        ]
+      },
+      "text": "Land creatures you control have flying."
+    }
+  ]
+}

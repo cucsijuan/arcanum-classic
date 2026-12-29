@@ -1,0 +1,34 @@
+{
+  "name": "Stone Haven Outfitter",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "equipped": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Equipped creatures you control get +1/+1."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "equipped": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever an equipped creature you control dies, draw a card."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Eldrazi Mimic",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "colorless": true,
+        "other": true
+      },
+      "effects": [
+        {
+          "may": "Have this creature's base power and toughness become equal to that creature's until end of turn?",
+          "effects": [
+            {
+              "become": "self",
+              "powerFrom": {
+                "power": "triggered"
+              },
+              "toughnessFrom": {
+                "toughness": "triggered"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever another colorless creature you control enters, you may have this creature's base power and toughness become equal to that creature's power and toughness until end of turn."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Gideon, Ally of Zendikar",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "creature"
+          ],
+          "setSubtypes": [
+            "Human",
+            "Soldier",
+            "Ally"
+          ],
+          "power": 5,
+          "toughness": 5,
+          "keywords": [
+            "Indestructible"
+          ]
+        },
+        {
+          "preventDamage": true,
+          "to": "self"
+        }
+      ],
+      "text": "+1: Until end of turn, Gideon becomes a 5/5 Human Soldier Ally creature with indestructible that's still a planeswalker. Prevent all damage that would be dealt to him this turn."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Knight Ally",
+            "types": "Creature — Knight Ally",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "0: Create a 2/2 white Knight Ally creature token."
+    },
+    {
+      "cost": "-4",
+      "effects": [
+        {
+          "emblem": "Gideon, Ally of Zendikar emblem",
+          "abilities": [
+            {
+              "static": {
+                "affects": "creatures:you",
+                "pump": [
+                  1,
+                  1
+                ]
+              },
+              "text": "Creatures you control get +1/+1."
+            }
+          ]
+        }
+      ],
+      "text": "−4: You get an emblem with \"Creatures you control get +1/+1.\""
+    }
+  ]
+}
