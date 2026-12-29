@@ -64,14 +64,17 @@ height. Without them the defaults are 0.07 and 0.06. A kind without its own pack
 A booster sold in another shape than a pack (a hanging card, say) gives a `"front"` in its `pack` instead of a picture of the whole
 pack: `"front": {"color": "#rrggbb", "parts": [{"from": [left, top, width, height], "to": [left, top, width, height], "fade": 0.078}]}`.
 The game lays each part, in order, over the color. `from` is in fractions of the picture as downloaded, `to` in fractions of the
-pack's front, which is 0.56 as wide as tall; the game draws the crimped ends (the top 12.3% and bottom 10.3%). `fade` softens a
+pack's front, which is 0.56 as wide as tall; the game draws the crimped ends (the top 12.3% and bottom 10.3%). A part of a face
+photographed at an angle gives `"corners"` instead of `from`: four `[x, y]` points (top left, top right, bottom right, bottom left,
+as fractions of the picture), and the game straightens it. `fade` softens a
 part's edges, as a fraction of the front's width; an edge on the pack's side isn't faded. Don't give `seals` with a `front`. The
 `premium` kind of `sets/ala.json` is the example.
 
 A booster kind sold under a name of its own (a block's booster, listed apart from the set's boosters in the price guide) may give
 `"marketProduct"`: the product's name in the price guide. `tools/mart_prices.py` reads it to find the kind's price. Without it, the
 script looks for the set's booster by its name. The `premium` kind of `sets/ala.json` is the example: all foil, with sheets from the
-block's three sets, sold as "Alara Block All-Foil Booster".
+block's three sets, sold as "Alara Block All-Foil Booster". The script skips products with "theme" in their name, so a theme booster's
+`"marketProduct"` gives the guide's name, e.g. "Kaldheim Theme Booster (Viking)".
 
 A booster kind may give `"variants"` instead of `"slots"`: a list of `{"weight": n, "slots": [...]}`, one of which each booster
 opened rolls by weight (`weight` defaults to 1). A themed booster (the `jumpstart` kind) has one variant per theme, and each
@@ -82,6 +85,16 @@ basic), checked against the publisher's article for names and counts. A theme's 
 the booster's `description` says so. Such a booster has its own pack picture, like any kind with its own `pack`.
 
 Variants may differ in card count. In the mh2 set booster, the variant with the List slot has 13 game cards and the others have 12.
+
+Sets that had Theme Boosters (2018-2022) give one kind per theme: `theme-white`, `theme-blue`, `theme-black`, `theme-red`, `theme-green`,
+and the set's special theme (`theme-party` ZNR, `theme-vikings` KHM, `theme-dungeons` AFR, `theme-werewolves` MID, `theme-vampires`
+VOW, `theme-ninjas` NEO). ELD has only the five colors. A set added later that had them needs its own kinds the same way. Each kind
+has 8 variants, built from the public collation data's "theme-*" boosters: 21 to 24 commons, 9 to 13 uncommons, and 1 rare or
+mythic in 9 of 10 boosters (2 in 1 of 10). One sheet per weight. Commons and uncommons use `"repeatSheets"`, since the data allows
+duplicates. ZNR's commons and uncommons, and KHM's uncommons with a showcase version, sit on a sheet apart: published as possible,
+with the rate not published (one copy in three, as in the Draft Boosters). The booster's `description` says what is published and
+what is derived. Each theme kind has its own pack picture: the box photographed on a hanging card, given as a `"front"` with
+`"corners"` of the front face, `"to": [0, 0.123, 1, 0.774]`.
 
 A sheet that holds surge foil printings is marked `"surge": true`. Treatments with different official odds go in separate sheets,
 one per treatment, and the slot weights are those odds (the per-slot percentages as published).
@@ -289,7 +302,8 @@ decks go to `giftDecks`, the free decks a prize with `giftDeck` gives (the Satur
 
 The store sells a booster kind only when `boosterPrices` has a price for it (`set` and `collector` are the usual kinds). A new kind
 needs its entry there, or it is not sold. The `jumpstart` kind is priced at 450, like a Play Booster, since the real product has the
-same retail price. The `premium` kind of the Alara block (`ala`) is priced at 1199, its real price.
+same retail price. The `premium` kind of the Alara block (`ala`) is priced at 1199, its real price. A theme booster is priced at 700
+and listed with a chance of 0.1 (`boosterListed`), so a new special theme needs both entries in `career/career.json`.
 
 ### Career texts
 
