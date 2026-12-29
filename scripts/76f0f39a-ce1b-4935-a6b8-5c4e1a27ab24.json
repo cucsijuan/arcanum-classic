@@ -1,0 +1,55 @@
+{
+  "name": "Rogue Class",
+  "mayLookAtExiledWithThis": true,
+  "castExiledWithThis": {
+    "filter": {},
+    "play": true,
+    "anyOwner": true,
+    "anyColorMana": true,
+    "while": {
+      "classLevelAtLeast": 3
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "exileTopFaceDown": "triggeredPlayer",
+          "unseen": true
+        }
+      ],
+      "text": "Whenever a creature you control deals combat damage to a player, exile the top card of that player's library face down. You may look at it for as long as it remains exiled."
+    },
+    {
+      "cost": "{1}{U}{B}",
+      "levelUp": 2,
+      "text": "{1}{U}{B}: Level 2"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Menace"
+        ]
+      },
+      "level": 2,
+      "text": "Creatures you control have menace."
+    },
+    {
+      "cost": "{2}{U}{B}",
+      "levelUp": 3,
+      "text": "{2}{U}{B}: Level 3"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "You Happen On a Glade",
+  "spell": {
+    "text": "Choose one — • Journey On — Search your library for up to two basic land cards, reveal them, put them into your hand, then shuffle. • Make Camp — Return target permanent card from your graveyard to your hand.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Journey On — Search your library for up to two basic land cards, reveal them, put them into your hand, then shuffle.",
+        "effects": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic"
+            },
+            "count": 2,
+            "to": "hand",
+            "reveal": true
+          }
+        ]
+      },
+      {
+        "text": "Make Camp — Return target permanent card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ]
+            },
+            "text": "target permanent card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

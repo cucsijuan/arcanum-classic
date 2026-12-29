@@ -1,0 +1,51 @@
+{
+  "name": "Warlock Class",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": "morbid",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "At the beginning of your end step, if a creature died this turn, each opponent loses 1 life."
+    },
+    {
+      "cost": "{1}{B}",
+      "levelUp": 2,
+      "text": "{1}{B}: Level 2"
+    },
+    {
+      "trigger": "becomesLevel",
+      "effects": [
+        {
+          "lookAtTop": 3,
+          "take": 1,
+          "required": true,
+          "to": "hand",
+          "rest": "graveyard"
+        }
+      ],
+      "level": 2,
+      "text": "When this Class becomes level 2, look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard."
+    },
+    {
+      "cost": "{6}{B}",
+      "levelUp": 3,
+      "text": "{6}{B}: Level 3"
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "loseLife": "affectedLifeLostThisTurn",
+          "who": "opponents"
+        }
+      ],
+      "level": 3,
+      "text": "At the beginning of your end step, each opponent loses life equal to the life they lost this turn."
+    }
+  ]
+}

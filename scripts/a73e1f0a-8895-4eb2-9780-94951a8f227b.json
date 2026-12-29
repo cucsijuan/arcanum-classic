@@ -1,0 +1,42 @@
+{
+  "name": "Scion of Stygia",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 9,
+              "effects": [
+                {
+                  "tap": "target"
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "effects": [
+                {
+                  "tap": "target"
+                },
+                {
+                  "skipNextUntap": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Cone of Cold — When this creature enters, choose target creature an opponent controls, then roll a d20."
+    }
+  ]
+}

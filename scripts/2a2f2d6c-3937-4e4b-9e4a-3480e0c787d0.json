@@ -1,0 +1,69 @@
+{
+  "name": "Ebony Fly",
+  "entersTapped": true,
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{4}",
+      "effects": [
+        {
+          "rollDie": 6,
+          "table": [
+            {
+              "effects": [
+                {
+                  "may": "Have Ebony Fly become an Insect artifact creature with flying?",
+                  "effects": [
+                    {
+                      "become": "self",
+                      "powerFrom": "rolled",
+                      "toughnessFrom": "rolled",
+                      "addTypes": [
+                        "artifact",
+                        "creature"
+                      ],
+                      "addSubtypes": [
+                        "Insect"
+                      ],
+                      "keywords": [
+                        "Flying"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{4}: Roll a d6. Until end of turn, you may have this artifact become an X/X Insect artifact creature with flying, where X is the result."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever this artifact attacks, another target attacking creature gains flying until end of turn."
+    }
+  ]
+}

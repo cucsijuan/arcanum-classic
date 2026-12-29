@@ -1,0 +1,68 @@
+{
+  "name": "Delina, Wild Mage",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 14,
+              "effects": [
+                {
+                  "copy": "target",
+                  "tapped": true,
+                  "attacking": true,
+                  "notLegendary": true,
+                  "abilities": [
+                    {
+                      "trigger": "endOfCombat",
+                      "effects": [
+                        {
+                          "exile": "self"
+                        }
+                      ],
+                      "text": "At end of combat, exile this token."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "min": 15,
+              "effects": [
+                {
+                  "copy": "target",
+                  "tapped": true,
+                  "attacking": true,
+                  "notLegendary": true,
+                  "abilities": [
+                    {
+                      "trigger": "endOfCombat",
+                      "effects": [
+                        {
+                          "exile": "self"
+                        }
+                      ],
+                      "text": "At end of combat, exile this token."
+                    }
+                  ]
+                }
+              ],
+              "mayRollAgain": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Delina attacks, choose target creature you control, then roll a d20."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Fighter Class",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "search": {
+            "subtype": "Equipment"
+          },
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "When this Class enters, search your library for an Equipment card, reveal it, put it into your hand, then shuffle."
+    },
+    {
+      "cost": "{1}{R}{W}",
+      "levelUp": 2,
+      "text": "{1}{R}{W}: Level 2"
+    },
+    {
+      "abilityCost": {
+        "amount": 2,
+        "equipOnly": true
+      },
+      "level": 2,
+      "text": "Equip abilities you activate cost {2} less to activate."
+    },
+    {
+      "cost": "{3}{R}{W}",
+      "levelUp": 3,
+      "text": "{3}{R}{W}: Level 3"
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "blocksThisCombatIfAble": "target",
+          "attacker": "triggered"
+        }
+      ],
+      "level": 3,
+      "text": "Whenever a creature you control attacks, up to one target creature blocks it this combat if able."
+    }
+  ]
+}

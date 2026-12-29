@@ -1,0 +1,43 @@
+{
+  "name": "Inferno of the Star Mounts",
+  "uncounterable": true,
+  "abilities": [
+    {
+      "cost": "{R}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self"
+        },
+        {
+          "if": {
+            "sourceIs": {
+              "minPower": 20,
+              "maxPower": 20
+            }
+          },
+          "then": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": 20,
+                    "to": "target"
+                  }
+                ],
+                "text": "When its power becomes 20 this way, it deals 20 damage to any target."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "{R}: Inferno of the Star Mounts gets +1/+0 until end of turn. When its power becomes 20 this way, it deals 20 damage to any target."
+    }
+  ]
+}

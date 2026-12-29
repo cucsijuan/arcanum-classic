@@ -1,0 +1,49 @@
+{
+  "name": "The Book of Vile Darkness",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "atLeast": "lifeLost",
+        "value": 2
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, if you lost 2 or more life this turn, create a 2/2 black Zombie creature token."
+    },
+    {
+      "cost": "{T}, exile, exileEachNamed:Eye of Vecna+Hand of Vecna",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Vecna",
+            "types": "Legendary Creature — Zombie God",
+            "power": 8,
+            "toughness": 8,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Indestructible"
+            ]
+          },
+          "withTriggersOfExiledForCost": true
+        }
+      ],
+      "text": "{T}, Exile The Book of Vile Darkness and artifacts you control named Eye of Vecna and Hand of Vecna: Create Vecna, a legendary 8/8 black Zombie God creature token with indestructible and all triggered abilities of the exiled cards."
+    }
+  ]
+}

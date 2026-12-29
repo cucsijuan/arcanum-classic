@@ -1,0 +1,37 @@
+{
+  "name": "Reaper's Talisman",
+  "abilities": [
+    {
+      "trigger": "equippedAttacks",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "attached",
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature attacks, it gains deathtouch until end of turn."
+    },
+    {
+      "trigger": "equippedAttacks",
+      "when": {
+        "attackersExactly": 1
+      },
+      "effects": [
+        {
+          "loseLife": 2,
+          "who": "defendingPlayer"
+        },
+        {
+          "gainLife": 2
+        }
+      ],
+      "text": "Whenever equipped creature attacks alone, defending player loses 2 life and you gain 2 life."
+    }
+  ]
+}

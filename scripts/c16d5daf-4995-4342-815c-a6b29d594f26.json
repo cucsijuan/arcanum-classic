@@ -1,0 +1,36 @@
+{
+  "name": "Barrowin of Clan Undurr",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "When Barrowin enters, venture into the dungeon."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "if": "completedDungeon",
+          "then": [
+            {
+              "returnFromGraveyard": {
+                "types": [
+                  "creature"
+                ],
+                "maxManaValue": 3
+              },
+              "count": 1,
+              "upTo": true,
+              "to": "battlefield"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Barrowin attacks, return up to one creature card with mana value 3 or less from your graveyard to the battlefield if you've completed a dungeon."
+    }
+  ]
+}

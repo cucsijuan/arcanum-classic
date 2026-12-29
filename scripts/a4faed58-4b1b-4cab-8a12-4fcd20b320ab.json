@@ -1,0 +1,36 @@
+{
+  "name": "The Blackstaff of Waterdeep",
+  "mayNotUntap": true,
+  "abilities": [
+    {
+      "cost": "{1}{U}, {T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ],
+            "token": false,
+            "other": true
+          },
+          "text": "another target nontoken artifact you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 4,
+          "toughness": 4,
+          "addTypes": [
+            "creature"
+          ],
+          "whileSourceTapped": true
+        }
+      ],
+      "text": "Animate Walking Statue — {1}{U}, {T}: Another target nontoken artifact you control becomes a 4/4 artifact creature for as long as The Blackstaff of Waterdeep remains tapped. Activate only as a sorcery."
+    }
+  ]
+}

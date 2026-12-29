@@ -1,0 +1,35 @@
+{
+  "name": "Ochre Jelly",
+  "entersWithCounters": "X",
+  "abilities": [
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "self": true,
+        "controller": "any"
+      },
+      "effects": [
+        {
+          "noteAmount": {
+            "halfDown": "triggeredPlusOneCounters"
+          }
+        },
+        {
+          "atNextEndStepAbout": "triggered",
+          "effects": [
+            {
+              "copy": "triggered",
+              "enterCounters": "notedAmount"
+            }
+          ],
+          "text": "At the beginning of the next end step, create a token that's a copy of Ochre Jelly. It enters with half that many +1/+1 counters on it."
+        }
+      ],
+      "if": {
+        "atLeast": "triggeredPlusOneCounters",
+        "value": 2
+      },
+      "text": "Split — When this creature dies, if it had two or more +1/+1 counters on it, create a token that's a copy of it at the beginning of the next end step. The token enters with half that many +1/+1 counters on it, rounded down."
+    }
+  ]
+}

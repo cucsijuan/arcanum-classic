@@ -1,0 +1,46 @@
+{
+  "name": "Component Pouch",
+  "abilities": [
+    {
+      "cost": "{T}, removeCounters:1:component",
+      "effects": [
+        {
+          "addManaAnyColor": 2,
+          "differentColors": true
+        }
+      ],
+      "text": "{T}, Remove a component counter from this artifact: Add two mana of different colors."
+    },
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 9,
+              "effects": [
+                {
+                  "counters": 1,
+                  "kind": "component",
+                  "what": "self"
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "effects": [
+                {
+                  "counters": 2,
+                  "kind": "component",
+                  "what": "self"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Roll a d20."
+    }
+  ]
+}

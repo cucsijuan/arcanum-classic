@@ -1,0 +1,53 @@
+{
+  "name": "Death-Priest of Myrkul",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ],
+        "filter": {
+          "anyOf": [
+            {
+              "subtype": "Skeleton"
+            },
+            {
+              "subtype": "Vampire"
+            },
+            {
+              "subtype": "Zombie"
+            }
+          ]
+        }
+      },
+      "text": "Skeletons, Vampires, and Zombies you control get +1/+1."
+    },
+    {
+      "trigger": "endStep",
+      "if": "morbid",
+      "effects": [
+        {
+          "mayPay": "Pay {1} to create a 1/1 Skeleton?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Skeleton",
+                "types": "Creature — Skeleton",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "B"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, if a creature died this turn, you may pay {1}. If you do, create a 1/1 black Skeleton creature token."
+    }
+  ]
+}

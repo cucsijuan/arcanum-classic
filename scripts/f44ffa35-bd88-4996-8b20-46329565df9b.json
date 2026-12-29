@@ -1,0 +1,41 @@
+{
+  "name": "Catti-brie of Mithral Hall",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "counters": {
+            "count": {
+              "subtype": "Equipment",
+              "attachedToSource": true,
+              "controller": "any"
+            }
+          },
+          "what": "self"
+        }
+      ],
+      "text": "Whenever Catti-brie attacks, put a +1/+1 counter on it for each Equipment attached to it."
+    },
+    {
+      "cost": "{1}, removeCounters:all:+1/+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "inCombat": true
+          },
+          "text": "target attacking or blocking creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "X",
+          "to": "target"
+        }
+      ],
+      "text": "{1}, Remove all +1/+1 counters from Catti-brie: It deals X damage to target attacking or blocking creature an opponent controls, where X is the number of counters removed this way."
+    }
+  ]
+}

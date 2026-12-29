@@ -1,0 +1,66 @@
+{
+  "name": "Druid Class",
+  "replaces": [
+    "AdditionalLandPlay"
+  ],
+  "additionalLandPlayIf": {
+    "classLevelAtLeast": 2
+  },
+  "abilities": [
+    {
+      "trigger": "landfall",
+      "effects": [
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Landfall — Whenever a land you control enters, you gain 1 life."
+    },
+    {
+      "cost": "{2}{G}",
+      "levelUp": 2,
+      "text": "{2}{G}: Level 2"
+    },
+    {
+      "cost": "{4}{G}",
+      "levelUp": 3,
+      "text": "{4}{G}: Level 3"
+    },
+    {
+      "trigger": "becomesLevel",
+      "targets": [
+        "land:you"
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "addTypes": [
+            "creature"
+          ],
+          "keywords": [
+            "Haste"
+          ],
+          "permanent": true,
+          "powerFrom": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "land"
+              ]
+            }
+          },
+          "toughnessFrom": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "land"
+              ]
+            }
+          }
+        }
+      ],
+      "level": 3,
+      "text": "When this Class becomes level 3, target land you control becomes a creature with haste and \"This creature's power and toughness are each equal to the number of lands you control.\" It's still a land."
+    }
+  ]
+}

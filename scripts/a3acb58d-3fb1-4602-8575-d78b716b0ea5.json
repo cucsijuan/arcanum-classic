@@ -1,0 +1,39 @@
+{
+  "name": "Choose Your Weapon",
+  "spell": {
+    "text": "Choose one — • Two-Weapon Fighting — Double target creature's power and toughness until end of turn. • Archery — This spell deals 5 damage to target creature with flying.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Two-Weapon Fighting — Double target creature's power and toughness until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "doublePowerAndToughness": "target"
+          }
+        ]
+      },
+      {
+        "text": "Archery — This spell deals 5 damage to target creature with flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 5,
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

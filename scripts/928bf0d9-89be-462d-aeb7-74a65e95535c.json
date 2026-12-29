@@ -1,0 +1,34 @@
+{
+  "name": "Reckless Endeavor",
+  "spell": {
+    "effects": [
+      {
+        "rollDie": 12,
+        "table": [
+          {
+            "effects": [
+              {
+                "damage": "rolled",
+                "to": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any"
+                  }
+                }
+              },
+              {
+                "tokens": "otherRolled",
+                "token": "Treasure"
+              }
+            ]
+          }
+        ],
+        "count": 2,
+        "chooseOne": true
+      }
+    ],
+    "text": "Roll two d12 and choose one result. Reckless Endeavor deals damage equal to that result to each creature. Then create a number of Treasure tokens equal to the other result."
+  }
+}

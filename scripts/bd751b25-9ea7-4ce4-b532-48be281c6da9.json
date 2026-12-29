@@ -1,0 +1,39 @@
+{
+  "name": "Varis, Silverymoon Ranger",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature",
+          "planeswalker"
+        ]
+      },
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "Whenever you cast a creature or planeswalker spell, venture into the dungeon. This ability triggers only once each turn."
+    },
+    {
+      "trigger": "youCompleteDungeon",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever you complete a dungeon, create a 2/2 green Wolf creature token."
+    }
+  ]
+}

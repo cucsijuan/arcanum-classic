@@ -1,0 +1,49 @@
+{
+  "name": "Minsc, Beloved Ranger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Boo",
+            "types": "Legendary Creature — Hamster",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Trample",
+              "Haste"
+            ]
+          }
+        }
+      ],
+      "text": "When Minsc enters, create Boo, a legendary 1/1 red Hamster creature token with trample and haste."
+    },
+    {
+      "cost": "{X}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "powerFrom": "X",
+          "toughnessFrom": "X",
+          "addSubtypes": [
+            "Giant"
+          ]
+        }
+      ],
+      "text": "{X}: Until end of turn, target creature you control has base power and toughness X/X and becomes a Giant in addition to its other types. Activate only as a sorcery."
+    }
+  ]
+}

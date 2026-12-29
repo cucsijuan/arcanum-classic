@@ -1,0 +1,71 @@
+{
+  "name": "Grand Master of Flowers",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "setPower": 7,
+        "setToughness": 7,
+        "setTypes": [
+          "creature"
+        ],
+        "setSubtypes": [
+          "Dragon",
+          "God"
+        ],
+        "keywords": [
+          "Flying",
+          "Indestructible"
+        ],
+        "while": {
+          "counters": 7,
+          "kind": "loyalty"
+        }
+      },
+      "text": "As long as Grand Master of Flowers has seven or more loyalty counters on him, he's a 7/7 Dragon God creature with flying and indestructible."
+    },
+    {
+      "cost": "+1",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "without": [
+              "First strike",
+              "Double strike",
+              "Vigilance"
+            ]
+          },
+          "text": "target creature without first strike, double strike, or vigilance"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "+1: Target creature without first strike, double strike, or vigilance can't attack or block until your next turn."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "searchLibraryOrGraveyard": {
+            "name": "Monk of the Open Hand"
+          }
+        }
+      ],
+      "text": "+1: Search your library and/or graveyard for a card named Monk of the Open Hand, reveal it, and put it into your hand. If you search your library this way, shuffle."
+    }
+  ]
+}

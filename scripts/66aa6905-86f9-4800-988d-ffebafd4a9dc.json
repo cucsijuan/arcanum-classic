@@ -1,0 +1,53 @@
+{
+  "name": "Fifty Feet of Rope",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "subtype": "Wall"
+          },
+          "text": "target Wall"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Can't block"
+          ]
+        }
+      ],
+      "text": "Climb Over — {T}: Target Wall can't block this turn."
+    },
+    {
+      "cost": "{3}, {T}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "Tie Up — {3}, {T}: Target creature doesn't untap during its controller's next untap step."
+    },
+    {
+      "cost": "{4}, {T}",
+      "sorcery": true,
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "Rappel Down — {4}, {T}: Venture into the dungeon. Activate only as a sorcery."
+    }
+  ]
+}

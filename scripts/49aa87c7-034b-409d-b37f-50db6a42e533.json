@@ -1,0 +1,42 @@
+{
+  "name": "You See a Guard Approach",
+  "spell": {
+    "text": "Choose one — • Distract the Guard — Tap target creature. • Hide — Target creature you control gains hexproof until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Distract the Guard — Tap target creature.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "tap": "target"
+          }
+        ]
+      },
+      {
+        "text": "Hide — Target creature you control gains hexproof until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "text": "target creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Hexproof"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

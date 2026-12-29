@@ -1,0 +1,44 @@
+{
+  "name": "Loathsome Troll",
+  "abilities": [
+    {
+      "cost": "{3}{G}",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 9,
+              "effects": [
+                {
+                  "toLibrary": "self",
+                  "top": true
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "max": 19,
+              "effects": [
+                {
+                  "bounce": "self"
+                }
+              ]
+            },
+            {
+              "min": 20,
+              "effects": [
+                {
+                  "reanimate": "self",
+                  "tapped": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{3}{G}: Roll a d20. Activate only if this card is in your graveyard."
+    }
+  ]
+}

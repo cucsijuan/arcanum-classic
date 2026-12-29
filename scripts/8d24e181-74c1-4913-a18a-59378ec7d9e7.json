@@ -1,0 +1,54 @@
+{
+  "name": "True Polymorph",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ]
+        },
+        "text": "target artifact or creature"
+      },
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "anyOf": [
+            {
+              "types": [
+                "artifact"
+              ]
+            },
+            {
+              "types": [
+                "creature"
+              ]
+            }
+          ]
+        },
+        "text": "another target artifact or creature"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "becomeCopy": "target",
+        "target": "target2",
+        "lasting": true
+      }
+    ],
+    "text": "Target artifact or creature becomes a copy of another target artifact or creature."
+  }
+}

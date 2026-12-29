@@ -1,0 +1,54 @@
+{
+  "name": "Barbarian Class",
+  "rollsExtraDie": true,
+  "abilities": [
+    {
+      "cost": "{1}{R}",
+      "levelUp": 2,
+      "text": "{1}{R}: Level 2"
+    },
+    {
+      "trigger": "youRollDice",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "level": 2,
+      "text": "Whenever you roll one or more dice, target creature you control gets +2/+0 and gains menace until end of turn."
+    },
+    {
+      "cost": "{2}{R}",
+      "levelUp": 3,
+      "text": "{2}{R}: Level 3"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Haste"
+        ]
+      },
+      "level": 3,
+      "text": "Creatures you control have haste."
+    }
+  ]
+}

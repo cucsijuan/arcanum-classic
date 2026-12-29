@@ -1,0 +1,50 @@
+{
+  "name": "Check for Traps",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "discardChosen": "target",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "exileInstead": true
+      },
+      {
+        "if": {
+          "atLeast": {
+            "exiled": {
+              "anyOf": [
+                {
+                  "types": [
+                    "instant"
+                  ]
+                },
+                {
+                  "keyword": "Flash"
+                }
+              ]
+            }
+          },
+          "value": 1
+        },
+        "then": [
+          {
+            "loseLife": 1,
+            "who": "target"
+          }
+        ],
+        "else": [
+          {
+            "loseLife": 1
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent reveals their hand. You choose a nonland card from it. Exile that card. If an instant card or a card with flash is exiled this way, they lose 1 life. Otherwise, you lose 1 life."
+  }
+}

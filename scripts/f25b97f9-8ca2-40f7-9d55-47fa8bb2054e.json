@@ -1,0 +1,43 @@
+{
+  "name": "Price of Loyalty",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "if": {
+          "atLeast": "treasureManaSpent",
+          "value": 1
+        },
+        "then": [
+          {
+            "pump": [
+              2,
+              0
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. If mana from a Treasure was spent to cast this spell, that creature gets +2/+0 until end of turn."
+  }
+}

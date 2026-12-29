@@ -1,0 +1,33 @@
+{
+  "name": "Devour Intellect",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "if": {
+          "atLeast": "treasureManaSpent",
+          "value": 1
+        },
+        "then": [
+          {
+            "discardChosen": "target",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            }
+          }
+        ],
+        "else": [
+          {
+            "discard": 1,
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent discards a card. If mana from a Treasure was spent to cast this spell, instead that player reveals their hand, you choose a nonland card from it, then that player discards that card."
+  }
+}

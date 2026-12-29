@@ -1,0 +1,49 @@
+{
+  "name": "Forsworn Paladin",
+  "abilities": [
+    {
+      "cost": "{1}{B}, {T}, life:1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "{1}{B}, {T}, Pay 1 life: Create a Treasure token."
+    },
+    {
+      "cost": "{2}{B}",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "if": {
+            "atLeast": "treasureManaSpent",
+            "value": 1
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Deathtouch"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}{B}: Target creature gets +2/+0 until end of turn. If mana from a Treasure was spent to activate this ability, that creature also gains deathtouch until end of turn."
+    }
+  ]
+}

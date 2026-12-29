@@ -1,0 +1,40 @@
+{
+  "name": "Immovable Rod",
+  "mayNotUntap": true,
+  "abilities": [
+    {
+      "trigger": "becomesUntapped",
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "Whenever this artifact becomes untapped, venture into the dungeon."
+    },
+    {
+      "cost": "{3}{W}, {T}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target permanent"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "loseAbilities": true,
+          "keywords": [
+            "Can't attack",
+            "Can't block"
+          ],
+          "whileSourceTapped": true
+        }
+      ],
+      "text": "{3}{W}, {T}: For as long as this artifact remains tapped, another target permanent loses all abilities and can't attack or block."
+    }
+  ]
+}

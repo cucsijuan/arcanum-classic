@@ -1,0 +1,53 @@
+{
+  "name": "Fey Steed",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, another target attacking creature you control gains indestructible until end of turn."
+    },
+    {
+      "trigger": "permanentBecomesTarget",
+      "filter": {
+        "types": [
+          "creature",
+          "planeswalker"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature or planeswalker you control becomes the target of a spell or ability an opponent controls, you may draw a card."
+    }
+  ]
+}

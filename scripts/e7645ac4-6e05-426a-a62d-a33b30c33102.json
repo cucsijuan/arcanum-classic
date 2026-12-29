@@ -1,0 +1,48 @@
+{
+  "name": "Baleful Beholder",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Antimagic Cone — Each opponent sacrifices an enchantment of their choice.",
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              "who": "opponents"
+            }
+          ]
+        },
+        {
+          "text": "Fear Ray — Creatures you control gain menace until end of turn.",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "controller": "you"
+                }
+              },
+              "keywords": [
+                "Menace"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —"
+    }
+  ]
+}

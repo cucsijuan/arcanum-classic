@@ -1,0 +1,47 @@
+{
+  "name": "Gelatinous Cube",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "filter": {
+            "notSubtype": "Ooze"
+          },
+          "text": "target non-Ooze creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "Engulf — When this creature enters, exile target non-Ooze creature an opponent controls until this creature leaves the battlefield."
+    },
+    {
+      "cost": "{X}{B}",
+      "targets": [
+        {
+          "kind": "exiledCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "exiledWithSource": true,
+            "manaValueIsX": true
+          },
+          "text": "target creature card with mana value X exiled with this creature"
+        }
+      ],
+      "effects": [
+        {
+          "toGraveyard": "target"
+        }
+      ],
+      "text": "Dissolve — {X}{B}: Put target creature card with mana value X exiled with this creature into its owner's graveyard."
+    }
+  ]
+}

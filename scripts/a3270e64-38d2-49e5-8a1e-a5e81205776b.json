@@ -1,0 +1,31 @@
+{
+  "name": "Dragon Turtle",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "self"
+        },
+        {
+          "tap": "target"
+        },
+        {
+          "skipNextUntap": "self"
+        },
+        {
+          "skipNextUntap": "target"
+        }
+      ],
+      "text": "Drag Below — When this creature enters, tap it and up to one target creature an opponent controls. They don't untap during their controllers' next untap steps."
+    }
+  ]
+}

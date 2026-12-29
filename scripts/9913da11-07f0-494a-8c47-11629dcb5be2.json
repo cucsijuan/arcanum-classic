@@ -1,0 +1,47 @@
+{
+  "name": "You Come to a River",
+  "spell": {
+    "text": "Choose one — • Fight the Current — Return target nonland permanent to its owner's hand. • Find a Crossing — Target creature gets +1/+0 until end of turn and can't be blocked this turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Fight the Current — Return target nonland permanent to its owner's hand.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "not": [
+                "land"
+              ]
+            },
+            "text": "target nonland permanent"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Find a Crossing — Target creature gets +1/+0 until end of turn and can't be blocked this turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Can't be blocked"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

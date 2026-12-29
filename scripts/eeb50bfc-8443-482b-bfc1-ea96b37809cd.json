@@ -1,0 +1,51 @@
+{
+  "name": "Demilich",
+  "costReduction": {
+    "amount": 0,
+    "color": "{U}",
+    "colorTimesAmount": true,
+    "amountFrom": {
+      "spellsCast": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      }
+    }
+  },
+  "graveyardCastCost": {
+    "exileGraveyard": 4,
+    "exileGraveyardFilter": {
+      "types": [
+        "instant",
+        "sorcery"
+      ]
+    }
+  },
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "up to one target instant or sorcery card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castCopy": "target",
+          "payManaCost": true
+        }
+      ],
+      "text": "Whenever this creature attacks, exile up to one target instant or sorcery card from your graveyard. Copy it. You may cast the copy."
+    }
+  ]
+}

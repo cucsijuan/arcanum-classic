@@ -1,0 +1,36 @@
+{
+  "name": "Find the Path",
+  "aura": "land",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "When this Aura enters, venture into the dungeon."
+    },
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          0,
+          0
+        ],
+        "grants": [
+          {
+            "cost": "{T}",
+            "effects": [
+              {
+                "addMana": "{G}{G}"
+              }
+            ],
+            "text": "{T}: Add {G}{G}."
+          }
+        ]
+      },
+      "text": "Enchanted land has \"{T}: Add {G}{G}.\""
+    }
+  ]
+}

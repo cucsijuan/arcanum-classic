@@ -1,0 +1,61 @@
+{
+  "name": "You Find a Cursed Idol",
+  "spell": {
+    "text": "Choose one — • Smash It — Destroy target artifact. • Lift the Curse — Destroy target enchantment. • Steal Its Eyes — Create a Treasure token and venture into the dungeon.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Smash It — Destroy target artifact.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Lift the Curse — Destroy target enchantment.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "enchantment"
+              ]
+            },
+            "text": "target enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Steal Its Eyes — Create a Treasure token and venture into the dungeon.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": "Treasure"
+          },
+          {
+            "venture": true
+          }
+        ]
+      }
+    ]
+  }
+}

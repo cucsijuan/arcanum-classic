@@ -1,0 +1,38 @@
+{
+  "name": "Targ Nar, Demon-Fang Gnoll",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "attackingPower": 6
+      },
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "controller": "any",
+              "types": [
+                "creature"
+              ],
+              "attacking": true
+            }
+          }
+        }
+      ],
+      "text": "Pack tactics — Whenever Targ Nar attacks, if you attacked with creatures with total power 6 or greater this combat, attacking creatures get +1/+0 until end of turn."
+    },
+    {
+      "cost": "{2}{R}{G}",
+      "effects": [
+        {
+          "doublePowerAndToughness": "self"
+        }
+      ],
+      "text": "{2}{R}{G}: Double Targ Nar's power and toughness until end of turn."
+    }
+  ]
+}

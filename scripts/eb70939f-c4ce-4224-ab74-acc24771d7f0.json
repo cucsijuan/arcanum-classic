@@ -1,0 +1,28 @@
+{
+  "name": "Belt of Giant Strength",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "setPower": 10,
+        "setToughness": 10
+      },
+      "text": "Equipped creature has base power and toughness 10/10."
+    },
+    {
+      "cost": "{10}",
+      "sorcery": true,
+      "equip": true,
+      "costReductionPerTargetPower": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip {10}. This ability costs {X} less to activate, where X is the power of the creature it targets."
+    }
+  ]
+}

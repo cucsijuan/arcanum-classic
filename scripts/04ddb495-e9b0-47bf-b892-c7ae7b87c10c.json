@@ -1,0 +1,98 @@
+{
+  "name": "Zariel, Archduke of Avernus",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Haste"
+          ]
+        }
+      ],
+      "text": "+1: Creatures you control get +1/+0 and gain haste until end of turn."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Devil",
+            "types": "Creature — Devil",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "abilities": [
+              {
+                "trigger": "dies",
+                "targets": [
+                  "any"
+                ],
+                "effects": [
+                  {
+                    "damage": 1,
+                    "to": "target"
+                  }
+                ],
+                "text": "When this token dies, it deals 1 damage to any target."
+              }
+            ],
+            "text": "When this token dies, it deals 1 damage to any target."
+          }
+        }
+      ],
+      "text": "0: Create a 1/1 red Devil creature token with \"When this token dies, it deals 1 damage to any target.\""
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Zariel, Archduke of Avernus emblem",
+          "abilities": [
+            {
+              "trigger": "endOfCombat",
+              "if": {
+                "all": [
+                  "yourTurn",
+                  "firstCombatPhase"
+                ]
+              },
+              "targets": [
+                {
+                  "kind": "creature",
+                  "controller": "you",
+                  "text": "target creature you control"
+                }
+              ],
+              "effects": [
+                {
+                  "untap": "target"
+                },
+                {
+                  "additionalCombat": true
+                }
+              ],
+              "text": "At the end of the first combat phase on your turn, untap target creature you control. After this phase, there is an additional combat phase."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"At the end of the first combat phase on your turn, untap target creature you control. After this phase, there is an additional combat phase.\""
+    }
+  ]
+}

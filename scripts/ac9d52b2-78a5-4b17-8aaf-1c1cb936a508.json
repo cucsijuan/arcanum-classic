@@ -1,0 +1,88 @@
+{
+  "name": "Paladin Class",
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "controller": "opponent"
+        },
+        "amount": 1,
+        "while": "yourTurn"
+      },
+      "text": "Spells your opponents cast during your turn cost {1} more to cast."
+    },
+    {
+      "cost": "{2}{W}",
+      "levelUp": 2,
+      "text": "{2}{W}: Level 2"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "level": 2,
+      "text": "Creatures you control get +1/+1."
+    },
+    {
+      "cost": "{4}{W}",
+      "levelUp": 3,
+      "text": "{4}{W}: Level 3"
+    },
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Double strike"
+          ]
+        },
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "attacking": true,
+                "controller": "any"
+              },
+              "offset": -1
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "attacking": true,
+                "controller": "any"
+              },
+              "offset": -1
+            }
+          ],
+          "what": "target"
+        }
+      ],
+      "level": 3,
+      "text": "Whenever you attack, until end of turn, target attacking creature gets +1/+1 for each other attacking creature and gains double strike."
+    }
+  ]
+}

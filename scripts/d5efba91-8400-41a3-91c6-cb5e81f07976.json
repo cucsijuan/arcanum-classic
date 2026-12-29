@@ -1,0 +1,29 @@
+{
+  "name": "Iymrith, Desert Doom",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "grantsWard": "{4}",
+        "while": "untapped"
+      },
+      "text": "Iymrith has ward {4} as long as it's untapped."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "drawUpTo": 3
+        }
+      ],
+      "text": "Whenever Iymrith deals combat damage to a player, draw a card. Then if you have fewer than three cards in hand, draw cards equal to the difference."
+    }
+  ]
+}

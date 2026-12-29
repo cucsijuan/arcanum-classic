@@ -1,0 +1,34 @@
+{
+  "name": "Midnight Pathlighter",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "cantBeBlockedBy": {
+          "notSupertype": "legendary"
+        }
+      },
+      "text": "Creatures you control can't be blocked except by legendary creatures."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, venture into the dungeon."
+    }
+  ]
+}

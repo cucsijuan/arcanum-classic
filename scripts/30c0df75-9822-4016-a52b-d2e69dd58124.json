@@ -1,0 +1,44 @@
+{
+  "name": "Galea, Kindler of Hope",
+  "replaces": [
+    "LookAtLibraryTop"
+  ],
+  "castFromLibraryTop": {
+    "anyOf": [
+      {
+        "subtype": "Aura"
+      },
+      {
+        "subtype": "Equipment"
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "youCastFromLibraryTopWithThis",
+      "filter": {
+        "subtype": "Equipment"
+      },
+      "effects": [
+        {
+          "spellGainsAbilities": "triggered",
+          "abilities": [
+            {
+              "trigger": "enters",
+              "targets": [
+                "creature:you"
+              ],
+              "effects": [
+                {
+                  "attach": "target"
+                }
+              ],
+              "text": "When this Equipment enters, attach it to target creature you control."
+            }
+          ]
+        }
+      ],
+      "text": "You may cast Aura and Equipment spells from the top of your library. When you cast an Equipment spell this way, it gains \"When this Equipment enters, attach it to target creature you control.\""
+    }
+  ]
+}

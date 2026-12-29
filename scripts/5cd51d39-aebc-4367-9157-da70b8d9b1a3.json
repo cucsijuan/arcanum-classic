@@ -1,0 +1,50 @@
+{
+  "name": "Berserker's Frenzy",
+  "castOnlyIf": "beforeBlockers",
+  "spell": {
+    "effects": [
+      {
+        "rollDie": 20,
+        "table": [
+          {
+            "max": 14,
+            "effects": [
+              {
+                "chooseAmong": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any"
+                  }
+                },
+                "upTo": 99
+              },
+              {
+                "pump": [
+                  0,
+                  0
+                ],
+                "what": "chosen",
+                "keywords": [
+                  "Blocks each combat if able"
+                ]
+              }
+            ]
+          },
+          {
+            "min": 15,
+            "effects": [
+              {
+                "youChooseBlocksThisTurn": true
+              }
+            ]
+          }
+        ],
+        "count": 2,
+        "ignoreLowest": 1
+      }
+    ],
+    "text": "Roll two d20 and ignore the lower roll."
+  }
+}

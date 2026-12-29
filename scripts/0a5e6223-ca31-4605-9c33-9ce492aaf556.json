@@ -1,0 +1,39 @@
+{
+  "name": "Minimus Containment",
+  "aura": {
+    "kind": "permanent",
+    "controller": "any",
+    "filter": {
+      "not": [
+        "land"
+      ]
+    },
+    "text": "nonland permanent"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "setTypes": [
+          "artifact"
+        ],
+        "setSubtypes": [
+          "Treasure"
+        ],
+        "losesAbilities": true,
+        "grants": [
+          {
+            "cost": "{T}, sacrifice",
+            "effects": [
+              {
+                "addManaAnyColor": 1
+              }
+            ],
+            "text": "{T}, Sacrifice this artifact: Add one mana of any color."
+          }
+        ]
+      },
+      "text": "Enchanted permanent is a Treasure artifact with \"{T}, Sacrifice this artifact: Add one mana of any color,\" and it loses all other abilities."
+    }
+  ]
+}

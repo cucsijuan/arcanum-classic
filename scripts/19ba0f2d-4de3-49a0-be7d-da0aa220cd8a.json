@@ -1,0 +1,70 @@
+{
+  "name": "Sorcerer Class",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "discard": 2
+        }
+      ],
+      "text": "When this Class enters, draw two cards, then discard two cards."
+    },
+    {
+      "cost": "{U}{R}",
+      "levelUp": 2,
+      "text": "{U}{R}: Level 2"
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          0,
+          0
+        ],
+        "grantsMana": "{U}{R}",
+        "grantsManaOnlyFor": {
+          "types": [
+            "instant",
+            "sorcery"
+          ]
+        },
+        "grantsManaForClassLevels": true
+      },
+      "level": 2,
+      "text": "Creatures you control have \"{T}: Add {U} or {R}. Spend this mana only to cast an instant or sorcery spell or to gain a Class level.\""
+    },
+    {
+      "cost": "{3}{U}{R}",
+      "levelUp": 3,
+      "text": "{3}{U}{R}: Level 3"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "damage": {
+            "spellsCast": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            }
+          },
+          "to": "opponents"
+        }
+      ],
+      "level": 3,
+      "text": "Whenever you cast an instant or sorcery spell, that spell deals damage to each opponent equal to the number of instant and sorcery spells you've cast this turn."
+    }
+  ]
+}

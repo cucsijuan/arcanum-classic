@@ -1,0 +1,45 @@
+{
+  "name": "Valiant Endeavor",
+  "spell": {
+    "effects": [
+      {
+        "rollDie": 6,
+        "table": [
+          {
+            "effects": [
+              {
+                "destroy": {
+                  "each": {
+                    "types": [
+                      "creature"
+                    ],
+                    "controller": "any",
+                    "minPowerFrom": "rolled"
+                  }
+                }
+              },
+              {
+                "tokens": "otherRolled",
+                "token": {
+                  "name": "Knight",
+                  "types": "Creature — Knight",
+                  "power": 2,
+                  "toughness": 2,
+                  "colors": [
+                    "W"
+                  ],
+                  "keywords": [
+                    "Vigilance"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "count": 2,
+        "chooseOne": true
+      }
+    ],
+    "text": "Roll two d6 and choose one result. Destroy each creature with power greater than or equal to that result. Then create a number of 2/2 white Knight creature tokens with vigilance equal to the other result."
+  }
+}

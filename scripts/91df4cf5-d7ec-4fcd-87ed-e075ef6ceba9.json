@@ -1,0 +1,69 @@
+{
+  "name": "The Deck of Many Things",
+  "abilities": [
+    {
+      "cost": "{2}, {T}",
+      "effects": [
+        {
+          "rollDie": 20,
+          "subtract": "handSize",
+          "table": [
+            {
+              "max": 0,
+              "effects": [
+                {
+                  "discardHand": "you"
+                }
+              ]
+            },
+            {
+              "min": 1,
+              "max": 9,
+              "effects": [
+                {
+                  "returnRandomToHand": 1
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "max": 19,
+              "effects": [
+                {
+                  "draw": 2
+                }
+              ]
+            },
+            {
+              "min": 20,
+              "effects": [
+                {
+                  "returnFromGraveyard": {
+                    "types": [
+                      "creature"
+                    ]
+                  },
+                  "count": 1,
+                  "anyGraveyard": true,
+                  "to": "battlefield"
+                },
+                {
+                  "whenDiesThisTurn": "enteredThisWay",
+                  "lasting": true,
+                  "effects": [
+                    {
+                      "loseGame": true,
+                      "who": "triggeredOwner"
+                    }
+                  ],
+                  "text": "When that creature dies, its owner loses the game."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{2}, {T}: Roll a d20 and subtract the number of cards in your hand. If the result is 0 or less, discard your hand."
+    }
+  ]
+}

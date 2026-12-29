@@ -1,0 +1,84 @@
+{
+  "name": "Storvald, Frost Giant Jarl",
+  "ward": "{3}",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "other": true
+        },
+        "grantsWard": "{3}"
+      },
+      "text": "Other creatures you control have ward {3}."
+    },
+    {
+      "trigger": "enters",
+      "chooseCount": 2,
+      "upTo": true,
+      "modes": [
+        {
+          "text": "Target creature has base power and toughness 7/7 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "become": "target",
+              "power": 7,
+              "toughness": 7
+            }
+          ]
+        },
+        {
+          "text": "Target creature has base power and toughness 1/1 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "become": "target",
+              "power": 1,
+              "toughness": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Storvald enters or attacks, choose one or both —"
+    },
+    {
+      "trigger": "attacks",
+      "chooseCount": 2,
+      "upTo": true,
+      "modes": [
+        {
+          "text": "Target creature has base power and toughness 7/7 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "become": "target",
+              "power": 7,
+              "toughness": 7
+            }
+          ]
+        },
+        {
+          "text": "Target creature has base power and toughness 1/1 until end of turn.",
+          "targets": [
+            "creature"
+          ],
+          "effects": [
+            {
+              "become": "target",
+              "power": 1,
+              "toughness": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Storvald enters or attacks, choose one or both —"
+    }
+  ]
+}

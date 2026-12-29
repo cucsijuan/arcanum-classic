@@ -1,0 +1,59 @@
+{
+  "name": "Monk Class",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {},
+        "amount": 1,
+        "nth": 2
+      },
+      "text": "The second spell you cast each turn costs {1} less to cast."
+    },
+    {
+      "cost": "{W}{U}",
+      "levelUp": 2,
+      "text": "{W}{U}: Level 2"
+    },
+    {
+      "trigger": "becomesLevel",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "optional": true,
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "up to one target nonland permanent"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "level": 2,
+      "text": "When this Class becomes level 2, return up to one target nonland permanent to its owner's hand."
+    },
+    {
+      "cost": "{1}{W}{U}",
+      "levelUp": 3,
+      "text": "{1}{W}{U}: Level 3"
+    },
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "exileTopPlayable": 1,
+          "forever": true,
+          "castOnly": true,
+          "while": "castAnotherSpellThisTurn"
+        }
+      ],
+      "level": 3,
+      "text": "At the beginning of your upkeep, exile the top card of your library. For as long as it remains exiled, it has \"You may cast this card from exile as long as you've cast another spell this turn.\""
+    }
+  ]
+}

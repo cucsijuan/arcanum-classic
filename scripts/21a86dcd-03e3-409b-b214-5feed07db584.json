@@ -1,0 +1,40 @@
+{
+  "name": "Radiant Solar",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "token": false
+          }
+        ]
+      },
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "Whenever this creature or another nontoken creature you control enters, venture into the dungeon."
+    },
+    {
+      "cost": "{W}, discardThis",
+      "effects": [
+        {
+          "venture": true
+        },
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "{W}, Discard this card: Venture into the dungeon and you gain 3 life."
+    }
+  ]
+}

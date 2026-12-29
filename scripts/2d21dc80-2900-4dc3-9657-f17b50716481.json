@@ -1,0 +1,36 @@
+{
+  "name": "Fiendlash",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Reach"
+        ]
+      },
+      "text": "Equipped creature gets +2/+0 and has reach."
+    },
+    {
+      "trigger": "attachedDealtDamage",
+      "targets": [
+        {
+          "kind": "playerOrPlaneswalker",
+          "controller": "any",
+          "text": "target player or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "damage": "triggeredPower",
+          "to": "target",
+          "from": "triggered"
+        }
+      ],
+      "text": "Whenever equipped creature is dealt damage, it deals damage equal to its power to target player or planeswalker."
+    }
+  ]
+}

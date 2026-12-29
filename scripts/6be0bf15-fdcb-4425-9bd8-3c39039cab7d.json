@@ -1,0 +1,60 @@
+{
+  "name": "Mordenkainen",
+  "abilities": [
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "draw": 2
+        },
+        {
+          "handToBottom": 1
+        }
+      ],
+      "text": "+2: Draw two cards, then put a card from your hand on the bottom of your library."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Dog Illusion",
+            "types": "Creature — Dog Illusion",
+            "colors": [
+              "U"
+            ],
+            "power": 0,
+            "toughness": 0,
+            "powerFrom": {
+              "quantity": "handSize",
+              "times": 2
+            },
+            "toughnessFrom": {
+              "quantity": "handSize",
+              "times": 2
+            },
+            "text": "This token's power and toughness are each equal to twice the number of cards in your hand."
+          }
+        }
+      ],
+      "text": "−2: Create a blue Dog Illusion creature token with \"This token's power and toughness are each equal to twice the number of cards in your hand.\""
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "exchangeHandAndLibrary": true
+        },
+        {
+          "emblem": "Mordenkainen emblem",
+          "replaces": [
+            "NoMaximumHandSize"
+          ],
+          "emblemText": "You have no maximum hand size."
+        }
+      ],
+      "text": "−10: Exchange your hand and library, then shuffle. You get an emblem with \"You have no maximum hand size.\""
+    }
+  ]
+}

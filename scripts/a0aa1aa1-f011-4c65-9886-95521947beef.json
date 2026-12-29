@@ -1,0 +1,41 @@
+{
+  "name": "Spiked Pit Trap",
+  "abilities": [
+    {
+      "cost": "{5}, {T}, sacrifice",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 9,
+              "effects": [
+                {
+                  "damage": 5,
+                  "to": "target"
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "effects": [
+                {
+                  "damage": 5,
+                  "to": "target"
+                },
+                {
+                  "tokens": 1,
+                  "token": "Treasure"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{5}, {T}, Sacrifice this artifact: Choose target creature, then roll a d20."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Hobgoblin Bandit Lord",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Goblin",
+          "other": true
+        },
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Goblins you control get +1/+1."
+    },
+    {
+      "cost": "{R}, {T}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "enteredThisTurn": {
+              "subtype": "Goblin"
+            },
+            "evenIfGone": true
+          },
+          "to": "target"
+        }
+      ],
+      "text": "{R}, {T}: This creature deals damage equal to the number of Goblins that entered the battlefield under your control this turn to any target."
+    }
+  ]
+}

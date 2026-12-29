@@ -1,0 +1,25 @@
+{
+  "name": "Goblin Javelineer",
+  "abilities": [
+    {
+      "trigger": "becomesBlocked",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "blockingSource": true
+          },
+          "text": "target creature blocking it"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "Whenever this creature becomes blocked, it deals 1 damage to target creature blocking it."
+    }
+  ]
+}

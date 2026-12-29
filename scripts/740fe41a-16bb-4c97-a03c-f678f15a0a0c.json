@@ -1,0 +1,61 @@
+{
+  "name": "Wizard's Spellbook",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          },
+          "text": "target instant or sorcery card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "linked": true
+        },
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 9,
+              "effects": [
+                {
+                  "castCopy": "target",
+                  "payManaCost": true
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "max": 19,
+              "effects": [
+                {
+                  "castCopy": "target",
+                  "cost": "{1}"
+                }
+              ]
+            },
+            {
+              "min": 20,
+              "effects": [
+                {
+                  "castCopiesOfExiledFree": "exiledWithThis"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{T}: Exile target instant or sorcery card from a graveyard. Roll a d20. Activate only as a sorcery."
+    }
+  ]
+}

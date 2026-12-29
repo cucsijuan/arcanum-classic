@@ -1,0 +1,50 @@
+{
+  "name": "Krydle of Baldur's Gate",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "triggeredPlayer"
+        },
+        {
+          "mill": 1,
+          "who": "triggeredPlayer"
+        },
+        {
+          "gainLife": 1
+        },
+        {
+          "scry": 1
+        }
+      ],
+      "text": "Whenever Krydle deals combat damage to a player, that player loses 1 life and mills a card, then you gain 1 life and scry 1."
+    },
+    {
+      "trigger": "youAttack",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "mayPay": "Pay {2} to make it unblockable?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Can't be blocked"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you attack, you may pay {2}. If you do, target creature can't be blocked this turn."
+    }
+  ]
+}

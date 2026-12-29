@@ -1,0 +1,39 @@
+{
+  "name": "Decree of Savagery",
+  "spell": {
+    "effects": [
+      {
+        "counters": 4,
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      }
+    ],
+    "text": "Put four +1/+1 counters on each creature you control."
+  },
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "may": "Put four +1/+1 counters on target creature?",
+          "effects": [
+            {
+              "counters": 4,
+              "what": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When you cycle this card, you may put four +1/+1 counters on target creature."
+    }
+  ]
+}

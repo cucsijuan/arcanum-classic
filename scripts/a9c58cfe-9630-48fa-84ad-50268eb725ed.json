@@ -1,0 +1,49 @@
+{
+  "name": "Danse Macabre",
+  "spell": {
+    "effects": [
+      {
+        "sacrifice": 1,
+        "who": "everyone",
+        "filter": {
+          "types": [
+            "creature"
+          ],
+          "token": false
+        }
+      },
+      {
+        "rollDie": 20,
+        "table": [
+          {
+            "max": 14,
+            "effects": [
+              {
+                "chooseAmong": "sacrificed",
+                "upTo": 1,
+                "required": true
+              },
+              {
+                "reanimate": "chosen"
+              }
+            ]
+          },
+          {
+            "min": 15,
+            "effects": [
+              {
+                "chooseAmong": "sacrificed",
+                "upTo": 2
+              },
+              {
+                "reanimate": "chosen"
+              }
+            ]
+          }
+        ],
+        "add": "yourSacrificedToughness"
+      }
+    ],
+    "text": "Each player sacrifices a nontoken creature of their choice. Roll a d20 and add the toughness of the creature you sacrificed this way."
+  }
+}

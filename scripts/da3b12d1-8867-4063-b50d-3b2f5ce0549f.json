@@ -1,0 +1,47 @@
+{
+  "name": "Dancing Sword",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          1
+        ]
+      },
+      "text": "Equipped creature gets +2/+1."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "may": "Have Dancing Sword become a 2/1 Construct artifact creature with flying and ward {1}?",
+          "effects": [
+            {
+              "become": "self",
+              "permanent": true,
+              "power": 2,
+              "toughness": 1,
+              "setTypes": [
+                "artifact",
+                "creature"
+              ],
+              "setSubtypes": [
+                "Construct"
+              ],
+              "keywords": [
+                "Flying"
+              ],
+              "ward": "{1}"
+            }
+          ]
+        }
+      ],
+      "text": "When equipped creature dies, you may have this Equipment become a 2/1 Construct artifact creature with flying and ward {1}. If you do, it isn't an Equipment."
+    }
+  ]
+}

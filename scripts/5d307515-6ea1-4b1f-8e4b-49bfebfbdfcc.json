@@ -1,0 +1,30 @@
+{
+  "name": "Hellish Rebuke",
+  "spell": {
+    "effects": [
+      {
+        "become": {
+          "each": {
+            "controller": "opponent"
+          }
+        },
+        "abilities": [
+          {
+            "trigger": "dealsDamageToPlayer",
+            "if": "triggeredPlayerIsGranter",
+            "effects": [
+              {
+                "sacrificeIt": "self"
+              },
+              {
+                "loseLife": 2
+              }
+            ],
+            "text": "When this permanent deals damage to the player who cast Hellish Rebuke, sacrifice this permanent. You lose 2 life."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, permanents your opponents control gain \"When this permanent deals damage to the player who cast Hellish Rebuke, sacrifice this permanent. You lose 2 life.\""
+  }
+}

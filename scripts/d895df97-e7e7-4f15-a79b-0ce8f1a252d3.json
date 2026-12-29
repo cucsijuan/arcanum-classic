@@ -1,0 +1,49 @@
+{
+  "name": "Spare Dagger",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ],
+        "grants": [
+          {
+            "trigger": "attacks",
+            "effects": [
+              {
+                "may": "Sacrifice Spare Dagger to deal 1 damage to any target?",
+                "effects": [
+                  {
+                    "sacrificeIt": "granterPermanent"
+                  },
+                  {
+                    "if": "youSacrificed",
+                    "then": [
+                      {
+                        "whenYouDo": {
+                          "targets": [
+                            "any"
+                          ],
+                          "effects": [
+                            {
+                              "damage": 1,
+                              "to": "target"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature attacks, you may sacrifice Spare Dagger. When you do, this creature deals 1 damage to any target."
+          }
+        ]
+      },
+      "text": "Equipped creature gets +1/+0 and has \"Whenever this creature attacks, you may sacrifice Spare Dagger. When you do, this creature deals 1 damage to any target.\""
+    }
+  ]
+}

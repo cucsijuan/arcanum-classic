@@ -1,0 +1,44 @@
+{
+  "name": "You Meet in a Tavern",
+  "spell": {
+    "text": "Choose one — • Form a Party — Look at the top five cards of your library. You may reveal any number of creature cards from among them and put them into your hand. Put the rest on the bottom of your library in a random order. • Start a Brawl — Creatures you control get +2/+2 until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Form a Party — Look at the top five cards of your library. You may reveal any number of creature cards from among them and put them into your hand. Put the rest on the bottom of your library in a random order.",
+        "effects": [
+          {
+            "lookAtTop": 5,
+            "filter": {
+              "types": [
+                "creature"
+              ]
+            },
+            "take": 5,
+            "to": "hand",
+            "reveal": true
+          }
+        ]
+      },
+      {
+        "text": "Start a Brawl — Creatures you control get +2/+2 until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              2,
+              2
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

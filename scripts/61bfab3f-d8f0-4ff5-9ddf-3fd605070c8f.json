@@ -1,0 +1,39 @@
+{
+  "name": "Vorpal Sword",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          2,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Equipped creature gets +2/+0 and has deathtouch."
+    },
+    {
+      "cost": "{5}{B}{B}{B}",
+      "effects": [
+        {
+          "become": "self",
+          "abilities": [
+            {
+              "trigger": "equippedCombatDamageToPlayer",
+              "effects": [
+                {
+                  "loseGame": true,
+                  "who": "triggeredPlayer"
+                }
+              ],
+              "text": "Whenever equipped creature deals combat damage to a player, that player loses the game."
+            }
+          ]
+        }
+      ],
+      "text": "{5}{B}{B}{B}: Until end of turn, this Equipment gains \"Whenever equipped creature deals combat damage to a player, that player loses the game.\""
+    }
+  ]
+}

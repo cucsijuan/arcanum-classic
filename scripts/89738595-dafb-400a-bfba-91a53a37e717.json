@@ -1,0 +1,39 @@
+{
+  "name": "Grim Hireling",
+  "abilities": [
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "tokens": 2,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, create two Treasure tokens."
+    },
+    {
+      "cost": "{B}, sacrificeAny:Treasure*X",
+      "sorcery": true,
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            "-X",
+            "-X"
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{B}, Sacrifice X Treasures: Target creature gets -X/-X until end of turn. Activate only as a sorcery."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Orcus, Prince of Undeath",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Each other creature gets -X/-X until end of turn. You lose X life.",
+          "effects": [
+            {
+              "pump": [
+                "-X",
+                "-X"
+              ],
+              "what": {
+                "each": {
+                  "types": [
+                    "creature"
+                  ],
+                  "other": true
+                }
+              }
+            },
+            {
+              "loseLife": "X"
+            }
+          ]
+        },
+        {
+          "text": "Return up to X target creature cards with total mana value X or less from your graveyard to the battlefield. They gain haste until end of turn.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "you",
+              "optional": true,
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "upTo": "X",
+              "totalManaValueAtMost": "X",
+              "text": "up to X target creature cards with total mana value X or less from your graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "reanimate": "eachTarget"
+            },
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "enteredThisWay",
+              "keywords": [
+                "Haste"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When Orcus enters, choose one —"
+    }
+  ]
+}

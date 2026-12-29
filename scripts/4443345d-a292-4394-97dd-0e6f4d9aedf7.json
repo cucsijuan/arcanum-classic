@@ -1,0 +1,67 @@
+{
+  "name": "Bag of Devouring",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "token": false,
+        "other": true,
+        "types": [
+          "artifact",
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "exile": "triggered",
+          "linked": true
+        }
+      ],
+      "text": "Whenever you sacrifice another nontoken artifact or creature, exile it."
+    },
+    {
+      "cost": "{2}, {T}, sacrifice:creature",
+      "sacrificeFilter": {
+        "anyOf": [
+          {
+            "types": [
+              "artifact"
+            ],
+            "other": true
+          },
+          {
+            "types": [
+              "creature"
+            ],
+            "other": true
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{2}, {T}, Sacrifice another artifact or creature: Draw a card."
+    },
+    {
+      "cost": "{3}, {T}, sacrifice",
+      "effects": [
+        {
+          "rollDie": 10,
+          "table": [
+            {
+              "effects": [
+                {
+                  "exiledWithThisToHand": {},
+                  "upTo": "rolled"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{3}, {T}, Sacrifice this artifact: Roll a d10. Return up to X cards from among cards exiled with this artifact to their owners' hands, where X is the result."
+    }
+  ]
+}

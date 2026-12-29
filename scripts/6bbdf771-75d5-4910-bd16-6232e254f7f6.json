@@ -1,0 +1,38 @@
+{
+  "name": "Rally Maneuver",
+  "spell": {
+    "targets": [
+      "creature",
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one other target creature"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "First strike"
+        ]
+      },
+      {
+        "pump": [
+          0,
+          2
+        ],
+        "what": "target2",
+        "keywords": [
+          "Lifelink"
+        ]
+      }
+    ],
+    "text": "Target creature gets +2/+0 and gains first strike until end of turn. Up to one other target creature gets +0/+2 and gains lifelink until end of turn."
+  }
+}

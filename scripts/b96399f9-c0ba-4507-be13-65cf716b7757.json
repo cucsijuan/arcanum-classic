@@ -1,0 +1,44 @@
+{
+  "name": "Sphere of Annihilation",
+  "entersWithCounters": "X",
+  "entersWithCounterKind": "void",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "exile": {
+            "anyOf": [
+              "self",
+              {
+                "each": {
+                  "types": [
+                    "creature",
+                    "planeswalker"
+                  ],
+                  "controller": "any",
+                  "maxManaValueFrom": {
+                    "counters": "void"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "exileGraveyard": "everyone",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ],
+            "maxManaValueFrom": {
+              "counters": "void"
+            }
+          }
+        }
+      ],
+      "text": "At the beginning of your upkeep, exile this artifact, all creatures and planeswalkers with mana value less than or equal to the number of void counters on it, and all creature and planeswalker cards in graveyards with mana value less than or equal to the number of void counters on it."
+    }
+  ]
+}

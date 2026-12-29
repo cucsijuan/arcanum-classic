@@ -1,0 +1,65 @@
+{
+  "name": "Skeletal Swarming",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "subtype": "Skeleton",
+        "pump": [
+          {
+            "count": {
+              "controller": "you",
+              "subtype": "Skeleton"
+            },
+            "offset": -1
+          },
+          0
+        ],
+        "keywords": [
+          "Trample",
+          "Attacks each combat if able"
+        ]
+      },
+      "text": "Each Skeleton you control has trample, attacks each combat if able, and gets +X/+0, where X is the number of other Skeletons you control."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "if": "morbid",
+          "then": [
+            {
+              "tokens": 2,
+              "token": {
+                "name": "Skeleton",
+                "types": "Creature — Skeleton",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "B"
+                ]
+              },
+              "tapped": true
+            }
+          ],
+          "else": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Skeleton",
+                "types": "Creature — Skeleton",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "B"
+                ]
+              },
+              "tapped": true
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your end step, create a tapped 1/1 black Skeleton creature token. If a creature died this turn, create two of those tokens instead."
+    }
+  ]
+}

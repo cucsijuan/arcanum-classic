@@ -1,0 +1,35 @@
+{
+  "name": "Divine Smite",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creatureOrPlaneswalker",
+        "controller": "opponent",
+        "text": "target creature or planeswalker an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "colors": [
+              "B"
+            ]
+          }
+        },
+        "then": [
+          {
+            "exile": "target"
+          }
+        ],
+        "else": [
+          {
+            "phaseOut": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature or planeswalker an opponent controls phases out. If that permanent is black, exile it instead."
+  }
+}

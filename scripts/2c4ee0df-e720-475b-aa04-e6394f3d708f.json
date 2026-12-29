@@ -1,0 +1,42 @@
+{
+  "name": "Wild Endeavor",
+  "spell": {
+    "effects": [
+      {
+        "rollDie": 4,
+        "table": [
+          {
+            "effects": [
+              {
+                "tokens": "rolled",
+                "token": {
+                  "name": "Beast",
+                  "types": "Creature — Beast",
+                  "power": 3,
+                  "toughness": 3,
+                  "colors": [
+                    "G"
+                  ]
+                }
+              },
+              {
+                "search": {
+                  "types": [
+                    "land"
+                  ],
+                  "supertype": "basic"
+                },
+                "count": "otherRolled",
+                "to": "battlefield",
+                "tapped": true
+              }
+            ]
+          }
+        ],
+        "count": 2,
+        "chooseOne": true
+      }
+    ],
+    "text": "Roll two d4 and choose one result. Create a number of 3/3 green Beast creature tokens equal to that result. Then search your library for a number of basic land cards equal to the other result, put them onto the battlefield tapped, then shuffle."
+  }
+}

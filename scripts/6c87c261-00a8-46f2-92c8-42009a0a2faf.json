@@ -1,0 +1,33 @@
+{
+  "name": "Lorcan, Warlock Collector",
+  "exilesYourDying": {
+    "subtype": "Warlock"
+  },
+  "abilities": [
+    {
+      "trigger": "cardPutIntoAnyGraveyard",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "ownedByOpponent": true
+      },
+      "effects": [
+        {
+          "mayPay": "Pay life equal to its mana value to put it onto the battlefield under your control?",
+          "lifeFrom": "triggeredManaValue",
+          "effects": [
+            {
+              "reanimate": "triggered",
+              "addSubtypes": [
+                "Warlock"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature card is put into an opponent's graveyard from anywhere, you may pay life equal to its mana value. If you do, put it onto the battlefield under your control. It's a Warlock in addition to its other types."
+    }
+  ]
+}

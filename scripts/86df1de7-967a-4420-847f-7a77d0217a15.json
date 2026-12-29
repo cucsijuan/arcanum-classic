@@ -1,0 +1,38 @@
+{
+  "name": "Holy Avenger",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Double strike"
+        ]
+      },
+      "text": "Equipped creature has double strike."
+    },
+    {
+      "trigger": "creatureCombatDamage",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "attachedToSource": true
+      },
+      "effects": [
+        {
+          "putFromHand": {
+            "subtype": "Aura"
+          },
+          "one": true,
+          "attachTo": "attached"
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage, you may put an Aura card from your hand onto the battlefield attached to it."
+    }
+  ]
+}

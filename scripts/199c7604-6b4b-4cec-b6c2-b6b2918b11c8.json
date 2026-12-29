@@ -1,0 +1,45 @@
+{
+  "name": "Underdark Rift",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{5}, {T}, exile",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature",
+              "planeswalker"
+            ]
+          },
+          "text": "target artifact, creature, or planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "rollDie": 10,
+          "table": [
+            {
+              "effects": [
+                {
+                  "toLibrary": "target",
+                  "position": {
+                    "sum": [
+                      "rolled",
+                      1
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{5}, {T}, Exile this land: Roll a d10. Put target artifact, creature, or planeswalker into its owner's library just beneath the top X cards of that library, where X is the result. Activate only as a sorcery."
+    }
+  ]
+}

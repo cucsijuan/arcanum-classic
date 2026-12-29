@@ -1,0 +1,55 @@
+{
+  "name": "Song of Inspiration",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "optional": true,
+        "filter": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "upTo": 2,
+        "text": "up to two target permanent cards in your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "rollDie": 20,
+        "table": [
+          {
+            "max": 14,
+            "effects": [
+              {
+                "bounce": "eachTarget"
+              }
+            ]
+          },
+          {
+            "min": 15,
+            "effects": [
+              {
+                "noteAmount": "targetsTotalManaValue"
+              },
+              {
+                "bounce": "eachTarget"
+              },
+              {
+                "gainLife": "notedAmount"
+              }
+            ]
+          }
+        ],
+        "add": "targetsTotalManaValue"
+      }
+    ],
+    "text": "Choose up to two target permanent cards in your graveyard. Roll a d20 and add the total mana value of those cards."
+  }
+}

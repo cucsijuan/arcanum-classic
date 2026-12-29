@@ -1,0 +1,48 @@
+{
+  "name": "Revivify",
+  "spell": {
+    "effects": [
+      {
+        "rollDie": 20,
+        "table": [
+          {
+            "max": 14,
+            "effects": [
+              {
+                "returnFromGraveyardAll": {
+                  "types": [
+                    "creature"
+                  ],
+                  "fromBattlefieldThisTurn": true
+                }
+              }
+            ]
+          },
+          {
+            "min": 15,
+            "effects": [
+              {
+                "returnFromGraveyardAll": {
+                  "types": [
+                    "creature"
+                  ],
+                  "fromBattlefieldThisTurn": true
+                },
+                "to": "battlefield"
+              }
+            ]
+          }
+        ],
+        "add": {
+          "graveyard": {
+            "types": [
+              "creature"
+            ],
+            "fromBattlefieldThisTurn": true
+          }
+        }
+      }
+    ],
+    "text": "Roll a d20 and add the number of creature cards in your graveyard that were put there from the battlefield this turn."
+  }
+}

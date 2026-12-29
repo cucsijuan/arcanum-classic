@@ -1,0 +1,62 @@
+{
+  "name": "Treasure Chest",
+  "abilities": [
+    {
+      "cost": "{4}, sacrifice",
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 1,
+              "effects": [
+                {
+                  "loseLife": 3
+                }
+              ]
+            },
+            {
+              "min": 2,
+              "max": 9,
+              "effects": [
+                {
+                  "tokens": 5,
+                  "token": "Treasure"
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "max": 19,
+              "effects": [
+                {
+                  "gainLife": 3
+                },
+                {
+                  "draw": 3
+                }
+              ]
+            },
+            {
+              "min": 20,
+              "effects": [
+                {
+                  "search": {},
+                  "mayBattlefieldIf": {
+                    "foundHas": {
+                      "types": [
+                        "artifact"
+                      ]
+                    }
+                  },
+                  "mayBattlefieldUntapped": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "{4}, Sacrifice this artifact: Roll a d20."
+    }
+  ]
+}

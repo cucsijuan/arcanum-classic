@@ -1,0 +1,74 @@
+{
+  "name": "Nihiloor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "forEachOpponent": [
+            {
+              "tapAnyNumber": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "max": 1
+            },
+            {
+              "if": {
+                "atLeast": "tapped",
+                "value": 1
+              },
+              "then": [
+                {
+                  "whenYouDo": {
+                    "amount": "tappedThisWayPower",
+                    "targets": [
+                      {
+                        "kind": "creature",
+                        "controller": "any",
+                        "filter": {
+                          "maxPowerFrom": "triggerAmount"
+                        },
+                        "controlledByTriggeredPlayer": true,
+                        "text": "target creature that player controls with power less than or equal to the tapped creature's power"
+                      }
+                    ],
+                    "effects": [
+                      {
+                        "gainControl": "target",
+                        "whileYouControl": true
+                      }
+                    ],
+                    "text": "When you do, gain control of target creature that player controls with power less than or equal to the tapped creature's power for as long as you control Nihiloor."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When Nihiloor enters, for each opponent, tap up to one untapped creature you control. When you do, gain control of target creature that player controls with power less than or equal to the tapped creature's power for as long as you control Nihiloor."
+    },
+    {
+      "trigger": "creatureAttacks",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "ownedByOpponent": true
+      },
+      "effects": [
+        {
+          "gainLife": 2
+        },
+        {
+          "loseLife": 2,
+          "who": "triggeredOwner"
+        }
+      ],
+      "text": "Whenever you attack with a creature an opponent owns, you gain 2 life and that player loses 2 life."
+    }
+  ]
+}

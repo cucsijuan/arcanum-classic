@@ -1,0 +1,54 @@
+{
+  "name": "Acererak the Archlich",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "not": {
+          "completedDungeon": "Tomb of Annihilation"
+        }
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        },
+        {
+          "venture": true
+        }
+      ],
+      "text": "When Acererak enters, if you haven't completed Tomb of Annihilation, return Acererak to its owner's hand and venture into the dungeon."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "unless": "opponents",
+          "options": [
+            {
+              "sacrifice": {
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          ],
+          "otherwise": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Zombie",
+                "types": "Creature — Zombie",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever Acererak attacks, for each opponent, you create a 2/2 black Zombie creature token unless that player sacrifices a creature of their choice."
+    }
+  ]
+}

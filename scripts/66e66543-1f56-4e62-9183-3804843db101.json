@@ -1,0 +1,43 @@
+{
+  "name": "Froghemoth",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "upTo": "triggerAmount",
+          "controlledByTriggeredPlayer": true,
+          "text": "up to that many target cards from their graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "eachTarget"
+        },
+        {
+          "counters": {
+            "exiled": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "what": "self"
+        },
+        {
+          "gainLife": {
+            "exiled": {
+              "not": [
+                "creature"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, exile up to that many target cards from their graveyard. Put a +1/+1 counter on this creature for each creature card exiled this way. You gain 1 life for each noncreature card exiled this way."
+    }
+  ]
+}

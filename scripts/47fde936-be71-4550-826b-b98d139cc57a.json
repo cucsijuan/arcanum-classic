@@ -1,0 +1,46 @@
+{
+  "name": "Karazikar, the Eye Tyrant",
+  "abilities": [
+    {
+      "trigger": "youAttackPlayer",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "target"
+        },
+        {
+          "goad": "target"
+        }
+      ],
+      "text": "Whenever you attack a player, tap target creature that player controls and goad it."
+    },
+    {
+      "trigger": "playerAttacksYourOpponent",
+      "if": "triggeredPlayerIsOpponent",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "draw": 1,
+          "who": "triggeredPlayer"
+        },
+        {
+          "loseLife": 1
+        },
+        {
+          "loseLife": 1,
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent attacks another one of your opponents, you and the attacking player each draw a card and lose 1 life."
+    }
+  ]
+}

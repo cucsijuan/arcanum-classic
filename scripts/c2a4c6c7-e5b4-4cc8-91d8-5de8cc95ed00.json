@@ -1,0 +1,32 @@
+{
+  "name": "Green Dragon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "emblem": "Green Dragon",
+          "untilEndOfTurn": true,
+          "abilities": [
+            {
+              "trigger": "creatureDealtDamage",
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "opponent"
+              },
+              "effects": [
+                {
+                  "destroy": "triggered"
+                }
+              ],
+              "text": "Until end of turn, whenever a creature an opponent controls is dealt damage, destroy it."
+            }
+          ]
+        }
+      ],
+      "text": "Poison Breath — When this creature enters, until end of turn, whenever a creature an opponent controls is dealt damage, destroy it."
+    }
+  ]
+}

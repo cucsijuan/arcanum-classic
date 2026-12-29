@@ -1,0 +1,55 @@
+{
+  "name": "Blue Dragon",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature an opponent controls"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one other target creature"
+        },
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one other target creature"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            -3,
+            0
+          ],
+          "what": "target",
+          "untilYourNextTurn": true
+        },
+        {
+          "pump": [
+            -2,
+            0
+          ],
+          "what": "target2",
+          "untilYourNextTurn": true
+        },
+        {
+          "pump": [
+            -1,
+            0
+          ],
+          "what": "target3",
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "Lightning Breath — When this creature enters, until your next turn, target creature an opponent controls gets -3/-0, up to one other target creature gets -2/-0, and up to one other target creature gets -1/-0."
+    }
+  ]
+}

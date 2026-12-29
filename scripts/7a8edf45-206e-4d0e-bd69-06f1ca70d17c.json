@@ -1,0 +1,92 @@
+{
+  "name": "Lolth, Spider Queen",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "loyalty"
+        }
+      ],
+      "text": "Whenever a creature you control dies, put a loyalty counter on Lolth."
+    },
+    {
+      "cost": "0",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "0: You draw a card and you lose 1 life."
+    },
+    {
+      "cost": "-3",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Spider",
+            "types": "Creature — Spider",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "B"
+            ],
+            "keywords": [
+              "Menace",
+              "Reach"
+            ]
+          }
+        }
+      ],
+      "text": "−3: Create two 2/1 black Spider creature tokens with reach and menace."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Lolth, Spider Queen emblem",
+          "abilities": [
+            {
+              "trigger": "creatureCombatDamageToPlayer",
+              "batchedPerPlayer": true,
+              "filter": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              },
+              "effects": [
+                {
+                  "loseLife": {
+                    "sum": [
+                      8,
+                      {
+                        "quantity": "affectedLifeLostThisTurn",
+                        "times": -1
+                      }
+                    ]
+                  },
+                  "who": "triggeredPlayer"
+                }
+              ],
+              "text": "Whenever an opponent is dealt combat damage by one or more creatures you control, if that player lost less than 8 life this turn, they lose life equal to the difference."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"Whenever an opponent is dealt combat damage by one or more creatures you control, if that player lost less than 8 life this turn, they lose life equal to the difference.\""
+    }
+  ]
+}

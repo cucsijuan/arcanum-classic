@@ -1,0 +1,46 @@
+{
+  "name": "Power of Persuasion",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "rollDie": 20,
+        "table": [
+          {
+            "max": 9,
+            "effects": [
+              {
+                "bounce": "target"
+              }
+            ]
+          },
+          {
+            "min": 10,
+            "max": 19,
+            "effects": [
+              {
+                "toLibrary": "target"
+              }
+            ]
+          },
+          {
+            "min": 20,
+            "effects": [
+              {
+                "gainControl": "target",
+                "untilEndOfYourNextTurn": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Choose target creature an opponent controls, then roll a d20."
+  }
+}

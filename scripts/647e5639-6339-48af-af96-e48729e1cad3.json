@@ -1,0 +1,39 @@
+{
+  "name": "Ray of Enfeeblement",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "if": {
+          "target": "target",
+          "is": {
+            "colors": [
+              "W"
+            ]
+          }
+        },
+        "then": [
+          {
+            "pump": [
+              -4,
+              -4
+            ],
+            "what": "target"
+          }
+        ],
+        "else": [
+          {
+            "pump": [
+              -4,
+              -1
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -4/-1 until end of turn. If that creature is white, it gets -4/-4 until end of turn instead."
+  }
+}

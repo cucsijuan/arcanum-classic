@@ -1,0 +1,41 @@
+{
+  "name": "Plundering Barbarian",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Smash the Chest — Destroy target artifact.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "types": [
+                  "artifact"
+                ]
+              },
+              "text": "target artifact"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "Pry It Open — Create a Treasure token.",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": "Treasure"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —"
+    }
+  ]
+}

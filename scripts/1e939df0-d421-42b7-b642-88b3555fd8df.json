@@ -1,0 +1,51 @@
+{
+  "name": "Drizzt Do'Urden",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Guenhwyvar",
+            "types": "Legendary Creature — Cat",
+            "power": 4,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ],
+            "keywords": [
+              "Trample"
+            ]
+          }
+        }
+      ],
+      "text": "When Drizzt enters, create Guenhwyvar, a legendary 4/1 green Cat creature token with trample."
+    },
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "greaterPower": true
+      },
+      "effects": [
+        {
+          "counters": {
+            "sum": [
+              "triggeredPower",
+              {
+                "power": "self",
+                "times": -1
+              }
+            ]
+          },
+          "what": "self"
+        }
+      ],
+      "text": "Whenever a creature dies, if it had power greater than Drizzt's power, put a number of +1/+1 counters on Drizzt equal to the difference."
+    }
+  ]
+}

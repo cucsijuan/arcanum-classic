@@ -1,0 +1,35 @@
+{
+  "name": "Grazilaxx, Illithid Scholar",
+  "abilities": [
+    {
+      "trigger": "creatureBecomesBlocked",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "may": "Return it to its owner's hand?",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature you control becomes blocked, you may return it to its owner's hand."
+    },
+    {
+      "trigger": "creatureCombatDamageToPlayer",
+      "batchedPerPlayer": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever one or more creatures you control deal combat damage to a player, draw a card."
+    }
+  ]
+}

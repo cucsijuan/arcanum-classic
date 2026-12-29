@@ -1,0 +1,48 @@
+{
+  "name": "Bard Class",
+  "othersEnterWithCounters": 1,
+  "othersEnterFilter": {
+    "types": [
+      "creature"
+    ],
+    "supertype": "legendary",
+    "controller": "you"
+  },
+  "abilities": [
+    {
+      "cost": "{R}{G}",
+      "levelUp": 2,
+      "text": "{R}{G}: Level 2"
+    },
+    {
+      "spellCost": {
+        "spells": {
+          "supertype": "legendary"
+        },
+        "amount": 1,
+        "colors": "{R}{G}"
+      },
+      "level": 2,
+      "text": "Legendary spells you cast cost {R}{G} less to cast. This effect reduces only the amount of colored mana you pay."
+    },
+    {
+      "cost": "{3}{R}{G}",
+      "levelUp": 3,
+      "text": "{3}{R}{G}: Level 3"
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "supertype": "legendary"
+      },
+      "effects": [
+        {
+          "exileTopPlayable": 2,
+          "chooseOne": false
+        }
+      ],
+      "level": 3,
+      "text": "Whenever you cast a legendary spell, exile the top two cards of your library. You may play them this turn."
+    }
+  ]
+}

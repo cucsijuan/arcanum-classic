@@ -1,0 +1,63 @@
+{
+  "name": "Icingdeath, Frost Tyrant",
+  "abilities": [
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Icingdeath, Frost Tongue",
+            "types": "Legendary Artifact — Equipment",
+            "colors": [
+              "W"
+            ],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "equipped",
+                  "pump": [
+                    2,
+                    0
+                  ]
+                },
+                "text": "Equipped creature gets +2/+0."
+              },
+              {
+                "trigger": "equippedAttacks",
+                "targets": [
+                  {
+                    "kind": "creature",
+                    "controlledByDefendingPlayer": true,
+                    "text": "target creature defending player controls"
+                  }
+                ],
+                "effects": [
+                  {
+                    "tap": "target"
+                  }
+                ],
+                "text": "Whenever equipped creature attacks, tap target creature defending player controls."
+              },
+              {
+                "cost": "{2}",
+                "sorcery": true,
+                "equip": true,
+                "targets": [
+                  "creature:you"
+                ],
+                "effects": [
+                  {
+                    "attach": "target"
+                  }
+                ],
+                "text": "Equip {2}"
+              }
+            ]
+          }
+        }
+      ],
+      "text": "When Icingdeath, Frost Tyrant dies, create Icingdeath, Frost Tongue, a legendary white Equipment artifact token with \"Equipped creature gets +2/+0,\" \"Whenever equipped creature attacks, tap target creature defending player controls,\" and equip {2}."
+    }
+  ]
+}

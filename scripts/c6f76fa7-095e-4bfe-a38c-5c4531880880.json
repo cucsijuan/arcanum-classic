@@ -1,0 +1,26 @@
+{
+  "name": "Curse of Verbosity",
+  "aura": "player",
+  "abilities": [
+    {
+      "trigger": "enchantedPlayerAttacked",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "if": {
+            "not": "triggeredPlayerIsYou"
+          },
+          "then": [
+            {
+              "draw": 1,
+              "who": "triggeredPlayer"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever enchanted player is attacked, you draw a card. Each opponent attacking that player does the same."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Den of the Bugbear",
+  "entersTappedUnless": {
+    "not": {
+      "atLeast": {
+        "count": {
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "value": 2
+    }
+  },
+  "tapForMana": "{R}",
+  "abilities": [
+    {
+      "cost": "{3}{R}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 2,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Goblin"
+          ],
+          "setColors": [
+            "R"
+          ],
+          "abilities": [
+            {
+              "trigger": "attacks",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Goblin",
+                    "types": "Creature — Goblin",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": [
+                      "R"
+                    ]
+                  },
+                  "tapped": true,
+                  "attacking": true
+                }
+              ],
+              "text": "Whenever this creature attacks, create a 1/1 red Goblin creature token that's tapped and attacking."
+            }
+          ]
+        }
+      ],
+      "text": "{3}{R}: Until end of turn, this land becomes a 3/2 red Goblin creature with \"Whenever this creature attacks, create a 1/1 red Goblin creature token that's tapped and attacking.\" It's still a land."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "You Find Some Prisoners",
+  "spell": {
+    "text": "Choose one — • Break Their Chains — Destroy target artifact. • Interrogate Them — Exile the top three cards of target opponent's library. Choose one of them. Until the end of your next turn, you may play that card, and you may spend mana as though it were mana of any color to cast it.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Break Their Chains — Destroy target artifact.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact"
+              ]
+            },
+            "text": "target artifact"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Interrogate Them — Exile the top three cards of target opponent's library. Choose one of them. Until the end of your next turn, you may play that card, and you may spend mana as though it were mana of any color to cast it.",
+        "targets": [
+          "opponent"
+        ],
+        "effects": [
+          {
+            "exileTopPlayable": 3,
+            "of": "target",
+            "chooseOne": true,
+            "untilNextTurn": true,
+            "anyColorMana": true
+          }
+        ]
+      }
+    ]
+  }
+}

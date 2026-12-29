@@ -1,0 +1,55 @@
+{
+  "name": "Vrondiss, Rage of Ancients",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "effects": [
+        {
+          "may": "Create a 5/4 red and green Dragon Spirit?",
+          "effects": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Dragon Spirit",
+                "types": "Creature — Dragon Spirit",
+                "power": 5,
+                "toughness": 4,
+                "colors": [
+                  "R",
+                  "G"
+                ],
+                "abilities": [
+                  {
+                    "trigger": "dealsDamage",
+                    "effects": [
+                      {
+                        "sacrificeIt": "self"
+                      }
+                    ],
+                    "text": "When this token deals damage, sacrifice it."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Enrage — Whenever Vrondiss is dealt damage, you may create a 5/4 red and green Dragon Spirit creature token with \"When this token deals damage, sacrifice it.\""
+    },
+    {
+      "trigger": "youRollDice",
+      "effects": [
+        {
+          "may": "Have Vrondiss deal 1 damage to itself?",
+          "effects": [
+            {
+              "damage": 1,
+              "to": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you roll one or more dice, you may have Vrondiss deal 1 damage to itself."
+    }
+  ]
+}

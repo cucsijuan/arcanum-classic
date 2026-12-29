@@ -1,0 +1,40 @@
+{
+  "name": "Eccentric Apprentice",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "When this creature enters, venture into the dungeon."
+    },
+    {
+      "trigger": "beginCombat",
+      "if": "completedDungeon",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "become": "target",
+          "power": 1,
+          "toughness": 1,
+          "keywords": [
+            "Flying"
+          ],
+          "setSubtypes": [
+            "Bird"
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've completed a dungeon, up to one target creature becomes a Bird with base power and toughness 1/1 and flying until end of turn."
+    }
+  ]
+}

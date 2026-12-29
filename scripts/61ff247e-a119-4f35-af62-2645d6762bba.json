@@ -1,0 +1,66 @@
+{
+  "name": "Goblin Morningstar",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Equipped creature gets +1/+0 and has trample."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "rollDie": 20,
+          "table": [
+            {
+              "max": 9,
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Goblin",
+                    "types": "Creature — Goblin",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": [
+                      "R"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "min": 10,
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Goblin",
+                    "types": "Creature — Goblin",
+                    "power": 1,
+                    "toughness": 1,
+                    "colors": [
+                      "R"
+                    ]
+                  }
+                },
+                {
+                  "attach": "created"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When this Equipment enters, roll a d20."
+    }
+  ]
+}

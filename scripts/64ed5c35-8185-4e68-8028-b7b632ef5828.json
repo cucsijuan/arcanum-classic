@@ -1,0 +1,37 @@
+{
+  "name": "Skullport Merchant",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "When this creature enters, create a Treasure token."
+    },
+    {
+      "cost": "{1}{B}, sacrifice:creature",
+      "sacrificeFilter": {
+        "anyOf": [
+          {
+            "types": [
+              "creature"
+            ],
+            "other": true
+          },
+          {
+            "subtype": "Treasure"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}{B}, Sacrifice another creature or a Treasure: Draw a card."
+    }
+  ]
+}

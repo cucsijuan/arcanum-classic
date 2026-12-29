@@ -1,0 +1,42 @@
+{
+  "name": "Shessra, Death's Whisper",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Blocks each combat if able"
+          ]
+        }
+      ],
+      "text": "Bewitching Whispers — When Shessra enters, target creature blocks this turn if able."
+    },
+    {
+      "trigger": "endStep",
+      "if": "morbid",
+      "effects": [
+        {
+          "mayPay": "Pay 2 life to draw a card?",
+          "cost": {
+            "life": 2
+          },
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whispers of the Grave — At the beginning of your end step, if a creature died this turn, you may pay 2 life. If you do, draw a card."
+    }
+  ]
+}

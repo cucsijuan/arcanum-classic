@@ -1,0 +1,40 @@
+{
+  "name": "Tiger-Tribe Hunter",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "attackingPower": 6
+      },
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature"
+                ],
+                "effects": [
+                  {
+                    "damage": "sacrificedPower",
+                    "to": "target"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Pack tactics — Whenever this creature attacks, if you attacked with creatures with total power 6 or greater this combat, you may sacrifice another creature. When you do, this creature deals damage equal to the sacrificed creature's power to target creature."
+    }
+  ]
+}

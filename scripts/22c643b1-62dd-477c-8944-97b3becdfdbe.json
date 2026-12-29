@@ -1,0 +1,39 @@
+{
+  "name": "Phantom Steed",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target"
+        }
+      ],
+      "text": "When this creature enters, exile another target creature you control until this creature leaves the battlefield."
+    },
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "copy": "exiledWithThis",
+          "tapped": true,
+          "attacking": true,
+          "addSubtypes": [
+            "Illusion"
+          ],
+          "sacrificeAtEndOfCombat": true
+        }
+      ],
+      "text": "Whenever this creature attacks, create a tapped and attacking token that's a copy of the exiled card, except it's an Illusion in addition to its other types. Sacrifice that token at end of combat."
+    }
+  ]
+}

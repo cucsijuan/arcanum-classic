@@ -1,0 +1,47 @@
+{
+  "name": "You Hear Something on Watch",
+  "spell": {
+    "text": "Choose one — • Rouse the Party — Creatures you control get +1/+1 until end of turn. • Set Off Traps — This spell deals 5 damage to target attacking creature.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Rouse the Party — Creatures you control get +1/+1 until end of turn.",
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Set Off Traps — This spell deals 5 damage to target attacking creature.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "attacking": true
+            },
+            "text": "target attacking creature"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 5,
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Trickster's Talisman",
+  "abilities": [
+    {
+      "static": {
+        "affects": "equipped",
+        "pump": [
+          1,
+          1
+        ],
+        "grants": [
+          {
+            "trigger": "combatDamageToPlayer",
+            "effects": [
+              {
+                "may": "Sacrifice Trickster's Talisman to create a token that's a copy of this creature?",
+                "effects": [
+                  {
+                    "sacrificeIt": "granterPermanent"
+                  },
+                  {
+                    "if": "youSacrificed",
+                    "then": [
+                      {
+                        "copy": "self"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player, you may sacrifice Trickster's Talisman. If you do, create a token that's a copy of this creature."
+          }
+        ]
+      },
+      "text": "Invoke Duplicity — Equipped creature gets +1/+1 and has \"Whenever this creature deals combat damage to a player, you may sacrifice Trickster's Talisman. If you do, create a token that's a copy of this creature.\""
+    }
+  ]
+}

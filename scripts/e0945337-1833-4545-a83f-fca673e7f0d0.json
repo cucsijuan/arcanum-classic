@@ -1,0 +1,54 @@
+{
+  "name": "You Come to the Gnoll Camp",
+  "spell": {
+    "text": "Choose one — • Intimidate Them — Up to two target creatures can't block this turn. • Fend Them Off — Target creature gets +3/+1 until end of turn.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Intimidate Them — Up to two target creatures can't block this turn.",
+        "targetRule": "allDifferent",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target creatures"
+          },
+          {
+            "kind": "creature",
+            "controller": "any",
+            "optional": true,
+            "text": "up to two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "eachTarget",
+            "keywords": [
+              "Can't block"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Fend Them Off — Target creature gets +3/+1 until end of turn.",
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              3,
+              1
+            ],
+            "what": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

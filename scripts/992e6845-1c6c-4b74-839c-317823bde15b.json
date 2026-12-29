@@ -1,0 +1,33 @@
+{
+  "name": "Critical Hit",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Double strike"
+        ]
+      }
+    ],
+    "text": "Target creature gains double strike until end of turn."
+  },
+  "abilities": [
+    {
+      "trigger": "youRollNatural20",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "When you roll a natural 20, return this card from your graveyard to your hand."
+    }
+  ]
+}

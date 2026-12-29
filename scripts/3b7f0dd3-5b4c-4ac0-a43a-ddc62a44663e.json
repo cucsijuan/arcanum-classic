@@ -1,0 +1,67 @@
+{
+  "name": "Hand of Vecna",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "effects": [
+        {
+          "choose": {
+            "controller": "any",
+            "anyOf": [
+              {
+                "attachedToSource": true,
+                "controller": "any",
+                "types": [
+                  "creature"
+                ]
+              },
+              {
+                "types": [
+                  "creature"
+                ],
+                "name": "Vecna",
+                "controller": "you"
+              }
+            ]
+          }
+        },
+        {
+          "pump": [
+            "handSize",
+            "handSize"
+          ],
+          "what": "chosen"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, equipped creature or a creature you control named Vecna gets +X/+X until end of turn, where X is the number of cards in your hand."
+    },
+    {
+      "cost": "life:handsize",
+      "sorcery": true,
+      "equip": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip—Pay 1 life for each card in your hand."
+    },
+    {
+      "cost": "{2}",
+      "sorcery": true,
+      "equip": true,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "attach": "target"
+        }
+      ],
+      "text": "Equip {2}"
+    }
+  ]
+}

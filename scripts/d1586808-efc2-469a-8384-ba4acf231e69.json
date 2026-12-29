@@ -1,0 +1,63 @@
+{
+  "name": "Ranger Class",
+  "cardRulesLevel": 3,
+  "replaces": [
+    "LookAtLibraryTop"
+  ],
+  "castFromLibraryTop": {
+    "types": [
+      "creature"
+    ]
+  },
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wolf",
+            "types": "Creature — Wolf",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "When this Class enters, create a 2/2 green Wolf creature token."
+    },
+    {
+      "cost": "{1}{G}",
+      "levelUp": 2,
+      "text": "{1}{G}: Level 2"
+    },
+    {
+      "trigger": "youAttack",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true
+          },
+          "text": "target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "level": 2,
+      "text": "Whenever you attack, put a +1/+1 counter on target attacking creature."
+    },
+    {
+      "cost": "{3}{G}",
+      "levelUp": 3,
+      "text": "{3}{G}: Level 3"
+    }
+  ]
+}

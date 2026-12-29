@@ -1,0 +1,60 @@
+{
+  "name": "Hive of the Eye Tyrant",
+  "entersTappedUnless": {
+    "not": {
+      "atLeast": {
+        "count": {
+          "types": [
+            "land"
+          ]
+        }
+      },
+      "value": 2
+    }
+  },
+  "tapForMana": "{B}",
+  "abilities": [
+    {
+      "cost": "{3}{B}",
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 3,
+          "keywords": [
+            "Menace"
+          ],
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Beholder"
+          ],
+          "setColors": [
+            "B"
+          ],
+          "abilities": [
+            {
+              "trigger": "attacks",
+              "targets": [
+                {
+                  "kind": "graveyardCard",
+                  "controller": "any",
+                  "controlledByDefendingPlayer": true,
+                  "text": "target card from defending player's graveyard"
+                }
+              ],
+              "effects": [
+                {
+                  "exile": "target"
+                }
+              ],
+              "text": "Whenever this creature attacks, exile target card from defending player's graveyard."
+            }
+          ]
+        }
+      ],
+      "text": "{3}{B}: Until end of turn, this land becomes a 3/3 black Beholder creature with menace and \"Whenever this creature attacks, exile target card from defending player's graveyard.\" It's still a land."
+    }
+  ]
+}

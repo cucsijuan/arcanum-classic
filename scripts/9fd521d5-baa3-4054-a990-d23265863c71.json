@@ -1,0 +1,49 @@
+{
+  "name": "Wand of Orcus",
+  "abilities": [
+    {
+      "trigger": "enchantedAttacksOrBlocks",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "anyOf": [
+              "attached",
+              {
+                "each": {
+                  "subtype": "Zombie",
+                  "controller": "you"
+                }
+              }
+            ]
+          },
+          "keywords": [
+            "Deathtouch"
+          ]
+        }
+      ],
+      "text": "Whenever equipped creature attacks or blocks, it and Zombies you control gain deathtouch until end of turn."
+    },
+    {
+      "trigger": "equippedCombatDamageToPlayer",
+      "effects": [
+        {
+          "tokens": "triggerAmount",
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever equipped creature deals combat damage to a player, create that many 2/2 black Zombie creature tokens."
+    }
+  ]
+}

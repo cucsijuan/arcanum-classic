@@ -1,0 +1,50 @@
+{
+  "name": "Death Tyrant",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "any",
+        "anyOf": [
+          {
+            "attacking": true,
+            "controller": "you"
+          },
+          {
+            "blocking": true,
+            "controller": "opponent"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Zombie",
+            "types": "Creature — Zombie",
+            "power": 2,
+            "toughness": 2,
+            "colors": [
+              "B"
+            ]
+          }
+        }
+      ],
+      "text": "Negative Energy Cone — Whenever an attacking creature you control or a blocking creature an opponent controls dies, create a 2/2 black Zombie creature token."
+    },
+    {
+      "cost": "{5}{B}",
+      "fromGraveyard": true,
+      "effects": [
+        {
+          "reanimate": "self",
+          "tapped": true
+        }
+      ],
+      "text": "{5}{B}: Return this card from your graveyard to the battlefield tapped."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Dawnbringer Cleric",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "modes": [
+        {
+          "text": "Cure Wounds — You gain 2 life.",
+          "effects": [
+            {
+              "gainLife": 2
+            }
+          ]
+        },
+        {
+          "text": "Dispel Magic — Destroy target enchantment.",
+          "targets": [
+            {
+              "kind": "permanent",
+              "controller": "any",
+              "filter": {
+                "types": [
+                  "enchantment"
+                ]
+              },
+              "text": "target enchantment"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        },
+        {
+          "text": "Gentle Repose — Exile target card from a graveyard.",
+          "targets": [
+            {
+              "kind": "graveyardCard",
+              "controller": "any",
+              "text": "target card from a graveyard"
+            }
+          ],
+          "effects": [
+            {
+              "exile": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose one —"
+    }
+  ]
+}

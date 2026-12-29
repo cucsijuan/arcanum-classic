@@ -1,0 +1,27 @@
+{
+  "name": "Thorough Investigation",
+  "abilities": [
+    {
+      "trigger": "youAttack",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Clue"
+        }
+      ],
+      "text": "Whenever you attack, investigate."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "subtype": "Clue"
+      },
+      "effects": [
+        {
+          "venture": true
+        }
+      ],
+      "text": "Whenever you sacrifice a Clue, venture into the dungeon."
+    }
+  ]
+}

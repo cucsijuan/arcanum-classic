@@ -1,0 +1,58 @@
+{
+  "name": "The Book of Exalted Deeds",
+  "abilities": [
+    {
+      "trigger": "endStep",
+      "if": {
+        "gainedLife": 3
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Angel",
+            "types": "Creature — Angel",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, if you gained 3 or more life this turn, create a 3/3 white Angel creature token with flying."
+    },
+    {
+      "cost": "{W}{W}{W}, {T}, exile",
+      "sorcery": true,
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "Angel"
+          },
+          "text": "target Angel"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "enlightened",
+          "what": "target"
+        },
+        {
+          "become": "target",
+          "permanent": true,
+          "grantsReplaces": [
+            "YouCantLose"
+          ]
+        }
+      ],
+      "text": "{W}{W}{W}, {T}, Exile The Book of Exalted Deeds: Put an enlightened counter on target Angel. It gains \"You can't lose the game and your opponents can't win the game.\" Activate only as a sorcery."
+    }
+  ]
+}
