@@ -1,0 +1,94 @@
+{
+  "name": "Narset of the Ancient Way",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "gainLife": 2
+        },
+        {
+          "addManaCombination": 1,
+          "types": "{U}{R}{W}",
+          "onlyFor": {
+            "not": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "+1: You gain 2 life. Add {U}, {R}, or {W}. Spend this mana only to cast a noncreature spell."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "mayPay": "Discard a card? (If it's a nonland card, Narset deals damage equal to its mana value to target creature or planeswalker.)",
+          "cost": {
+            "discard": 1
+          },
+          "effects": [
+            {
+              "whenYouDo": {
+                "if": {
+                  "atLeast": {
+                    "discarded": {
+                      "not": [
+                        "land"
+                      ]
+                    }
+                  },
+                  "value": 1
+                },
+                "amount": "discardedManaValue",
+                "targets": [
+                  "creatureOrPlaneswalker"
+                ],
+                "effects": [
+                  {
+                    "damage": "triggerAmount",
+                    "to": "target"
+                  }
+                ],
+                "text": "When you discard a nonland card this way, Narset deals damage equal to that card's mana value to target creature or planeswalker."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "−2: Draw a card, then you may discard a card. When you discard a nonland card this way, Narset deals damage equal to that card's mana value to target creature or planeswalker."
+    },
+    {
+      "cost": "-6",
+      "effects": [
+        {
+          "emblem": "Narset of the Ancient Way emblem",
+          "abilities": [
+            {
+              "trigger": "castSpell",
+              "filter": {
+                "not": [
+                  "creature"
+                ]
+              },
+              "targets": [
+                "any"
+              ],
+              "effects": [
+                {
+                  "damage": 2,
+                  "to": "target"
+                }
+              ],
+              "text": "Whenever you cast a noncreature spell, this emblem deals 2 damage to any target."
+            }
+          ]
+        }
+      ],
+      "text": "−6: You get an emblem with \"Whenever you cast a noncreature spell, this emblem deals 2 damage to any target.\""
+    }
+  ]
+}

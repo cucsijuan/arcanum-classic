@@ -1,0 +1,66 @@
+{
+  "name": "Lukka, Coppercoat Outcast",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "exileTopPlayable": 3,
+          "chooseOne": false,
+          "forever": true,
+          "castOnly": true,
+          "castTypes": [
+            "creature"
+          ],
+          "while": {
+            "control": {
+              "types": [
+                "planeswalker"
+              ],
+              "subtype": "Lukka"
+            }
+          }
+        }
+      ],
+      "text": "+1: Exile the top three cards of your library. Creature cards exiled this way gain \"You may cast this card from exile as long as you control a Lukka planeswalker.\""
+    },
+    {
+      "cost": "-2",
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "revealUntil": {
+            "types": [
+              "creature"
+            ],
+            "greaterManaValueThanExiled": true
+          },
+          "to": "battlefield"
+        }
+      ],
+      "text": "−2: Exile target creature you control, then reveal cards from the top of your library until you reveal a creature card with greater mana value. Put that card onto the battlefield and the rest on the bottom of your library in a random order."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "eachDealsDamageEqualToPower": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "to": "opponents"
+        }
+      ],
+      "text": "−7: Each creature you control deals damage equal to its power to each opponent."
+    }
+  ]
+}

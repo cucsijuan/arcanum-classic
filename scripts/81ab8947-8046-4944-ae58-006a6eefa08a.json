@@ -1,0 +1,49 @@
+{
+  "name": "Yannik, Scavenging Sentinel",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "choose": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "other": true
+          }
+        },
+        {
+          "exileUntilLeaves": "chosen"
+        },
+        {
+          "whenYouDo": {
+            "if": {
+              "atLeast": {
+                "exiled": {}
+              },
+              "value": 1
+            },
+            "amount": "lastExiledCreaturePower",
+            "targets": [
+              {
+                "kind": "creature",
+                "controller": "any",
+                "anyNumber": true,
+                "text": "any number of target creatures"
+              }
+            ],
+            "targetRule": "allDifferent",
+            "effects": [
+              {
+                "distributeCounters": "triggerAmount"
+              }
+            ],
+            "text": "Distribute X +1/+1 counters among any number of target creatures, where X is the exiled creature's power."
+          }
+        }
+      ],
+      "text": "When Yannik enters, exile another creature you control until Yannik leaves the battlefield. When you do, distribute X +1/+1 counters among any number of target creatures, where X is the exiled creature's power."
+    }
+  ]
+}

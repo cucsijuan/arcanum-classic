@@ -1,0 +1,44 @@
+{
+  "name": "Momentum Rumbler",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "if": {
+        "not": {
+          "sourceIs": {
+            "keyword": "First strike"
+          }
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "first strike",
+          "what": "self"
+        }
+      ],
+      "text": "Whenever this creature attacks, if it doesn't have first strike, put a first strike counter on it."
+    },
+    {
+      "trigger": "attacks",
+      "if": {
+        "sourceIs": {
+          "keyword": "First strike"
+        }
+      },
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Double strike"
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, if it has first strike, it gains double strike until end of turn."
+    }
+  ]
+}

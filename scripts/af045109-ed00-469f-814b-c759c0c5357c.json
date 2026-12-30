@@ -1,0 +1,30 @@
+{
+  "name": "Monstrous Step",
+  "spell": {
+    "targets": [
+      "creature",
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "text": "up to one other target creature"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "pump": [
+          7,
+          7
+        ],
+        "what": "target"
+      },
+      {
+        "blocksThisCombatIfAble": "target2",
+        "attacker": "target",
+        "thisTurn": true
+      }
+    ],
+    "text": "Target creature gets +7/+7 until end of turn. Up to one other target creature blocks it this turn if able."
+  }
+}

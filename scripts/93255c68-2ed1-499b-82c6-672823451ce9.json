@@ -1,0 +1,33 @@
+{
+  "name": "Crystalline Resonance",
+  "abilities": [
+    {
+      "trigger": "playerCycles",
+      "when": "triggeredPlayerIsYou",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "other": true
+          },
+          "text": "another target permanent"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have this enchantment become a copy of the target permanent until your next turn?",
+          "effects": [
+            {
+              "becomeCopy": "self",
+              "target": "target",
+              "untilYourNextTurn": true,
+              "keepThisAbility": true
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle a card, you may have this enchantment become a copy of another target permanent until your next turn, except it has this ability."
+    }
+  ]
+}

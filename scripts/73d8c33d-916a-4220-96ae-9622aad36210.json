@@ -1,0 +1,37 @@
+{
+  "name": "Call the Coppercoats",
+  "extraTargetCost": "{1}{W}",
+  "spell": {
+    "targets": [
+      {
+        "kind": "player",
+        "controller": "opponent",
+        "anyNumber": true,
+        "text": "any number of target opponents"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "tokens": {
+          "count": {
+            "types": [
+              "creature"
+            ]
+          },
+          "controlledBy": "eachTarget"
+        },
+        "token": {
+          "name": "Human Soldier",
+          "types": "Creature — Human Soldier",
+          "power": 1,
+          "toughness": 1,
+          "colors": [
+            "W"
+          ]
+        }
+      }
+    ],
+    "text": "Strive — This spell costs {1}{W} more to cast for each target beyond the first.\nChoose any number of target opponents. Create X 1/1 white Human Soldier creature tokens, where X is the number of creatures those opponents control."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Avenging Huntbonder",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "attacking": true,
+            "other": true
+          },
+          "text": "another target attacking creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "double strike",
+          "what": "target"
+        }
+      ],
+      "text": "Whenever this creature attacks, put a double strike counter on another target attacking creature."
+    }
+  ]
+}

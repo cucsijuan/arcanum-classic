@@ -1,0 +1,42 @@
+{
+  "name": "Mythos of Vadrok",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creatureOrPlaneswalker",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of target creatures and/or planeswalkers"
+      }
+    ],
+    "effects": [
+      {
+        "divideDamage": 5
+      },
+      {
+        "if": {
+          "spentToCast": "{W}{U}"
+        },
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "eachTarget",
+            "keywords": [
+              "Can't attack",
+              "Can't block"
+            ],
+            "untilYourNextTurn": true
+          },
+          {
+            "cantActivateThisTurn": "eachTarget",
+            "untilYourNextTurn": true
+          }
+        ]
+      }
+    ],
+    "text": "Mythos of Vadrok deals 5 damage divided as you choose among any number of target creatures and/or planeswalkers. If {W}{U} was spent to cast this spell, until your next turn, those permanents can't attack or block and their activated abilities can't be activated."
+  }
+}

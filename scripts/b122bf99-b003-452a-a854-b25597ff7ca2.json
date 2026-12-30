@@ -1,0 +1,37 @@
+{
+  "name": "Jirina Kudro",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": "commanderCasts",
+          "token": {
+            "name": "Human Soldier",
+            "types": "Creature — Human Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ]
+          }
+        }
+      ],
+      "text": "When Jirina Kudro enters, create a 1/1 white Human Soldier creature token for each time you've cast a commander from the command zone this game."
+    },
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Human"
+        },
+        "other": true,
+        "pump": [
+          2,
+          0
+        ]
+      },
+      "text": "Other Humans you control get +2/+0."
+    }
+  ]
+}

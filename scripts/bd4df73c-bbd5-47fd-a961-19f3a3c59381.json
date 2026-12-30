@@ -1,0 +1,85 @@
+{
+  "name": "Lavabrink Floodgates",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "addMana": "{R}{R}"
+        }
+      ],
+      "text": "{T}: Add {R}{R}."
+    },
+    {
+      "trigger": "eachUpkeep",
+      "effects": [
+        {
+          "eachPlayer": [
+            {
+              "chooseEffect": [
+                {
+                  "text": "Put a doom counter on it",
+                  "effects": [
+                    {
+                      "counters": 1,
+                      "kind": "doom",
+                      "what": "self"
+                    }
+                  ]
+                },
+                {
+                  "text": "Remove a doom counter from it",
+                  "effects": [
+                    {
+                      "removeCounters": 1,
+                      "kind": "doom",
+                      "what": "self"
+                    }
+                  ]
+                },
+                {
+                  "text": "Neither",
+                  "effects": []
+                }
+              ]
+            }
+          ],
+          "who": "triggeredPlayer"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "counters": "doom"
+            },
+            "value": 3
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            },
+            {
+              "whenYouDo": {
+                "if": "youSacrificed",
+                "effects": [
+                  {
+                    "damage": 6,
+                    "to": {
+                      "each": {
+                        "controller": "any",
+                        "types": [
+                          "creature"
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "text": "This artifact deals 6 damage to each creature."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of each player's upkeep, that player may put a doom counter on this artifact or remove a doom counter from it. Then if it has three or more doom counters on it, sacrifice this artifact. When you do, it deals 6 damage to each creature."
+    }
+  ]
+}

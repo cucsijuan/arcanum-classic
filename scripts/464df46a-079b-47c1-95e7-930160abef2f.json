@@ -1,0 +1,46 @@
+{
+  "name": "Brallin, Skyshark Rider",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "damage": 1,
+          "to": "opponents"
+        }
+      ],
+      "text": "Whenever you discard a card, put a +1/+1 counter on Brallin and it deals 1 damage to each opponent."
+    },
+    {
+      "cost": "{R}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "Shark"
+          },
+          "text": "target Shark"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Trample"
+          ]
+        }
+      ],
+      "text": "{R}: Target Shark gains trample until end of turn."
+    }
+  ]
+}

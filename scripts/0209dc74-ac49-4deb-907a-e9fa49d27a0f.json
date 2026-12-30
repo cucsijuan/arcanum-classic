@@ -1,0 +1,62 @@
+{
+  "name": "Surly Badgersaur",
+  "abilities": [
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you discard a creature card, put a +1/+1 counter on this creature."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "types": [
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "tokens": 1,
+          "token": "Treasure"
+        }
+      ],
+      "text": "Whenever you discard a land card, create a Treasure token."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "filter": {
+        "not": [
+          "creature",
+          "land"
+        ]
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        }
+      ],
+      "text": "Whenever you discard a noncreature, nonland card, this creature fights up to one target creature you don't control."
+    }
+  ]
+}

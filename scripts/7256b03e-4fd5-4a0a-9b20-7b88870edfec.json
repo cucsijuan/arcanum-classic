@@ -1,0 +1,62 @@
+{
+  "name": "Vivien, Monsters' Advocate",
+  "replaces": [
+    "LookAtLibraryTop",
+    "CastCreaturesFromLibraryTop"
+  ],
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Beast",
+            "types": "Creature — Beast",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G"
+            ]
+          }
+        },
+        {
+          "counterChoice": [
+            "reach",
+            "vigilance",
+            "trample"
+          ],
+          "what": "created"
+        }
+      ],
+      "text": "+1: Create a 3/3 green Beast creature token. Put your choice of a reach counter, a vigilance counter, or a trample counter on it."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "whenYouNextCastThisTurn": {
+            "spells": {
+              "types": [
+                "creature"
+              ]
+            },
+            "effects": [
+              {
+                "search": {
+                  "types": [
+                    "creature"
+                  ],
+                  "lesserManaValueThanTriggered": true
+                },
+                "to": "battlefield"
+              }
+            ],
+            "text": "Search your library for a creature card with lesser mana value, put it onto the battlefield, then shuffle."
+          }
+        }
+      ],
+      "text": "−2: When you next cast a creature spell this turn, search your library for a creature card with lesser mana value, put it onto the battlefield, then shuffle."
+    }
+  ]
+}

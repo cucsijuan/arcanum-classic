@@ -1,0 +1,76 @@
+{
+  "name": "Fumiko the Lowblood",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:opponents",
+        "keywords": [
+          "Attacks each combat if able"
+        ],
+        "pump": [
+          0,
+          0
+        ]
+      },
+      "text": "Creatures your opponents control attack each combat if able."
+    },
+    {
+      "trigger": "blocks",
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "attacking": true,
+                "controller": "any"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "attacking": true,
+                "controller": "any"
+              }
+            }
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Fumiko has bushido X, where X is the number of attacking creatures."
+    },
+    {
+      "trigger": "becomesBlocked",
+      "effects": [
+        {
+          "pump": [
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "attacking": true,
+                "controller": "any"
+              }
+            },
+            {
+              "count": {
+                "types": [
+                  "creature"
+                ],
+                "attacking": true,
+                "controller": "any"
+              }
+            }
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Fumiko has bushido X, where X is the number of attacking creatures."
+    }
+  ]
+}

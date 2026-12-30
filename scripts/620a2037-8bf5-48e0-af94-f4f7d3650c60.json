@@ -1,0 +1,35 @@
+{
+  "name": "Savai Thundermane",
+  "abilities": [
+    {
+      "trigger": "playerCycles",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mayPay": "Pay {2} to deal 2 damage to a creature and gain 2 life?",
+          "mana": "{2}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  "creature"
+                ],
+                "effects": [
+                  {
+                    "damage": 2,
+                    "to": "target"
+                  },
+                  {
+                    "gainLife": 2
+                  }
+                ],
+                "text": "This creature deals 2 damage to target creature and you gain 2 life."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle a card, you may pay {2}. When you do, this creature deals 2 damage to target creature and you gain 2 life."
+    }
+  ]
+}

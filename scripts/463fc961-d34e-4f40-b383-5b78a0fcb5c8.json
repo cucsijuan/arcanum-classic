@@ -1,0 +1,43 @@
+{
+  "name": "Slice and Dice",
+  "spell": {
+    "effects": [
+      {
+        "damage": 4,
+        "to": {
+          "each": {
+            "controller": "any",
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      }
+    ],
+    "text": "Slice and Dice deals 4 damage to each creature."
+  },
+  "abilities": [
+    {
+      "trigger": "cycled",
+      "effects": [
+        {
+          "may": "Have it deal 1 damage to each creature?",
+          "effects": [
+            {
+              "damage": 1,
+              "to": {
+                "each": {
+                  "controller": "any",
+                  "types": [
+                    "creature"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "text": "When you cycle this card, you may have it deal 1 damage to each creature."
+    }
+  ]
+}

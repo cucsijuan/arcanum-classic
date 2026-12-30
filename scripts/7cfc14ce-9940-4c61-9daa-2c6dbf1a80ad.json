@@ -1,0 +1,37 @@
+{
+  "name": "Gust of Wind",
+  "costReduction": {
+    "amount": 2,
+    "if": {
+      "control": {
+        "types": [
+          "creature"
+        ],
+        "keyword": "Flying"
+      }
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "opponent",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "bounce": "target"
+      },
+      {
+        "draw": 1
+      }
+    ],
+    "text": "Return target nonland permanent you don't control to its owner's hand.\nDraw a card."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Labyrinth Raptor",
+  "abilities": [
+    {
+      "trigger": "creatureBecomesBlocked",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "keyword": "Menace"
+      },
+      "effects": [
+        {
+          "sacrifice": 1,
+          "who": "defendingPlayer",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "blockingTriggered": true
+          }
+        }
+      ],
+      "text": "Whenever a creature you control with menace becomes blocked, defending player sacrifices a creature of their choice that's blocking it."
+    },
+    {
+      "cost": "{B}{R}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "keyword": "Menace"
+            }
+          }
+        }
+      ],
+      "text": "{B}{R}: Creatures you control with menace get +1/+0 until end of turn."
+    }
+  ]
+}

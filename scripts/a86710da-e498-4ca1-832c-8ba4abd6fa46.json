@@ -1,0 +1,47 @@
+{
+  "name": "Spellpyre Phoenix",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ],
+            "hasCycling": true
+          },
+          "text": "target instant or sorcery card with a cycling ability from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Return the target card to your hand?",
+          "effects": [
+            {
+              "bounce": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may return target instant or sorcery card with a cycling ability from your graveyard to your hand."
+    },
+    {
+      "trigger": "eachEndStep",
+      "fromGraveyard": true,
+      "if": {
+        "atLeast": "cycledThisTurn",
+        "value": 2
+      },
+      "effects": [
+        {
+          "bounce": "self"
+        }
+      ],
+      "text": "At the beginning of each end step, if you cycled two or more cards this turn, return this card from your graveyard to your hand."
+    }
+  ]
+}

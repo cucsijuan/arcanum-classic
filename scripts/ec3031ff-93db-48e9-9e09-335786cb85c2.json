@@ -1,0 +1,44 @@
+{
+  "name": "Hornbash Mentor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "notSubtype": "Human"
+          },
+          "text": "target non-Human creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "trample",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put a trample counter on target non-Human creature you control."
+    },
+    {
+      "cost": "{2}{G}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "keyword": "Trample"
+            }
+          }
+        }
+      ],
+      "text": "{2}{G}, {T}: Put a +1/+1 counter on each creature you control with trample."
+    }
+  ]
+}

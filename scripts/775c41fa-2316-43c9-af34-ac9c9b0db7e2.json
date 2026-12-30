@@ -1,0 +1,34 @@
+{
+  "name": "Vadrok, Apex of Thunder",
+  "abilities": [
+    {
+      "trigger": "mutates",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "not": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          },
+          "text": "target noncreature card with mana value 3 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyard": {
+            "not": [
+              "creature"
+            ]
+          },
+          "card": "target",
+          "free": true,
+          "noExile": true
+        }
+      ],
+      "text": "Whenever this creature mutates, you may cast target noncreature card with mana value 3 or less from your graveyard without paying its mana cost."
+    }
+  ]
+}

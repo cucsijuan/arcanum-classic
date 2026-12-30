@@ -1,0 +1,39 @@
+{
+  "name": "Sawtusk Demolisher",
+  "abilities": [
+    {
+      "trigger": "mutates",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "creature"
+            ]
+          },
+          "text": "target noncreature permanent"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        },
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Beast",
+            "types": "Creature — Beast",
+            "power": 3,
+            "toughness": 3,
+            "colors": [
+              "G"
+            ]
+          },
+          "for": "targetController"
+        }
+      ],
+      "text": "Whenever this creature mutates, destroy target noncreature permanent. Its controller creates a 3/3 green Beast creature token."
+    }
+  ]
+}

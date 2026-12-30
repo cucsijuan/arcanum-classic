@@ -1,0 +1,24 @@
+{
+  "name": "Lurking Deadeye",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "damagedThisTurn": true
+          },
+          "text": "target creature that was dealt damage this turn"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "When this creature enters, destroy target creature that was dealt damage this turn."
+    }
+  ]
+}

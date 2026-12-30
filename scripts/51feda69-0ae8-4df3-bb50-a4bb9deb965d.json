@@ -1,0 +1,27 @@
+{
+  "name": "Species Specialist",
+  "chooseOnEnter": "creatureType",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "controller": "any",
+        "types": [
+          "creature"
+        ],
+        "chosenType": true
+      },
+      "effects": [
+        {
+          "may": "Draw a card?",
+          "effects": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a creature of the chosen type dies, you may draw a card."
+    }
+  ]
+}

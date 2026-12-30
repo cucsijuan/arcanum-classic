@@ -1,0 +1,41 @@
+{
+  "name": "Kelsien, the Plague",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          "experience",
+          "experience"
+        ]
+      },
+      "text": "Kelsien gets +1/+1 for each experience counter you have."
+    },
+    {
+      "cost": "{T}",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "text": "target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        },
+        {
+          "whenDiesThisTurn": "target",
+          "effects": [
+            {
+              "getExperienceCounter": true
+            }
+          ],
+          "text": "When that creature dies this turn, you get an experience counter."
+        }
+      ],
+      "text": "{T}: Kelsien deals 1 damage to target creature you don't control. When that creature dies this turn, you get an experience counter."
+    }
+  ]
+}

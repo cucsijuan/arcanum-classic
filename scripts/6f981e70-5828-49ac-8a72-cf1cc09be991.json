@@ -1,0 +1,35 @@
+{
+  "name": "Rielle, the Everwise",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "graveyard": {
+              "types": [
+                "instant",
+                "sorcery"
+              ]
+            }
+          },
+          0
+        ]
+      },
+      "text": "Rielle gets +1/+0 for each instant and sorcery card in your graveyard."
+    },
+    {
+      "trigger": "playerDiscards",
+      "when": "triggeredPlayerIsYou",
+      "batched": true,
+      "sumAmounts": true,
+      "nth": 1,
+      "effects": [
+        {
+          "draw": "triggerAmount"
+        }
+      ],
+      "text": "Whenever you discard one or more cards for the first time each turn, draw that many cards."
+    }
+  ]
+}

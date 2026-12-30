@@ -1,0 +1,33 @@
+{
+  "name": "Mythos of Brokkos",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "spentToCast": "{U}{B}"
+        },
+        "then": [
+          {
+            "search": {},
+            "to": "graveyard"
+          }
+        ]
+      },
+      {
+        "returnFromGraveyard": {
+          "types": [
+            "artifact",
+            "creature",
+            "enchantment",
+            "land",
+            "planeswalker",
+            "battle"
+          ]
+        },
+        "count": 2,
+        "upTo": true
+      }
+    ],
+    "text": "If {U}{B} was spent to cast this spell, search your library for a card, put that card into your graveyard, then shuffle.\nReturn up to two permanent cards from your graveyard to your hand."
+  }
+}

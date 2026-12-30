@@ -1,0 +1,29 @@
+{
+  "name": "Nethroi, Apex of Death",
+  "abilities": [
+    {
+      "trigger": "mutates",
+      "targetsTotalPowerAtMost": 10,
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "optional": true,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "anyNumber": true,
+          "text": "any number of target creature cards with total power 10 or less from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "reanimate": "eachTarget"
+        }
+      ],
+      "text": "Whenever this creature mutates, return any number of target creature cards with total power 10 or less from your graveyard to the battlefield."
+    }
+  ]
+}

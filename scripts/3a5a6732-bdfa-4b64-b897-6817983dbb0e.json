@@ -1,0 +1,29 @@
+{
+  "name": "Capricopian",
+  "entersWithCounters": "X",
+  "abilities": [
+    {
+      "cost": "{2}",
+      "onlyAttackedPlayer": true,
+      "activateIf": {
+        "step": "DeclareAttackers"
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "may": "Reselect which player this creature is attacking?",
+          "effects": [
+            {
+              "reselectAttack": "self",
+              "playersOnly": true
+            }
+          ]
+        }
+      ],
+      "text": "{2}: Put a +1/+1 counter on this creature, then you may reselect which player this creature is attacking. Only the player this creature is attacking may activate this ability and only during the declare attackers step."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Call of the Death-Dweller",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "upTo": 2,
+        "text": "up to two target creature cards with total mana value 3 or less from your graveyard"
+      }
+    ],
+    "targetsTotalManaValueAtMost": 3,
+    "effects": [
+      {
+        "reanimate": "eachTarget"
+      },
+      {
+        "choose": {
+          "types": [
+            "creature"
+          ]
+        },
+        "among": "enteredThisWay"
+      },
+      {
+        "counters": 1,
+        "kind": "deathtouch",
+        "what": "chosen"
+      },
+      {
+        "choose": {
+          "types": [
+            "creature"
+          ]
+        },
+        "among": "enteredThisWay"
+      },
+      {
+        "counters": 1,
+        "kind": "menace",
+        "what": "chosen"
+      }
+    ],
+    "text": "Return up to two target creature cards with total mana value 3 or less from your graveyard to the battlefield. Put a deathtouch counter on either of them. Then put a menace counter on either of them."
+  }
+}

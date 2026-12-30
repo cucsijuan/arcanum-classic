@@ -1,0 +1,41 @@
+{
+  "name": "Escape Protocol",
+  "abilities": [
+    {
+      "trigger": "playerCycles",
+      "when": "triggeredPlayerIsYou",
+      "effects": [
+        {
+          "mayPay": "Pay {1} to exile and return an artifact or creature you control?",
+          "mana": "{1}",
+          "effects": [
+            {
+              "whenYouDo": {
+                "targets": [
+                  {
+                    "kind": "permanent",
+                    "controller": "you",
+                    "filter": {
+                      "types": [
+                        "artifact",
+                        "creature"
+                      ]
+                    },
+                    "text": "target artifact or creature you control"
+                  }
+                ],
+                "effects": [
+                  {
+                    "blink": "target"
+                  }
+                ],
+                "text": "Exile target artifact or creature you control, then return it to the battlefield under its owner's control."
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cycle a card, you may pay {1}. When you do, exile target artifact or creature you control, then return it to the battlefield under its owner's control."
+    }
+  ]
+}

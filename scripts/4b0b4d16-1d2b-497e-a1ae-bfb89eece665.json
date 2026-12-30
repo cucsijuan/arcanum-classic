@@ -1,0 +1,38 @@
+{
+  "name": "Mythos of Snapdax",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "spentToCast": "{B}{R}"
+        },
+        "then": [
+          {
+            "keepOneOfEachType": "everyone",
+            "kinds": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker"
+            ],
+            "nonlandOnly": true,
+            "chooser": "you"
+          }
+        ],
+        "else": [
+          {
+            "keepOneOfEachType": "everyone",
+            "kinds": [
+              "artifact",
+              "creature",
+              "enchantment",
+              "planeswalker"
+            ],
+            "nonlandOnly": true
+          }
+        ]
+      }
+    ],
+    "text": "Each player chooses an artifact, a creature, an enchantment, and a planeswalker from among the nonland permanents they control, then sacrifices the rest. If {B}{R} was spent to cast this spell, you choose the permanents for each player instead."
+  }
+}

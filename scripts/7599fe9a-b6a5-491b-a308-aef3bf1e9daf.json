@@ -1,0 +1,44 @@
+{
+  "name": "Shabraz, the Skyshark",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        },
+        {
+          "gainLife": 1
+        }
+      ],
+      "text": "Whenever you draw a card, put a +1/+1 counter on Shabraz and you gain 1 life."
+    },
+    {
+      "cost": "{W/U}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "subtype": "Human"
+          },
+          "text": "target Human"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{W/U}: Target Human gains flying until end of turn."
+    }
+  ]
+}

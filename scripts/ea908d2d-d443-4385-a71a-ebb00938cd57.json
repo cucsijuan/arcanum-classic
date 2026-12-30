@@ -1,0 +1,39 @@
+{
+  "name": "Shredded Sails",
+  "spell": {
+    "text": "Choose one — • Destroy target artifact. • Shredded Sails deals 4 damage to target creature with flying.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Shredded Sails deals 4 damage to target creature with flying.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

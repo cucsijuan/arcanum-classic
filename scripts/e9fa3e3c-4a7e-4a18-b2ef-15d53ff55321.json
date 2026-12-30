@@ -1,0 +1,47 @@
+{
+  "name": "Offspring's Revenge",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature"
+            ],
+            "colors": [
+              "R",
+              "W",
+              "B"
+            ]
+          },
+          "text": "target red, white, or black creature card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "copy": "exiled",
+          "setPower": 1,
+          "setToughness": 1
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "created",
+          "keywords": [
+            "Haste"
+          ],
+          "untilYourNextTurn": true
+        }
+      ],
+      "text": "At the beginning of combat on your turn, exile target red, white, or black creature card from your graveyard. Create a token that's a copy of that card, except it's 1/1. It gains haste until your next turn."
+    }
+  ]
+}

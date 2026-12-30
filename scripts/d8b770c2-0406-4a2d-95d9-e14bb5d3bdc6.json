@@ -1,0 +1,44 @@
+{
+  "name": "Duskfang Mentor",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "notSubtype": "Human"
+          },
+          "text": "target non-Human creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "lifelink",
+          "what": "target"
+        }
+      ],
+      "text": "When this creature enters, put a lifelink counter on target non-Human creature you control."
+    },
+    {
+      "cost": "{1}{B}, {T}",
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "keyword": "Lifelink"
+            }
+          }
+        }
+      ],
+      "text": "{1}{B}, {T}: Put a +1/+1 counter on each creature you control with lifelink."
+    }
+  ]
+}

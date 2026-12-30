@@ -90,6 +90,10 @@ the booster's `description` says so. Such a booster has its own pack picture, li
 Variants may differ in card count. In the mh2 set booster, the variant with the List slot has 13 game cards and the others have 12.
 
 The `japanese` kind of war has its own print runs (sheets with `"run"`), and half the copies of each planeswalker have its alternate art.
+The iko set has these kinds: `collector`; `japanese`, the Draft Booster printed in Japanese, with its own print runs (its Godzilla series
+card is nonfoil in 1 booster in 12 and foil in 1 in 60, as published); `japanese-collector`, the Collector Booster printed in Japanese; and
+the theme kinds `theme-white`, `theme-blue`, `theme-black`, `theme-red`, `theme-green` and `theme-monsters`, each of 35 cards with its own
+pack picture.
 The `mythic-edition` kind of grn, rna and war is the Draft Booster plus, one time in three, a foil planeswalker of set med in place of a
 common. Each new kind needs its price in `career/career.json` (`boosterPrices`) and its chance in the market's `boosterListed`.
 

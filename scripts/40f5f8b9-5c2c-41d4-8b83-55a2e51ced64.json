@@ -1,0 +1,35 @@
+{
+  "name": "Exuberant Wolfbear",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Human"
+          },
+          "text": "target Human you control"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Have the target Human's base power and toughness become equal to this creature's until end of turn?",
+          "effects": [
+            {
+              "become": "target",
+              "powerFrom": {
+                "power": "self"
+              },
+              "toughnessFrom": {
+                "toughness": "self"
+              }
+            }
+          ]
+        }
+      ],
+      "text": "Whenever this creature attacks, you may have the base power and toughness of target Human you control become equal to this creature's power and toughness until end of turn."
+    }
+  ]
+}

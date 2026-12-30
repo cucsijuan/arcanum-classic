@@ -1,0 +1,60 @@
+{
+  "name": "Fight as One",
+  "spell": {
+    "text": "Choose one or both —",
+    "chooseCount": 2,
+    "upTo": true,
+    "modes": [
+      {
+        "text": "Target Human creature you control gets +1/+1 and gains indestructible until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "filter": {
+              "subtype": "Human"
+            },
+            "text": "target Human creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Target non-Human creature you control gets +1/+1 and gains indestructible until end of turn.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "you",
+            "filter": {
+              "notSubtype": "Human"
+            },
+            "text": "target non-Human creature you control"
+          }
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "Indestructible"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

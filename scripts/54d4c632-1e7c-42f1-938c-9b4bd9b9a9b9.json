@@ -1,0 +1,32 @@
+{
+  "name": "Swallow Whole",
+  "additionalCost": {
+    "tap": {
+      "types": [
+        "creature"
+      ]
+    }
+  },
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "tapped": true
+        },
+        "text": "target tapped creature"
+      }
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "counters": 1,
+        "what": "tappedForCost"
+      }
+    ],
+    "text": "Exile target tapped creature. Put a +1/+1 counter on the creature tapped to pay this spell's additional cost."
+  }
+}

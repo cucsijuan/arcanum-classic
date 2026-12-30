@@ -1,0 +1,28 @@
+{
+  "name": "Archipelagore",
+  "abilities": [
+    {
+      "trigger": "mutates",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "upTo": {
+            "quantity": "timesMutated"
+          },
+          "text": "up to X target creatures"
+        }
+      ],
+      "effects": [
+        {
+          "tap": "eachTarget"
+        },
+        {
+          "skipNextUntap": "eachTarget"
+        }
+      ],
+      "text": "Whenever this creature mutates, tap up to X target creatures, where X is the number of times this creature has mutated. Those creatures don't untap during their controller's next untap step."
+    }
+  ]
+}

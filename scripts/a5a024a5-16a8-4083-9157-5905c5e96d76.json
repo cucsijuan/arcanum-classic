@@ -1,0 +1,68 @@
+{
+  "name": "General Kudro of Drannith",
+  "abilities": [
+    {
+      "static": {
+        "affects": "permanents:you",
+        "filter": {
+          "subtype": "Human"
+        },
+        "other": true,
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other Humans you control get +1/+1."
+    },
+    {
+      "trigger": "permanentEnters",
+      "filter": {
+        "controller": "you",
+        "anyOf": [
+          {
+            "self": true
+          },
+          {
+            "subtype": "Human"
+          }
+        ]
+      },
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "target card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "Whenever General Kudro or another Human you control enters, exile target card from an opponent's graveyard."
+    },
+    {
+      "cost": "{2}, sacrificeAny:2",
+      "sacrificeFilter": {
+        "subtype": "Human"
+      },
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "filter": {
+            "minPower": 4
+          },
+          "text": "target creature with power 4 or greater"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "{2}, Sacrifice two Humans: Destroy target creature with power 4 or greater."
+    }
+  ]
+}

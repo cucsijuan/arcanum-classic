@@ -1,0 +1,37 @@
+{
+  "name": "Xyris, the Writhing Storm",
+  "abilities": [
+    {
+      "trigger": "opponentDraws",
+      "exceptFirstInDrawStep": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Snake",
+            "types": "Creature — Snake",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "Whenever an opponent draws a card except the first one they draw in each of their draw steps, create a 1/1 green Snake creature token."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "draw": "triggerAmount"
+        },
+        {
+          "draw": "triggerAmount",
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever Xyris deals combat damage to a player, you and that player each draw that many cards."
+    }
+  ]
+}

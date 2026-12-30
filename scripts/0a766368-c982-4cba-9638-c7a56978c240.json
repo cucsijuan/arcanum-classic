@@ -1,0 +1,35 @@
+{
+  "name": "Pollywog Symbiote",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "creature"
+          ],
+          "hasMutate": true
+        },
+        "amount": 1
+      },
+      "text": "Each creature spell you cast costs {1} less to cast if it has mutate."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "hasMutate": true
+      },
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "discard": 1
+        }
+      ],
+      "text": "Whenever you cast a creature spell, if it has mutate, draw a card, then discard a card."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Mythos of Nethroi",
+  "spell": {
+    "targets": [
+      {
+        "kind": "permanent",
+        "controller": "any",
+        "filter": {
+          "not": [
+            "land"
+          ]
+        },
+        "text": "target nonland permanent"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "anyOf": [
+            {
+              "target": "target",
+              "is": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            {
+              "spentToCast": "{G}{W}"
+            }
+          ]
+        },
+        "then": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Destroy target nonland permanent if it's a creature or if {G}{W} was spent to cast this spell."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Death's Oasis",
+  "abilities": [
+    {
+      "trigger": "creatureDies",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "mill": 2
+        },
+        {
+          "returnFromGraveyard": {
+            "types": [
+              "creature"
+            ],
+            "lesserManaValueThanTriggered": true
+          }
+        }
+      ],
+      "text": "Whenever a nontoken creature you control dies, mill two cards. Then return a creature card with lesser mana value than the creature that died from your graveyard to your hand."
+    },
+    {
+      "cost": "{1}, sacrifice",
+      "effects": [
+        {
+          "gainLife": {
+            "greatestManaValue": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "{1}, Sacrifice this enchantment: You gain life equal to the greatest mana value among creatures you control."
+    }
+  ]
+}

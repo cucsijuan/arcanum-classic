@@ -1,0 +1,25 @@
+{
+  "name": "Nikara, Lair Scavenger",
+  "abilities": [
+    {
+      "trigger": "creatureLeaves",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "other": true
+      },
+      "if": "triggeredHadCounters",
+      "effects": [
+        {
+          "draw": 1
+        },
+        {
+          "loseLife": 1
+        }
+      ],
+      "text": "Whenever another creature you control leaves the battlefield, if it had one or more counters on it, you draw a card and you lose 1 life."
+    }
+  ]
+}

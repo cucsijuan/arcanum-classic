@@ -1,0 +1,46 @@
+{
+  "name": "Chevill, Bane of Monsters",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "if": {
+        "not": {
+          "opponentControls": {
+            "hasCounterKind": "bounty"
+          }
+        }
+      },
+      "targets": [
+        {
+          "kind": "creatureOrPlaneswalker",
+          "controller": "opponent",
+          "text": "target creature or planeswalker an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "bounty",
+          "what": "target"
+        }
+      ],
+      "text": "At the beginning of your upkeep, if your opponents control no permanents with bounty counters on them, put a bounty counter on target creature or planeswalker an opponent controls."
+    },
+    {
+      "trigger": "permanentDies",
+      "filter": {
+        "controller": "opponent",
+        "hasCounterKind": "bounty"
+      },
+      "effects": [
+        {
+          "gainLife": 3
+        },
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a permanent an opponent controls with a bounty counter on it dies, you gain 3 life and draw a card."
+    }
+  ]
+}

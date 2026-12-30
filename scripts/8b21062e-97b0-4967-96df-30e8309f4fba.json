@@ -1,0 +1,75 @@
+{
+  "name": "Kogla, the Titan Ape",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "opponent",
+          "optional": true,
+          "text": "up to one target creature you don't control"
+        }
+      ],
+      "effects": [
+        {
+          "fight": "self",
+          "with": "target"
+        }
+      ],
+      "text": "When Kogla enters, it fights up to one target creature you don't control."
+    },
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "controlledByDefendingPlayer": true,
+          "text": "target artifact or enchantment defending player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Whenever Kogla attacks, destroy target artifact or enchantment defending player controls."
+    },
+    {
+      "cost": "{1}{G}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "you",
+          "filter": {
+            "subtype": "Human"
+          },
+          "text": "target Human you control"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Indestructible"
+          ]
+        }
+      ],
+      "text": "{1}{G}: Return target Human you control to its owner's hand. Kogla gains indestructible until end of turn."
+    }
+  ]
+}

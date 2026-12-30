@@ -1,0 +1,28 @@
+{
+  "name": "Slippery Bogbonder",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "hexproof",
+          "what": "target"
+        },
+        {
+          "moveAnyCountersFromAmong": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          },
+          "to": "target"
+        }
+      ],
+      "text": "When this creature enters, put a hexproof counter on target creature. Then move any number of counters from among creatures you control onto that creature."
+    }
+  ]
+}

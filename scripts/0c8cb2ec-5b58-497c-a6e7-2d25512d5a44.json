@@ -1,0 +1,30 @@
+{
+  "name": "Dire Tactics",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "exile": "target"
+      },
+      {
+        "if": {
+          "not": {
+            "control": {
+              "subtype": "Human"
+            }
+          }
+        },
+        "then": [
+          {
+            "loseLife": {
+              "toughness": "target"
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Exile target creature. If you don't control a Human, you lose life equal to that creature's toughness."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Titan Hunter",
+  "abilities": [
+    {
+      "trigger": "eachEndStep",
+      "if": {
+        "not": "morbid"
+      },
+      "effects": [
+        {
+          "damage": 4,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "At the beginning of each player's end step, if no creatures died this turn, this creature deals 4 damage to that player."
+    },
+    {
+      "cost": "{1}{B}, sacrificeAny:creature",
+      "effects": [
+        {
+          "gainLife": 4
+        }
+      ],
+      "text": "{1}{B}, Sacrifice a creature: You gain 4 life."
+    }
+  ]
+}

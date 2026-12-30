@@ -1,0 +1,44 @@
+{
+  "name": "Everquill Phoenix",
+  "abilities": [
+    {
+      "trigger": "mutates",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Feather",
+            "types": "Artifact",
+            "colors": [
+              "R"
+            ],
+            "text": "{1}, Sacrifice this token: Return target Phoenix card from your graveyard to the battlefield tapped.",
+            "abilities": [
+              {
+                "cost": "{1}, sacrifice",
+                "targets": [
+                  {
+                    "kind": "graveyardCard",
+                    "controller": "you",
+                    "filter": {
+                      "subtype": "Phoenix"
+                    },
+                    "text": "target Phoenix card from your graveyard"
+                  }
+                ],
+                "effects": [
+                  {
+                    "reanimate": "target",
+                    "tapped": true
+                  }
+                ],
+                "text": "{1}, Sacrifice this token: Return target Phoenix card from your graveyard to the battlefield tapped."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "Whenever this creature mutates, create a red artifact token named Feather with \"{1}, Sacrifice this token: Return target Phoenix card from your graveyard to the battlefield tapped.\""
+    }
+  ]
+}
