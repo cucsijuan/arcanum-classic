@@ -1,0 +1,41 @@
+{
+  "name": "Sky Hussar",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "untap": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, untap all creatures you control."
+    },
+    {
+      "cost": "tapPermanents:2:creature, revealFromHand",
+      "tapFilter": {
+        "types": [
+          "creature"
+        ],
+        "colors": [
+          "W",
+          "U"
+        ]
+      },
+      "activateIf": "yourUpkeep",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Forecast — Tap two untapped white and/or blue creatures you control, Reveal this card from your hand: Draw a card."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Kaya, Orzhov Usurper",
+  "abilities": [
+    {
+      "cost": "+1",
+      "targetRule": "sameGraveyard",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target cards from a single graveyard"
+        },
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "optional": true,
+          "text": "up to two target cards from a single graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "exile": "target2"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "exiled": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "+1: Exile up to two target cards from a single graveyard. You gain 2 life if at least one creature card was exiled this way."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "not": [
+              "land"
+            ],
+            "maxManaValue": 1
+          },
+          "text": "target nonland permanent with mana value 1 or less"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        }
+      ],
+      "text": "−1: Exile target nonland permanent with mana value 1 or less."
+    },
+    {
+      "cost": "-5",
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "ownedInExile": {},
+            "by": "target"
+          },
+          "to": "target"
+        },
+        {
+          "gainLife": {
+            "ownedInExile": {},
+            "by": "target"
+          }
+        }
+      ],
+      "text": "−5: Kaya deals damage to target player equal to the number of cards that player owns in exile and you gain that much life."
+    }
+  ]
+}

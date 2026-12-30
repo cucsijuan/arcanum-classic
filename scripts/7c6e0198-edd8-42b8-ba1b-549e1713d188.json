@@ -1,0 +1,28 @@
+{
+  "name": "No Escape",
+  "spell": {
+    "targets": [
+      {
+        "kind": "spell",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        },
+        "text": "target creature or planeswalker spell"
+      }
+    ],
+    "effects": [
+      {
+        "counter": "target",
+        "exileIfCountered": true
+      },
+      {
+        "scry": 1
+      }
+    ],
+    "text": "Counter target creature or planeswalker spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.\nScry 1."
+  }
+}

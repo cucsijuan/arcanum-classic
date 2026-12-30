@@ -1,0 +1,51 @@
+{
+  "name": "Tibor and Lumia",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "Whenever you cast a blue spell, target creature gains flying until end of turn."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "R"
+        ]
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "without": "Flying"
+            }
+          }
+        }
+      ],
+      "text": "Whenever you cast a red spell, Tibor and Lumia deals 1 damage to each creature without flying."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Sunder Shaman",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Can't be blocked by more than one creature"
+        ]
+      },
+      "text": "This creature can't be blocked by more than one creature."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "permanent",
+          "filter": {
+            "types": [
+              "artifact",
+              "enchantment"
+            ]
+          },
+          "controlledByTriggeredPlayer": true,
+          "text": "target artifact or enchantment that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "Whenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls."
+    }
+  ]
+}

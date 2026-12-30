@@ -1,0 +1,42 @@
+{
+  "name": "Mobilized District",
+  "tapForMana": "{C}",
+  "abilities": [
+    {
+      "cost": "{4}",
+      "costReductionPer": {
+        "anyOf": [
+          {
+            "types": [
+              "creature"
+            ],
+            "supertype": "legendary"
+          },
+          {
+            "types": [
+              "planeswalker"
+            ]
+          }
+        ],
+        "controller": "you"
+      },
+      "effects": [
+        {
+          "become": "self",
+          "power": 3,
+          "toughness": 3,
+          "keywords": [
+            "Vigilance"
+          ],
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Citizen"
+          ]
+        }
+      ],
+      "text": "{4}: This land becomes a 3/3 Citizen creature with vigilance until end of turn. It's still a land. This ability costs {1} less to activate for each legendary creature and planeswalker you control."
+    }
+  ]
+}

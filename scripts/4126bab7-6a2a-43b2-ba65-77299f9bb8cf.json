@@ -1,0 +1,51 @@
+{
+  "name": "Jace, Arcane Strategist",
+  "abilities": [
+    {
+      "trigger": "draw",
+      "nth": 2,
+      "targets": [
+        "creature:you"
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        }
+      ],
+      "text": "Whenever you draw your second card each turn, put a +1/+1 counter on target creature you control."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "+1: Draw a card."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "keywords": [
+            "Can't be blocked"
+          ]
+        }
+      ],
+      "text": "−7: Creatures you control can't be blocked this turn."
+    }
+  ]
+}

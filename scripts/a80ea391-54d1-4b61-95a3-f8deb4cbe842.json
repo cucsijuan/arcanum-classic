@@ -1,0 +1,26 @@
+{
+  "name": "Arclight Phoenix",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "fromGraveyard": true,
+      "if": {
+        "atLeast": {
+          "spellsCast": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        },
+        "value": 3
+      },
+      "effects": [
+        {
+          "reanimate": "self"
+        }
+      ],
+      "text": "At the beginning of combat on your turn, if you've cast three or more instant and sorcery spells this turn, return this card from your graveyard to the battlefield."
+    }
+  ]
+}

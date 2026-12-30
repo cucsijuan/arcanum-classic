@@ -1,0 +1,38 @@
+{
+  "name": "Bond of Passion",
+  "spell": {
+    "targets": [
+      "creature",
+      {
+        "kind": "any",
+        "controller": "any",
+        "text": "any other target"
+      }
+    ],
+    "targetRule": "allDifferent",
+    "effects": [
+      {
+        "gainControl": "target",
+        "untilEndOfTurn": true
+      },
+      {
+        "untap": "target"
+      },
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "damage": 2,
+        "to": "target2"
+      }
+    ],
+    "text": "Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. Bond of Passion deals 2 damage to any other target."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Beamsplitter Mage",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ],
+        "singleTarget": true
+      },
+      "targetsSource": true,
+      "effects": [
+        {
+          "copyForEachOtherCreatureItCouldTarget": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          },
+          "chooseOne": true
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell that targets only this creature, if you control one or more other creatures that spell could target, choose one of those creatures. Copy that spell. The copy targets the chosen creature."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Galloping Lizrog",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "removeUpToCounters": {
+            "countersAmong": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            },
+            "kind": "+1/+1"
+          },
+          "from": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          },
+          "kind": "+1/+1",
+          "among": true
+        },
+        {
+          "counters": {
+            "quantity": "countersRemovedThisWay",
+            "times": 2
+          },
+          "what": "self"
+        }
+      ],
+      "text": "When this creature enters, you may remove any number of +1/+1 counters from among creatures you control. If you do, put twice that many +1/+1 counters on this creature."
+    }
+  ]
+}

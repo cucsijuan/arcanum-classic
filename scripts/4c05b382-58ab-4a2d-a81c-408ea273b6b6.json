@@ -1,0 +1,32 @@
+{
+  "name": "Dreadhorde Arcanist",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "instant",
+              "sorcery"
+            ],
+            "maxManaValueFrom": {
+              "power": "self"
+            }
+          },
+          "text": "target instant or sorcery card with mana value less than or equal to this creature's power from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "castFromGraveyard": {},
+          "card": "target",
+          "free": true
+        }
+      ],
+      "text": "Whenever this creature attacks, you may cast target instant or sorcery card with mana value less than or equal to this creature's power from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead."
+    }
+  ]
+}

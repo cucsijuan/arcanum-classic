@@ -1,0 +1,37 @@
+{
+  "name": "Finale of Eternity",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "maxToughnessFrom": "X"
+        },
+        "upTo": 3,
+        "text": "up to three target creatures with toughness X or less"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      },
+      {
+        "if": {
+          "atLeast": "X",
+          "value": 10
+        },
+        "then": [
+          {
+            "reanimateAll": {
+              "types": [
+                "creature"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Destroy up to three target creatures with toughness X or less. If X is 10 or more, return all creature cards from your graveyard to the battlefield."
+  }
+}

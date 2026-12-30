@@ -1,0 +1,49 @@
+{
+  "name": "Rakdos Pit Dragon",
+  "abilities": [
+    {
+      "cost": "{R}{R}",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "self",
+          "keywords": [
+            "Flying"
+          ]
+        }
+      ],
+      "text": "{R}{R}: This creature gains flying until end of turn."
+    },
+    {
+      "cost": "{R}",
+      "effects": [
+        {
+          "pump": [
+            1,
+            0
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "{R}: This creature gets +1/+0 until end of turn."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "keywords": [
+          "Double strike"
+        ],
+        "while": {
+          "not": {
+            "atLeast": "handSize",
+            "value": 1
+          }
+        }
+      },
+      "text": "Hellbent — This creature has double strike as long as you have no cards in hand."
+    }
+  ]
+}

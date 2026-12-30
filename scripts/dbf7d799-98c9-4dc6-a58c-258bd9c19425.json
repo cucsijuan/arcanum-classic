@@ -1,0 +1,35 @@
+{
+  "name": "Wand of Vertebrae",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "effects": [
+        {
+          "mill": 1
+        }
+      ],
+      "text": "{T}: Mill a card."
+    },
+    {
+      "cost": "{2}, {T}, exile",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "upTo": 5,
+          "text": "up to five target cards from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "shuffleIntoLibrary": {
+            "eachTarget": {
+              "zone": "graveyard"
+            }
+          }
+        }
+      ],
+      "text": "{2}, {T}, Exile this artifact: Shuffle up to five target cards from your graveyard into your library."
+    }
+  ]
+}

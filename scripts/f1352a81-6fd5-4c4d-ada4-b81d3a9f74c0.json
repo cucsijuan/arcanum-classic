@@ -1,0 +1,26 @@
+{
+  "name": "Dagger Caster",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "opponents"
+        },
+        {
+          "damage": 1,
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "When this creature enters, it deals 1 damage to each opponent and 1 damage to each creature your opponents control."
+    }
+  ]
+}

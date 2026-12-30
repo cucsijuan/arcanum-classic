@@ -1,0 +1,24 @@
+{
+  "name": "Crush Dissent",
+  "spell": {
+    "targets": [
+      "spell"
+    ],
+    "effects": [
+      {
+        "playerMayPay": 2,
+        "who": "targetController",
+        "ifNot": [
+          {
+            "counter": "target"
+          }
+        ]
+      },
+      {
+        "amass": 2,
+        "type": "Zombie"
+      }
+    ],
+    "text": "Counter target spell unless its controller pays {2}.\nAmass Zombies 2."
+  }
+}

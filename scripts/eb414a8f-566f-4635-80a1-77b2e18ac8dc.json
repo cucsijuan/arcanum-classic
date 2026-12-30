@@ -1,0 +1,34 @@
+{
+  "name": "Runaway Steam-Kin",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "R"
+        ]
+      },
+      "if": {
+        "not": {
+          "counters": 3
+        }
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a red spell, if this creature has fewer than three +1/+1 counters on it, put a +1/+1 counter on this creature."
+    },
+    {
+      "cost": "removeCounters:3",
+      "effects": [
+        {
+          "addMana": "{R}{R}{R}"
+        }
+      ],
+      "text": "Remove three +1/+1 counters from this creature: Add {R}{R}{R}."
+    }
+  ]
+}

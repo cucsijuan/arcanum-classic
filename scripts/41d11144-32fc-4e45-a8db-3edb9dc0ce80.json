@@ -1,0 +1,38 @@
+{
+  "name": "God-Eternal Kefnet",
+  "mayRevealFirstDrawEachTurn": true,
+  "abilities": [
+    {
+      "trigger": "youRevealFirstDraw",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "castCopy": "triggered",
+          "inPlace": true,
+          "costLess": 2
+        }
+      ],
+      "text": "You may reveal the first card you draw each turn as you draw it. Whenever you reveal an instant or sorcery card this way, copy that card and you may cast the copy. That copy costs {2} less to cast."
+    },
+    {
+      "trigger": "diesOrExiled",
+      "effects": [
+        {
+          "may": "Put it into its owner's library third from the top?",
+          "effects": [
+            {
+              "toLibrary": "self",
+              "position": 3
+            }
+          ]
+        }
+      ],
+      "text": "When God-Eternal Kefnet dies or is put into exile from the battlefield, you may put it into its owner's library third from the top."
+    }
+  ]
+}

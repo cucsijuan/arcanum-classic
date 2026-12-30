@@ -1,0 +1,51 @@
+{
+  "name": "Depose // Deploy",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "tap": "target"
+          },
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Tap target creature.\nDraw a card."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "tokens": 2,
+            "token": {
+              "name": "Thopter",
+              "types": "Artifact Creature — Thopter",
+              "power": 1,
+              "toughness": 1,
+              "colors": [],
+              "keywords": [
+                "Flying"
+              ]
+            }
+          },
+          {
+            "gainLife": {
+              "count": {
+                "controller": "you",
+                "types": [
+                  "creature"
+                ]
+              }
+            }
+          }
+        ],
+        "text": "Create two 1/1 colorless Thopter artifact creature tokens with flying, then you gain 1 life for each creature you control."
+      }
+    }
+  ]
+}

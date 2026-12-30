@@ -1,0 +1,33 @@
+{
+  "name": "Fblthp, the Lost",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": "enteredOrCastFromLibrary",
+          "then": [
+            {
+              "draw": 2
+            }
+          ],
+          "else": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "When Fblthp enters, draw a card. If it entered from your library or was cast from your library, draw two cards instead."
+    },
+    {
+      "trigger": "becomesTargetOfSpell",
+      "effects": [
+        {
+          "shuffleIntoLibrary": "self"
+        }
+      ],
+      "text": "When Fblthp becomes the target of a spell, shuffle Fblthp into its owner's library."
+    }
+  ]
+}

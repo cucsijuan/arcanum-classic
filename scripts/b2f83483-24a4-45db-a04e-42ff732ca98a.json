@@ -1,0 +1,32 @@
+{
+  "name": "Code of Constraint",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          -4,
+          0
+        ],
+        "what": "target"
+      },
+      {
+        "draw": 1
+      },
+      {
+        "if": "castDuringMainPhase",
+        "then": [
+          {
+            "tap": "target"
+          },
+          {
+            "skipNextUntap": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets -4/-0 until end of turn.\nDraw a card.\nAddendum — If you cast this spell during your main phase, tap that creature and it doesn't untap during its controller's next untap step."
+  }
+}

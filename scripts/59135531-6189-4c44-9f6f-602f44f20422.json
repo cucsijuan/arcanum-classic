@@ -1,0 +1,37 @@
+{
+  "name": "Crypt Champion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "eachPlayerReanimates": {
+            "types": [
+              "creature"
+            ],
+            "maxManaValue": 3
+          }
+        }
+      ],
+      "text": "When this creature enters, each player puts a creature card with mana value 3 or less from their graveyard onto the battlefield."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "spentToCast": "{R}"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless {R} was spent to cast it."
+    }
+  ]
+}

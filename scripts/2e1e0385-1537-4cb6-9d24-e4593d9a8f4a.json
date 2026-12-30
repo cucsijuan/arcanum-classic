@@ -1,0 +1,70 @@
+{
+  "name": "Aurelia, Exemplar of Justice",
+  "abilities": [
+    {
+      "trigger": "beginCombat",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "optional": true,
+          "text": "up to one target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "pump": [
+            2,
+            0
+          ],
+          "what": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "colors": [
+                "R"
+              ]
+            }
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Trample"
+              ]
+            }
+          ]
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "colors": [
+                "W"
+              ]
+            }
+          },
+          "then": [
+            {
+              "pump": [
+                0,
+                0
+              ],
+              "what": "target",
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of combat on your turn, choose up to one target creature you control. Until end of turn, that creature gets +2/+0, gains trample if it's red, and gains vigilance if it's white."
+    }
+  ]
+}

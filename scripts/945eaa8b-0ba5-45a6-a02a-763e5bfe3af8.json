@@ -1,0 +1,31 @@
+{
+  "name": "Mirror March",
+  "abilities": [
+    {
+      "trigger": "creatureEnters",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "token": false
+      },
+      "effects": [
+        {
+          "flipUntilYouLose": true
+        },
+        {
+          "copy": "triggered",
+          "count": "coinFlipsWon",
+          "gainsHaste": true,
+          "atNextEndStep": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever a nontoken creature you control enters, flip a coin until you lose a flip. For each flip you won, create a token that's a copy of that creature. Those tokens gain haste. Exile them at the beginning of the next end step."
+    }
+  ]
+}

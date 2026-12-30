@@ -1,0 +1,30 @@
+{
+  "name": "Mizzium Tank",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "not": [
+          "creature"
+        ]
+      },
+      "effects": [
+        {
+          "become": "self",
+          "addTypes": [
+            "artifact",
+            "creature"
+          ]
+        },
+        {
+          "pump": [
+            1,
+            1
+          ],
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you cast a noncreature spell, this Vehicle becomes an artifact creature and gets +1/+1 until end of turn."
+    }
+  ]
+}

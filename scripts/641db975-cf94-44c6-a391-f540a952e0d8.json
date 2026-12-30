@@ -1,0 +1,58 @@
+{
+  "name": "Savra, Queen of the Golgari",
+  "abilities": [
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "colors": [
+          "B"
+        ]
+      },
+      "effects": [
+        {
+          "mayPay": "Pay 2 life so each other player sacrifices a creature?",
+          "cost": {
+            "life": 2
+          },
+          "effects": [
+            {
+              "sacrifice": 1,
+              "filter": {
+                "types": [
+                  "creature"
+                ]
+              },
+              "who": "otherPlayers"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice a black creature, you may pay 2 life. If you do, each other player sacrifices a creature of their choice."
+    },
+    {
+      "trigger": "youSacrifice",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "colors": [
+          "G"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Gain 2 life?",
+          "effects": [
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you sacrifice a green creature, you may gain 2 life."
+    }
+  ]
+}

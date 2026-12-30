@@ -1,0 +1,41 @@
+{
+  "name": "Deliver Unto Evil",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "you",
+        "upTo": 4,
+        "text": "up to four target cards in your graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Bolas",
+            "controller": "you"
+          }
+        },
+        "then": [
+          {
+            "bounce": "eachTarget"
+          }
+        ],
+        "else": [
+          {
+            "opponentLeavesInGraveyard": 2,
+            "of": "eachTarget"
+          }
+        ]
+      },
+      {
+        "exileThisSpell": true
+      }
+    ],
+    "text": "Choose up to four target cards in your graveyard. If you control a Bolas planeswalker, return those cards to your hand. Otherwise, an opponent chooses two of them. Leave the chosen cards in your graveyard and put the rest into your hand.\nExile Deliver Unto Evil."
+  }
+}

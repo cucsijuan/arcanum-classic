@@ -1,0 +1,46 @@
+{
+  "name": "Collision // Colossus",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "keyword": "Flying"
+            },
+            "text": "target creature with flying"
+          }
+        ],
+        "effects": [
+          {
+            "damage": 6,
+            "to": "target"
+          }
+        ],
+        "text": "Collision deals 6 damage to target creature with flying."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              4,
+              2
+            ],
+            "what": "target",
+            "keywords": [
+              "Trample"
+            ]
+          }
+        ],
+        "text": "Target creature gets +4/+2 and gains trample until end of turn."
+      }
+    }
+  ]
+}

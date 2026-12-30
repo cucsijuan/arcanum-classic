@@ -74,7 +74,10 @@ A booster kind sold under a name of its own (a block's booster, listed apart fro
 `"marketProduct"`: the product's name in the price guide. `tools/mart_prices.py` reads it to find the kind's price. Without it, the
 script looks for the set's booster by its name. The `premium` kind of `sets/ala.json` is the example: all foil, with sheets from the
 block's three sets, sold as "Alara Block All-Foil Booster". The script skips products with "theme" in their name, so a theme booster's
-`"marketProduct"` gives the guide's name, e.g. "Kaldheim Theme Booster (Viking)".
+`"marketProduct"` gives the guide's name, e.g. "Kaldheim Theme Booster (Viking)". A booster sold only by the box gives `"marketPieces"` next to
+`"marketProduct"`, the number of boosters in the box (24 for the mythic-edition kinds of grn, rna and war): the product is the box, and
+`tools/mart_prices.py` divides its price by that number. `tools/mart_prices.py` also lists the printings of the module's sets that were made
+only in another language, such as the 36 alternate-art planeswalkers of the Japanese boosters of war.
 
 A booster kind may give `"variants"` instead of `"slots"`: a list of `{"weight": n, "slots": [...]}`, one of which each booster
 opened rolls by weight (`weight` defaults to 1). A themed booster (the `jumpstart` kind) has one variant per theme, and each
@@ -86,12 +89,19 @@ the booster's `description` says so. Such a booster has its own pack picture, li
 
 Variants may differ in card count. In the mh2 set booster, the variant with the List slot has 13 game cards and the others have 12.
 
+The `japanese` kind of war has its own print runs (sheets with `"run"`), and half the copies of each planeswalker have its alternate art.
+The `mythic-edition` kind of grn, rna and war is the Draft Booster plus, one time in three, a foil planeswalker of set med in place of a
+common. Each new kind needs its price in `career/career.json` (`boosterPrices`) and its chance in the market's `boosterListed`.
+
 Sets that had Theme Boosters (2018-2022) give one kind per theme: `theme-white`, `theme-blue`, `theme-black`, `theme-red`, `theme-green`,
 and the set's special theme (`theme-party` ZNR, `theme-vikings` KHM, `theme-dungeons` AFR, `theme-werewolves` MID, `theme-vampires`
-VOW, `theme-ninjas` NEO). ELD has only the five colors. A set added later that had them needs its own kinds the same way. Each kind
-has 8 variants, built from the public collation data's "theme-*" boosters: 21 to 24 commons, 9 to 13 uncommons, and 1 rare or
+VOW, `theme-ninjas` NEO). ELD has only the five colors, and WAR has the five colors too. GRN and RNA give one kind per guild instead:
+`theme-boros`, `theme-dimir`, `theme-golgari`, `theme-izzet` and `theme-selesnya` in GRN, and `theme-azorius`, `theme-gruul`,
+`theme-orzhov`, `theme-rakdos` and `theme-simic` in RNA. A set added later that had them needs its own kinds the same way. Each color
+kind has 8 variants, built from the public collation data's "theme-*" boosters: 21 to 24 commons, 9 to 13 uncommons, and 1 rare or
 mythic in 9 of 10 boosters (2 in 1 of 10). One sheet per weight. Commons and uncommons use `"repeatSheets"`, since the data allows
-duplicates. ZNR's commons and uncommons, and KHM's uncommons with a showcase version, sit on a sheet apart: published as possible,
+duplicates. The WAR color kinds follow the same shape with 20 to 24 commons and 10 to 13 uncommons. The guild kinds of GRN and RNA are cut from three printed runs instead: their commons and uncommons sit on sheets with
+`"run"` (`runA`, `runB` and `runC`), one variant per split, as the print-run research above describes. ZNR's commons and uncommons, and KHM's uncommons with a showcase version, sit on a sheet apart: published as possible,
 with the rate not published (one copy in three, as in the Draft Boosters). The booster's `description` says what is published and
 what is derived. Each theme kind has its own pack picture: the box photographed on a hanging card, given as a `"front"` with
 `"corners"` of the front face, `"to": [0, 0.123, 1, 0.774]`.

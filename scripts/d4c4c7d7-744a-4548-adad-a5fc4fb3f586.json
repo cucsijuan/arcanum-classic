@@ -1,0 +1,33 @@
+{
+  "name": "Sagittars' Volley",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "filter": {
+          "keyword": "Flying"
+        },
+        "text": "target creature with flying"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "target"
+      },
+      {
+        "damage": 1,
+        "to": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "opponent",
+            "keyword": "Flying"
+          }
+        }
+      }
+    ],
+    "text": "Destroy target creature with flying. Sagittars' Volley deals 1 damage to each creature with flying your opponents control."
+  }
+}

@@ -61,6 +61,25 @@ def printing_lines(path):
             yield raw.decode("utf-8")
 
 
+def cards_in_english_first(lines, ours):
+    """The source's printings in English, then those of the module's sets that were only made in another language (as the game's card data has them)."""
+    english, others = set(), []
+    for line in lines:
+        line = line.strip().rstrip(",")
+        if not line.startswith("{"):
+            continue
+        c = json.loads(line)
+        if c.get("lang", "en") == "en":
+            english.add((c["set"], c["collector_number"]))
+            yield c
+        elif c["set"].upper() in ours:
+            others.append(c)
+    for c in others:
+        if (c["set"], c["collector_number"]) not in english:
+            english.add((c["set"], c["collector_number"]))
+            yield c
+
+
 def cents(value):
     try:
         return round(float(value) * 100) if value is not None else None
@@ -104,7 +123,8 @@ def booster_prices(market_ids):
     sealed = json.load(open(os.path.join(ROOT, "sources.json"), encoding="utf-8"))["sealed"]
     print("Downloading the sealed-product price guide", file=sys.stderr)
     singles = {p["idProduct"]: p["idExpansion"] for p in fetch_json(sealed["singles"])["products"]}
-    products = [p for p in fetch_json(sealed["products"])["products"] if p.get("idCategory") == sealed["boosterCategory"]]
+    everything = fetch_json(sealed["products"])["products"]
+    products = [p for p in everything if p.get("idCategory") == sealed["boosterCategory"]]
     guide = {g["idProduct"]: g for g in fetch_json(sealed["priceGuide"])["priceGuides"]}
     out = {}
     for name in sorted(os.listdir(os.path.join(ROOT, "sets"))):
@@ -123,7 +143,9 @@ def booster_prices(market_ids):
         for kind in [None] + sorted((definition.get("boosters") or {}).keys()):
             # A booster kind sold under a name of its own (a block's booster, listed apart from the set) gives it as "marketProduct".
             own = ((definition.get("boosters") or {}).get(kind) or {}).get("marketProduct")
-            matches = [p for p in products if (p["name"] == own if own else p["idExpansion"] in rank and booster_name_matches(p["name"], kind))]
+            # Boosters only sold by the box: the box is the product, and "marketPieces" the boosters in it.
+            pieces = ((definition.get("boosters") or {}).get(kind) or {}).get("marketPieces", 1)
+            matches = [p for p in (everything if pieces > 1 else products) if (p["name"] == own if own else p["idExpansion"] in rank and booster_name_matches(p["name"], kind))]
             # The plain booster: a play booster, else a draft booster, else the set's only booster.
             matches.sort(key=lambda p: (rank.get(p["idExpansion"], 0), 0 if "play booster" in p["name"].lower() else 1 if "draft booster" in p["name"].lower() else 2, len(p["name"])))
             price = None
@@ -131,7 +153,7 @@ def booster_prices(market_ids):
                 g = guide.get(product["idProduct"], {})
                 value = g.get("trend") or g.get("avg30") or g.get("avg")
                 if value:
-                    price = round(value * 100)
+                    price = round(value * 100 / pieces)
                     print(f"  {code} {kind or 'booster'}: {product['name']} {price / 100:.2f}", file=sys.stderr)
                     break
             if price is None:
@@ -149,12 +171,9 @@ def main():
     market_ids = {}  # code -> {sealed-market product id of a single: count}
     sets = {}  # code -> (released, type)
     legal_share = {}  # code -> [standard-legal printings, printings]
-    for line in printing_lines(sys.argv[1] if len(sys.argv) > 1 else None):
-        line = line.strip().rstrip(",")
-        if not line.startswith("{"):
-            continue
-        c = json.loads(line)
-        if c.get("lang", "en") != "en" or c.get("digital") or "paper" not in c.get("games", []) or c.get("oversized"):
+    ours = {name[:-5].rstrip("_").upper() for name in os.listdir(os.path.join(ROOT, "sets")) if name.endswith(".json")}
+    for c in cards_in_english_first(printing_lines(sys.argv[1] if len(sys.argv) > 1 else None), ours):
+        if c.get("digital") or "paper" not in c.get("games", []) or c.get("oversized"):
             continue
         if c.get("layout") in skip_layouts or c.get("set_type") in SKIP_SET_TYPES:
             continue

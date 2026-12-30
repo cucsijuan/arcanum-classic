@@ -1,0 +1,38 @@
+{
+  "name": "Gelectrode",
+  "abilities": [
+    {
+      "cost": "{T}",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 1,
+          "to": "target"
+        }
+      ],
+      "text": "{T}: This creature deals 1 damage to any target."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "may": "Untap Gelectrode?",
+          "effects": [
+            {
+              "untap": "self"
+            }
+          ]
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, you may untap this creature."
+    }
+  ]
+}

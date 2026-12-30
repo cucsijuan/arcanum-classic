@@ -1,0 +1,37 @@
+{
+  "name": "Lumbering Battlement",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "exileAnyNumberUntilLeaves": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you",
+            "other": true,
+            "token": false
+          }
+        }
+      ],
+      "text": "When this creature enters, exile any number of other nontoken creatures you control until it leaves the battlefield."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "quantity": "cardsExiledWithSource",
+            "times": 2
+          },
+          {
+            "quantity": "cardsExiledWithSource",
+            "times": 2
+          }
+        ]
+      },
+      "text": "This creature gets +2/+2 for each card exiled with it."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Planewide Celebration",
+  "spell": {
+    "chooseCount": 4,
+    "modesRepeat": true,
+    "modes": [
+      {
+        "text": "Create a 2/2 Citizen creature token that's all colors.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Citizen",
+              "types": "Creature — Citizen",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "W",
+                "U",
+                "B",
+                "R",
+                "G"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "Return target permanent card from your graveyard to your hand.",
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "you",
+            "filter": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ]
+            },
+            "text": "target permanent card from your graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "bounce": "target"
+          }
+        ]
+      },
+      {
+        "text": "Proliferate.",
+        "effects": [
+          {
+            "proliferate": true
+          }
+        ]
+      },
+      {
+        "text": "You gain 4 life.",
+        "effects": [
+          {
+            "gainLife": 4
+          }
+        ]
+      }
+    ],
+    "text": "Choose four. You may choose the same mode more than once.\n• Create a 2/2 Citizen creature token that's all colors.\n• Return target permanent card from your graveyard to your hand.\n• Proliferate.\n• You gain 4 life."
+  }
+}

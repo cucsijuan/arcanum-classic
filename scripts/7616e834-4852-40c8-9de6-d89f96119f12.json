@@ -1,0 +1,68 @@
+{
+  "name": "Vraska, Regal Gorgon",
+  "abilities": [
+    {
+      "cost": "+2",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "optional": true,
+          "text": "up to one target creature"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "what": "target"
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "target",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "+2: Put a +1/+1 counter on up to one target creature. That creature gains menace until end of turn."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "destroy": "target"
+        }
+      ],
+      "text": "−3: Destroy target creature."
+    },
+    {
+      "cost": "-10",
+      "effects": [
+        {
+          "counters": {
+            "graveyard": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you"
+            }
+          }
+        }
+      ],
+      "text": "−10: For each creature card in your graveyard, put a +1/+1 counter on each creature you control."
+    }
+  ]
+}

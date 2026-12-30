@@ -1,0 +1,40 @@
+{
+  "name": "Combine Guildmage",
+  "abilities": [
+    {
+      "cost": "{1}{G}, {T}",
+      "effects": [
+        {
+          "yourCreaturesEnterWithCountersThisTurn": 1
+        }
+      ],
+      "text": "{1}{G}, {T}: This turn, each creature you control enters with an additional +1/+1 counter on it."
+    },
+    {
+      "cost": "{1}{U}, {T}",
+      "targetRule": "allDifferent",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "target creature you control"
+        },
+        {
+          "kind": "creature",
+          "controller": "you",
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "moveCounter": {
+            "kind": "+1/+1",
+            "from": "target",
+            "to": "target2"
+          }
+        }
+      ],
+      "text": "{1}{U}, {T}: Move a +1/+1 counter from target creature you control onto another target creature you control."
+    }
+  ]
+}

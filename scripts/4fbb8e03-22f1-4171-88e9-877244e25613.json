@@ -1,0 +1,32 @@
+{
+  "name": "Dreadhorde Twins",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "amass": 2,
+          "type": "Zombie"
+        }
+      ],
+      "text": "When this creature enters, amass Zombies 2."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Zombie",
+          "token": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Trample"
+        ]
+      },
+      "text": "Zombie tokens you control have trample."
+    }
+  ]
+}

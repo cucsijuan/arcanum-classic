@@ -1,0 +1,37 @@
+{
+  "name": "Roalesk, Apex Hybrid",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "you",
+          "filter": {
+            "other": true
+          },
+          "text": "another target creature you control"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 2,
+          "what": "target"
+        }
+      ],
+      "text": "When Roalesk enters, put two +1/+1 counters on another target creature you control."
+    },
+    {
+      "trigger": "dies",
+      "effects": [
+        {
+          "proliferate": true
+        },
+        {
+          "proliferate": true
+        }
+      ],
+      "text": "When Roalesk dies, proliferate, then proliferate again."
+    }
+  ]
+}

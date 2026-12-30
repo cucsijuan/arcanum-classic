@@ -1,0 +1,55 @@
+{
+  "name": "God-Eternal Rhonas",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "doublePower": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          }
+        },
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "other": true
+            }
+          },
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      ],
+      "text": "When God-Eternal Rhonas enters, double the power of each other creature you control until end of turn. Those creatures gain vigilance until end of turn."
+    },
+    {
+      "trigger": "diesOrExiled",
+      "effects": [
+        {
+          "may": "Put it into its owner's library third from the top?",
+          "effects": [
+            {
+              "toLibrary": "self",
+              "position": 3
+            }
+          ]
+        }
+      ],
+      "text": "When God-Eternal Rhonas dies or is put into exile from the battlefield, you may put it into its owner's library third from the top."
+    }
+  ]
+}

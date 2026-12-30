@@ -1,0 +1,50 @@
+{
+  "name": "Jaya Ballard",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "addMana": "{R}{R}{R}",
+          "onlyFor": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Add {R}{R}{R}. Spend this mana only to cast instant or sorcery spells."
+    },
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "discardUpTo": 3
+        },
+        {
+          "draw": {
+            "discarded": {}
+          }
+        }
+      ],
+      "text": "+1: Discard up to three cards, then draw that many cards."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Jaya Ballard emblem",
+          "emblemText": "You may cast instant and sorcery spells from your graveyard. If a spell cast this way would be put into your graveyard, exile it instead.",
+          "castFromGraveyardExiling": {
+            "types": [
+              "instant",
+              "sorcery"
+            ]
+          }
+        }
+      ],
+      "text": "−8: You get an emblem with \"You may cast instant and sorcery spells from your graveyard. If a spell cast this way would be put into your graveyard, exile it instead.\""
+    }
+  ]
+}

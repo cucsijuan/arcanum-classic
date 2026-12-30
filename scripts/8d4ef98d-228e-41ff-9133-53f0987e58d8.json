@@ -1,0 +1,45 @@
+{
+  "name": "Nissa's Triumph",
+  "spell": {
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Nissa",
+            "controller": "you"
+          }
+        },
+        "then": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ]
+            },
+            "count": 3,
+            "reveal": true,
+            "to": "hand"
+          }
+        ],
+        "else": [
+          {
+            "search": {
+              "types": [
+                "land"
+              ],
+              "supertype": "basic",
+              "subtype": "Forest"
+            },
+            "count": 2,
+            "reveal": true,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "text": "Search your library for up to two basic Forest cards. If you control a Nissa planeswalker, instead search your library for up to three land cards. Reveal those cards, put them into your hand, then shuffle."
+  }
+}

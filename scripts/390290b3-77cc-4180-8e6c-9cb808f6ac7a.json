@@ -1,0 +1,38 @@
+{
+  "name": "Deface",
+  "spell": {
+    "text": "Choose one — • Destroy target artifact. • Destroy target creature with defender.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Destroy target artifact.",
+        "targets": [
+          "artifact"
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      },
+      {
+        "text": "Destroy target creature with defender.",
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "filter": {
+              "keyword": "Defender"
+            },
+            "text": "target creature with defender"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

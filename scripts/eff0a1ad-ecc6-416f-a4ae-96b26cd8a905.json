@@ -1,0 +1,35 @@
+{
+  "name": "The Elderspell",
+  "spell": {
+    "targets": [
+      {
+        "kind": "planeswalker",
+        "controller": "any",
+        "anyNumber": true,
+        "text": "any number of target planeswalkers"
+      }
+    ],
+    "effects": [
+      {
+        "destroy": "eachTarget"
+      },
+      {
+        "choose": {
+          "types": [
+            "planeswalker"
+          ],
+          "controller": "you"
+        }
+      },
+      {
+        "counters": {
+          "quantity": "destroyedThisWay",
+          "times": 2
+        },
+        "kind": "loyalty",
+        "what": "chosen"
+      }
+    ],
+    "text": "Destroy any number of target planeswalkers. Choose a planeswalker you control. Put two loyalty counters on it for each planeswalker destroyed this way."
+  }
+}

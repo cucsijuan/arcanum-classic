@@ -1,0 +1,39 @@
+{
+  "name": "Necrotic Wound",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "exileIfDies": "target"
+      },
+      {
+        "pump": [
+          {
+            "quantity": {
+              "graveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "times": -1
+          },
+          {
+            "quantity": {
+              "graveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "times": -1
+          }
+        ],
+        "what": "target"
+      }
+    ],
+    "text": "Undergrowth — Target creature gets -X/-X until end of turn, where X is the number of creature cards in your graveyard. If that creature would die this turn, exile it instead."
+  }
+}

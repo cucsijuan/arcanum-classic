@@ -1,0 +1,83 @@
+{
+  "name": "Domri, Chaos Bringer",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "chooseEffect": [
+            {
+              "text": "Add {R}",
+              "effects": [
+                {
+                  "addMana": "{R}",
+                  "rider": "CreatureGainsRiot"
+                }
+              ]
+            },
+            {
+              "text": "Add {G}",
+              "effects": [
+                {
+                  "addMana": "{G}",
+                  "rider": "CreatureGainsRiot"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "+1: Add {R} or {G}. If that mana is spent on a creature spell, it gains riot."
+    },
+    {
+      "cost": "-3",
+      "effects": [
+        {
+          "lookAtTop": 4,
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "take": 2,
+          "to": "hand",
+          "reveal": true
+        }
+      ],
+      "text": "−3: Look at the top four cards of your library. You may reveal up to two creature cards from among them and put them into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Domri, Chaos Bringer emblem",
+          "abilities": [
+            {
+              "trigger": "eachEndStep",
+              "effects": [
+                {
+                  "tokens": 1,
+                  "token": {
+                    "name": "Beast",
+                    "types": "Creature — Beast",
+                    "power": 4,
+                    "toughness": 4,
+                    "colors": [
+                      "R",
+                      "G"
+                    ],
+                    "keywords": [
+                      "Trample"
+                    ]
+                  }
+                }
+              ],
+              "text": "At the beginning of each end step, create a 4/4 red and green Beast creature token with trample."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"At the beginning of each end step, create a 4/4 red and green Beast creature token with trample.\""
+    }
+  ]
+}

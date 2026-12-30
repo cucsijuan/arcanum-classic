@@ -1,0 +1,50 @@
+{
+  "name": "Trostani Discordant",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "other": true,
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Other creatures you control get +1/+1."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Soldier",
+            "types": "Creature — Soldier",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W"
+            ],
+            "keywords": [
+              "Lifelink"
+            ]
+          }
+        }
+      ],
+      "text": "When Trostani enters, create two 1/1 white Soldier creature tokens with lifelink."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "ownersGainControl": {
+            "types": [
+              "creature"
+            ]
+          }
+        }
+      ],
+      "text": "At the beginning of your end step, each player gains control of all creatures they own."
+    }
+  ]
+}

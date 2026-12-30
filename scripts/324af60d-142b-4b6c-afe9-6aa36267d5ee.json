@@ -1,0 +1,36 @@
+{
+  "name": "Chance for Glory",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          0,
+          0
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "keywords": [
+          "Indestructible"
+        ],
+        "permanent": true
+      },
+      {
+        "extraTurn": true,
+        "atItsEndStep": {
+          "effects": [
+            {
+              "loseGame": true
+            }
+          ]
+        }
+      }
+    ],
+    "text": "Creatures you control gain indestructible. Take an extra turn after this one. At the beginning of that turn's end step, you lose the game."
+  }
+}

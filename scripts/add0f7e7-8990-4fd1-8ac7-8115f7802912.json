@@ -1,0 +1,80 @@
+{
+  "name": "Daretti, Ingenious Iconoclast",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "power": 1,
+            "toughness": 1,
+            "colors": [],
+            "keywords": [
+              "Defender"
+            ]
+          }
+        }
+      ],
+      "text": "+1: Create a 1/1 colorless Construct artifact creature token with defender."
+    },
+    {
+      "cost": "-1",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact",
+              "creature"
+            ]
+          },
+          "text": "target artifact or creature"
+        }
+      ],
+      "effects": [
+        {
+          "mayPay": "Sacrifice an artifact?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "−1: You may sacrifice an artifact. If you do, destroy target artifact or creature."
+    },
+    {
+      "cost": "-6",
+      "targets": [
+        {
+          "kind": "permanentOrGraveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card in a graveyard or artifact on the battlefield"
+        }
+      ],
+      "effects": [
+        {
+          "copy": "target",
+          "count": 3
+        }
+      ],
+      "text": "−6: Choose target artifact card in a graveyard or artifact on the battlefield. Create three tokens that are copies of it."
+    }
+  ]
+}

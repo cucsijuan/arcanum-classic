@@ -1,0 +1,34 @@
+{
+  "name": "Guild Summit",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tapAnyNumber": {
+            "subtype": "Gate"
+          }
+        },
+        {
+          "draw": "tapped"
+        }
+      ],
+      "text": "When this enchantment enters, you may tap any number of untapped Gates you control. Draw a card for each Gate tapped this way."
+    },
+    {
+      "trigger": "landfall",
+      "filter": {
+        "types": [
+          "land"
+        ],
+        "subtype": "Gate"
+      },
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "Whenever a Gate you control enters, draw a card."
+    }
+  ]
+}

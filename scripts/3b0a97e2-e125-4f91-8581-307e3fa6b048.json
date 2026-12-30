@@ -1,0 +1,51 @@
+{
+  "name": "Gatebreaker Ram",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "subtype": "Gate",
+              "controller": "you"
+            }
+          },
+          {
+            "count": {
+              "types": [
+                "land"
+              ],
+              "subtype": "Gate",
+              "controller": "you"
+            }
+          }
+        ]
+      },
+      "text": "This creature gets +1/+1 for each Gate you control."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Vigilance",
+          "Trample"
+        ],
+        "while": {
+          "control": {
+            "subtype": "Gate"
+          },
+          "count": 2
+        }
+      },
+      "text": "As long as you control two or more Gates, this creature has vigilance and trample."
+    }
+  ]
+}

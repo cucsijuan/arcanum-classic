@@ -1,0 +1,34 @@
+{
+  "name": "Liliana's Triumph",
+  "spell": {
+    "effects": [
+      {
+        "sacrifice": 1,
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "who": "opponents"
+      },
+      {
+        "if": {
+          "control": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Liliana",
+            "controller": "you"
+          }
+        },
+        "then": [
+          {
+            "discard": 1,
+            "who": "opponents"
+          }
+        ]
+      }
+    ],
+    "text": "Each opponent sacrifices a creature of their choice. If you control a Liliana planeswalker, each opponent also discards a card."
+  }
+}

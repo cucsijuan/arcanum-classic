@@ -1,0 +1,47 @@
+{
+  "name": "Finale of Glory",
+  "spell": {
+    "effects": [
+      {
+        "tokens": "X",
+        "token": {
+          "name": "Soldier",
+          "types": "Creature — Soldier",
+          "power": 2,
+          "toughness": 2,
+          "colors": [
+            "W"
+          ],
+          "keywords": [
+            "Vigilance"
+          ]
+        }
+      },
+      {
+        "if": {
+          "atLeast": "X",
+          "value": 10
+        },
+        "then": [
+          {
+            "tokens": "X",
+            "token": {
+              "name": "Angel",
+              "types": "Creature — Angel",
+              "power": 4,
+              "toughness": 4,
+              "colors": [
+                "W"
+              ],
+              "keywords": [
+                "Flying",
+                "Vigilance"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Create X 2/2 white Soldier creature tokens with vigilance. If X is 10 or more, also create X 4/4 white Angel creature tokens with flying and vigilance."
+  }
+}

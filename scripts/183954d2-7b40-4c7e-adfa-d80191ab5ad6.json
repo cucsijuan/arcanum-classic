@@ -1,0 +1,24 @@
+{
+  "name": "God-Pharaoh's Statue",
+  "abilities": [
+    {
+      "spellCostIncrease": {
+        "spells": {
+          "controller": "opponent"
+        },
+        "amount": 2
+      },
+      "text": "Spells your opponents cast cost {2} more to cast."
+    },
+    {
+      "trigger": "endStep",
+      "effects": [
+        {
+          "loseLife": 1,
+          "who": "opponents"
+        }
+      ],
+      "text": "At the beginning of your end step, each opponent loses 1 life."
+    }
+  ]
+}

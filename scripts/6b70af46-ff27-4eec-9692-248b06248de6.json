@@ -1,0 +1,33 @@
+{
+  "name": "Arrester's Zeal",
+  "spell": {
+    "targets": [
+      "creature"
+    ],
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": "target"
+      },
+      {
+        "if": "castDuringMainPhase",
+        "then": [
+          {
+            "pump": [
+              0,
+              0
+            ],
+            "what": "target",
+            "keywords": [
+              "Flying"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Target creature gets +2/+2 until end of turn.\nAddendum — If you cast this spell during your main phase, that creature gains flying until end of turn."
+  }
+}

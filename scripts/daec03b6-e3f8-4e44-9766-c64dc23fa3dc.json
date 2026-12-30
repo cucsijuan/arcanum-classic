@@ -1,0 +1,60 @@
+{
+  "name": "Gideon's Triumph",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Gideon",
+            "controller": "you"
+          }
+        },
+        "then": [
+          {
+            "sacrifice": 2,
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "anyOf": [
+                {
+                  "attackedThisTurn": true
+                },
+                {
+                  "blockedThisTurn": true
+                }
+              ]
+            },
+            "who": "target"
+          }
+        ],
+        "else": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "anyOf": [
+                {
+                  "attackedThisTurn": true
+                },
+                {
+                  "blockedThisTurn": true
+                }
+              ]
+            },
+            "who": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent sacrifices a creature of their choice that attacked or blocked this turn. If you control a Gideon planeswalker, that player sacrifices two of those creatures of their choice instead."
+  }
+}

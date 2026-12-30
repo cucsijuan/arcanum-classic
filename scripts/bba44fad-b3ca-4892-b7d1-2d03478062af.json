@@ -1,0 +1,34 @@
+{
+  "name": "Carrion Imp",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "creature"
+            ]
+          },
+          "text": "target creature card from a graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "may": "Exile the target card to gain 2 life?",
+          "effects": [
+            {
+              "exile": "target"
+            },
+            {
+              "gainLife": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may exile target creature card from a graveyard. If you do, you gain 2 life."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Command the Dreadhorde",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "any",
+        "filter": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        },
+        "anyNumber": true,
+        "text": "any number of target creature and/or planeswalker cards in graveyards"
+      }
+    ],
+    "effects": [
+      {
+        "damage": {
+          "totalManaValueOf": "eachTarget"
+        },
+        "to": "you"
+      },
+      {
+        "reanimate": "eachTarget"
+      }
+    ],
+    "text": "Choose any number of target creature and/or planeswalker cards in graveyards. Command the Dreadhorde deals damage to you equal to the total mana value of those cards. Put them onto the battlefield under your control."
+  }
+}

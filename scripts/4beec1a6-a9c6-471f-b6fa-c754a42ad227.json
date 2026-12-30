@@ -1,0 +1,30 @@
+{
+  "name": "Jagged Poppet",
+  "abilities": [
+    {
+      "trigger": "dealtDamage",
+      "effects": [
+        {
+          "discard": "triggerAmount"
+        }
+      ],
+      "text": "Whenever this creature is dealt damage, discard that many cards."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "if": {
+        "not": {
+          "atLeast": "handSize",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "discard": "triggerAmount",
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Hellbent — Whenever this creature deals combat damage to a player, if you have no cards in hand, that player discards cards equal to the damage."
+    }
+  ]
+}

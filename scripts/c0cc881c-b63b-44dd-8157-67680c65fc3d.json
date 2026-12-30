@@ -1,0 +1,38 @@
+{
+  "name": "Chandra's Triumph",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creatureOrPlaneswalker",
+        "controller": "opponent",
+        "text": "target creature or planeswalker an opponent controls"
+      }
+    ],
+    "effects": [
+      {
+        "if": {
+          "control": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Chandra",
+            "controller": "you"
+          }
+        },
+        "then": [
+          {
+            "damage": 5,
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Chandra's Triumph deals 3 damage to target creature or planeswalker an opponent controls. Chandra's Triumph deals 5 damage instead if you control a Chandra planeswalker."
+  }
+}

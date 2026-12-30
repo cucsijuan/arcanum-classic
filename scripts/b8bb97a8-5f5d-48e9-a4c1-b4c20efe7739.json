@@ -1,0 +1,52 @@
+{
+  "name": "Bedeck // Bedazzle",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              3,
+              -3
+            ],
+            "what": "target"
+          }
+        ],
+        "text": "Target creature gets +3/-3 until end of turn."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "land",
+            "controller": "any",
+            "filter": {
+              "notSupertype": "basic"
+            },
+            "text": "target nonbasic land"
+          },
+          {
+            "kind": "playerOrPlaneswalker",
+            "controller": "any",
+            "playerOpponent": true,
+            "text": "target opponent or planeswalker"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          },
+          {
+            "damage": 2,
+            "to": "target2"
+          }
+        ],
+        "text": "Destroy target nonbasic land. Bedazzle deals 2 damage to target opponent or planeswalker."
+      }
+    }
+  ]
+}

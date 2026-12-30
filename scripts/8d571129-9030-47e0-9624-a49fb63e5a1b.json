@@ -1,0 +1,45 @@
+{
+  "name": "Ilharg, the Raze-Boar",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "putFromHand": {
+            "types": [
+              "creature"
+            ]
+          },
+          "one": true,
+          "tapped": true,
+          "attacking": true
+        },
+        {
+          "atNextEndStepAbout": "enteredThisWay",
+          "effects": [
+            {
+              "bounce": "triggered"
+            }
+          ],
+          "text": "Return that creature to its owner's hand."
+        }
+      ],
+      "text": "Whenever Ilharg attacks, you may put a creature card from your hand onto the battlefield tapped and attacking. Return that creature to your hand at the beginning of the next end step."
+    },
+    {
+      "trigger": "diesOrExiled",
+      "effects": [
+        {
+          "may": "Put it into its owner's library third from the top?",
+          "effects": [
+            {
+              "toLibrary": "self",
+              "position": 3
+            }
+          ]
+        }
+      ],
+      "text": "When Ilharg dies or is put into exile from the battlefield, you may put it into its owner's library third from the top."
+    }
+  ]
+}

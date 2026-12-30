@@ -1,0 +1,59 @@
+{
+  "name": "Ral, Caller of Storms",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "+1: Draw a card."
+    },
+    {
+      "cost": "-2",
+      "targetRule": "allDifferent",
+      "targets": [
+        "any",
+        {
+          "kind": "any",
+          "controller": "any",
+          "optional": true,
+          "text": "another target"
+        },
+        {
+          "kind": "any",
+          "controller": "any",
+          "optional": true,
+          "text": "another target"
+        }
+      ],
+      "effects": [
+        {
+          "divideDamage": 3
+        }
+      ],
+      "text": "−2: Ral deals 3 damage divided as you choose among one, two, or three targets."
+    },
+    {
+      "cost": "-7",
+      "effects": [
+        {
+          "draw": 7
+        },
+        {
+          "damage": 7,
+          "to": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "−7: Draw seven cards. Ral deals 7 damage to each creature your opponents control."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Emergency Powers",
+  "spell": {
+    "effects": [
+      {
+        "shuffleIntoLibraries": "everyone",
+        "hand": true,
+        "graveyard": true
+      },
+      {
+        "draw": 7,
+        "who": "everyone"
+      },
+      {
+        "exileThisSpell": true
+      },
+      {
+        "if": "castDuringMainPhase",
+        "then": [
+          {
+            "putFromHand": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment",
+                "land",
+                "planeswalker",
+                "battle"
+              ]
+            },
+            "one": true,
+            "maxManaValue": 7
+          }
+        ]
+      }
+    ],
+    "text": "Each player shuffles their hand and graveyard into their library, then draws seven cards. Exile Emergency Powers.\nAddendum — If you cast this spell during your main phase, you may put a permanent card with mana value 7 or less from your hand onto the battlefield."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Circu, Dimir Lobotomist",
+  "opponentsCantCastExiledName": true,
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "U"
+        ]
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileTop": 1,
+          "who": "target",
+          "linked": true
+        }
+      ],
+      "text": "Whenever you cast a blue spell, exile the top card of target player's library."
+    },
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "colors": [
+          "B"
+        ]
+      },
+      "targets": [
+        "player"
+      ],
+      "effects": [
+        {
+          "exileTop": 1,
+          "who": "target",
+          "linked": true
+        }
+      ],
+      "text": "Whenever you cast a black spell, exile the top card of target player's library."
+    }
+  ]
+}

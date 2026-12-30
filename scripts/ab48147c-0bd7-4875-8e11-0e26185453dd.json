@@ -1,0 +1,31 @@
+{
+  "name": "Cackling Flames",
+  "spell": {
+    "targets": [
+      "any"
+    ],
+    "effects": [
+      {
+        "if": {
+          "not": {
+            "atLeast": "handSize",
+            "value": 1
+          }
+        },
+        "then": [
+          {
+            "damage": 5,
+            "to": "target"
+          }
+        ],
+        "else": [
+          {
+            "damage": 3,
+            "to": "target"
+          }
+        ]
+      }
+    ],
+    "text": "Cackling Flames deals 3 damage to any target.\nHellbent — Cackling Flames deals 5 damage instead if you have no cards in hand."
+  }
+}

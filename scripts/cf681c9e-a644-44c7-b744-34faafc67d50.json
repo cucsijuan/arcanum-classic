@@ -1,0 +1,38 @@
+{
+  "name": "Immolation Shaman",
+  "abilities": [
+    {
+      "trigger": "opponentActivatesAbility",
+      "filter": {
+        "types": [
+          "artifact",
+          "creature",
+          "land"
+        ]
+      },
+      "effects": [
+        {
+          "damage": 1,
+          "to": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever an opponent activates an ability of an artifact, creature, or land that isn't a mana ability, this creature deals 1 damage to that player."
+    },
+    {
+      "cost": "{3}{R}{R}",
+      "effects": [
+        {
+          "pump": [
+            3,
+            3
+          ],
+          "what": "self",
+          "keywords": [
+            "Menace"
+          ]
+        }
+      ],
+      "text": "{3}{R}{R}: This creature gets +3/+3 and gains menace until end of turn."
+    }
+  ]
+}

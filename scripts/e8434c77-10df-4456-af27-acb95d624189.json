@@ -1,0 +1,30 @@
+{
+  "name": "Titanic Brawl",
+  "costReduction": {
+    "amount": 1,
+    "ifTargets": {
+      "types": [
+        "creature"
+      ],
+      "controller": "you",
+      "hasCounters": true
+    }
+  },
+  "spell": {
+    "targets": [
+      "creature:you",
+      {
+        "kind": "creature",
+        "controller": "opponent",
+        "text": "target creature you don't control"
+      }
+    ],
+    "effects": [
+      {
+        "fight": "target",
+        "with": "target2"
+      }
+    ],
+    "text": "Target creature you control fights target creature you don't control."
+  }
+}

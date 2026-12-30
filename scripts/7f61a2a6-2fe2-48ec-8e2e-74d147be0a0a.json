@@ -1,0 +1,25 @@
+{
+  "name": "Risk Factor",
+  "spell": {
+    "targets": [
+      "opponent"
+    ],
+    "effects": [
+      {
+        "opponentChooses": "Have Risk Factor deal 4 damage to you? (Otherwise its caster draws three cards.)",
+        "yes": [
+          {
+            "damage": 4,
+            "to": "target"
+          }
+        ],
+        "no": [
+          {
+            "draw": 3
+          }
+        ]
+      }
+    ],
+    "text": "Target opponent may have Risk Factor deal 4 damage to them. If that player doesn't, you draw three cards."
+  }
+}

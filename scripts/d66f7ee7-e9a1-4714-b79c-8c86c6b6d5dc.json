@@ -1,0 +1,41 @@
+{
+  "name": "Macabre Mockery",
+  "spell": {
+    "targets": [
+      {
+        "kind": "graveyardCard",
+        "controller": "opponent",
+        "filter": {
+          "types": [
+            "creature"
+          ]
+        },
+        "text": "target creature card from an opponent's graveyard"
+      }
+    ],
+    "effects": [
+      {
+        "reanimate": "target"
+      },
+      {
+        "pump": [
+          2,
+          0
+        ],
+        "what": "target",
+        "keywords": [
+          "Haste"
+        ]
+      },
+      {
+        "atNextEndStepAbout": "target",
+        "effects": [
+          {
+            "sacrificeIt": "triggered"
+          }
+        ]
+      }
+    ],
+    "text": "Put target creature card from an opponent's graveyard onto the battlefield under your control. It gets +2/+0 and gains haste until end of turn. Sacrifice it at the beginning of the next end step."
+  }
+}

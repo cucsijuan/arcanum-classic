@@ -1,0 +1,47 @@
+{
+  "name": "Captive Audience",
+  "entersUnderOpponentsControl": true,
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "modesOnce": true,
+      "modes": [
+        {
+          "text": "Your life total becomes 4.",
+          "effects": [
+            {
+              "lifeBecomes": 4
+            }
+          ]
+        },
+        {
+          "text": "Discard your hand.",
+          "effects": [
+            {
+              "discardHand": "you"
+            }
+          ]
+        },
+        {
+          "text": "Each opponent creates five 2/2 black Zombie creature tokens.",
+          "effects": [
+            {
+              "tokens": 5,
+              "token": {
+                "name": "Zombie",
+                "types": "Creature — Zombie",
+                "power": 2,
+                "toughness": 2,
+                "colors": [
+                  "B"
+                ]
+              },
+              "for": "opponents"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, choose one that hasn't been chosen —\n• Your life total becomes 4.\n• Discard your hand.\n• Each opponent creates five 2/2 black Zombie creature tokens."
+    }
+  ]
+}

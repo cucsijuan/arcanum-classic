@@ -1,0 +1,43 @@
+{
+  "name": "Rakdos the Defiler",
+  "abilities": [
+    {
+      "trigger": "attacks",
+      "effects": [
+        {
+          "sacrifice": {
+            "halfUp": {
+              "affectedControls": {
+                "notSubtype": "Demon"
+              }
+            }
+          },
+          "filter": {
+            "notSubtype": "Demon"
+          },
+          "who": "you"
+        }
+      ],
+      "text": "Whenever Rakdos attacks, sacrifice half the non-Demon permanents you control, rounded up."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "effects": [
+        {
+          "sacrifice": {
+            "halfUp": {
+              "affectedControls": {
+                "notSubtype": "Demon"
+              }
+            }
+          },
+          "filter": {
+            "notSubtype": "Demon"
+          },
+          "who": "triggeredPlayer"
+        }
+      ],
+      "text": "Whenever Rakdos deals combat damage to a player, that player sacrifices half the non-Demon permanents they control of their choice, rounded up."
+    }
+  ]
+}

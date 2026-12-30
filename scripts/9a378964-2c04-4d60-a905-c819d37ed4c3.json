@@ -1,0 +1,46 @@
+{
+  "name": "Invert // Invent",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "creature",
+            "controller": "any",
+            "upTo": 2,
+            "text": "up to two target creatures"
+          }
+        ],
+        "effects": [
+          {
+            "switchPowerToughness": "eachTarget"
+          }
+        ],
+        "text": "Switch the power and toughness of each of up to two target creatures until end of turn."
+      }
+    },
+    {
+      "spell": {
+        "effects": [
+          {
+            "searchOneOfEach": [
+              {
+                "types": [
+                  "instant"
+                ]
+              },
+              {
+                "types": [
+                  "sorcery"
+                ]
+              }
+            ],
+            "to": "hand",
+            "reveal": true
+          }
+        ],
+        "text": "Search your library for an instant card and/or a sorcery card, reveal them, put them into your hand, then shuffle."
+      }
+    }
+  ]
+}

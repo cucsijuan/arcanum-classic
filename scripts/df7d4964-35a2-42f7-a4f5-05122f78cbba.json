@@ -1,0 +1,49 @@
+{
+  "name": "Status // Statue",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          "creature"
+        ],
+        "effects": [
+          {
+            "pump": [
+              1,
+              1
+            ],
+            "what": "target",
+            "keywords": [
+              "Deathtouch"
+            ]
+          }
+        ],
+        "text": "Target creature gets +1/+1 and gains deathtouch until end of turn."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact",
+                "creature",
+                "enchantment"
+              ]
+            },
+            "text": "target artifact, creature, or enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ],
+        "text": "Destroy target artifact, creature, or enchantment."
+      }
+    }
+  ]
+}

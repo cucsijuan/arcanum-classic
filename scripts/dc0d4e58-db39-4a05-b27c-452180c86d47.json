@@ -1,0 +1,49 @@
+{
+  "name": "Creeping Chill",
+  "spell": {
+    "effects": [
+      {
+        "damage": 3,
+        "to": "opponents"
+      },
+      {
+        "gainLife": 3
+      }
+    ],
+    "text": "Creeping Chill deals 3 damage to each opponent and you gain 3 life."
+  },
+  "abilities": [
+    {
+      "trigger": "thisPutIntoGraveyard",
+      "fromZone": "library",
+      "effects": [
+        {
+          "may": "Exile Creeping Chill? (It deals 3 damage to each opponent and you gain 3 life.)",
+          "effects": [
+            {
+              "exile": "self"
+            },
+            {
+              "if": {
+                "atLeast": {
+                  "exiled": {}
+                },
+                "value": 1
+              },
+              "then": [
+                {
+                  "damage": 3,
+                  "to": "opponents"
+                },
+                {
+                  "gainLife": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "When Creeping Chill is put into your graveyard from your library, you may exile it. If you do, Creeping Chill deals 3 damage to each opponent and you gain 3 life."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Storrev, Devkarin Lich",
+  "abilities": [
+    {
+      "trigger": "combatDamageToPlayerOrPlaneswalker",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "creature",
+              "planeswalker"
+            ],
+            "notPutThereThisCombat": true
+          },
+          "text": "target creature or planeswalker card in your graveyard that wasn't put there this combat"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "Whenever Storrev deals combat damage to a player or planeswalker, return to your hand target creature or planeswalker card in your graveyard that wasn't put there this combat."
+    }
+  ]
+}

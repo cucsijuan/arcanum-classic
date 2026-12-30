@@ -1,0 +1,51 @@
+{
+  "name": "Charnel Troll",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "if": {
+            "atLeast": {
+              "graveyard": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            "value": 1
+          },
+          "then": [
+            {
+              "exileFromGraveyardChosen": {
+                "types": [
+                  "creature"
+                ]
+              }
+            },
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ],
+          "else": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, exile a creature card from your graveyard. If you do, put a +1/+1 counter on this creature. Otherwise, sacrifice it."
+    },
+    {
+      "cost": "{B}{G}, discard:creature",
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self"
+        }
+      ],
+      "text": "{B}{G}, Discard a creature card: Put a +1/+1 counter on this creature."
+    }
+  ]
+}

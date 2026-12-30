@@ -1,0 +1,43 @@
+{
+  "name": "Wurmweaver Coil",
+  "aura": {
+    "kind": "creature",
+    "controller": "any",
+    "filter": {
+      "colors": [
+        "G"
+      ]
+    },
+    "text": "target green creature"
+  },
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          6,
+          6
+        ]
+      },
+      "text": "Enchanted creature gets +6/+6."
+    },
+    {
+      "cost": "{G}{G}{G}, sacrifice",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Wurm",
+            "types": "Creature — Wurm",
+            "power": 6,
+            "toughness": 6,
+            "colors": [
+              "G"
+            ]
+          }
+        }
+      ],
+      "text": "{G}{G}{G}, Sacrifice this Aura: Create a 6/6 green Wurm creature token."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Storm the Citadel",
+  "spell": {
+    "effects": [
+      {
+        "pump": [
+          2,
+          2
+        ],
+        "what": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        }
+      },
+      {
+        "become": {
+          "each": {
+            "types": [
+              "creature"
+            ],
+            "controller": "you"
+          }
+        },
+        "abilities": [
+          {
+            "trigger": "combatDamageToPlayerOrPlaneswalker",
+            "targets": [
+              {
+                "kind": "permanent",
+                "controller": "any",
+                "filter": {
+                  "types": [
+                    "artifact",
+                    "enchantment"
+                  ]
+                },
+                "controlledByDefendingPlayer": true,
+                "text": "target artifact or enchantment defending player controls"
+              }
+            ],
+            "effects": [
+              {
+                "destroy": "target"
+              }
+            ],
+            "text": "Whenever this creature deals combat damage to a player or planeswalker, destroy target artifact or enchantment defending player controls."
+          }
+        ]
+      }
+    ],
+    "text": "Until end of turn, creatures you control get +2/+2 and gain \"Whenever this creature deals combat damage to a player or planeswalker, destroy target artifact or enchantment defending player controls.\""
+  }
+}

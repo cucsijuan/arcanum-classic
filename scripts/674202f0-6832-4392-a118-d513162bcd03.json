@@ -1,0 +1,51 @@
+{
+  "name": "Sprouting Renewal",
+  "spell": {
+    "text": "Choose one — • Create a 2/2 green and white Elf Knight creature token with vigilance. • Destroy target artifact or enchantment.",
+    "chooseCount": 1,
+    "modes": [
+      {
+        "text": "Create a 2/2 green and white Elf Knight creature token with vigilance.",
+        "effects": [
+          {
+            "tokens": 1,
+            "token": {
+              "name": "Elf Knight",
+              "types": "Creature — Elf Knight",
+              "power": 2,
+              "toughness": 2,
+              "colors": [
+                "G",
+                "W"
+              ],
+              "keywords": [
+                "Vigilance"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "Destroy target artifact or enchantment.",
+        "targets": [
+          {
+            "kind": "permanent",
+            "controller": "any",
+            "filter": {
+              "types": [
+                "artifact",
+                "enchantment"
+              ]
+            },
+            "text": "target artifact or enchantment"
+          }
+        ],
+        "effects": [
+          {
+            "destroy": "target"
+          }
+        ]
+      }
+    ]
+  }
+}

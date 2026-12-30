@@ -1,0 +1,53 @@
+{
+  "name": "Mesmerizing Benthid",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "tokens": 2,
+          "token": {
+            "name": "Illusion",
+            "types": "Creature — Illusion",
+            "power": 0,
+            "toughness": 2,
+            "colors": [
+              "U"
+            ],
+            "abilities": [
+              {
+                "trigger": "blocksCreature",
+                "effects": [
+                  {
+                    "skipNextUntap": "triggered"
+                  }
+                ],
+                "text": "Whenever this token blocks a creature, that creature doesn't untap during its controller's next untap step."
+              }
+            ],
+            "text": "Whenever this token blocks a creature, that creature doesn't untap during its controller's next untap step."
+          }
+        }
+      ],
+      "text": "When this creature enters, create two 0/2 blue Illusion creature tokens with \"Whenever this token blocks a creature, that creature doesn't untap during its controller's next untap step.\""
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Hexproof"
+        ],
+        "while": {
+          "control": {
+            "subtype": "Illusion"
+          }
+        }
+      },
+      "text": "This creature has hexproof as long as you control an Illusion."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Firemind's Research",
+  "abilities": [
+    {
+      "trigger": "castSpell",
+      "filter": {
+        "types": [
+          "instant",
+          "sorcery"
+        ]
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": "self",
+          "kind": "charge"
+        }
+      ],
+      "text": "Whenever you cast an instant or sorcery spell, put a charge counter on this enchantment."
+    },
+    {
+      "cost": "{1}{U}, removeCounters:2:charge",
+      "effects": [
+        {
+          "draw": 1
+        }
+      ],
+      "text": "{1}{U}, Remove two charge counters from this enchantment: Draw a card."
+    },
+    {
+      "cost": "{1}{R}, removeCounters:5:charge",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "damage": 5,
+          "to": "target"
+        }
+      ],
+      "text": "{1}{R}, Remove five charge counters from this enchantment: It deals 5 damage to any target."
+    }
+  ]
+}

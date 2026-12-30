@@ -1,0 +1,50 @@
+{
+  "name": "Rakdos Guildmage",
+  "abilities": [
+    {
+      "cost": "{3}{B}, discard",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "pump": [
+            -2,
+            -2
+          ],
+          "what": "target"
+        }
+      ],
+      "text": "{3}{B}, Discard a card: Target creature gets -2/-2 until end of turn."
+    },
+    {
+      "cost": "{3}{R}",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Goblin",
+            "types": "Creature — Goblin",
+            "power": 2,
+            "toughness": 1,
+            "colors": [
+              "R"
+            ],
+            "keywords": [
+              "Haste"
+            ]
+          }
+        },
+        {
+          "atNextEndStepAbout": "created",
+          "effects": [
+            {
+              "exile": "triggered"
+            }
+          ]
+        }
+      ],
+      "text": "{3}{R}: Create a 2/1 red Goblin creature token with haste. Exile it at the beginning of the next end step."
+    }
+  ]
+}

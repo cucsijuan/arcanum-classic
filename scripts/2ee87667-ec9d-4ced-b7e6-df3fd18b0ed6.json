@@ -1,0 +1,56 @@
+{
+  "name": "Etrata, the Silencer",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "Etrata can't be blocked."
+    },
+    {
+      "trigger": "combatDamageToPlayer",
+      "targets": [
+        {
+          "kind": "creature",
+          "controller": "any",
+          "controlledByTriggeredPlayer": true,
+          "text": "target creature that player controls"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target",
+          "withCounter": "hit"
+        },
+        {
+          "if": {
+            "atLeast": {
+              "ownedInExile": {
+                "hasCounterKind": "hit"
+              },
+              "by": "triggeredPlayer"
+            },
+            "value": 3
+          },
+          "then": [
+            {
+              "loseGame": true,
+              "who": "triggeredPlayer"
+            }
+          ]
+        },
+        {
+          "shuffleIntoLibrary": "self"
+        }
+      ],
+      "text": "Whenever Etrata deals combat damage to a player, exile target creature that player controls and put a hit counter on that card. That player loses the game if they own three or more exiled cards with hit counters on them. Etrata's owner shuffles Etrata into their library."
+    }
+  ]
+}

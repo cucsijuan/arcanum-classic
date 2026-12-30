@@ -1,0 +1,77 @@
+{
+  "name": "Gideon, the Oathsworn",
+  "abilities": [
+    {
+      "trigger": "youAttackWith",
+      "filter": {
+        "types": [
+          "creature"
+        ],
+        "controller": "you",
+        "notSubtype": "Gideon"
+      },
+      "when": {
+        "attackers": 2
+      },
+      "effects": [
+        {
+          "counters": 1,
+          "what": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "you",
+              "attacking": true,
+              "notSubtype": "Gideon"
+            }
+          }
+        }
+      ],
+      "text": "Whenever you attack with two or more non-Gideon creatures, put a +1/+1 counter on each of those creatures."
+    },
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "become": "self",
+          "power": 5,
+          "toughness": 5,
+          "addTypes": [
+            "creature"
+          ],
+          "addSubtypes": [
+            "Soldier"
+          ],
+          "setColors": [
+            "W"
+          ]
+        },
+        {
+          "preventDamage": true,
+          "to": "self"
+        }
+      ],
+      "text": "+2: Until end of turn, Gideon becomes a 5/5 white Soldier creature that's still a planeswalker. Prevent all damage that would be dealt to him this turn."
+    },
+    {
+      "cost": "-9",
+      "effects": [
+        {
+          "exile": "self"
+        },
+        {
+          "exile": {
+            "each": {
+              "types": [
+                "creature"
+              ],
+              "controller": "opponent"
+            }
+          }
+        }
+      ],
+      "text": "−9: Exile Gideon and each creature your opponents control."
+    }
+  ]
+}

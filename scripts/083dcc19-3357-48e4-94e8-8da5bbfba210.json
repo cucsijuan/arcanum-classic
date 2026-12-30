@@ -1,0 +1,39 @@
+{
+  "name": "Gideon's Company",
+  "abilities": [
+    {
+      "trigger": "gainLife",
+      "effects": [
+        {
+          "counters": 2,
+          "what": "self"
+        }
+      ],
+      "text": "Whenever you gain life, put two +1/+1 counters on this creature."
+    },
+    {
+      "cost": "{3}{W}",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "any",
+          "filter": {
+            "types": [
+              "planeswalker"
+            ],
+            "subtype": "Gideon"
+          },
+          "text": "target Gideon planeswalker"
+        }
+      ],
+      "effects": [
+        {
+          "counters": 1,
+          "kind": "loyalty",
+          "what": "target"
+        }
+      ],
+      "text": "{3}{W}: Put a loyalty counter on target Gideon planeswalker."
+    }
+  ]
+}

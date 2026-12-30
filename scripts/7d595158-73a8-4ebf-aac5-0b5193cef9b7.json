@@ -1,0 +1,57 @@
+{
+  "name": "Pride of the Clouds",
+  "abilities": [
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "keyword": "Flying",
+              "controller": "any",
+              "other": true
+            }
+          },
+          {
+            "count": {
+              "types": [
+                "creature"
+              ],
+              "keyword": "Flying",
+              "controller": "any",
+              "other": true
+            }
+          }
+        ]
+      },
+      "text": "This creature gets +1/+1 for each other creature on the battlefield with flying."
+    },
+    {
+      "cost": "{2}{W}{U}, revealFromHand",
+      "activateIf": "yourUpkeep",
+      "oncePerTurn": true,
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Bird",
+            "types": "Creature — Bird",
+            "power": 1,
+            "toughness": 1,
+            "colors": [
+              "W",
+              "U"
+            ],
+            "keywords": [
+              "Flying"
+            ]
+          }
+        }
+      ],
+      "text": "Forecast — {2}{W}{U}, Reveal this creature from your hand: Create a 1/1 white and blue Bird creature token with flying."
+    }
+  ]
+}

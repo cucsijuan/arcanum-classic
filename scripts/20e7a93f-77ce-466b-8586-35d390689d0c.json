@@ -1,0 +1,48 @@
+{
+  "name": "Consecrate // Consume",
+  "split": [
+    {
+      "spell": {
+        "targets": [
+          {
+            "kind": "graveyardCard",
+            "controller": "any",
+            "text": "target card from a graveyard"
+          }
+        ],
+        "effects": [
+          {
+            "exile": "target"
+          },
+          {
+            "draw": 1
+          }
+        ],
+        "text": "Exile target card from a graveyard.\nDraw a card."
+      }
+    },
+    {
+      "spell": {
+        "targets": [
+          "player"
+        ],
+        "effects": [
+          {
+            "sacrifice": 1,
+            "filter": {
+              "types": [
+                "creature"
+              ],
+              "greatestPower": true
+            },
+            "who": "target"
+          },
+          {
+            "gainLife": "sacrificedPower"
+          }
+        ],
+        "text": "Target player sacrifices a creature with the greatest power among creatures they control. You gain life equal to its power."
+      }
+    }
+  ]
+}

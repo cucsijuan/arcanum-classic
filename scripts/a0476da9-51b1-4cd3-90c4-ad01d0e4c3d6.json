@@ -1,0 +1,45 @@
+{
+  "name": "Azorius Herald",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "gainLife": 4
+        }
+      ],
+      "text": "When this creature enters, you gain 4 life."
+    },
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "spentToCast": "{U}"
+            }
+          },
+          "then": [
+            {
+              "sacrificeIt": "self"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, sacrifice it unless {U} was spent to cast it."
+    },
+    {
+      "static": {
+        "affects": "self",
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Can't be blocked"
+        ]
+      },
+      "text": "This creature can't be blocked."
+    }
+  ]
+}

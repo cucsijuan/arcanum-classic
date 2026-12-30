@@ -1,0 +1,47 @@
+{
+  "name": "Ravager Wurm",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "chooseCount": 1,
+      "upTo": true,
+      "modes": [
+        {
+          "text": "This creature fights target creature you don't control.",
+          "targets": [
+            {
+              "kind": "creature",
+              "controller": "opponent",
+              "text": "target creature you don't control"
+            }
+          ],
+          "effects": [
+            {
+              "fight": "self",
+              "with": "target"
+            }
+          ]
+        },
+        {
+          "text": "Destroy target land with an activated ability that isn't a mana ability.",
+          "targets": [
+            {
+              "kind": "land",
+              "controller": "any",
+              "filter": {
+                "hasNonManaActivatedAbility": true
+              },
+              "text": "target land with an activated ability that isn't a mana ability"
+            }
+          ],
+          "effects": [
+            {
+              "destroy": "target"
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, choose up to one —\n• This creature fights target creature you don't control.\n• Destroy target land with an activated ability that isn't a mana ability."
+    }
+  ]
+}

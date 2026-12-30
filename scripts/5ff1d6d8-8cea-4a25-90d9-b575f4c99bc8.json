@@ -1,0 +1,27 @@
+{
+  "name": "Plaza of Harmony",
+  "tapForMana": "{C}",
+  "extraMana": [
+    {
+      "yourLands": true,
+      "yourLandsWithSubtype": "Gate"
+    }
+  ],
+  "abilities": [
+    {
+      "trigger": "enters",
+      "if": {
+        "control": {
+          "subtype": "Gate"
+        },
+        "count": 2
+      },
+      "effects": [
+        {
+          "gainLife": 3
+        }
+      ],
+      "text": "When this land enters, if you control two or more Gates, you gain 3 life."
+    }
+  ]
+}

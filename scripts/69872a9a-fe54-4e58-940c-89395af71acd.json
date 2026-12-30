@@ -1,0 +1,42 @@
+{
+  "name": "Finale of Devastation",
+  "spell": {
+    "effects": [
+      {
+        "searchLibraryOrGraveyard": {
+          "types": [
+            "creature"
+          ],
+          "maxManaValueX": true
+        },
+        "to": "battlefield"
+      },
+      {
+        "if": {
+          "atLeast": "X",
+          "value": 10
+        },
+        "then": [
+          {
+            "pump": [
+              "X",
+              "X"
+            ],
+            "what": {
+              "each": {
+                "types": [
+                  "creature"
+                ],
+                "controller": "you"
+              }
+            },
+            "keywords": [
+              "Haste"
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn."
+  }
+}

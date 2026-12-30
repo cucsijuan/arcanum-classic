@@ -1,0 +1,32 @@
+{
+  "name": "Vizier of the Scorpion",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "amass": 1,
+          "type": "Zombie"
+        }
+      ],
+      "text": "When this creature enters, amass Zombies 1."
+    },
+    {
+      "static": {
+        "affects": "creatures:you",
+        "filter": {
+          "subtype": "Zombie",
+          "token": true
+        },
+        "pump": [
+          0,
+          0
+        ],
+        "keywords": [
+          "Deathtouch"
+        ]
+      },
+      "text": "Zombie tokens you control have deathtouch."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Deputy of Detention",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "targets": [
+        {
+          "kind": "permanent",
+          "controller": "opponent",
+          "filter": {
+            "not": [
+              "land"
+            ]
+          },
+          "text": "target nonland permanent an opponent controls"
+        }
+      ],
+      "effects": [
+        {
+          "exileUntilLeaves": "target",
+          "andSameName": {
+            "not": [
+              "land"
+            ]
+          }
+        }
+      ],
+      "text": "When this creature enters, exile target nonland permanent an opponent controls and all other nonland permanents that player controls with the same name as that permanent until this creature leaves the battlefield."
+    }
+  ]
+}

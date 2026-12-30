@@ -1,0 +1,69 @@
+{
+  "name": "Ethereal Absolution",
+  "abilities": [
+    {
+      "static": {
+        "affects": "creatures:you",
+        "pump": [
+          1,
+          1
+        ]
+      },
+      "text": "Creatures you control get +1/+1."
+    },
+    {
+      "static": {
+        "affects": "creatures:opponents",
+        "pump": [
+          -1,
+          -1
+        ]
+      },
+      "text": "Creatures your opponents control get -1/-1."
+    },
+    {
+      "cost": "{2}{W}{B}",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "opponent",
+          "text": "target card from an opponent's graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "exile": "target"
+        },
+        {
+          "if": {
+            "target": "target",
+            "is": {
+              "types": [
+                "creature"
+              ]
+            }
+          },
+          "then": [
+            {
+              "tokens": 1,
+              "token": {
+                "name": "Spirit",
+                "types": "Creature — Spirit",
+                "power": 1,
+                "toughness": 1,
+                "colors": [
+                  "W",
+                  "B"
+                ],
+                "keywords": [
+                  "Flying"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "text": "{2}{W}{B}: Exile target card from an opponent's graveyard. If it was a creature card, you create a 1/1 white and black Spirit creature token with flying."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Sentinel's Mark",
+  "aura": "creature",
+  "abilities": [
+    {
+      "static": {
+        "affects": "enchanted",
+        "pump": [
+          1,
+          2
+        ],
+        "keywords": [
+          "Vigilance"
+        ]
+      },
+      "text": "Enchanted creature gets +1/+2 and has vigilance."
+    },
+    {
+      "trigger": "enters",
+      "if": "castDuringMainPhase",
+      "effects": [
+        {
+          "pump": [
+            0,
+            0
+          ],
+          "what": "attached",
+          "keywords": [
+            "Lifelink"
+          ]
+        }
+      ],
+      "text": "Addendum — When this Aura enters, if you cast it during your main phase, enchanted creature gains lifelink until end of turn."
+    }
+  ]
+}

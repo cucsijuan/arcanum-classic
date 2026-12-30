@@ -1,0 +1,89 @@
+{
+  "name": "Tezzeret, Master of the Bridge",
+  "abilities": [
+    {
+      "spellCost": {
+        "spells": {
+          "types": [
+            "creature",
+            "planeswalker"
+          ]
+        },
+        "amount": {
+          "count": {
+            "controller": "you",
+            "types": [
+              "artifact"
+            ]
+          }
+        }
+      },
+      "text": "Creature and planeswalker spells you cast have affinity for artifacts."
+    },
+    {
+      "cost": "+2",
+      "effects": [
+        {
+          "damage": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "artifact"
+              ]
+            }
+          },
+          "to": "opponents"
+        },
+        {
+          "gainLife": {
+            "count": {
+              "controller": "you",
+              "types": [
+                "artifact"
+              ]
+            }
+          }
+        }
+      ],
+      "text": "+2: Tezzeret deals X damage to each opponent, where X is the number of artifacts you control. You gain X life."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        {
+          "kind": "graveyardCard",
+          "controller": "you",
+          "filter": {
+            "types": [
+              "artifact"
+            ]
+          },
+          "text": "target artifact card from your graveyard"
+        }
+      ],
+      "effects": [
+        {
+          "bounce": "target"
+        }
+      ],
+      "text": "−3: Return target artifact card from your graveyard to your hand."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "exileTop": 10
+        },
+        {
+          "reanimate": "exiled",
+          "matching": {
+            "types": [
+              "artifact"
+            ]
+          }
+        }
+      ],
+      "text": "−8: Exile the top ten cards of your library. Put all artifact cards from among them onto the battlefield."
+    }
+  ]
+}

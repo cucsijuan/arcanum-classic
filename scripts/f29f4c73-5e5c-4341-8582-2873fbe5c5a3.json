@@ -1,0 +1,83 @@
+{
+  "name": "Ral, Izzet Viceroy",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "lookAtTop": 2,
+          "take": 1,
+          "required": true,
+          "to": "hand",
+          "rest": "graveyard"
+        }
+      ],
+      "text": "+1: Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard."
+    },
+    {
+      "cost": "-3",
+      "targets": [
+        "creature"
+      ],
+      "effects": [
+        {
+          "damage": {
+            "sum": [
+              {
+                "ownedInExile": {
+                  "types": [
+                    "instant",
+                    "sorcery"
+                  ]
+                }
+              },
+              {
+                "graveyard": {
+                  "types": [
+                    "instant",
+                    "sorcery"
+                  ]
+                }
+              }
+            ]
+          },
+          "to": "target"
+        }
+      ],
+      "text": "−3: Ral deals damage to target creature equal to the total number of instant and sorcery cards you own in exile and in your graveyard."
+    },
+    {
+      "cost": "-8",
+      "effects": [
+        {
+          "emblem": "Ral, Izzet Viceroy emblem",
+          "abilities": [
+            {
+              "trigger": "castSpell",
+              "filter": {
+                "types": [
+                  "instant",
+                  "sorcery"
+                ]
+              },
+              "targets": [
+                "any"
+              ],
+              "effects": [
+                {
+                  "damage": 4,
+                  "to": "target"
+                },
+                {
+                  "draw": 2
+                }
+              ],
+              "text": "Whenever you cast an instant or sorcery spell, this emblem deals 4 damage to any target and you draw two cards."
+            }
+          ]
+        }
+      ],
+      "text": "−8: You get an emblem with \"Whenever you cast an instant or sorcery spell, this emblem deals 4 damage to any target and you draw two cards.\""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Lavinia, Azorius Renegade",
+  "opponentsNoncreatureSpellsUpToTheirLands": true,
+  "abilities": [
+    {
+      "trigger": "opponentCastsSpell",
+      "if": {
+        "not": {
+          "atLeast": "manaSpent",
+          "value": 1
+        }
+      },
+      "effects": [
+        {
+          "counter": "triggered"
+        }
+      ],
+      "text": "Whenever an opponent casts a spell, if no mana was spent to cast it, counter that spell."
+    }
+  ]
+}

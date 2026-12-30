@@ -1,0 +1,33 @@
+{
+  "name": "Dovin's Dismissal",
+  "spell": {
+    "targets": [
+      {
+        "kind": "creature",
+        "controller": "any",
+        "optional": true,
+        "filter": {
+          "tapped": true
+        },
+        "text": "up to one target tapped creature"
+      }
+    ],
+    "effects": [
+      {
+        "toLibrary": "target",
+        "top": true
+      },
+      {
+        "may": "Search your library and/or graveyard for Dovin, Architect of Law?",
+        "effects": [
+          {
+            "searchLibraryOrGraveyard": {
+              "name": "Dovin, Architect of Law"
+            }
+          }
+        ]
+      }
+    ],
+    "text": "Put up to one target tapped creature on top of its owner's library. You may search your library and/or graveyard for a card named Dovin, Architect of Law, reveal it, and put it into your hand. If you search your library this way, shuffle."
+  }
+}

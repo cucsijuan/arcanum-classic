@@ -1,0 +1,29 @@
+{
+  "name": "Spawn of Mayhem",
+  "spectacle": "{1}{B}{B}",
+  "abilities": [
+    {
+      "trigger": "upkeep",
+      "effects": [
+        {
+          "damage": 1,
+          "to": "everyone"
+        },
+        {
+          "if": {
+            "not": {
+              "life": 11
+            }
+          },
+          "then": [
+            {
+              "counters": 1,
+              "what": "self"
+            }
+          ]
+        }
+      ],
+      "text": "At the beginning of your upkeep, this creature deals 1 damage to each player. Then if you have 10 or less life, put a +1/+1 counter on this creature."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Lyzolda, the Blood Witch",
+  "abilities": [
+    {
+      "cost": "{2}, sacrificeAny:creature",
+      "targets": [
+        "any"
+      ],
+      "effects": [
+        {
+          "if": {
+            "sacrificed": {
+              "colors": [
+                "R"
+              ]
+            }
+          },
+          "then": [
+            {
+              "damage": 2,
+              "to": "target"
+            }
+          ]
+        },
+        {
+          "if": {
+            "sacrificed": {
+              "colors": [
+                "B"
+              ]
+            }
+          },
+          "then": [
+            {
+              "draw": 1
+            }
+          ]
+        }
+      ],
+      "text": "{2}, Sacrifice a creature: Lyzolda deals 2 damage to any target if the sacrificed creature was red. Draw a card if the sacrificed creature was black."
+    }
+  ]
+}

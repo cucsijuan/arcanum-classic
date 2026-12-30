@@ -1,0 +1,31 @@
+{
+  "name": "Undercity Scavenger",
+  "abilities": [
+    {
+      "trigger": "enters",
+      "effects": [
+        {
+          "mayPay": "Sacrifice another creature to put two +1/+1 counters on this creature and scry 2?",
+          "cost": {
+            "sacrifice": {
+              "types": [
+                "creature"
+              ],
+              "other": true
+            }
+          },
+          "effects": [
+            {
+              "counters": 2,
+              "what": "self"
+            },
+            {
+              "scry": 2
+            }
+          ]
+        }
+      ],
+      "text": "When this creature enters, you may sacrifice another creature. If you do, put two +1/+1 counters on this creature, then scry 2."
+    }
+  ]
+}

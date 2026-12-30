@@ -1,0 +1,68 @@
+{
+  "name": "Karn, Scion of Urza",
+  "abilities": [
+    {
+      "cost": "+1",
+      "effects": [
+        {
+          "revealTopOpponentChooses": 2,
+          "restCounter": "silver"
+        }
+      ],
+      "text": "+1: Reveal the top two cards of your library. An opponent chooses one of them. Put that card into your hand and exile the other with a silver counter on it."
+    },
+    {
+      "cost": "-1",
+      "effects": [
+        {
+          "putExiledIntoHand": {
+            "hasCounterKind": "silver"
+          }
+        }
+      ],
+      "text": "−1: Put a card you own with a silver counter on it from exile into your hand."
+    },
+    {
+      "cost": "-2",
+      "effects": [
+        {
+          "tokens": 1,
+          "token": {
+            "name": "Construct",
+            "types": "Artifact Creature — Construct",
+            "power": 0,
+            "toughness": 0,
+            "colors": [],
+            "abilities": [
+              {
+                "static": {
+                  "affects": "self",
+                  "pump": [
+                    {
+                      "count": {
+                        "types": [
+                          "artifact"
+                        ],
+                        "controller": "you"
+                      }
+                    },
+                    {
+                      "count": {
+                        "types": [
+                          "artifact"
+                        ],
+                        "controller": "you"
+                      }
+                    }
+                  ]
+                },
+                "text": "This token gets +1/+1 for each artifact you control."
+              }
+            ]
+          }
+        }
+      ],
+      "text": "−2: Create a 0/0 colorless Construct artifact creature token with \"This token gets +1/+1 for each artifact you control.\""
+    }
+  ]
+}
